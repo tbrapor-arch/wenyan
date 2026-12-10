@@ -75,6 +75,8 @@
     const d = kind === "k" ? rumenCard(key) : kind === "c" ? cyCard(+key) : glossCard(+key); if (!d) return;
     d.sentence = (el && el.closest("[data-zhs]")?.dataset.zhs) || "";
     $$(".tok.sel,.w.sel,.wchip.sel,.cw.sel").forEach(x => x.classList.remove("sel"));
+    const mw = kind === "g" && T && T.key === "wenyan" ? modWord(d.word) : null;   // the private module's dictionary
+    if (mw) d.secs = [...(d.secs || []), mw];
     openSheet(cardHTML(d));
     if (el && !el.closest("#sheet")){ el.classList.add("sel"); sheetReveal(el); }
     sheetCur = {label: d.main, open: () => openCard(kind, key)};

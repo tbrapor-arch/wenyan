@@ -67,6 +67,8 @@ Loader contract (`Mod` in `app/src/module.js`):
 - `app.css` and `app.js` (and any file the module asks for) are fetched through the API, kept in the browser cache
   under their hash (so they work offline once loaded), the CSS added as a `<style>`, the JS run as a `blob:` script.
   The module is loaded in the background when the app opens, so it is cached before its tab is first opened.
+- Optional `WenyanModule.word(w)` → `{title, html}`: the module's own dictionary entry for a word; the cards of the 文言
+  lessons and of classical text show it as a section (`modWord`). Empty `html`: no section.
 - `app.js` must define `window.WenyanModule = {init(loader), route(hash)}`. `init` is called once (may return a
   promise); `route(hash)` each time one of its tabs is shown, with the hash without `#` (`books`, `books/3`, …). The
   module draws into `loader.main` (the page's `<main>`).

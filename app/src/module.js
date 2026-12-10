@@ -122,6 +122,11 @@
       app: {openSheet, closeSheet, esc, go: () => route(), store: {get: (k, d) => store.get("mod." + k, d), set: (k, v) => store.set("mod." + k, v)}, ...opt},
     };
   }
+  // a word of a classical text: what the module's own dictionary says of it, as a card section ([title, html]) or null.
+  // Nothing without the module (its word() is optional), and an error there never breaks the card.
+  function modWord(w){
+    try{ const r = Mod.on && window.WenyanModule && window.WenyanModule.word && window.WenyanModule.word(w); return r && r.html ? [String(r.title || ""), r.html] : null; }catch(e){ return null; }
+  }
   // for the shell: the module's tabs ([key, zh, en]) on this device, and its routes
   function moduleTabs(){ const t = Mod.on ? store.get("modTabs", []) : []; return Array.isArray(t) ? t.filter(x => Array.isArray(x) && !TABS.some(b => b[0] === x[0])) : []; }
   function moduleRoute(hash){

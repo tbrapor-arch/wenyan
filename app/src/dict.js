@@ -271,6 +271,7 @@
     const sh = $("#sheet"), inside = (!!(o.from && sh && sh.contains(o.from)) || !!o.inside) && sheetOpen();
     const prev = inside ? sheetCur : null;
     const cls = !!o.classical, m = zhMeta(w), L0 = zhLines(w), r = Math.min(o.r || 0, Math.max(0, L0.length - 1));
+    const mw = cls && typeof modWord === "function" ? modWord(w) : null;   // the private module's dictionary (module.js)
     const gl = typeof courseGloss === "function" ? courseGloss(w, cls) : null;
     // the header's reading: ours when the course glosses the word (CC-CEDICT's may be another: 一模一樣), else CC-CEDICT's
     const py = gl && gl.py ? gl.py : L0.length ? zhPy(L0[r][0]) : ZHP[w] ? ZHP[w].split(" ").map(p => (zhLines(p)[0] || [""])[0]).join(" ") : "";
@@ -281,6 +282,7 @@
         ${zhSay() ? `<button class="x zsay" data-zact="say" data-zw="${esc(w)}" aria-label="${dl("listen")}" title="${dl("listen")}">▶</button>` : ""}
         <button class="x" data-zact="close" aria-label="${dl("close")}">×</button></div>
       ${gl && gl.html ? `<h3>${dl("ours")}</h3><div class="zours">${gl.html}</div>` : ""}
+      ${mw ? `<h3>${esc(mw[0])}</h3>${mw[1]}` : ""}
       ${zhAutoHTML(w, {r, classical: cls, ctx: o.ctx}) || `<div class="src">${dl("none")}</div>`}
       ${zhExamplesHTML(w, o.skip || (o.ctx && o.ctx.run.length >= 4 ? o.ctx.run : ""), cls)}
       ${lv.length ? `<h3>${dl("level")}</h3><div class="zlv">${lv.map(x => `<span class="badge">${x}</span>`).join(" ")}</div>` : ""}
