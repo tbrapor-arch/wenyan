@@ -446,8 +446,22 @@ def progress_file(b):
     if "settings" in saved or saved.get("done") != {"wenyan:1": "2026-01-02"} or saved.get("app") != "wenyan":
         errors.append(f"progress file: Save wrote {saved}")
     old = {"app": "wenyan", "done": {"wenyan:2": "2025-05-06"}, "settings": {"script": "simp", "pinyin": "off", "cover": True, "rlang": "fr", "night": True}}
+    old["done"].update({"wenyan:1": "2026-02-01", "rumen:52:wave": "2026-03-01"})
+    page.evaluate("""() => {
+        window.progressWrites = 0;
+        const setItem = Storage.prototype.setItem;
+        Storage.prototype.setItem = function(key, value) {
+            if (key === 'wy.done') window.progressWrites++;
+            return setItem.call(this, key, value);
+        };
+    }""")
     page.set_input_files("#file", files=[{"name": "p.json", "mimeType": "application/json", "buffer": json.dumps(old).encode()}])
     page.wait_for_function("JSON.parse(localStorage.getItem('wy.done'))['wenyan:2'] === '2025-05-06'")
+    expected = {**old["done"], "wenyan:1": "2026-01-02"}
+    if page.evaluate("JSON.parse(localStorage.getItem('wy.done'))") != expected:
+        errors.append("progress file: merge lost an earlier completion or second-wave date")
+    if page.evaluate("window.progressWrites") != 1:
+        errors.append("progress file: expected one storage write for a multi-lesson import")
     got = page.evaluate("JSON.parse(localStorage.getItem('wy.settings'))")
     if got != mine or page.evaluate("document.documentElement.dataset.theme") == "dark":
         errors.append(f"progress file: Load changed this device's settings: {got}")
