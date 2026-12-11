@@ -122,10 +122,24 @@
   // merged with its done / undone marks): done becomes exactly obj.done, removals included. Settings in obj (an
   // older progress file has them) are ignored: this device's are kept.
   function setProgress(obj, opt = {}){
-    const d = obj && obj.done && typeof obj.done === "object" ? obj.done : {};
+    const d = obj?.done;
+    if (!d || typeof d !== "object" || Array.isArray(d)) return;
     doneReload();
+    // Import and sync are quiet bulk operations. Persist the complete merge once.
+    let changed = false;
     if (opt.replace){
-      for (const k of Object.keys(done)) if (typeof d[k] !== "string") markDone(k, false, true);
-      for (const k in d) if (typeof d[k] === "string" && done[k] !== d[k]) markDone(k, d[k], true);
-    } else for (const k in d) if (typeof d[k] === "string" && (!done[k] || d[k] < done[k])) markDone(k, d[k], true);
+      for (const k of Object.keys(done)){
+        if (typeof d[k] !== "string"){
+          delete done[k];
+          changed = true;
+        }
+      }
+    }
+    for (const [k, date] of Object.entries(d)){
+      if (typeof date !== "string" || done[k] === date) continue;
+      if (!opt.replace && done[k] && done[k] < date) continue;
+      done[k] = date;
+      changed = true;
+    }
+    if (changed) store.set("done", done);
   }
