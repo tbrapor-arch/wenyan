@@ -10,13 +10,26 @@
   // every route maps to a tab, so a redrawn tab bar keeps its highlight
   function currentTab(){ const k = parseHash().key; return allTabs().some(t => t[0] === k) ? k : lastTab(); }
   function drawTabs(tab){
-    $("#tabs").innerHTML = allTabs().map(([k, zh, en]) => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ""}><b>${esc(zh)}</b>${esc(en)}</a>`).join("");
+    const items = allTabs(), books = items.slice(4,-1);
+    const grouped = books.length > 1;
+    const visible = grouped ? [...items.slice(0,4), ["library","書架","Library"], items.at(-1)] : items;
+    if (grouped && books.some(([k]) => k === tab)) tab = "library";
+    $("#tabs").innerHTML = visible.map(([k, zh, en]) => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ""}><b>${esc(zh)}</b>${esc(en)}</a>`).join("");
   }
   function route(){
     sheetRedraw = false; closeSheet();    // this draws the page anyway
     const r = parseHash();
     H.dataset.theme = S.night ? "dark" : "light"; H.dataset.py = S.pinyin; H.classList.toggle("cover", S.cover);
     T = L = null; SIMP = false;
+    if (r.key === "library" && moduleTabs().length > 1){
+      drawTabs("library");
+      H.classList.remove("simp");
+      app.innerHTML = `<section class="thead"><div><div class="kicker">Library</div><h1>書架</h1></div></section>
+        <div class="shelf">${moduleTabs().map(([key,zh,en]) =>
+          `<a href="#${esc(key)}"><b>${esc(zh)}</b><span>${esc(en)}</span> →</a>`).join("")}</div>`;
+      mountVocabulary(app);
+      return scrollTo(0,0);
+    }
     if (r.key && !TABS.some(t => t[0] === r.key)){
       drawTabs(currentTab());
       if (typeof moduleRoute === "function" && moduleRoute(location.hash.replace(/^#/, ""))) return;
