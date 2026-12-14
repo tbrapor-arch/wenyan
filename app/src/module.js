@@ -12,9 +12,12 @@
     safe(path){ const p = String(path || ""); return !!p && p[0] !== "/" && !/[\\%\u0000-\u001f]/.test(p) && p.split("/").every(x => x && x !== "." && x !== ".."); },
     async raw(path){
       if (!this.safe(path)) throw new Error("refused path: " + path);
+      // A single, fixed alias for the original thematic index. Never accept a directory from the manifest.
+      const dir = path === "thematic.tsv" ? "books/mot-et-idee" : this.DIR;
+      if (path === "thematic.tsv") path = "entries.tsv";
       let r;
       try{
-        r = await fetch(`https://api.github.com/repos/${this.REPO}/contents/${this.DIR}/${path.split("/").map(encodeURIComponent).join("/")}`,
+        r = await fetch(`https://api.github.com/repos/${this.REPO}/contents/${dir}/${path.split("/").map(encodeURIComponent).join("/")}`,
           {headers: {Accept: "application/vnd.github.raw", Authorization: "Bearer " + Sync.token, "X-GitHub-Api-Version": "2022-11-28"}, cache: "no-store"});
       }catch(e){ throw new Error("offline"); }
       if (!r.ok){ const e = new Error(r.status === 404 ? "not found: " + path : r.status === 401 ? "token refused" : "GitHub error " + r.status); e.status = r.status; throw e; }
