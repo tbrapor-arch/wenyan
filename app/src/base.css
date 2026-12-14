@@ -80,3 +80,62 @@ code{font:13px ui-monospace,Menlo,monospace;background:var(--paper-2);padding:1p
 .tile.planned{opacity:.55;cursor:default;border-style:dotted}
 .tile.planned .z{font-weight:400}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Reading room */
+:root{--paper:#f8f8f3;--paper-2:#e8eee8;--card:#fffefa;--ink:#172e2c;--ink-2:#516561;--rule:#d6ded7;--seal:#ac3928;--seal-soft:#b8422911}
+:root[data-theme=dark]{--paper:#101d1c;--paper-2:#223635;--card:#192a29;--ink:#faf5eb;--ink-2:#b3c5bf;--rule:#344846;--seal:#ff9279}
+:root{--ui:system-ui,sans-serif}
+.brand small{display:inline;font:600 16px var(--en);color:var(--ink)}
+.brand{color:var(--seal)}
+nav.tabs a,.kicker,.prog,.coverage,.tile .n,.btn,.catalog h2,.shelf span,.toggles{font-family:var(--ui)}
+nav.tabs a{padding-inline:9px}
+nav.tabs a:hover,.shelf a:hover{background:var(--paper-2)}
+.thead{padding:30px 0 22px}
+.thead h1{font-size:38px}
+.thead p{max-width:70ch;line-height:1.45}
+.next{isolation:isolate;position:relative;overflow:hidden;background:#143d39;color:#fffaf0;border:0;border-radius:16px;padding:32px}
+.next::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#143d39 5%,transparent 90%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200'%3E%3Ccircle cx='430' cy='67' r='34' fill='%23df7851'/%3E%3Cpath fill='%23749684' d='M0 180L85 120 103 123 180 65 240 110 275 93 284 96 364 36 400 80 436 92 520 45 600 73V200H0Z'/%3E%3Cpath fill='%234b786d' d='M0 200L112 164 201 104 235 123 324 75 403 140 464 104 480 105 600 22V200Z'/%3E%3Cpath fill='%232d5751' d='M0 200L202 164 281 131 326 138 418 115 452 122 531 87 600 102V200Z'/%3E%3Cpath fill='%23133232' d='M0 200L220 170 340 187 449 154 489 155 600 112V200Z'/%3E%3C/svg%3E") right center/auto 100% no-repeat}
+.next .kicker,.next .t .te{color:#f6eee0}
+.next .t .zh1{font-size:clamp(24px,4vw,36px);margin:8px 0}
+.next .btn.red{background:#fff8e9;color:#163b35;border:none;font-weight:600}
+.next .btn::after{content:" →"}
+.prog{display:flex;align-items:center;gap:12px}
+.prog progress{width:120px;height:7px;accent-color:var(--ok)}
+.coverage{font-size:13px;margin-top:12px;color:var(--ink-2)}
+.coverage summary{cursor:pointer}
+.catalog{display:flex;align-items:center;gap:14px;margin:28px 0 14px}
+.catalog h2{flex:1;margin:0;letter-spacing:.08em}
+.catalog input,.book-search{font:16px/1.4 Arial,sans-serif;min-height:44px;background:var(--card);border:1px solid var(--rule);border-radius:10px;color:var(--ink);padding:11px 12px;width:min(55%,260px)}
+.grid,.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{padding:16px;min-height:118px}
+.tile[hidden]{display:none}
+.tile .n{color:var(--seal)}
+.tile .te{font-size:15px}
+.tile .z{margin:8px 0 5px}
+.tile.planned{background:transparent;opacity:.72}
+a.tile:hover{border-color:var(--ok);box-shadow:0 3px 12px #163b3512}
+.shelf a{background:var(--card);border:1px solid var(--rule);padding:22px;border-radius:14px;text-decoration:none;color:var(--ink)}
+.shelf b{display:block;font:600 28px var(--zh);margin-bottom:20px}
+.shelf span{font-size:15px}
+@media(min-width:721px) and (max-width:940px){nav.tabs a{flex-direction:column;align-items:center;font-size:11px;gap:0}}
+@media(max-width:720px){
+  nav.tabs a{padding-inline:0;font:10px var(--ui);letter-spacing:0}
+  .thead{padding:20px 0 16px}
+  .thead h1{font-size:32px}
+  .next{padding:20px;align-items:flex-start;flex-direction:column;gap:14px}
+  .next::before{background-position:center,70% center}
+  .next .t{text-shadow:0 1px 5px #123}
+  .grid,.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .tile,.shelf a{padding:13px;overflow-wrap:anywhere}
+  .tile .z{font-size:18px}
+  .catalog h2{font-size:11px}
+  .catalog input{font-size:16px}
+}
+.shelf + section input{max-width:100%}
+.vocab-tools:not([hidden]){display:flex;flex-wrap:wrap;gap:10px}
+.vocab-tools>*{flex:1 1 200px;min-width:0}
+.vocab-tools select{font-size:16px;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:10px}
+.vocab-list>div{display:grid;grid-template-columns:1fr 1fr 2fr 1fr;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+.vocab-list b{font:600 23px var(--zh)}
+.vocab-list small{color:var(--ink-2)}
+@media(max-width:720px){.vocab-list>div{grid-template-columns:1fr 1fr}}
