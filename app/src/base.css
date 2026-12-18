@@ -174,3 +174,7 @@ a.tile:hover{border-color:var(--ok);box-shadow:0 3px 12px #163b3512}
   [data-layout=list] .tile .te{font-size:14px}
 }
 .about summary{font:14px var(--ui);color:var(--ink-2);cursor:pointer;padding:6px 0}
+
+.vocab-list.passages>div{grid-template-columns:minmax(0,1fr);line-height:1.6}
+.vocab-list.passages b{line-height:1.65}
+.vocab-list.passages span:empty{display:none}
