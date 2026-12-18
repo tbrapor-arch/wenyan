@@ -83,12 +83,16 @@
     panel.insertAdjacentHTML("beforeend", `
       <p class="meta">Agnès Auger · Ophrys · Certaines traductions issues de l’OCR sont incomplètes.</p>
       <div class="vocab-tools"><select aria-label="Chapitre"></select>
+      <select class="vocab-mode" aria-label="Contenu"><option value="words">Vocabulaire</option><option value="examples">Exemples</option></select>
       <input class="book-search" aria-label="Rechercher dans le manuel" placeholder="Chinois, pinyin, français"></div>
       <details class="contents" open><summary>Sommaire</summary><div></div></details>
       <p role="status"></p><div class="vocab-list"></div><button class="btn ghost" hidden>Afficher la suite</button>`);
     const select = panel.querySelector("select"), query = panel.querySelector(".book-search");
     const count = panel.querySelector('[role="status"]'), list = panel.querySelector(".vocab-list");
     const more = panel.querySelector("button");
+    const mode = panel.querySelector(".vocab-mode");
+    const chapters = [...new Set(vocabulary.map(r=>r.chapter).filter(Boolean))];
+    let examples;
     const pageSize = 50;
     let hits = [], shown = 0;
     function appendPage(){
@@ -100,15 +104,18 @@
     }
     function search(){
       const q = normalize(query.value), topic = select.value;
-      hits = vocabulary.filter(r => (!topic || topic === r.chapter) && r.key.includes(q));
-      count.textContent = hits.length ? hits.length.toLocaleString("fr-FR") + (hits.length === 1 ? " entrée" : " entrées") : "Aucune entrée trouvée";
+      const passages = mode.value === "examples";
+      list.classList.toggle("passages", passages);
+      if (passages && !examples) return;
+      hits = (passages ? examples : vocabulary).filter(r => (!topic || topic === r.chapter) && r.key.includes(q));
+      count.textContent = hits.length ? hits.length.toLocaleString("fr-FR") + (passages ? (hits.length === 1 ? " exemple" : " exemples") + " · Pinyin automatique à vérifier" : hits.length === 1 ? " entrée" : " entrées") : "Aucun résultat";
       shown = 0;
       list.replaceChildren();
       appendPage();
     }
     function setup(){
       select.parentElement.hidden = !vocabulary.length;
-      const chapters = [...new Set(vocabulary.map(r=>r.chapter).filter(Boolean))];
+
       select.replaceChildren(new Option("Tous les chapitres",""), ...chapters.map((c,i)=>new Option((i+1)+" · "+c,c)));
       const contents = panel.querySelector(".contents");
       contents.querySelector("summary").textContent = "Sommaire · " + chapters.length + " chapitres";
@@ -129,6 +136,32 @@
     }
     query.oninput = select.onchange = () => {
       panel.querySelector(".contents").open = false;
+      search();
+    };
+    mode.onchange = async () => {
+      if (mode.value === "examples" && !examples){
+        mode.disabled = true;
+        hits = [];
+        list.replaceChildren();
+        more.hidden = true;
+        count.textContent = "Chargement des exemples…";
+        try {
+          const raw = await (await Mod.file("examples.tsv")).text();
+          if (!panel.isConnected || !Mod.on) return;
+          const rows = raw.trimEnd().split(/\r?\n/).slice(1).map(line => {
+            const [number,page,section,word,pinyin,fr=""] = line.split("\t");
+            const chapter = chapters[Number(number)-1];
+            if (!chapter || !word || !pinyin) throw new Error("Invalid example");
+            return {chapter,page,word,pinyin,gloss:fr,key:normalize([word,pinyin,fr].join("|"))};
+          });
+          examples = rows;
+        } catch {
+          mode.value = "words";
+          search();
+          count.textContent = "Exemples indisponibles. Actualisez le module privé dans les réglages.";
+          return;
+        } finally { mode.disabled = false; }
+      }
       search();
     };
     more.onclick = appendPage;
