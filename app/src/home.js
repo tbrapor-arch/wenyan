@@ -53,6 +53,96 @@
     };
   }
 
+  // Private reading marks stay on this browser. Do not copy book text into storage.
+  function readingMarks(){
+    const prefix = "wenyan.reading.1:";
+    const records = new Map();
+    try {
+      for (let i=0; i<localStorage.length; i++){
+        const key = localStorage.key(i);
+        if (!key?.startsWith(prefix)) continue;
+        try {
+          const value = JSON.parse(localStorage.getItem(key));
+          if (typeof value?.note === "string") records.set(key.slice(prefix.length), value);
+        } catch {}
+      }
+    } catch {}
+    function attach(host,id,label,changed){
+      const box = document.createElement("div");
+      box.className = "reading-mark";
+      const current = records.get(id) || {star:false,note:""};
+      box.innerHTML = `<button type="button" aria-label="Favori · ${esc(label)}"></button>
+        <details><summary></summary><textarea rows="3" maxlength="4000" aria-label="Note personnelle" placeholder="Sur cet appareil uniquement"></textarea></details>
+        <small role="status"></small>`;
+      const star=box.querySelector("button"), note=box.querySelector("textarea"), status=box.querySelector("small");
+      note.value=current.note;
+      function paint(){
+        star.textContent=current.star ? "★" : "☆";
+        star.setAttribute("aria-pressed",String(!!current.star));
+        box.querySelector("summary").textContent=current.note ? "Ma note" : "+ Note";
+      }
+      function save(next){
+        try {
+          if (next.star || next.note) {
+            localStorage.setItem(prefix+id,JSON.stringify(next));
+            records.set(id,next);
+          } else {
+            localStorage.removeItem(prefix+id);
+            records.delete(id);
+          }
+        } catch { status.textContent="Enregistrement impossible sur cet appareil."; return; }
+        Object.assign(current,next);
+        status.textContent="Enregistré sur cet appareil";
+        paint();
+        changed?.(current);
+      }
+      star.onclick=()=>save({...current,star:!current.star});
+      note.oninput=()=>save({...current,note:note.value});
+      paint();
+      host.append(box);
+    }
+    return {records,attach};
+  }
+  function textbookMarks(root,path){
+    const {records,attach}=readingMarks();
+    const parts=path.split("/");
+    if (parts[2]){
+      const hero=root.querySelector(".kb-lh");
+      if (!hero) return;
+      const title=hero.querySelector("h1")?.textContent || parts[2];
+      const id=parts.slice(0,3).join("/");
+      const tools=document.createElement("div");
+      hero.after(tools);
+      attach(tools,id,title);
+      const notes=[...root.querySelectorAll(".note[id]")];
+      if (notes.length){
+        const jump=document.createElement("button");
+        jump.className="btn ghost";
+        jump.textContent="Notes · "+notes.length;
+        jump.onclick=()=>notes[0].scrollIntoView({block:"center"});
+        tools.firstChild.prepend(jump);
+      }
+    } else {
+      const links=new Map();
+      for (const a of root.querySelectorAll('a[href^="#keben/"]')){
+        const key=a.hash.slice(1);
+        if (records.has(key)) links.set(key,a);
+      }
+      if (!links.size) return;
+      const shelf=document.createElement("details");
+      shelf.className="contents";
+      shelf.innerHTML="<summary>Mes favoris et notes · "+links.size+"</summary>";
+      for (const [key,a] of links){
+        const link=document.createElement("a"), rec=records.get(key);
+        link.href=a.hash;
+        link.textContent=(rec.star?"★ ":"")+a.textContent.trim()+(rec.note?" — "+rec.note:"");
+        link.className="reading-link";
+        shelf.append(link);
+      }
+      root.querySelector(".kb-hero")?.after(shelf);
+    }
+  }
+
   async function mountVocabulary(root){
     const panel = document.createElement("section");
     root.append(panel);
@@ -85,6 +175,7 @@
       <div class="vocab-tools"><select aria-label="Chapitre"></select>
       <select class="vocab-mode" aria-label="Contenu"><option value="words">Vocabulaire</option><option value="examples">Exemples</option></select>
       <input class="book-search" aria-label="Rechercher dans le manuel" placeholder="Chinois, pinyin, français"></div>
+      <label class="saved-only" hidden><input type="checkbox"> Mes favoris et notes sur cet appareil</label>
       <details class="contents" open><summary>Sommaire</summary><div></div></details>
       <p role="status"></p><div class="vocab-list"></div><button class="btn ghost" hidden>Afficher la suite</button>`);
     const select = panel.querySelector("select"), query = panel.querySelector(".book-search");
@@ -92,22 +183,33 @@
     const more = panel.querySelector("button");
     const mode = panel.querySelector(".vocab-mode");
     const chapters = [...new Set(vocabulary.map(r=>r.chapter).filter(Boolean))];
+    const saved=panel.querySelector(".saved-only"), only=saved.querySelector("input");
+    const marks=readingMarks();
     let examples;
     const pageSize = 50;
     let hits = [], shown = 0;
     function appendPage(){
-      const batch = hits.slice(shown, shown + pageSize);
+      const batch = hits.slice(shown, shown + (mode.value==="examples" ? 15 : pageSize));
+      const start=list.childElementCount;
       list.insertAdjacentHTML("beforeend", batch.map(r =>
-        `<div><b>${esc(r.word)}</b><span>${esc(r.pinyin)}</span><span>${esc(r.gloss)}</span><small>${esc(r.chapter)}${r.page ? " · PDF " + esc(r.page) : ""}</small></div>`).join(""));
+        `<div><b data-blk>${han(r.word,false)}</b><span>${esc(r.pinyin)}</span><span>${esc(r.gloss)}</span><small>${esc(r.chapter)}${r.page ? " · PDF " + esc(r.page) : ""}</small></div>`).join(""));
+      batch.forEach((r,i)=>{
+        if (!r.id) return;
+        const row=list.children[start+i];
+        marks.attach(row,r.id,r.chapter+" · "+r.section,rec=>{
+          if (only.checked && !rec.star && !rec.note && !row.querySelector("details").open) search();
+        });
+      });
       shown += batch.length;
       more.hidden = shown >= hits.length;
     }
     function search(){
       const q = normalize(query.value), topic = select.value;
       const passages = mode.value === "examples";
+      saved.hidden=!passages;
       list.classList.toggle("passages", passages);
       if (passages && !examples) return;
-      hits = (passages ? examples : vocabulary).filter(r => (!topic || topic === r.chapter) && r.key.includes(q));
+      hits = (passages ? examples : vocabulary).filter(r => (!topic || topic === r.chapter) && (!passages || !only.checked || marks.records.has(r.id)) && r.key.includes(q));
       count.textContent = hits.length ? hits.length.toLocaleString("fr-FR") + (passages ? (hits.length === 1 ? " exemple" : " exemples") + " · Pinyin automatique à vérifier" : hits.length === 1 ? " entrée" : " entrées") : "Aucun résultat";
       shown = 0;
       list.replaceChildren();
@@ -134,11 +236,12 @@
       query.value = "";
       search();
     }
-    query.oninput = select.onchange = () => {
+    only.onchange = query.oninput = select.onchange = () => {
       panel.querySelector(".contents").open = false;
       search();
     };
     mode.onchange = async () => {
+      panel.querySelector(".contents").open=false;
       if (mode.value === "examples" && !examples){
         mode.disabled = true;
         hits = [];
@@ -152,7 +255,7 @@
             const [number,page,section,word,pinyin,fr=""] = line.split("\t");
             const chapter = chapters[Number(number)-1];
             if (!chapter || !word || !pinyin) throw new Error("Invalid example");
-            return {chapter,page,word,pinyin,gloss:fr,key:normalize([word,pinyin,fr].join("|"))};
+            return {id:"example/"+number+"/"+section,section,chapter,page,word,pinyin,gloss:fr,key:normalize([word,pinyin,fr].join("|"))};
           });
           examples = rows;
         } catch {

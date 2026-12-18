@@ -178,3 +178,12 @@ a.tile:hover{border-color:var(--ok);box-shadow:0 3px 12px #163b3512}
 .vocab-list.passages>div{grid-template-columns:minmax(0,1fr);line-height:1.6}
 .vocab-list.passages b{line-height:1.65}
 .vocab-list.passages span:empty{display:none}
+
+.reading-mark{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;margin:6px 0}
+.reading-mark button,.reading-mark summary,.reading-link{display:block;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:10px;cursor:pointer;min-height:44px}
+.reading-mark button[aria-pressed]{font-size:21px;line-height:1;min-width:44px}
+.reading-mark details{flex:1;min-width:130px}
+.reading-mark textarea{box-sizing:border-box;width:100%;margin-top:6px;padding:10px;font-size:16px;line-height:1.5;background:var(--card);color:var(--ink);border:1px solid var(--rule)}
+.reading-mark small:not(:empty){width:100%;color:var(--ink-2)}
+.reading-link{margin:6px 0;overflow-wrap:anywhere}
+.saved-only:not([hidden]){display:block;padding:10px 0}

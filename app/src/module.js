@@ -65,12 +65,13 @@
     // a file of the module: it must be listed in index.json, and its bytes must match the hash listed there (checked
     // before it is kept or used: a mismatch is refused, and Settings says so). Kept in the browser cache under that
     // hash, so it works offline.
-    async file(path){
+    async file(path, requireCache=false){
       if (!this.safe(path)) throw new Error("refused path: " + path);
       if (!this.index){ const c = await this.box(), hit = c && await c.match(this.KEY + "index.json"); if (hit) this.index = await hit.json(); }
       const sha = this.index && this.index.files && this.index.files[path];
       if (!sha) throw new Error("not listed in index.json: " + path);
       const key = `${this.KEY}${path.split("/").map(encodeURIComponent).join("/")}?${encodeURIComponent(sha)}`, c = await this.box();
+      if (requireCache && !c) throw new Error("Cache unavailable");
       const hit = c && await c.match(key);
       if (hit){ const buf = await hit.arrayBuffer(); if (await this.matches(buf, sha)) return new Response(buf, {headers: hit.headers}); await c.delete(key); }
       const r = await this.raw(path), buf = await r.arrayBuffer();
@@ -79,7 +80,7 @@
         moduleShow(); throw new Error(this.bad);
       }
       const out = new Response(buf, {headers: {"Content-Type": r.headers.get("Content-Type") || "application/octet-stream"}});
-      if (c){ try{ await c.put(key, out.clone()); }catch(e){} }
+      if (c){ try{ await c.put(key, out.clone()); }catch(e){ if (requireCache) throw e; } }
       return out;
     },
     async media(path){ if (!this.urls[path]) this.urls[path] = this.file(path).then(r => r.blob()).then(b => URL.createObjectURL(b)); return this.urls[path]; },
@@ -98,6 +99,17 @@
       })().catch(e => { this.loaded = null; throw e; });
     },
     async show(h){
+      this.bookObserver?.disconnect();
+      if (h.split("/")[0]==="keben"){
+        this.bookObserver=new MutationObserver(()=>{
+          const root=app.querySelector(".kb");
+          if (root && !root.dataset.readingTools && root.querySelector(".kb-hero,.kb-lh")){
+            root.dataset.readingTools="1";
+            textbookMarks(root,h);
+          }
+        });
+        this.bookObserver.observe(app,{childList:true});
+      }
       const here = location.hash, tab = moduleTabs().find(t => t[0] === h.split("/")[0]) || [h, "", ""];
       const head = `<div class="set"><div class="kicker">${esc(tab[2])}</div><h1>${esc(tab[1])}</h1>`;
       if (!window.WenyanModule) app.innerHTML = head + `<p class="sub">Loading…</p></div>`;
@@ -158,7 +170,22 @@
       ? `A file of the module is not the one its index.json lists, so it was not run. Push the module again (index.json with the files' hashes), then Check again.<span class="sync-err">${esc(Mod.bad)}</span>`
       : Mod.on ? `${n} extra tab${n === 1 ? "" : "s"}. Kept in this browser once loaded, so it also works offline.`
       : "The saved token cannot read the private repo (it needs Contents: Read on it). Sync does not need it."}${Mod.err && Mod.err !== "offline" ? `<span class="sync-err">${esc(Mod.err)}</span>` : ""}</small></div>
-      <div class="sync-btns"><button class="btn ghost" id="modCheck">Check again</button></div></div>`;
+      <div class="sync-btns"><button class="btn ghost" id="modCheck">Check again</button>${st==="on" ? '<button class="btn ghost" id="bookCache">Cache book data offline</button><small role="status"></small>' : ""}</div></div>`;
+    const cacheBooks=el.querySelector("#bookCache");
+    if (cacheBooks) cacheBooks.onclick=async ()=>{
+      const status=cacheBooks.nextElementSibling;
+      const paths=["thematic.tsv","examples.tsv","textbook.json","keben-zh.json","cyz.json","cyz-py.json","data.json","app.js","app.css","fonts.css","vol3-figures.json","vol4-figures.json"];
+      cacheBooks.disabled=true;
+      try {
+        for (const [i,path] of paths.entries()){
+          if (!Mod.on || !cacheBooks.isConnected) return;
+          status.textContent="Caching "+(i+1)+" / "+paths.length;
+          await Mod.file(path,true);
+        }
+        status.textContent="Book data cached in this browser.";
+      } catch { status.textContent="Cache incomplete. Check your connection and free space, then retry."; }
+      finally { cacheBooks.disabled=false; }
+    };
     el.onclick = async e => { if (e.target.closest("button")?.id === "modCheck"){ e.target.disabled = true; Mod.bad = ""; await moduleCheck(); if (Mod.on) Mod.load().catch(() => {}).then(moduleShow); } };
   }
   // at start: no token, no request. With one, check quietly (the last answer stands while offline), then load the
