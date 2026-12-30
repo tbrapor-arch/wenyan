@@ -1,0 +1,153 @@
+id: 36
+slug: kuai-jinlai-ba
+title: "快进来吧！"
+title_py: "Kuài jìnlái ba!"
+title_fr: "Entre vite !"
+title_en: "Come on in!"
+status: draft
+setting:
+  fr: "Les parents de Xiaoyu ont insisté : Marc doit venir manger des raviolis. Il sonne, une boîte à la main."
+  en: "Xiaoyu's parents insisted: Marc must come for dumplings. He rings the bell, a box in his hand."
+lines:
+- n: 1
+  who: "小雨妈妈"
+  h: "马克来了！快进来，快进来！外面冷！"
+  py: "Mǎkè lái le! Kuài jìnlái, kuài jìnlái! Wàimiàn lěng!"
+  fr: "Voilà Marc ! Entre, entre vite ! Il fait froid dehors !"
+  en: "Marc's here! Come in, come in, quick! It's cold out!"
+- n: 2
+  who: "马克"
+  h: "阿姨好！叔叔好！我带来了一盒巧克力。"
+  py: "Āyí hǎo! Shūshu hǎo! Wǒ dài láile yì hé qiǎokèlì."
+  fr: "Bonjour madame ! Bonjour monsieur ! J'ai apporté une boîte de chocolats."
+  en: "Hello, ma'am! Hello, sir! I've brought a box of chocolates."
+- n: 3
+  who: "小雨妈妈"
+  h: "你来就好了，带什么东西！太客气了！"
+  py: "Nǐ lái jiù hǎo le, dài shénme dōngxi! Tài kèqi le!"
+  fr: "Ta visite suffisait, pourquoi apporter quelque chose ! Tu fais trop de manières !"
+  en: "Coming is enough, why bring anything! You're too polite!"
+- n: 4
+  who: "小雨"
+  h: "马克，换拖鞋！"
+  py: "Mǎkè, huàn tuōxié!"
+  fr: "Marc, mets des chaussons !"
+  en: "Marc, put on slippers!"
+- n: 5
+  who: "马克"
+  h: "好。叔叔呢？"
+  py: "Hǎo. Shūshu ne?"
+  fr: "D'accord. Et votre mari ?"
+  en: "OK. Where's your dad?"
+- n: 6
+  who: "小雨"
+  h: "爸，你出来吧！客人来了！"
+  py: "Bà, nǐ chūlái ba! Kèrén lái le!"
+  fr: "Papa, sors ! L'invité est là !"
+  en: "Dad, come out! Our guest's here!"
+- n: 7
+  who: "小雨爸爸"
+  h: "我出不去，我在厨房包饺子呢！你们进来吧！"
+  py: "Wǒ chū bú qù, wǒ zài chúfáng bāo jiǎozi ne! Nǐmen jìnlái ba!"
+  fr: "Je ne peux pas, je fais les raviolis dans la cuisine ! Venez, vous !"
+  en: "I can't, I'm making dumplings in the kitchen! You come in!"
+- n: 8
+  who: "马克"
+  h: "我也想学包饺子！"
+  py: "Wǒ yě xiǎng xué bāo jiǎozi!"
+  fr: "Je veux apprendre à en faire, moi aussi !"
+  en: "I want to learn to make dumplings too!"
+- n: 9
+  who: "小雨爸爸"
+  h: "过来，过来！你看，这么包，很容易。"
+  py: "Guòlái, guòlái! Nǐ kàn, zhème bāo, hěn róngyì."
+  fr: "Viens, viens ! Regarde, comme ça, c'est facile."
+  en: "Come over, come over! Look, like this, it's easy."
+- n: 10
+  who: "马克"
+  h: "我包好了一个！"
+  py: "Wǒ bāo hǎole yí ge!"
+  fr: "J'en ai fini un !"
+  en: "I've finished one!"
+- n: 11
+  who: "小雨爸爸"
+  h: "这……是饺子还是包子？"
+  py: "Zhè… shì jiǎozi háishi bāozi?"
+  fr: "Ça… c'est un ravioli ou un petit pain ?"
+  en: "Is that… a dumpling or a bun?"
+- n: 12
+  who: "小雨妈妈"
+  h: "哈哈！很可爱！小雨，巧克力呢？怎么不见了？"
+  py: "Hāhā! Hěn kě'ài! Xiǎoyǔ, qiǎokèlì ne? Zěnme bújiàn le?"
+  fr: "Ha ha ! C'est mignon ! Xiaoyu, et les chocolats ? Ils ont disparu ?"
+  en: "Ha ha! It's cute! Xiaoyu, where are the chocolates? Have they gone?"
+- n: 13
+  who: "小雨"
+  h: "我……拿上楼去了。只吃了三块！"
+  py: "Wǒ… ná shànglóu qù le. Zhǐ chīle sān kuài!"
+  fr: "Je… les ai montés. Je n'en ai mangé que trois !"
+  en: "I… took them upstairs. I only ate three!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Après un verbe de mouvement, **来** = vers celui qui parle, **去** = en s'éloignant : 进来 « entre (je suis dedans) », 进去 « entre (je suis dehors) »."
+  en: "After a verb of movement, **来** = towards the speaker, **去** = away: 进来 \"come in\" (I'm inside), 进去 \"go in\" (I'm outside)."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "带来 « apporter », 带去 « emporter », 拿来 « donne-moi ça ». Le lieu se glisse entre les deux : 上楼去, 回家来, 进厨房来."
+  en: "带来 \"bring\", 带去 \"take along\", 拿来 \"bring here\". The place goes in between: 上楼去, 回家来, 进厨房来."
+- n: 3
+  line: 3
+  topic: grammar
+  fr: "带什么东西！ : la question est un reproche feint, « qu'as-tu besoin d'apporter ! ». Il faut quand même apporter quelque chose."
+  en: "带什么东西！: the question is a mock reproach, \"what do you mean, bringing things!\". You should still bring something."
+- n: 4
+  line: 7
+  topic: grammar
+  fr: "出不去 « ne pas pouvoir sortir » : 不 entre le verbe et son résultat = impossibilité. Leçon 38."
+  en: "出不去 \"can't get out\": 不 between the verb and its result = impossible. See lesson 38."
+- n: 5
+  line: 9
+  topic: vocab
+  fr: "**这么** zhème « comme ceci ; à ce point » : 这么包 « on le ferme comme ça », 这么贵 « si cher »."
+  en: "**这么** zhème \"like this; so\": 这么包 \"wrap it like this\", 这么贵 \"so expensive\"."
+words:
+- {w: "爸", py: "bà", fr: "papa", en: "dad"}
+- {w: "出", py: "chū", fr: "sortir", en: "to go out"}
+- {w: "进来", py: "jìnlái", fr: "entrer (vers ici)", en: "to come in"}
+- {w: "出来", py: "chūlái", fr: "sortir (vers ici)", en: "to come out"}
+- {w: "过来", py: "guòlái", fr: "venir par ici", en: "to come over"}
+- {w: "客人", py: "kèrén", fr: "invité", en: "guest"}
+- {w: "拖鞋", py: "tuōxié", fr: "chaussons", en: "slippers"}
+- {w: "换", py: "huàn", fr: "changer", en: "to change"}
+- {w: "盒", py: "hé", fr: "boîte (classificateur)", en: "box (measure word)"}
+- {w: "巧克力", py: "qiǎokèlì", fr: "chocolat", en: "chocolate"}
+- {w: "带", py: "dài", fr: "apporter, emporter", en: "to bring"}
+- {w: "这么", py: "zhème", fr: "si, à ce point", en: "so"}
+- {w: "厨房", py: "chúfáng", fr: "cuisine", en: "kitchen"}
+- {w: "包子", py: "bāozi", fr: "petit pain farci", en: "steamed bun"}
+- {w: "不见", py: "bújiàn", fr: "disparu", en: "gone"}
+- {w: "拿", py: "ná", fr: "prendre, tenir", en: "to take, to hold"}
+- {w: "上楼", py: "shànglóu", fr: "monter", en: "to go upstairs"}
+- {w: "客气", py: "kèqi", fr: "poli, faire des manières", en: "polite"}
+- {w: "奶茶", py: "nǎichá", fr: "thé au lait", en: "milk tea"}
+- {w: "鸡蛋", py: "jīdàn", fr: "œuf", en: "egg"}
+- {w: "从", py: "cóng", fr: "de, depuis", en: "from"}
+- {w: "把", py: "bǎ", fr: "(place l'objet avant le verbe)", en: "(puts the object before the verb)"}
+- {w: "关上", py: "guānshàng", fr: "fermer", en: "to close"}
+- {w: "出去", py: "chūqù", fr: "sortir", en: "to go out"}
+- {w: "冰箱", py: "bīngxiāng", fr: "réfrigérateur", en: "fridge"}
+- {w: "楼上", py: "lóushàng", fr: "en haut", en: "upstairs"}
+exercise:
+  translate:
+  - {h: "他从法国带来了很多巧克力。", py: "Tā cóng Fǎguó dài láile hěn duō qiǎokèlì.", fr: "Il a rapporté beaucoup de chocolat de France.", en: "He brought lots of chocolate from France."}
+  - {h: "请把门关上，别让猫出去。", py: "Qǐng bǎ mén guānshàng, bié ràng māo chūqù.", fr: "Ferme la porte, ne laisse pas sortir le chat.", en: "Close the door, don't let the cat out."}
+  - {h: "你要喝奶茶还是热水？", py: "Nǐ yào hē nǎichá háishi rèshuǐ?", fr: "Tu veux du thé au lait ou de l'eau chaude ?", en: "Do you want milk tea or hot water?"}
+  - {h: "冰箱里有鸡蛋，你拿过来吧。", py: "Bīngxiāng lǐ yǒu jīdàn, nǐ ná guòlái ba.", fr: "Il y a des œufs au réfrigérateur, apporte-les.", en: "There are eggs in the fridge, bring them over."}
+  choose:
+  - {h: "我在楼上，你快上＿＿吧！", opts: ["去", "来", "过"], a: "来", py: "Wǒ zài lóushàng, nǐ kuài shàng lái ba!", fr: "Je suis en haut, monte vite !", en: "I'm upstairs, come up, quick!"}
+  - {h: "外面下雨了，我们进＿＿吧。", opts: ["去", "出", "过"], a: "去", py: "Wàimiàn xiàyǔ le, wǒmen jìnqù ba.", fr: "Il pleut, entrons.", en: "It's raining, let's go in."}
+  - {h: "这件衣服＿＿贵！", opts: ["怎么", "什么", "这么"], a: "这么", py: "Zhè jiàn yīfu zhème guì!", fr: "Ce vêtement est si cher !", en: "This is so expensive!"}
+  - {h: "你能给我一＿＿巧克力吗？", opts: ["张", "本", "块"], a: "块", py: "Nǐ néng gěi wǒ yí kuài qiǎokèlì ma?", fr: "Tu peux me donner un morceau de chocolat ?", en: "Can you give me a piece of chocolate?"}

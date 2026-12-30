@@ -1,0 +1,152 @@
+id: 60
+slug: wo-zhaodao-gongzuo-le
+title: "我找到工作了"
+title_py: "Wǒ zhǎodào gōngzuò le"
+title_fr: "J'ai trouvé du travail"
+title_en: "I found a job"
+status: draft
+setting:
+  fr: "Mars. Marc a envoyé trente CV. Son téléphone sonne pendant qu'il mange avec Lin Yue."
+  en: "March. Marc has sent out thirty CVs. His phone rings while he's eating with Lin Yue."
+lines:
+- n: 1
+  who: "马克"
+  h: "喂？……是的……好的……谢谢！再见！"
+  py: "Wéi?… Shìde… hǎode… xièxie! Zàijiàn!"
+  fr: "Allô ? … Oui… Très bien… Merci ! Au revoir !"
+  en: "Hello? …Yes… OK… Thank you! Goodbye!"
+- n: 2
+  who: "林月"
+  h: "谁打来的？你的脸怎么白了？"
+  py: "Shéi dǎ lái de? Nǐ de liǎn zěnme bái le?"
+  fr: "Qui c'était ? Tu es tout pâle !"
+  en: "Who was it? You've gone pale!"
+- n: 3
+  who: "马克"
+  h: "你猜！"
+  py: "Nǐ cāi!"
+  fr: "Devine !"
+  en: "Guess!"
+- n: 4
+  who: "林月"
+  h: "别让我猜了，快说！"
+  py: "Bié ràng wǒ cāi le, kuài shuō!"
+  fr: "Ne me fais pas deviner, dis vite !"
+  en: "Don't make me guess, tell me!"
+- n: 5
+  who: "马克"
+  h: "我找到工作了！"
+  py: "Wǒ zhǎodào gōngzuò le!"
+  fr: "J'ai trouvé du travail !"
+  en: "I've got a job!"
+- n: 6
+  who: "林月"
+  h: "真的？！哪家公司？"
+  py: "Zhēnde?! Nǎ jiā gōngsī?"
+  fr: "Vraiment ?! Dans quelle société ?"
+  en: "Really?! Which company?"
+- n: 7
+  who: "马克"
+  h: "一家旅行社。他们让我介绍中国给法国游客！"
+  py: "Yì jiā lǚxíngshè. Tā men ràng wǒ jièshào Zhōngguó gěi Fǎguó yóukè!"
+  fr: "Une agence de voyages. Ils veulent que je présente la Chine aux touristes français !"
+  en: "A travel agency. They want me to introduce China to French tourists!"
+- n: 8
+  who: "林月"
+  h: "太好了！这个消息使我太激动了！"
+  py: "Tài hǎo le! Zhège xiāoxi shǐ wǒ tài jīdòng le!"
+  fr: "Formidable ! Quelle nouvelle, je suis tout émue !"
+  en: "Wonderful! This news has got me so excited!"
+- n: 9
+  who: "马克"
+  h: "还没签合同呢。经理叫我九月开始上班。"
+  py: "Háiméi qiān hétong ne. Jīnglǐ jiào wǒ jiǔ yuè kāishǐ shàngbān."
+  fr: "Je n'ai pas encore signé. Le directeur me demande de commencer en septembre."
+  en: "I haven't signed yet. The manager wants me to start in September."
+- n: 10
+  who: "林月"
+  h: "工资怎么样？"
+  py: "Gōngzī zěnmeyàng?"
+  fr: "Et le salaire ?"
+  en: "How's the salary?"
+- n: 11
+  who: "马克"
+  h: "不太高，不过我很满意。"
+  py: "Bú tài gāo, búguò wǒ hěn mǎnyì."
+  fr: "Pas très élevé, mais j'en suis content."
+  en: "Not very high, but I'm happy with it."
+- n: 12
+  who: "林月"
+  h: "那你可以留在北京了？"
+  py: "Nà nǐ kěyǐ liú zài Běijīng le?"
+  fr: "Alors tu peux rester à Pékin ?"
+  en: "So you can stay in Beijing?"
+- n: 13
+  who: "马克"
+  h: "对，可以留下来了。你……为什么哭？"
+  py: "Duì, kěyǐ liúxiàlái le. Nǐ… wèishénme kū?"
+  fr: "Oui, je peux rester. Tu… pourquoi tu pleures ?"
+  en: "Yes, I can stay. You… why are you crying?"
+- n: 14
+  who: "林月"
+  h: "我没哭！这个菜太辣了！"
+  py: "Wǒ méi kū! Zhège cài tài là le!"
+  fr: "Je ne pleure pas ! Ce plat est trop épicé !"
+  en: "I'm not crying! This dish is too spicy!"
+- n: 15
+  who: "马克"
+  h: "林月……这是冰淇淋。"
+  py: "Lín Yuè… zhè shì bīngqílín."
+  fr: "Lin Yue… c'est de la glace."
+  en: "Lin Yue… it's ice cream."
+notes:
+- n: 1
+  line: 4
+  topic: grammar
+  fr: "**让**, **叫**, **使** + personne + verbe : « faire que ». 让 et 叫 pour une demande (L23 n.4) : 经理叫我九月开始. **使** pour une cause, dans la langue soignée : 这个消息使我很激动."
+  en: "**让**, **叫**, **使** + person + verb: \"make, have\". 让 and 叫 for a request (L23 n.4): 经理叫我九月开始. **使** for a cause, in more formal style: 这个消息使我很激动."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "别让我猜**了** : 别…了 « arrête de… ». 别哭了, 别说了."
+  en: "别让我猜**了**: 别…了 \"stop…\". 别哭了, 别说了."
+- n: 3
+  line: 6
+  topic: vocab
+  fr: "**家** compte les sociétés, magasins et restaurants : 一家公司, 这家饭馆."
+  en: "**家** counts companies, shops and restaurants: 一家公司, 这家饭馆."
+- n: 4
+  line: 13
+  topic: grammar
+  fr: "留**下来** « rester (et s'installer) » : 下来, direction (L37 n.1), prend le sens de « se fixer, durer »."
+  en: "留**下来** \"stay on\": 下来, a direction (L37 n.1), here means \"settle, last\"."
+words:
+- {w: "使", py: "shǐ", fr: "rendre, faire", en: "to make, to cause"}
+- {w: "简历", py: "jiǎnlì", fr: "CV", en: "CV"}
+- {w: "激动", py: "jīdòng", fr: "ému, excité", en: "excited"}
+- {w: "工资", py: "gōngzī", fr: "salaire", en: "salary"}
+- {w: "合同", py: "hétong", fr: "contrat", en: "contract"}
+- {w: "旅行社", py: "lǚxíngshè", fr: "agence de voyages", en: "travel agency"}
+- {w: "份", py: "fèn", fr: "(classificateur des emplois, documents)", en: "(measure word for jobs, documents)"}
+- {w: "祝贺", py: "zhùhè", fr: "féliciter", en: "to congratulate"}
+- {w: "骄傲", py: "jiāo'ào", fr: "fier", en: "proud"}
+- {w: "满意", py: "mǎnyì", fr: "satisfait", en: "satisfied"}
+- {w: "冰淇淋", py: "bīngqílín", fr: "glace", en: "ice cream"}
+- {w: "白", py: "bái", fr: "blanc, pâle", en: "white, pale"}
+- {w: "签", py: "qiān", fr: "signer", en: "to sign"}
+- {w: "留下来", py: "liúxiàlái", fr: "rester", en: "to stay on"}
+- {w: "是的", py: "shìde", fr: "oui", en: "yes"}
+- {w: "好的", py: "hǎode", fr: "d'accord", en: "OK"}
+- {w: "部", py: "bù", fr: "(classificateur des films)", en: "(measure word for films)"}
+- {w: "为", py: "wèi", fr: "pour", en: "for"}
+exercise:
+  translate:
+  - {h: "这部电影让我哭了。", py: "Zhè bù diànyǐng ràng wǒ kū le.", fr: "Ce film m'a fait pleurer.", en: "This film made me cry."}
+  - {h: "祝贺你找到了新工作！", py: "Zhùhè nǐ zhǎodàole xīn gōngzuò!", fr: "Félicitations pour ton nouveau travail !", en: "Congratulations on your new job!"}
+  - {h: "从下个星期开始，我每天跑步。", py: "Cóng xià ge xīngqī kāishǐ, wǒ měitiān pǎobù.", fr: "À partir de la semaine prochaine, je cours tous les jours.", en: "Starting next week I'm running every day."}
+  - {h: "我把简历发给了二十家公司。", py: "Wǒ bǎ jiǎnlì fā gěile èr shí jiā gōngsī.", fr: "J'ai envoyé mon CV à vingt sociétés.", en: "I sent my CV to twenty companies."}
+  choose:
+  - {h: "老师＿＿我们写二十个汉字。", opts: ["把", "被", "让"], a: "让", py: "Lǎoshī ràng wǒmen xiě èr shí ge hànzì.", fr: "Le professeur nous fait écrire vingt caractères.", en: "The teacher has us write twenty characters."}
+  - {h: "别哭＿＿，没事！", opts: ["呢", "了", "过"], a: "了", py: "Bié kū le, méishì!", fr: "Arrête de pleurer, ce n'est rien !", en: "Stop crying, it's OK!"}
+  - {h: "他找到了一＿＿好工作。", opts: ["件", "张", "份"], a: "份", py: "Tā zhǎodàole yí fèn hǎo gōngzuò.", fr: "Il a trouvé un bon travail.", en: "He's found a good job."}
+  - {h: "爸爸为你＿＿！", opts: ["吃惊", "满意", "骄傲"], a: "骄傲", py: "Bàba wèi nǐ jiāo'ào!", fr: "Papa est fier de toi !", en: "Dad is proud of you!"}

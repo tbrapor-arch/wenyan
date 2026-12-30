@@ -1,0 +1,143 @@
+id: 38
+slug: wo-tingbudong
+title: "我听不懂"
+title_py: "Wǒ tīngbudǒng"
+title_fr: "Je ne comprends pas (à l'oral)"
+title_en: "I can't understand"
+status: draft
+setting:
+  fr: "Le professeur est malade. À sa place, un remplaçant au fort accent. Marc et Lin Yue échangent des messages."
+  en: "The teacher is ill. A substitute with a strong accent takes over. Marc tells Lin Yue about it."
+names:
+- {w: "湖南", py: "Húnán", fr: "le Hunan", en: "Hunan"}
+- {w: "湖兰", py: "Húlán", fr: "(mot inventé)", en: "(made-up word)"}
+lines:
+- n: 1
+  who: "林月"
+  h: "今天的课怎么样？"
+  py: "Jīntiān de kè zěnmeyàng?"
+  fr: "C'était comment, le cours d'aujourd'hui ?"
+  en: "How was class today?"
+- n: 2
+  who: "马克"
+  h: "我听不懂！李老师病了，来了一个新老师。"
+  py: "Wǒ tīngbudǒng! Lǐ lǎoshī bìng le, láile yí ge xīn lǎoshī."
+  fr: "Je n'ai rien compris ! Mme Li est malade, il y avait un nouveau professeur."
+  en: "I couldn't understand! Ms Li's ill, a new teacher came."
+- n: 3
+  who: "林月"
+  h: "他说得太快吗？"
+  py: "Tā shuō de tài kuài ma?"
+  fr: "Il parle trop vite ?"
+  en: "Does he talk too fast?"
+- n: 4
+  who: "马克"
+  h: "不快。可是他是南方人，口音很重。我完全听不懂！"
+  py: "Bú kuài. Kěshì tā shì nánfāng rén, kǒuyin hěn zhòng. Wǒ wánquán tīngbudǒng!"
+  fr: "Non. Mais il est du Sud, il a un fort accent. Je ne comprends absolument rien !"
+  en: "No. But he's from the south and has a strong accent. I can't understand a thing!"
+- n: 5
+  who: "林月"
+  h: "他没写黑板吗？"
+  py: "Tā méi xiě hēibǎn ma?"
+  fr: "Il n'a pas écrit au tableau ?"
+  en: "Didn't he write on the board?"
+- n: 6
+  who: "马克"
+  h: "写了，可是我坐在后面，看不清。"
+  py: "Xiě le, kěshì wǒ zuò zài hòumian, kàn bù qīng."
+  fr: "Si, mais j'étais au fond, je ne voyais pas bien."
+  en: "He did, but I was at the back and couldn't see clearly."
+- n: 7
+  who: "林月"
+  h: "那你听得懂别的同学说话吗？"
+  py: "Nà nǐ tīng de dǒng bié de tóngxué shuōhuà ma?"
+  fr: "Et les autres élèves, tu les comprends ?"
+  en: "Can you understand your classmates?"
+- n: 8
+  who: "马克"
+  h: "听得懂。他们也都听不懂老师！"
+  py: "Tīng de dǒng. Tā men yě dōu tīngbudǒng lǎoshī!"
+  fr: "Oui. Eux non plus ne comprennent pas le professeur !"
+  en: "Yes. They can't understand the teacher either!"
+- n: 9
+  who: "林月"
+  h: "哈哈！有办法。你记笔记了吗？我看看。"
+  py: "Hāhā! Yǒu bànfǎ. Nǐ jì bǐjìle ma? Wǒ kàn kàn."
+  fr: "Ha ha ! Il y a une solution. Tu as pris des notes ? Montre."
+  en: "Ha ha! There's a way. Did you take notes? Let me see."
+- n: 10
+  who: "马克"
+  h: "在这儿。我写了：“湖兰人不次花”。"
+  py: "Zài zhèr. Wǒ xiě le: “Húlán rén bú cì huā”."
+  fr: "Les voilà. J'ai écrit : « Les gens de Hulan ne mangent pas de fleurs »."
+  en: "Here. I wrote: \"People from Hulan don't eat flowers\"."
+- n: 11
+  who: "林月"
+  h: "他说的是：“湖南人不吃辣？不可能！”"
+  py: "Tā shuō de shì: “Húnán rén bù chī là? Bùkěnéng!”"
+  fr: "Il a dit : « Les gens du Hunan, ne pas manger épicé ? Impossible ! »"
+  en: "He said: \"People from Hunan not eating spicy food? Impossible!\""
+- n: 12
+  who: "马克"
+  h: "哦！你怎么听得懂？"
+  py: "Ò! Nǐ zěnme tīng de dǒng?"
+  fr: "Oh ! Comment tu fais pour comprendre ?"
+  en: "Oh! How can you understand?"
+- n: 13
+  who: "林月"
+  h: "因为我爸爸也是湖南人！"
+  py: "Yīnwèi wǒ bàba yě shì Húnán rén!"
+  fr: "Parce que mon père est du Hunan !"
+  en: "Because my dad's from Hunan too!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "Verbe + **不** + résultat = « ne pas pouvoir » : 听不懂 « ne pas arriver à comprendre », 看不清, 买不到. Verbe + **得** + résultat = « pouvoir » : 听得懂, 看得清. Dans ces mots, 不 se dit sans ton."
+  en: "Verb + **不** + result = \"cannot\": 听不懂 \"can't understand\", 看不清, 买不到. Verb + **得** + result = \"can\": 听得懂, 看得清. Here 不 has no tone."
+- n: 2
+  line: 7
+  topic: grammar
+  fr: "Question : 听得懂吗？ ou 听得懂听不懂？ Réponse : 听得懂 / 听不懂."
+  en: "To ask: 听得懂吗？ or 听得懂听不懂？ To answer: 听得懂 / 听不懂."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "À distinguer : **没**听懂 « je n'ai pas compris (cette fois) », 听**不**懂 « je n'en suis pas capable » (L30 n.2)."
+  en: "Compare: **没**听懂 \"I didn't understand (that time)\" and 听**不**懂 \"I'm not able to\" (L30 n.2)."
+- n: 4
+  line: 11
+  topic: pron
+  fr: "Dans plusieurs parlers du Sud, n et l se confondent, comme h et f, et 吃 chī devient « cī ». D'où la note de Marc."
+  en: "In several southern accents n and l merge, as do h and f, and 吃 chī becomes \"cī\". Hence Marc's notes."
+words:
+- {w: "完全", py: "wánquán", fr: "complètement", en: "completely"}
+- {w: "南方", py: "nánfāng", fr: "le Sud", en: "the south"}
+- {w: "口音", py: "kǒuyin", fr: "accent", en: "accent"}
+- {w: "黑板", py: "hēibǎn", fr: "tableau noir", en: "blackboard"}
+- {w: "清", py: "qīng", fr: "net", en: "clear"}
+- {w: "后面", py: "hòumian", fr: "derrière", en: "behind, at the back"}
+- {w: "听不懂", py: "tīngbudǒng", fr: "ne pas comprendre (à l'oreille)", en: "can't understand"}
+- {w: "同学", py: "tóngxué", fr: "camarade de classe", en: "classmate"}
+- {w: "笔记", py: "bǐjì", fr: "notes", en: "notes"}
+- {w: "记", py: "jì", fr: "noter ; retenir", en: "to note; to remember"}
+- {w: "借", py: "jiè", fr: "prêter, emprunter", en: "to lend, to borrow"}
+- {w: "词典", py: "cídiǎn", fr: "dictionnaire", en: "dictionary"}
+- {w: "买得到", py: "mǎidédào", fr: "pouvoir trouver (à acheter)", en: "can be bought"}
+- {w: "办法", py: "bànfǎ", fr: "moyen, solution", en: "way, solution"}
+- {w: "睡不着", py: "shuìbuzháo", fr: "ne pas arriver à dormir", en: "can't get to sleep"}
+- {w: "病", py: "bìng", fr: "être malade ; maladie", en: "ill; illness"}
+- {w: "重", py: "zhòng", fr: "lourd, fort", en: "heavy, strong"}
+- {w: "不可能", py: "bùkěnéng", fr: "impossible", en: "impossible"}
+exercise:
+  translate:
+  - {h: "你的词典可以借给我吗？", py: "Nǐ de cídiǎn kěyǐ jiè gěi wǒ ma?", fr: "Tu peux me prêter ton dictionnaire ?", en: "Can you lend me your dictionary?"}
+  - {h: "黑板上的字我看不清楚。", py: "Hēibǎn shàng de zì wǒ kàn bù qīngchu.", fr: "Je n'arrive pas à lire ce qui est au tableau.", en: "I can't read what's on the board."}
+  - {h: "喝了咖啡，我晚上睡不着。", py: "Hēle kāfēi, wǒ wǎnshang shuìbuzháo.", fr: "Quand je bois du café, je n'arrive pas à dormir le soir.", en: "If I drink coffee I can't sleep at night."}
+  - {h: "这本书在北京买得到吗？", py: "Zhè běn shū zài Běijīng mǎidédào ma?", fr: "On trouve ce livre à Pékin ?", en: "Can you get this book in Beijing?"}
+  choose:
+  - {h: "你说得太快，我听＿＿懂！", opts: ["不", "别", "没"], a: "不", py: "Nǐ shuō de tài kuài, wǒ tīngbudǒng!", fr: "Tu parles trop vite, je n'arrive pas à comprendre !", en: "You talk too fast, I can't understand!"}
+  - {h: "我坐在＿＿，看不见。", opts: ["附近", "左", "后面"], a: "后面", py: "Wǒ zuò zài hòumian, kàn bújiàn.", fr: "Je suis assis au fond, je ne vois pas.", en: "I'm sitting at the back, I can't see."}
+  - {h: "别担心，我有＿＿。", opts: ["办法", "笔记", "口音"], a: "办法", py: "Bié dānxīn, wǒ yǒu bànfǎ.", fr: "Ne t'inquiète pas, j'ai une solution.", en: "Don't worry, I have a solution."}
+  - {h: "这么多菜，我们吃＿＿完。", opts: ["不", "没", "得"], a: "不", py: "Zhème duō cài, wǒmen chī bù wán.", fr: "Avec autant de plats, on n'arrivera pas à finir.", en: "So many dishes, we can't finish them."}

@@ -1,0 +1,114 @@
+id: 28
+kind: review
+slug: fuxi-si
+title: "复习（四）"
+title_py: "Fùxí (sì)"
+title_fr: "Révision 4"
+title_en: "Review 4"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Le lendemain du dîner, Xiaoyu appelle Marc."
+  en: "No new words. The day after the dinner, Xiaoyu calls Marc."
+recap:
+- fr: "**Deux 了.** Après le verbe, l'action est faite (L18 n.1) ; en fin de phrase, la situation a changé (L25 n.1) : 我感冒了, 不喝了 (L25 n.4). Avec 要, elle va changer : 要开了 (L26 n.1)."
+  en: "**Two 了.** After the verb, the action is done (L18 n.1); at the end of the sentence, the situation has changed (L25 n.1): 我感冒了, 不喝了 (L25 n.4). With 要, it's about to change: 要开了 (L26 n.1)."
+- fr: "**Un peu.** 有点儿 avant l'adjectif, 一点儿 après (L22 n.2)."
+  en: "**A bit.** 有点儿 before the adjective, 一点儿 after (L22 n.2)."
+- fr: "**Le temps vient après.** 以后, 以前 (L24 n.1), 的时候 (L24 n.3)."
+  en: "**Time words come last.** 以后, 以前 (L24 n.1), 的时候 (L24 n.3)."
+- fr: "**Avec quelqu'un.** 跟 (L23 n.6), 跟…一起 (L27 n.2), 给 (L18 n.3), 让 (L23 n.4)."
+  en: "**With people.** 跟 (L23 n.6), 跟…一起 (L27 n.2), 给 (L18 n.3), 让 (L23 n.4)."
+- fr: "**Pourquoi ?** 因为…所以… (L25 n.3), et 怎么 pour l'étonnement (L22 n.6)."
+  en: "**Why?** 因为…所以… (L25 n.3), and 怎么 for surprise (L22 n.6)."
+lines:
+- n: 1
+  who: "小雨"
+  h: "喂，马克？你在做什么呢？"
+  py: "Wéi, Mǎkè? Nǐ zài zuò shénme ne?"
+  fr: "Allô, Marc ? Tu fais quoi ?"
+  en: "Hello, Marc? What are you doing?"
+- n: 2
+  who: "马克"
+  h: "喂……我在睡觉。昨天吃了太多辣的，有点儿不舒服。"
+  py: "Wéi… wǒ zài shuìjiào. Zuótiān chīle tài duō là de, yǒudiǎnr bù shūfu."
+  fr: "Allô… Je dormais. J'ai trop mangé épicé hier, je ne suis pas très bien."
+  en: "Hello… I was sleeping. I ate too much spicy food yesterday, I don't feel great."
+- n: 3
+  who: "小雨"
+  h: "要去医院吗？"
+  py: "Yào qù yīyuàn ma?"
+  fr: "Tu veux aller à l'hôpital ?"
+  en: "Do you need to go to the hospital?"
+- n: 4
+  who: "马克"
+  h: "不用，休息休息就好了。张伟已经给我热水了。"
+  py: "Bú yòng, xiūxi xiūxi jiù hǎo le. Zhāng Wěi yǐjīng gěi wǒ rèshuǐ le."
+  fr: "Pas la peine, un peu de repos et ça ira. Zhang Wei m'a déjà donné de l'eau chaude."
+  en: "No need, some rest and I'll be fine. Zhang Wei's already given me hot water."
+- n: 5
+  who: "小雨"
+  h: "哈哈！你觉得陈明怎么样？"
+  py: "Hāhā! Nǐ juéde Chén Míng zěnmeyàng?"
+  fr: "Ha ha ! Comment tu trouves Chen Ming ?"
+  en: "Ha ha! What do you think of Chen Ming?"
+- n: 6
+  who: "马克"
+  h: "他很有意思。为什么问我？"
+  py: "Tā hěn yǒuyìsi. Wèishénme wèn wǒ?"
+  fr: "Il est amusant. Pourquoi tu me demandes ça ?"
+  en: "He's fun. Why do you ask?"
+- n: 7
+  who: "小雨"
+  h: "因为……他是我男朋友。"
+  py: "Yīnwèi… tā shì wǒ nánpéngyou."
+  fr: "Parce que… c'est mon petit ami."
+  en: "Because… he's my boyfriend."
+- n: 8
+  who: "马克"
+  h: "真的？！你告诉你妈妈了吗？"
+  py: "Zhēn de?! Nǐ gàosu nǐ māmale ma?"
+  fr: "C'est vrai ?! Tu l'as dit à ta mère ?"
+  en: "Really?! Have you told your mum?"
+- n: 9
+  who: "小雨"
+  h: "还没有。你别跟我妈妈说！"
+  py: "Háiméi yǒu. Nǐ bié gēn wǒ māma shuō!"
+  fr: "Pas encore. Ne lui dis rien !"
+  en: "Not yet. Don't say anything to her!"
+- n: 10
+  who: "马克"
+  h: "可是她觉得我是你男朋友！"
+  py: "Kěshì tā juéde wǒ shì nǐ nánpéngyou!"
+  fr: "Mais elle croit que c'est moi, ton petit ami !"
+  en: "But she thinks I'm your boyfriend!"
+- n: 11
+  who: "小雨"
+  h: "对，所以她很高兴！"
+  py: "Duì, suǒyǐ tā hěn gāoxìng!"
+  fr: "Oui, et du coup elle est très contente !"
+  en: "Yes, so she's very happy!"
+- n: 12
+  who: "马克"
+  h: "小雨！"
+  py: "Xiǎoyǔ!"
+  fr: "Xiaoyu !"
+  en: "Xiaoyu!"
+- n: 13
+  who: "小雨"
+  h: "我要走了，再见！哦，林月问我你的电话号码了。"
+  py: "Wǒ yào zǒu le, zàijiàn! Ò, Lín Yuè wèn wǒ nǐ de diànhuà hàomǎ le."
+  fr: "Il faut que j'y aille, salut ! Ah, Lin Yue m'a demandé ton numéro."
+  en: "I've got to go, bye! Oh, Lin Yue asked me for your number."
+exercise:
+  translate:
+  - {h: "吃药以后，你好好休息。", py: "Chī yào yǐhòu, nǐ hǎo hǎo xiūxi.", fr: "Repose-toi bien après avoir pris ton médicament.", en: "Have a good rest after taking your medicine."}
+  - {h: "天气太冷了，我不想去外面了。", py: "Tiānqì tài lěng le, wǒ bù xiǎng qù wàimiàn le.", fr: "Il fait trop froid, je n'ai plus envie de sortir.", en: "It's too cold, I don't want to go out any more."}
+  - {h: "因为他会说法语，所以我让他帮我。", py: "Yīnwèi tā huì shuō fǎyǔ, suǒyǐ wǒ ràng tā bāng wǒ.", fr: "Comme il parle français, je lui ai demandé de m'aider.", en: "Because he speaks French, I had him help me."}
+  - {h: "我跟小雨一起去看电影。", py: "Wǒ gēn Xiǎoyǔ yìqǐ qù kàn diànyǐng.", fr: "Je vais au cinéma avec Xiaoyu.", en: "I'm going to see a film with Xiaoyu."}
+  - {h: "火车几点开？", py: "Huǒchē jǐ diǎn kāi?", fr: "À quelle heure part le train ?", en: "What time does the train leave?"}
+  choose:
+  - {h: "我来中国＿＿不会说汉语。", opts: ["的时候", "以后", "以前"], a: "以前", py: "Wǒ lái Zhōngguó yǐqián bú huì shuō Hànyǔ.", fr: "Avant de venir en Chine, je ne parlais pas chinois.", en: "Before I came to China I couldn't speak Chinese."}
+  - {h: "这个汤＿＿辣。", opts: ["一点儿", "有点儿", "多"], a: "有点儿", py: "Zhège tāng yǒudiǎnr là.", fr: "Cette soupe est un peu épicée.", en: "This soup is a bit spicy."}
+  - {h: "电影快要开始＿＿！", opts: ["吗", "了", "过"], a: "了", py: "Diànyǐng kuàiyào kāishǐ le!", fr: "Le film va commencer !", en: "The film's about to start!"}
+  - {h: "因为下雪，＿＿他没开车。", opts: ["以后", "可是", "所以"], a: "所以", py: "Yīnwèi xiàxuě, suǒyǐ tā méi kāichē.", fr: "Comme il neigeait, il n'a pas pris la voiture.", en: "It was snowing, so he didn't drive."}
+  - {h: "妈妈＿＿我早一点儿回家。", opts: ["让", "跟", "离"], a: "让", py: "Māma ràng wǒ zǎo yìdiǎnr huíjiā.", fr: "Maman veut que je rentre tôt.", en: "Mum told me to come home early."}

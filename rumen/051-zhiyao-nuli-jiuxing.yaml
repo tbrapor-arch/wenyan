@@ -1,0 +1,156 @@
+id: 51
+slug: zhiyao-nuli-jiuxing
+title: "只要努力就行"
+title_py: "Zhǐyào nǔlì jiùxíng"
+title_fr: "Il suffit de travailler"
+title_en: "Effort is all it takes"
+status: draft
+setting:
+  fr: "Mme Li annonce l'examen, le NHSK 3. Marc blêmit."
+  en: "Ms Li announces the exam, NHSK 3. Marc goes pale."
+lines:
+- n: 1
+  who: "李老师"
+  h: "我有一个好消息和一个坏消息。"
+  py: "Wǒ yǒu yí ge hǎo xiāoxi hé yí ge huài xiāoxi."
+  fr: "J'ai une bonne et une mauvaise nouvelle."
+  en: "I have good news and bad news."
+- n: 2
+  who: "马克"
+  h: "先说坏消息吧。"
+  py: "Xiān shuō huài xiāoxi ba."
+  fr: "Commencez par la mauvaise."
+  en: "The bad news first."
+- n: 3
+  who: "李老师"
+  h: "下个月你要参加汉语考试。"
+  py: "Xiàgèyuè nǐ yào cānjiā Hànyǔ kǎoshì."
+  fr: "Le mois prochain, tu passes l'examen de chinois."
+  en: "Next month you're taking the Chinese exam."
+- n: 4
+  who: "马克"
+  h: "什么？！我还没准备好！我太笨了！"
+  py: "Shénme?! Wǒ háiméi zhǔnbèi hǎo! Wǒ tài bèn le!"
+  fr: "Quoi ?! Je ne suis pas prêt ! Je suis trop bête !"
+  en: "What?! I'm not ready! I'm too stupid!"
+- n: 5
+  who: "李老师"
+  h: "你不笨。只要努力，就能通过。"
+  py: "Nǐ bú bèn. Zhǐyào nǔlì, jiù néng tōngguò."
+  fr: "Mais non. Il suffit de travailler pour réussir."
+  en: "You're not. As long as you work hard, you'll pass."
+- n: 6
+  who: "马克"
+  h: "要复习什么？"
+  py: "Yào fùxí shénme?"
+  fr: "Qu'est-ce qu'il faut réviser ?"
+  en: "What should I revise?"
+- n: 7
+  who: "李老师"
+  h: "语法、听力、阅读，还有一千个单词。"
+  py: "Yǔfǎ, tīnglì, yuèdú, hái yǒu yì qiān ge dāncí."
+  fr: "La grammaire, l'oral, la lecture, et puis mille mots."
+  en: "Grammar, listening, reading, and a thousand words."
+- n: 8
+  who: "马克"
+  h: "一千个？！"
+  py: "Yì qiān ge?!"
+  fr: "Mille ?!"
+  en: "A thousand?!"
+- n: 9
+  who: "李老师"
+  h: "只要每天背三十个就行！"
+  py: "Zhǐyào měitiān bèi sān shí ge jiùxíng!"
+  fr: "Trente par jour suffisent !"
+  en: "Thirty a day will do it!"
+- n: 10
+  who: "马克"
+  h: "老师，那好消息呢？"
+  py: "Lǎoshī, nà hǎo xiāoxi ne?"
+  fr: "Et la bonne nouvelle, madame ?"
+  en: "And the good news?"
+- n: 11
+  who: "李老师"
+  h: "好消息是：我已经帮你报名了！"
+  py: "Hǎo xiāoxi shì: wǒ yǐjīng bāng nǐ bàomíng le!"
+  fr: "La bonne nouvelle : je t'ai déjà inscrit !"
+  en: "The good news is: I've already signed you up!"
+- n: 12
+  who: "马克"
+  h: "…… 这两个都是坏消息！"
+  py: "… Zhè liǎng ge dōu shì huài xiāoxi!"
+  fr: "… Ce sont deux mauvaises nouvelles !"
+  en: "…They're both bad news!"
+- n: 13
+  who: "李老师"
+  h: "只要你及格，我就请你吃北京烤鸭！"
+  py: "Zhǐyào nǐ jígé, wǒ jiù qǐng nǐ chī Běijīng kǎoyā!"
+  fr: "Si tu as la moyenne, je t'invite à manger du canard laqué !"
+  en: "If you pass, I'll treat you to Peking duck!"
+- n: 14
+  who: "马克"
+  h: "真的？！我现在就开始背！"
+  py: "Zhēnde?! Wǒ xiànzài jiù kāishǐ bèi!"
+  fr: "Vraiment ?! Je m'y mets tout de suite !"
+  en: "Really?! I'll start learning right now!"
+notes:
+- n: 1
+  line: 5
+  topic: grammar
+  fr: "**只要**… **就**… « il suffit que… pour que… » : une seule condition, facile. À comparer avec 只有…才 (L52), condition indispensable."
+  en: "**只要**… **就**… \"as long as…, …\": one condition is enough. Compare 只有…才 (L52), the indispensable condition."
+- n: 2
+  line: 9
+  topic: grammar
+  fr: "…**就行** « …et ça suffit » en fin de phrase : 三十个就行. De même 就可以了, 就好了."
+  en: "…**就行** \"…and that'll do\" at the end: 三十个就行. Likewise 就可以了, 就好了."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "准备**好** : 好 comme résultat, « fini et bien fini, prêt ». 做好, 写好, 说好 « convenir de »."
+  en: "准备**好**: 好 as a result, \"done and ready\". 做好, 写好, 说好 \"agree on\"."
+- n: 4
+  line: 9
+  topic: vocab
+  fr: "**背** bèi « apprendre par cœur » ; au premier ton, bēi, « porter sur le dos » : 背包."
+  en: "**背** bèi \"to learn by heart\"; in the first tone, bēi, \"to carry on one's back\": 背包."
+- n: 5
+  line: 3
+  topic: vocab
+  fr: "**下**个月 « le mois prochain », **上**个月 « le mois dernier », 下个星期, 上个星期. Le futur est « en dessous », le passé « au-dessus ». Mais 明年, 去年 pour les années."
+  en: "**下**个月 \"next month\", **上**个月 \"last month\", 下个星期, 上个星期. The future is \"below\", the past \"above\". But 明年, 去年 for years."
+words:
+- {w: "考试", py: "kǎoshì", fr: "examen ; passer un examen", en: "exam; to take an exam"}
+- {w: "只要", py: "zhǐyào", fr: "il suffit que", en: "as long as"}
+- {w: "努力", py: "nǔlì", fr: "travailler dur, effort", en: "to work hard; effort"}
+- {w: "就行", py: "jiùxíng", fr: "et ça ira", en: "and that'll do"}
+- {w: "参加", py: "cānjiā", fr: "participer à", en: "to take part in"}
+- {w: "语法", py: "yǔfǎ", fr: "grammaire", en: "grammar"}
+- {w: "复习", py: "fùxí", fr: "réviser", en: "to revise"}
+- {w: "听力", py: "tīnglì", fr: "compréhension orale", en: "listening"}
+- {w: "阅读", py: "yuèdú", fr: "lecture", en: "reading"}
+- {w: "通过", py: "tōngguò", fr: "réussir, passer", en: "to pass"}
+- {w: "准备", py: "zhǔnbèi", fr: "préparer", en: "to prepare"}
+- {w: "单词", py: "dāncí", fr: "mot (vocabulaire)", en: "word"}
+- {w: "消息", py: "xiāoxi", fr: "nouvelle", en: "news"}
+- {w: "及格", py: "jígé", fr: "avoir la moyenne", en: "to pass (mark)"}
+- {w: "报名", py: "bàomíng", fr: "s'inscrire", en: "to sign up"}
+- {w: "教室", py: "jiàoshì", fr: "salle de classe", en: "classroom"}
+- {w: "安静", py: "ānjìng", fr: "calme, silencieux", en: "quiet"}
+- {w: "铅笔", py: "qiānbǐ", fr: "crayon", en: "pencil"}
+- {w: "保证", py: "bǎozhèng", fr: "garantir, promettre", en: "to guarantee"}
+- {w: "笨", py: "bèn", fr: "bête", en: "stupid"}
+- {w: "下个月", py: "xiàgèyuè", fr: "le mois prochain", en: "next month"}
+- {w: "烤鸭", py: "kǎoyā", fr: "canard laqué", en: "roast duck"}
+- {w: "迟到", py: "chídào", fr: "être en retard", en: "to be late"}
+exercise:
+  translate:
+  - {h: "只要你喜欢，我就高兴。", py: "Zhǐyào nǐ xǐhuan, wǒ jiù gāoxìng.", fr: "Il suffit que ça te plaise pour que je sois content.", en: "As long as you like it, I'm happy."}
+  - {h: "教室里很安静，大家在复习。", py: "Jiàoshì lǐ hěn ānjìng, dàjiā zài fùxí.", fr: "La salle de classe est silencieuse, tout le monde révise.", en: "The classroom's quiet, everyone's revising."}
+  - {h: "我保证明天早上不迟到。", py: "Wǒ bǎozhèng míngtiān zǎoshang bù chídào.", fr: "Je promets de ne pas être en retard demain matin.", en: "I promise I won't be late tomorrow morning."}
+  - {h: "考试的时候要用铅笔写。", py: "Kǎoshì de shíhou yào yòng qiānbǐ xiě.", fr: "À l'examen, il faut écrire au crayon.", en: "In the exam you must write in pencil."}
+  choose:
+  - {h: "只要有时间，我＿＿去看你。", opts: ["都", "才", "就"], a: "就", py: "Zhǐyào yǒu shíjiān, wǒ jiù qù kàn nǐ.", fr: "Dès que j'ai le temps, je vais te voir.", en: "As long as I have time, I'll come and see you."}
+  - {h: "你准备＿＿了吗？要开始考试了！", opts: ["到", "见", "好"], a: "好", py: "Nǐ zhǔnbèi hǎole ma? Yào kāishǐ kǎoshì le!", fr: "Tu es prêt ? L'examen commence !", en: "Are you ready? The exam's about to start!"}
+  - {h: "他＿＿了考试，非常高兴。", opts: ["参加了吗", "复习", "通过"], a: "通过", py: "Tā tōngguòle kǎoshì, fēicháng gāoxìng.", fr: "Il a réussi l'examen, il est très content.", en: "He passed the exam and is very happy."}
+  - {h: "＿＿个月我要去上海。", opts: ["明", "下", "后"], a: "下", py: "Xiàgèyuè wǒ yào qù Shànghǎi.", fr: "Je vais à Shanghai le mois prochain.", en: "I'm going to Shanghai next month."}

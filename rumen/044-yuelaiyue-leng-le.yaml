@@ -1,0 +1,146 @@
+id: 44
+slug: yuelaiyue-leng-le
+title: "越来越冷了"
+title_py: "Yuèláiyuè lěng le"
+title_fr: "Il fait de plus en plus froid"
+title_en: "It's getting colder"
+status: draft
+setting:
+  fr: "Sur les remparts de Xi'an, en janvier. Quatorze kilomètres de tour, à vélo. L'idée venait de Lin Yue."
+  en: "On the walls of Xi'an, in January. Fourteen kilometres around, by bicycle. It was Lin Yue's idea."
+lines:
+- n: 1
+  who: "林月"
+  h: "骑车看风景，多好！城墙上的风景越来越漂亮了！"
+  py: "Qíchē kàn fēngjǐng, duō hǎo! Chéngqiáng shàng de fēngjǐng yuèláiyuè piàoliang le!"
+  fr: "Admirer le paysage à vélo, quel bonheur ! C'est de plus en plus beau !"
+  en: "Seeing the view by bike, how lovely! It's getting more and more beautiful!"
+- n: 2
+  who: "马克"
+  h: "对，也越来越冷了。我的耳朵呢？还在吗？"
+  py: "Duì, yě yuèláiyuè lěng le. Wǒ de ěrduo ne? Hái zài ma?"
+  fr: "Oui, et il fait de plus en plus froid. Mes oreilles ? Elles sont toujours là ?"
+  en: "Yes, and it's getting colder and colder. My ears? Are they still there?"
+- n: 3
+  who: "林月"
+  h: "还在！越骑越暖和，快骑！"
+  py: "Hái zài! Yuè qí yuè nuǎnhuo, kuài qí!"
+  fr: "Oui ! Plus on pédale, plus on se réchauffe, allez !"
+  en: "They are! The more you pedal, the warmer you get. Come on!"
+- n: 4
+  who: "马克"
+  h: "我越骑越累！我们骑了几公里了？"
+  py: "Wǒ yuè qí yuè lèi! Wǒmen qíle jǐ gōnglǐ le?"
+  fr: "Plus je pédale, plus je suis fatigué ! On a fait combien de kilomètres ?"
+  en: "The more I pedal, the more tired I get! How many kilometres have we done?"
+- n: 5
+  who: "林月"
+  h: "三公里。"
+  py: "Sān gōnglǐ."
+  fr: "Trois."
+  en: "Three."
+- n: 6
+  who: "马克"
+  h: "才三公里？！城墙一共多长？"
+  py: "Cái sān gōnglǐ?! Chéngqiáng yígòng duō cháng?"
+  fr: "Trois seulement ?! Et le tour fait combien ?"
+  en: "Only three?! How long is the wall altogether?"
+- n: 7
+  who: "林月"
+  h: "十四公里！加油！"
+  py: "Shí sì gōnglǐ! Jiāyóu!"
+  fr: "Quatorze ! Courage !"
+  en: "Fourteen! Come on!"
+- n: 8
+  who: "马克"
+  h: "小雨和陈明在哪儿？"
+  py: "Xiǎoyǔ hé Chén Míng zài nǎr?"
+  fr: "Où sont Xiaoyu et Chen Ming ?"
+  en: "Where are Xiaoyu and Chen Ming?"
+- n: 9
+  who: "林月"
+  h: "在后边。你看，陈明越骑越慢，小雨越骑越快！"
+  py: "Zài hòubiān. Nǐ kàn, Chén Míng yuè qí yuè màn, Xiǎoyǔ yuè qí yuè kuài!"
+  fr: "Derrière. Regarde, Chen Ming va de moins en moins vite, et Xiaoyu de plus en plus !"
+  en: "Behind. Look, Chen Ming's getting slower and Xiaoyu's getting faster!"
+- n: 10
+  who: "小雨"
+  h: "马克！林月！我先走了！天黑以前要还车！"
+  py: "Mǎkè! Lín Yuè! Wǒ xiān zǒu le! Tiānhēi yǐqián yào hái chē!"
+  fr: "Marc ! Lin Yue ! Je passe devant ! Il faut rendre les vélos avant la nuit !"
+  en: "Marc! Lin Yue! I'm going ahead! We have to return the bikes before dark!"
+- n: 11
+  who: "马克"
+  h: "什么？天快黑了！还有几公里？"
+  py: "Shénme? Tiān kuài hēi le! Hái yǒu jǐ gōnglǐ?"
+  fr: "Quoi ? Il va faire nuit ! Il reste combien de kilomètres ?"
+  en: "What? It's nearly dark! How many kilometres to go?"
+- n: 12
+  who: "林月"
+  h: "十一公里。你后悔了吗？"
+  py: "Shí yī gōnglǐ. Nǐ hòuhuǐle ma?"
+  fr: "Onze. Tu regrettes ?"
+  en: "Eleven. Do you regret it?"
+- n: 13
+  who: "马克"
+  h: "不后悔……我只是想问：哪儿是出口？"
+  py: "Bú hòuhuǐ… wǒ zhǐshì xiǎng wèn: nǎr shì chūkǒu?"
+  fr: "Pas du tout… Je voulais juste savoir : c'est où, la sortie ?"
+  en: "Not at all… I just wanted to ask: where's the exit?"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**越来越** + adjectif + 了 : « de plus en plus ». Jamais 很 avec."
+  en: "**越来越** + adjective + 了: \"more and more\". Never with 很."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**越** A **越** B : « plus A, plus B ». 越骑越累, 越吃越胖 « plus on mange, plus on grossit »."
+  en: "**越** A **越** B: \"the more A, the more B\". 越骑越累, 越吃越胖 \"the more you eat, the fatter you get\"."
+- n: 3
+  line: 10
+  topic: pron
+  fr: "**还** se lit huán quand c'est le verbe « rendre » : 还车, 还书. Sinon hái « encore ». Le contexte tranche toujours."
+  en: "**还** is read huán as the verb \"to give back\": 还车, 还书. Otherwise hái \"still, also\". Context always decides."
+- n: 4
+  line: 7
+  topic: vocab
+  fr: "**加油** jiā yóu, litt. « ajoute de l'huile » : « allez, courage ! », dans les stades, avant un examen, partout."
+  en: "**加油** jiā yóu, lit. \"add oil\": \"come on! go for it!\", in stadiums, before exams, everywhere."
+- n: 5
+  line: 1
+  topic: grammar
+  fr: "**多** + adjectif ! : « comme c'est… ! ». 多好！多漂亮啊！"
+  en: "**多** + adjective!: \"how…!\". 多好！多漂亮啊！"
+words:
+- {w: "黑", py: "hēi", fr: "noir", en: "black, dark"}
+- {w: "下", py: "xià", fr: "tomber (pluie, neige)", en: "to fall (rain, snow)"}
+- {w: "越来越", py: "yuèláiyuè", fr: "de plus en plus", en: "more and more"}
+- {w: "越", py: "yuè", fr: "(plus… plus)", en: "(the more… the more)"}
+- {w: "城墙", py: "chéngqiáng", fr: "remparts", en: "city wall"}
+- {w: "公里", py: "gōnglǐ", fr: "kilomètre", en: "kilometre"}
+- {w: "天黑", py: "tiānhēi", fr: "la nuit tombe", en: "to get dark"}
+- {w: "风景", py: "fēngjǐng", fr: "paysage", en: "scenery"}
+- {w: "手套", py: "shǒutào", fr: "gants", en: "gloves"}
+- {w: "耳朵", py: "ěrduo", fr: "oreille", en: "ear"}
+- {w: "腿", py: "tuǐ", fr: "jambe", en: "leg"}
+- {w: "坚持", py: "jiānchí", fr: "tenir bon", en: "to hold on"}
+- {w: "加油", py: "jiāyóu", fr: "courage !", en: "come on!"}
+- {w: "短", py: "duǎn", fr: "court", en: "short"}
+- {w: "后悔", py: "hòuhuǐ", fr: "regretter", en: "to regret"}
+- {w: "后边", py: "hòubiān", fr: "derrière", en: "behind"}
+- {w: "出口", py: "chūkǒu", fr: "sortie", en: "exit"}
+- {w: "暖和", py: "nuǎnhuo", fr: "chaud, tiède", en: "warm"}
+- {w: "骑不了", py: "qíbuliǎo", fr: "ne pas pouvoir monter", en: "can't ride"}
+exercise:
+  translate:
+  - {h: "你的汉语越来越好了！", py: "Nǐ de Hànyǔ yuèláiyuè hǎo le!", fr: "Ton chinois est de mieux en mieux !", en: "Your Chinese is getting better and better!"}
+  - {h: "雨越下越大。", py: "Yǔ yuè xià yuè dà.", fr: "Il pleut de plus en plus fort.", en: "It's raining harder and harder."}
+  - {h: "太冷了，我忘了戴手套。", py: "Tài lěng le, wǒ wàngle dài shǒutào.", fr: "Il fait trop froid, j'ai oublié mes gants.", en: "It's freezing, I forgot my gloves."}
+  - {h: "我的腿太短，骑不了这辆车。", py: "Wǒ de tuǐ tài duǎn, qíbuliǎo zhè liàng chē.", fr: "J'ai les jambes trop courtes pour ce vélo.", en: "My legs are too short to ride this bike."}
+  choose:
+  - {h: "天＿＿冷了。", opts: ["比较", "更", "越来越"], a: "越来越", py: "Tiān yuèláiyuè lěng le.", fr: "Il fait de plus en plus froid.", en: "It's getting colder and colder."}
+  - {h: "这本小说我越看＿＿喜欢。", opts: ["越", "就", "更"], a: "越", py: "Zhè běn xiǎoshuō wǒ yuè kàn yuè xǐhuan.", fr: "Plus je lis ce roman, plus je l'aime.", en: "The more I read this novel, the more I like it."}
+  - {h: "你什么时候＿＿我词典？", opts: ["给了", "借", "还{huán}"], a: "还{huán}", py: "Nǐ shénme shíhou huán wǒ cídiǎn?", fr: "Quand me rends-tu mon dictionnaire ?", en: "When will you give me back my dictionary?"}
+  - {h: "坚持一下，＿＿！", opts: ["加油", "小心", "后悔"], a: "加油", py: "Jiānchí yíxià, jiāyóu!", fr: "Tiens bon, courage !", en: "Hold on, you can do it!"}

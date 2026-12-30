@@ -1,0 +1,133 @@
+id: 32
+slug: ni-shuo-de-hen-hao
+title: "你说得很好"
+title_py: "Nǐ shuō de hěn hǎo"
+title_fr: "Tu parles bien"
+title_en: "You speak well"
+status: draft
+setting:
+  fr: "Karaoké. Xiaoyu a inscrit Marc : il doit chanter une chanson chinoise devant tout le monde."
+  en: "Karaoke. Xiaoyu has signed Marc up: he has to sing a Chinese song in front of everyone."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，你唱得怎么样？"
+  py: "Mǎkè, nǐ chàng de zěnmeyàng?"
+  fr: "Marc, tu chantes comment ?"
+  en: "Marc, how well do you sing?"
+- n: 2
+  who: "马克"
+  h: "我唱得不好。我说得比较好。"
+  py: "Wǒ chàng de bù hǎo. Wǒ shuō de bǐjiào hǎo."
+  fr: "Je chante mal. Je parle plutôt mieux."
+  en: "I sing badly. I speak rather better."
+- n: 3
+  who: "小雨"
+  h: "没关系，陈明唱得更不好！"
+  py: "Méi guānxi, Chén Míng chàng de gèng bù hǎo!"
+  fr: "Ça ne fait rien, Chen Ming chante encore plus mal !"
+  en: "Never mind, Chen Ming sings even worse!"
+- n: 4
+  who: "陈明"
+  h: "谁说的？我唱得非常好！"
+  py: "Shéi shuō de? Wǒ chàng de fēicháng hǎo!"
+  fr: "Qui a dit ça ? Je chante extrêmement bien !"
+  en: "Who says? I sing extremely well!"
+- n: 5
+  who: "小雨"
+  h: "你唱得很高兴，可是不好听。"
+  py: "Nǐ chàng de hěn gāoxìng, kěshì bù hǎotīng."
+  fr: "Tu chantes avec beaucoup de joie, mais ce n'est pas beau."
+  en: "You sing very happily, but it doesn't sound good."
+- n: 6
+  who: "马克"
+  h: "我有点儿紧张，我不记得词了……"
+  py: "Wǒ yǒudiǎnr jǐnzhāng, wǒ bú jìde cí le…"
+  fr: "Je suis un peu nerveux, je ne me souviens plus des paroles…"
+  en: "I'm a bit nervous, I can't remember the words…"
+- n: 7
+  who: "小雨"
+  h: "别紧张！开始了！"
+  py: "Bié jǐnzhāng! Kāishǐ le!"
+  fr: "Pas de panique ! Ça commence !"
+  en: "Don't be nervous! It's starting!"
+- n: 8
+  who: "陈明"
+  h: "哇！他唱得真不错！字也说得很清楚！"
+  py: "Wā! Tā chàng de zhēn búcuò! Zì yě shuō de hěn qīngchu!"
+  fr: "Waouh ! Il chante vraiment bien ! Et on comprend chaque mot !"
+  en: "Wow! He sings really well! And every word's clear!"
+- n: 9
+  who: "小雨"
+  h: "马克，太棒了！你是在哪儿学的？"
+  py: "Mǎkè, tài bàng le! Nǐ shì zài nǎr xué de?"
+  fr: "Marc, génial ! Où as-tu appris ça ?"
+  en: "Marc, that was great! Where did you learn that?"
+- n: 10
+  who: "马克"
+  h: "在家里。洗澡的时候，我每天都唱这首歌。"
+  py: "Zài jiā lǐ. Xǐzǎo de shíhou, wǒ měitiān dōu chàng zhè shǒu gē."
+  fr: "À la maison. Je chante cette chanson tous les jours sous la douche."
+  en: "At home. I sing this song every day in the shower."
+- n: 11
+  who: "陈明"
+  h: "张伟知道吗？"
+  py: "Zhāng Wěi zhīdào ma?"
+  fr: "Zhang Wei est au courant ?"
+  en: "Does Zhang Wei know?"
+- n: 12
+  who: "马克"
+  h: "知道。他也会唱了！楼下的邻居也会唱了！"
+  py: "Zhīdào. Tā yě huì chàng le! Lóuxià de línjū yě huì chàng le!"
+  fr: "Oui. Maintenant, il sait la chanter aussi ! Et le voisin du dessous aussi !"
+  en: "Yes. Now he can sing it too! So can the neighbour downstairs!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Verbe + **得** de + appréciation : comment l'action est faite. 你唱得怎么样？ — 唱得很好. C'est la formule de la leçon 15 (L15 n.3)."
+  en: "Verb + **得** de + comment: how the action is done. 你唱得怎么样？ — 唱得很好. This is the phrase from lesson 15 (L15 n.3)."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "La négation porte sur l'appréciation : 唱得**不**好, jamais 不唱得好."
+  en: "The negative goes with the comment: 唱得**不**好, never 不唱得好."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "Avec un objet, on répète le verbe (comme L29 n.2) ou on met l'objet devant : 他说汉语说得很好 / 他汉语说得很好."
+  en: "With an object, repeat the verb (as in L29 n.2) or put the object first: 他说汉语说得很好 / 他汉语说得很好."
+- n: 4
+  line: 2
+  topic: vocab
+  fr: "**比较** bǐjiào + adjectif : « plutôt, relativement »."
+  en: "**比较** bǐjiào + adjective: \"rather, relatively\"."
+- n: 5
+  line: 9
+  topic: vocab
+  fr: "**棒** bàng « super ! », à l'origine un bâton. 太棒了！est le compliment enthousiaste par excellence."
+  en: "**棒** bàng \"great!\", originally a stick. 太棒了！ is the enthusiastic compliment."
+words:
+- {w: "跳", py: "tiào", fr: "sauter, danser", en: "to jump, to dance"}
+- {w: "教", py: "jiāo", fr: "apprendre (à qqn), enseigner", en: "to teach"}
+- {w: "首", py: "shǒu", fr: "(classificateur des chansons)", en: "(measure word for songs)"}
+- {w: "好听", py: "hǎotīng", fr: "agréable à entendre", en: "nice to hear"}
+- {w: "紧张", py: "jǐnzhāng", fr: "stressé, nerveux", en: "nervous"}
+- {w: "词", py: "cí", fr: "paroles, mot", en: "lyrics, word"}
+- {w: "比较", py: "bǐjiào", fr: "plutôt", en: "rather"}
+- {w: "记得", py: "jìde", fr: "se souvenir", en: "to remember"}
+- {w: "清楚", py: "qīngchu", fr: "clair", en: "clear"}
+- {w: "棒", py: "bàng", fr: "super, génial", en: "great"}
+- {w: "楼下", py: "lóuxià", fr: "en bas", en: "downstairs"}
+- {w: "非常", py: "fēicháng", fr: "extrêmement", en: "extremely"}
+exercise:
+  translate:
+  - {h: "他开车开得太快了。", py: "Tā kāichē kāi de tài kuài le.", fr: "Il conduit trop vite.", en: "He drives too fast."}
+  - {h: "这首歌是谁教你唱的？", py: "Zhè shǒu gē shì shéi jiāo nǐ chàng de?", fr: "Qui t'a appris cette chanson ?", en: "Who taught you this song?"}
+  - {h: "昨天我睡得不好。", py: "Zuótiān wǒ shuì de bù hǎo.", fr: "J'ai mal dormi hier.", en: "I slept badly last night."}
+  - {h: "她跳舞跳得非常好。", py: "Tā tiàowǔ tiào de fēicháng hǎo.", fr: "Elle danse extrêmement bien.", en: "She dances extremely well."}
+  choose:
+  - {h: "你说＿＿很清楚。", opts: ["得", "了", "的"], a: "得", py: "Nǐ shuō de hěn qīngchu.", fr: "Tu parles très clairement.", en: "You speak very clearly."}
+  - {h: "我唱得＿＿。", opts: ["不好", "没好", "别好"], a: "不好", py: "Wǒ chàng de bù hǎo.", fr: "Je chante mal.", en: "I sing badly."}
+  - {h: "这＿＿歌真好听。", opts: ["张", "首", "本"], a: "首", py: "Zhè shǒu gē zhēn hǎotīng.", fr: "Cette chanson est vraiment belle.", en: "This song is really nice."}
+  - {h: "今天＿＿热。", opts: ["比", "比较", "离"], a: "比较", py: "Jīntiān bǐjiào rè.", fr: "Il fait plutôt chaud aujourd'hui.", en: "It's rather hot today."}

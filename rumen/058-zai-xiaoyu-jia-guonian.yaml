@@ -1,0 +1,143 @@
+id: 58
+slug: zai-xiaoyu-jia-guonian
+title: "在小雨家过年"
+title_py: "Zài Xiǎoyǔ jiā guònián"
+title_fr: "Le Nouvel An chez Xiaoyu"
+title_en: "New Year at Xiaoyu's"
+status: draft
+setting:
+  fr: "Soir du réveillon, chez Xiaoyu. La table déborde, la télévision hurle, et la mère de Xiaoyu cherche toujours un gendre."
+  en: "New Year's Eve at Xiaoyu's. The table's overflowing, the TV's blaring, and Xiaoyu's mother is still looking for a son-in-law."
+lines:
+- n: 1
+  who: "小雨妈妈"
+  h: "来来来，先吃鱼，再吃肉，然后吃饺子！"
+  py: "Lái lái lái, xiān chī yú, zài chī ròu, ránhòu chī jiǎozi!"
+  fr: "Allez, allez, d'abord le poisson, puis la viande, ensuite les raviolis !"
+  en: "Come on, fish first, then meat, then the dumplings!"
+- n: 2
+  who: "马克"
+  h: "阿姨，我们一边吃一边看电视吗？"
+  py: "Āyí, wǒmen yìbiān chī yìbiān kàn diànshì ma?"
+  fr: "Madame, on mange en regardant la télé ?"
+  en: "Do we watch TV while we eat?"
+- n: 3
+  who: "小雨"
+  h: "对，除夕大家都一边吃年夜饭，一边看春晚。"
+  py: "Duì, Chúxī dàjiā dōu yìbiān chī niányèfàn, yìbiān kàn chūnwǎn."
+  fr: "Oui, pour le réveillon, tout le monde dîne en regardant le gala."
+  en: "Yes, on New Year's Eve everyone has dinner while watching the gala."
+- n: 4
+  who: "马克"
+  h: "鱼真好吃！我可以吃完吗？"
+  py: "Yú zhēn hǎochī! Wǒ kěyǐ chī wán ma?"
+  fr: "Ce poisson est délicieux ! Je peux le finir ?"
+  en: "The fish is delicious! May I finish it?"
+- n: 5
+  who: "小雨妈妈"
+  h: "不能吃完！一定要剩一点儿！"
+  py: "Bù néng chī wán! Yí dìng yào shèng yìdiǎnr!"
+  fr: "Surtout pas ! Il faut en laisser un peu !"
+  en: "No! You must leave a little!"
+- n: 6
+  who: "马克"
+  h: "为什么？"
+  py: "Wèishénme?"
+  fr: "Pourquoi ?"
+  en: "Why?"
+- n: 7
+  who: "小雨"
+  h: "“年年有鱼”，就是“年年有余”。剩一点儿才吉利！"
+  py: "“Niánnián yǒu yú”, jiù shì “niánnián yǒu yú”. Shèng yìdiǎnr cái jílì!"
+  fr: "« Du poisson chaque année » sonne comme « du surplus chaque année ». Il faut en laisser, ça porte bonheur !"
+  en: "\"Fish every year\" sounds like \"a surplus every year\". Leaving some is lucky!"
+- n: 8
+  who: "马克"
+  h: "哎呀！我的牙！饺子里有东西，很硬！"
+  py: "Āiyā! Wǒ de yá! Jiǎozi lǐ yǒu dōngxi, hěn yìng!"
+  fr: "Aïe ! Ma dent ! Il y a quelque chose dans le ravioli, c'est dur !"
+  en: "Ow! My tooth! There's something in the dumpling, it's hard!"
+- n: 9
+  who: "小雨妈妈"
+  h: "硬币！你吃到硬币了！今年你的运气最好！"
+  py: "Yìngbì! Nǐ chī dào yìngbì le! Jīnnián nǐ de yùnqi zuì hǎo!"
+  fr: "La pièce ! Tu as eu la pièce ! C'est toi qui auras le plus de chance cette année !"
+  en: "The coin! You got the coin! You'll have the best luck this year!"
+- n: 10
+  who: "马克"
+  h: "我的牙运气不好……"
+  py: "Wǒ de yá yùnqi bù hǎo…"
+  fr: "Ma dent, elle, n'a pas eu de chance…"
+  en: "My tooth wasn't so lucky…"
+- n: 11
+  who: "小雨妈妈"
+  h: "马克，你又聪明又有运气，你和我们小雨……"
+  py: "Mǎkè, nǐ yòu cōngming yòu yǒu yùnqi, nǐ hé wǒmen Xiǎoyǔ…"
+  fr: "Marc, tu es intelligent et tu as de la chance. Xiaoyu et toi…"
+  en: "Marc, you're clever and lucky. You and our Xiaoyu…"
+- n: 12
+  who: "小雨"
+  h: "妈，我有男朋友了。他叫陈明，是厨师。"
+  py: "Mā, wǒ yǒu nánpéngyou le. Tā jiào Chén Míng, shì chúshī."
+  fr: "Maman, j'ai un petit ami. Il s'appelle Chen Ming, il est cuisinier."
+  en: "Mum, I have a boyfriend. His name's Chen Ming. He's a chef."
+- n: 13
+  who: "小雨妈妈"
+  h: "厨师？！……会做鱼吗？"
+  py: "Chúshī?!… Huì zuò yú ma?"
+  fr: "Cuisinier ?! … Il sait faire le poisson ?"
+  en: "A chef?! …Can he cook fish?"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**一边** A **一边** B : deux actions en même temps, par la même personne. 一边吃一边看."
+  en: "**一边** A **一边** B: two actions at once by the same person. 一边吃一边看."
+- n: 2
+  line: 1
+  topic: grammar
+  fr: "**先**… **再**… **然后**… : « d'abord, puis, ensuite »."
+  en: "**先**… **再**… **然后**…: \"first, then, after that\"."
+- n: 3
+  line: 11
+  topic: grammar
+  fr: "**又** A **又** B « à la fois A et B » : 又聪明又有运气, 又便宜又好吃."
+  en: "**又** A **又** B \"both A and B\": 又聪明又有运气, 又便宜又好吃."
+- n: 4
+  line: 7
+  topic: culture
+  fr: "鱼 yú « poisson » = 余 yú « surplus » : jeu de sons, encore (L57 n.2). Le poisson du réveillon se finit le lendemain, pour que l'abondance passe d'une année à l'autre."
+  en: "鱼 yú \"fish\" = 余 yú \"surplus\": another sound play (L57 n.2). The fish is finished the next day, so that plenty carries over from one year to the next."
+- n: 5
+  line: 9
+  topic: culture
+  fr: "Dans le Nord, on cache une pièce dans un ravioli : bonheur et prospérité à qui mord dessus."
+  en: "In the north a coin is hidden in one dumpling: luck and wealth to whoever bites it."
+words:
+- {w: "一边", py: "yìbiān", fr: "tout en", en: "while"}
+- {w: "年夜饭", py: "niányèfàn", fr: "repas du réveillon", en: "New Year's Eve dinner"}
+- {w: "春晚", py: "chūnwǎn", fr: "gala télévisé du Nouvel An", en: "New Year TV gala"}
+- {w: "硬币", py: "yìngbì", fr: "pièce de monnaie", en: "coin"}
+- {w: "运气", py: "yùnqi", fr: "chance", en: "luck"}
+- {w: "恭喜发财", py: "gōngxǐfācái", fr: "bonne année et prospérité", en: "wishing you prosperity"}
+- {w: "牙", py: "yá", fr: "dent", en: "tooth"}
+- {w: "硬", py: "yìng", fr: "dur", en: "hard"}
+- {w: "剩", py: "shèng", fr: "laisser, rester", en: "to be left over"}
+- {w: "笑话", py: "xiàohua", fr: "blague", en: "joke"}
+- {w: "吉利", py: "jílì", fr: "de bon augure", en: "lucky"}
+- {w: "余", py: "yú", fr: "surplus", en: "surplus"}
+- {w: "哎呀", py: "āiyā", fr: "aïe !", en: "ouch!"}
+- {w: "年年", py: "niánnián", fr: "chaque année", en: "every year"}
+- {w: "做饭", py: "zuòfàn", fr: "cuisiner", en: "to cook"}
+- {w: "洗", py: "xǐ", fr: "laver", en: "to wash"}
+exercise:
+  translate:
+  - {h: "别一边走路一边看手机！", py: "Bié yìbiān zǒulù yìbiān kàn shǒujī!", fr: "Ne marche pas en regardant ton téléphone !", en: "Don't walk while looking at your phone!"}
+  - {h: "这个房间又大又便宜。", py: "Zhège fángjiān yòu dà yòu piányi.", fr: "Cette chambre est à la fois grande et bon marché.", en: "This room is both big and cheap."}
+  - {h: "恭喜发财，红包拿来！", py: "Gōngxǐfācái, hóng bāo ná lái!", fr: "Bonne année, prospérité, et par ici l'enveloppe rouge !", en: "Happy New Year, and hand over the red envelope!"}
+  - {h: "爷爷喜欢一边喝酒一边讲笑话。", py: "Yéye xǐhuan yìbiān hē jiǔ yìbiān jiǎng xiàohua.", fr: "Grand-père aime raconter des blagues en buvant un verre.", en: "Grandpa likes telling jokes over a drink."}
+  choose:
+  - {h: "她＿＿做饭一边听音乐。", opts: ["又", "一边", "先"], a: "一边", py: "Tā yìbiān zuòfàn yìbiān tīng yīnyuè.", fr: "Elle cuisine en écoutant de la musique.", en: "She listens to music while cooking."}
+  - {h: "这个菜又酸＿＿甜。", opts: ["还", "再", "又"], a: "又", py: "Zhège cài yòu suān yòu tián.", fr: "Ce plat est à la fois aigre et sucré.", en: "This dish is both sour and sweet."}
+  - {h: "先洗手，＿＿吃饭。", opts: ["又", "再", "还"], a: "再", py: "Xiān xǐ shǒu, zài chī fàn.", fr: "Lave-toi d'abord les mains, puis mange.", en: "Wash your hands first, then eat."}
+  - {h: "今天我＿＿不好，什么都没买到。", opts: ["运气", "习俗", "硬币"], a: "运气", py: "Jīntiān wǒ yùnqi bù hǎo, shénmedōu méi mǎi dào.", fr: "Je n'ai pas eu de chance aujourd'hui, je n'ai rien trouvé.", en: "I was unlucky today, I couldn't buy anything."}

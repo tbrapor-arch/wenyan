@@ -1,0 +1,159 @@
+id: 47
+slug: lian-xiaohai-dou-zhidao
+title: "连小孩都知道"
+title_py: "Lián xiǎohái dōu zhīdào"
+title_fr: "Même les enfants le savent"
+title_en: "Even kids know it"
+status: draft
+setting:
+  fr: "Retour à Pékin. Marc se vante devant Mme Li d'avoir tout appris sur Xi'an. Une élève de six ans l'écoute."
+  en: "Back in Beijing. Marc boasts to Ms Li about all he learned in Xi'an. A six-year-old is listening."
+names:
+- {w: "秦始皇", py: "Qín Shǐhuáng", fr: "Qin Shihuang, le Premier Empereur", en: "Qin Shihuang, the First Emperor"}
+- {w: "唐朝", py: "Tángcháo", fr: "la dynastie Tang", en: "the Tang dynasty"}
+- {w: "西安", py: "Xī'ān", fr: "Xi'an", en: "Xi'an"}
+- {w: "乐乐", py: "Lèle", fr: "Lele", en: "Lele"}
+lines:
+- n: 1
+  who: "李老师"
+  h: "马克，西安好玩儿吗？"
+  py: "Mǎkè, Xī'ān hǎowánr ma?"
+  fr: "Marc, c'était bien, Xi'an ?"
+  en: "Marc, was Xi'an fun?"
+- n: 2
+  who: "马克"
+  h: "非常好玩儿！老师，我现在很了解中国历史了！"
+  py: "Fēicháng hǎowánr! Lǎoshī, wǒ xiànzài hěn liǎojiě Zhōngguó lìshǐ le!"
+  fr: "Formidable ! Je connais très bien l'histoire de Chine, maintenant !"
+  en: "Great fun! And I know Chinese history very well now!"
+- n: 3
+  who: "李老师"
+  h: "是吗？这是我女儿乐乐，上小学一年级。乐乐，你问问他吧。"
+  py: "Shì ma? Zhè shì wǒ nǚ'ér Lèle, shàng xiǎoxué yì niánjí. Lèle, nǐ wèn wèn tā ba."
+  fr: "Ah oui ? Voici ma fille Lele, elle est en première année de primaire. Lele, pose-lui des questions."
+  en: "Really? This is my daughter Lele, she's in first grade. Lele, ask him something."
+- n: 4
+  who: "乐乐"
+  h: "叔叔，谁是中国的第一个皇帝？"
+  py: "Shūshu, shéi shì Zhōngguó de dìyī ge huángdì?"
+  fr: "Monsieur, qui était le premier empereur de Chine ?"
+  en: "Mister, who was China's first emperor?"
+- n: 5
+  who: "马克"
+  h: "这个太简单了，连我都知道！秦始皇！"
+  py: "Zhège tài jiǎndān le, lián wǒ dōu zhīdào! Qín Shǐhuáng!"
+  fr: "Trop simple, même moi je le sais ! Qin Shihuang !"
+  en: "Too easy, even I know that! Qin Shihuang!"
+- n: 6
+  who: "乐乐"
+  h: "对！那唐朝的首都在哪儿？"
+  py: "Duì! Nà Tángcháo de shǒudū zài nǎr?"
+  fr: "Oui ! Et la capitale des Tang ?"
+  en: "Right! And where was the Tang capital?"
+- n: 7
+  who: "马克"
+  h: "唐朝……北京！"
+  py: "Tángcháo… Běijīng!"
+  fr: "Les Tang… Pékin !"
+  en: "The Tang… Beijing!"
+- n: 8
+  who: "乐乐"
+  h: "不对！是西安！这个连小孩都知道！"
+  py: "Bú duì! Shì Xī'ān! Zhège lián xiǎohái dōu zhīdào!"
+  fr: "Faux ! Xi'an ! Même les enfants le savent !"
+  en: "Wrong! Xi'an! Even kids know that!"
+- n: 9
+  who: "马克"
+  h: "哦……我刚刚从西安回来！"
+  py: "Ò… wǒ gānggang cóng Xī'ān huílai!"
+  fr: "Euh… Je reviens tout juste de Xi'an !"
+  en: "Oh… I've just come back from Xi'an!"
+- n: 10
+  who: "乐乐"
+  h: "你会背诗吗？"
+  py: "Nǐ huì bèi shī ma?"
+  fr: "Tu sais réciter des poèmes ?"
+  en: "Can you recite poems?"
+- n: 11
+  who: "马克"
+  h: "我连一首也不会……"
+  py: "Wǒ lián yì shǒu yě bú huì…"
+  fr: "Pas même un seul…"
+  en: "Not even one…"
+- n: 12
+  who: "乐乐"
+  h: "我会背二十首！我教你吧！"
+  py: "Wǒ huì bèi èr shí shǒu! Wǒ jiāo nǐ ba!"
+  fr: "Moi, j'en connais vingt par cœur ! Je vais t'apprendre !"
+  en: "I know twenty by heart! I'll teach you!"
+- n: 13
+  who: "李老师"
+  h: "乐乐，你是老师了！"
+  py: "Lèle, nǐ shì lǎoshī le!"
+  fr: "Lele, c'est toi la maîtresse, maintenant !"
+  en: "Lele, now you're the teacher!"
+- n: 14
+  who: "马克"
+  h: "真丢脸……乐乐老师，请慢一点儿讲！"
+  py: "Zhēn diūliǎn… Lèle lǎoshī, qǐng màn yìdiǎnr jiǎng!"
+  fr: "Quelle honte… Maîtresse Lele, expliquez-moi lentement, s'il vous plaît !"
+  en: "How embarrassing… Teacher Lele, please go slowly!"
+notes:
+- n: 1
+  line: 5
+  topic: grammar
+  fr: "**连**… **都 / 也** + verbe : « même ». 连我都知道 « même moi, je le sais ». Ce qui suit 连 est le cas extrême."
+  en: "**连**… **都 / 也** + verb: \"even\". 连我都知道 \"even I know\". What follows 连 is the extreme case."
+- n: 2
+  line: 11
+  topic: grammar
+  fr: "**连一**…**也不 / 没** : « pas même un seul ». 连一个字也没写 « pas écrit un seul caractère »."
+  en: "**连一**…**也不 / 没**: \"not even one\". 连一个字也没写 \"didn't write a single character\"."
+- n: 3
+  line: 14
+  topic: vocab
+  fr: "丢**脸** « perdre la face », litt. « le visage ». 面子 miànzi, l'autre mot pour « face », est ce que l'on donne (给面子) ou que l'on perd."
+  en: "丢**脸** \"lose face\", literally \"one's face\". 面子 miànzi, the other word for \"face\", is what you give (给面子) or lose."
+- n: 4
+  line: 10
+  topic: culture
+  fr: "Les enfants chinois apprennent très tôt des poèmes des Tang par cœur, souvent avant de savoir lire."
+  en: "Chinese children learn Tang poems by heart very early, often before they can read."
+- n: 5
+  line: 4
+  topic: vocab
+  fr: "Les enfants appellent 叔叔 tout homme de l'âge de leurs parents (L23 n.3). Marc a vingt-cinq ans : il vieillit."
+  en: "Children call any man of their parents' age 叔叔 (L23 n.3). Marc is twenty-five: he's getting old."
+words:
+- {w: "历史", py: "lìshǐ", fr: "histoire", en: "history"}
+- {w: "连", py: "lián", fr: "même", en: "even"}
+- {w: "皇帝", py: "huángdì", fr: "empereur", en: "emperor"}
+- {w: "首都", py: "shǒudū", fr: "capitale", en: "capital"}
+- {w: "小孩", py: "xiǎohái", fr: "enfant", en: "child"}
+- {w: "文化", py: "wénhuà", fr: "culture", en: "culture"}
+- {w: "了解", py: "liǎojiě", fr: "connaître, bien comprendre", en: "to understand"}
+- {w: "简单", py: "jiǎndān", fr: "simple", en: "simple"}
+- {w: "回答", py: "huídá", fr: "répondre", en: "to answer"}
+- {w: "故事", py: "gùshi", fr: "histoire", en: "story"}
+- {w: "讲", py: "jiǎng", fr: "raconter", en: "to tell"}
+- {w: "班", py: "bān", fr: "classe", en: "class"}
+- {w: "年级", py: "niánjí", fr: "année (scolaire)", en: "grade, year"}
+- {w: "第一", py: "dìyī", fr: "premier", en: "first"}
+- {w: "诗", py: "shī", fr: "poème", en: "poem"}
+- {w: "背", py: "bèi", fr: "réciter par cœur", en: "to recite from memory"}
+- {w: "刚刚", py: "gānggang", fr: "à l'instant", en: "just now"}
+- {w: "丢脸", py: "diūliǎn", fr: "perdre la face", en: "to lose face"}
+- {w: "好玩儿", py: "hǎowánr", fr: "amusant", en: "fun"}
+- {w: "小学", py: "xiǎoxué", fr: "école primaire", en: "primary school"}
+- {w: "爷爷", py: "yéye", fr: "grand-père", en: "grandfather"}
+exercise:
+  translate:
+  - {h: "我太忙了，连吃饭的时间都没有。", py: "Wǒ tài máng le, lián chī fàn de shíjiān dōu méiyǒu.", fr: "Je suis si occupé que je n'ai même pas le temps de manger.", en: "I'm so busy I don't even have time to eat."}
+  - {h: "这个问题连老师也不会回答。", py: "Zhège wèntí lián lǎoshī yě bú huì huídá.", fr: "Même le professeur ne sait pas répondre à cette question.", en: "Even the teacher can't answer this question."}
+  - {h: "给我讲一个故事吧！", py: "Gěi wǒ jiǎng yí ge gùshi ba!", fr: "Raconte-moi une histoire !", en: "Tell me a story!"}
+  - {h: "你们班有多少学生？", py: "Nǐmen bān yǒu duōshao xuésheng?", fr: "Combien d'élèves y a-t-il dans votre classe ?", en: "How many students are in your class?"}
+  choose:
+  - {h: "＿＿爷爷都会用手机！", opts: ["把", "连", "除了"], a: "连", py: "Lián yéye dōu huì yòng shǒujī!", fr: "Même grand-père sait se servir d'un téléphone !", en: "Even grandpa can use a mobile!"}
+  - {h: "他连一句话＿＿没说。", opts: ["就", "才", "也"], a: "也", py: "Tā lián yí jù huà yě méi shuō.", fr: "Il n'a pas dit un seul mot.", en: "He didn't say a single word."}
+  - {h: "我不太＿＿中国文化。", opts: ["了解", "背", "讲"], a: "了解", py: "Wǒ bú tài liǎojiě Zhōngguó wénhuà.", fr: "Je ne connais pas très bien la culture chinoise.", en: "I don't know much about Chinese culture."}
+  - {h: "她女儿上小学二＿＿。", opts: ["学期", "班", "年级"], a: "年级", py: "Tā nǚ'ér shàng xiǎoxué èr niánjí.", fr: "Sa fille est en deuxième année de primaire.", en: "Her daughter's in second grade."}

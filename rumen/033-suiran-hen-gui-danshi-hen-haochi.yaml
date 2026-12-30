@@ -1,0 +1,147 @@
+id: 33
+slug: suiran-hen-gui-danshi-hen-haochi
+title: "虽然很贵，但是很好吃"
+title_py: "Suīrán hěn guì, dànshì hěn hǎochī"
+title_fr: "Cher, mais délicieux"
+title_en: "Pricey but delicious"
+status: draft
+setting:
+  fr: "Un restaurant à la mode. Marc invite Lin Yue. Il a oublié de regarder les prix."
+  en: "A trendy restaurant. Marc is treating Lin Yue. He forgot to look at the prices."
+lines:
+- n: 1
+  who: "林月"
+  h: "这个餐厅真漂亮！听说鸭子特别好吃。"
+  py: "Zhège cāntīng zhēn piàoliang! Tīngshuō yāzi tèbié hǎochī."
+  fr: "Ce restaurant est magnifique ! Il paraît que le canard est délicieux."
+  en: "This restaurant's lovely! I hear the duck is especially good."
+- n: 2
+  who: "马克"
+  h: "我请客！服务员，我们要一只鸭子！"
+  py: "Wǒ qǐngkè! Fúwùyuán, wǒmen yào yì zhǐ yāzi!"
+  fr: "C'est moi qui invite ! S'il vous plaît, un canard !"
+  en: "My treat! Waiter, we'll have a duck!"
+- n: 3
+  who: "林月"
+  h: "马克，你看价格了吗？"
+  py: "Mǎkè, nǐ kàn jiàgéle ma?"
+  fr: "Marc, tu as regardé le prix ?"
+  en: "Marc, did you look at the price?"
+- n: 4
+  who: "马克"
+  h: "没看。多少钱？"
+  py: "Méi kàn. Duōshao qián?"
+  fr: "Non. C'est combien ?"
+  en: "No. How much is it?"
+- n: 5
+  who: "林月"
+  h: "小声一点儿……六百八十块。"
+  py: "Xiǎoshēng yìdiǎnr… liù bǎi bā shí kuài."
+  fr: "Parle plus bas… Six cent quatre-vingts yuans."
+  en: "Keep your voice down… Six hundred and eighty."
+- n: 6
+  who: "马克"
+  h: "一只鸭子六百八？！"
+  py: "Yì zhǐ yāzi liù bǎi bā?!"
+  fr: "Six cent quatre-vingts pour un canard ?!"
+  en: "Six hundred and eighty for a duck?!"
+- n: 7
+  who: "林月"
+  h: "虽然很贵，但是很有名。"
+  py: "Suīrán hěn guì, dànshì hěn yǒumíng."
+  fr: "C'est cher, mais très réputé."
+  en: "It's expensive, but it's famous."
+- n: 8
+  who: "马克"
+  h: "虽然我不太饿，但是我要吃完！"
+  py: "Suīrán wǒ bú tài è, dànshì wǒ yào chī wán!"
+  fr: "Je n'ai pas très faim, mais je finirai tout !"
+  en: "I'm not that hungry, but I'm going to finish it!"
+- n: 9
+  who: "林月"
+  h: "好吃吗？"
+  py: "Hǎochī ma?"
+  fr: "C'est bon ?"
+  en: "Is it good?"
+- n: 10
+  who: "马克"
+  h: "太好吃了！虽然贵，可是花得值！"
+  py: "Tài hǎochī le! Suīrán guì, kěshì huā de zhí!"
+  fr: "Délicieux ! C'est cher, mais ça les vaut !"
+  en: "Delicious! It's pricey, but worth it!"
+- n: 11
+  who: "服务员"
+  h: "先生，您好。一共八百二十元。您扫这儿。"
+  py: "Xiānsheng, nín hǎo. Yígòng bā bǎi èr shí yuán. Nín sǎo zhèr."
+  fr: "Monsieur, bonsoir. Huit cent vingt yuans en tout. Scannez ici."
+  en: "Good evening, sir. Eight hundred and twenty altogether. Scan here, please."
+- n: 12
+  who: "马克"
+  h: "哦……我的手机没电了。"
+  py: "Ò… wǒ de shǒujī méi diàn le."
+  fr: "Euh… Mon téléphone n'a plus de batterie."
+  en: "Oh… My phone's out of battery."
+- n: 13
+  who: "林月"
+  h: "我来付吧。下次你请我吃面条！"
+  py: "Wǒ lái fù ba. Xiàcì nǐ qǐng wǒ chī miàntiáo!"
+  fr: "Je vais payer. La prochaine fois, tu m'inviteras à manger des nouilles !"
+  en: "I'll pay. Next time you can treat me to noodles!"
+notes:
+- n: 1
+  line: 7
+  topic: grammar
+  fr: "**虽然…但是…** « bien que…, (mais)… » : comme 因为…所以 (L25 n.3), les deux mots vont ensemble, là où le français n'en met qu'un. 可是 peut remplacer 但是."
+  en: "**虽然…但是…** \"although… (but)…\": as with 因为…所以 (L25 n.3), both words are used where English allows one. 可是 can replace 但是."
+- n: 2
+  line: 2
+  topic: vocab
+  fr: "**请客** qǐng kè « inviter des hôtes » = c'est moi qui paie. 请我吃面条 « m'inviter à manger des nouilles »."
+  en: "**请客** qǐng kè \"invite guests\" = it's on me. 请我吃面条 \"treat me to noodles\"."
+- n: 3
+  line: 6
+  topic: vocab
+  fr: "六百八 = 六百八十 : dans un prix, la dernière unité s'omet. Mais 六百**零**八 = 608."
+  en: "六百八 = 六百八十: in a price the last unit is dropped. But 六百**零**八 = 608."
+- n: 4
+  line: 11
+  topic: culture
+  fr: "On paie presque partout en scannant un code avec son téléphone. Sans batterie, plus de portefeuille."
+  en: "You pay almost everywhere by scanning a code with your phone. No battery, no wallet."
+- n: 5
+  line: 13
+  topic: grammar
+  fr: "我**来**付 « c'est moi qui paie, je m'en charge » : 来 devant un verbe propose de le faire."
+  en: "我**来**付 \"I'll pay, let me\": 来 before a verb offers to do it."
+words:
+- {w: "有名", py: "yǒumíng", fr: "célèbre", en: "famous"}
+- {w: "虽然", py: "suīrán", fr: "bien que", en: "although"}
+- {w: "但是", py: "dànshì", fr: "mais", en: "but"}
+- {w: "请客", py: "qǐngkè", fr: "inviter, payer", en: "to treat, to pay"}
+- {w: "鸭子", py: "yāzi", fr: "canard", en: "duck"}
+- {w: "餐厅", py: "cāntīng", fr: "restaurant", en: "restaurant"}
+- {w: "价格", py: "jiàgé", fr: "prix", en: "price"}
+- {w: "饱", py: "bǎo", fr: "rassasié", en: "full"}
+- {w: "饿", py: "è", fr: "avoir faim", en: "hungry"}
+- {w: "花", py: "huā", fr: "dépenser", en: "to spend"}
+- {w: "小声", py: "xiǎoshēng", fr: "à voix basse", en: "quietly"}
+- {w: "元", py: "yuán", fr: "yuan", en: "yuan"}
+- {w: "电", py: "diàn", fr: "électricité, batterie", en: "electricity, battery"}
+- {w: "扫", py: "sǎo", fr: "scanner", en: "to scan"}
+- {w: "付", py: "fù", fr: "payer", en: "to pay"}
+- {w: "下次", py: "xiàcì", fr: "la prochaine fois", en: "next time"}
+- {w: "面条", py: "miàntiáo", fr: "nouilles", en: "noodles"}
+- {w: "先生", py: "xiānsheng", fr: "monsieur", en: "sir, Mr"}
+- {w: "值", py: "zhí", fr: "valoir la peine", en: "to be worth it"}
+- {w: "猫", py: "māo", fr: "chat", en: "cat"}
+exercise:
+  translate:
+  - {h: "虽然下雨，但是我们还要去公园。", py: "Suīrán xiàyǔ, dànshì wǒmen hái yào qù gōngyuán.", fr: "Il pleut, mais nous irons quand même au parc.", en: "Although it's raining, we're still going to the park."}
+  - {h: "今天我请客！", py: "Jīntiān wǒ qǐngkè!", fr: "Aujourd'hui, c'est moi qui invite !", en: "It's on me today!"}
+  - {h: "我吃饱了，谢谢。", py: "Wǒ chī bǎo le, xièxie.", fr: "Je n'ai plus faim, merci.", en: "I'm full, thank you."}
+  - {h: "我的手机快没电了。", py: "Wǒ de shǒujī kuài méi diàn le.", fr: "Mon téléphone n'a presque plus de batterie.", en: "My phone's nearly out of battery."}
+  choose:
+  - {h: "＿＿汉语很难，但是很有意思。", opts: ["虽然", "因为", "所以"], a: "虽然", py: "Suīrán Hànyǔ hěn nán, dànshì hěn yǒuyìsi.", fr: "Le chinois est difficile, mais passionnant.", en: "Chinese is hard but very interesting."}
+  - {h: "我饿了，我们吃＿＿吧。", opts: ["价格", "啤酒", "面条"], a: "面条", py: "Wǒ è le, wǒmen chī miàntiáo ba.", fr: "J'ai faim, mangeons des nouilles.", en: "I'm hungry, let's have noodles."}
+  - {h: "他家有两＿＿猫。", opts: ["只", "张", "首"], a: "只", py: "Tā jiā yǒu liǎng zhǐ māo.", fr: "Il a deux chats chez lui.", en: "He has two cats at home."}
+  - {h: "你别付钱，我＿＿付！", opts: ["在", "去", "来"], a: "来", py: "Nǐ bié fù qián, wǒ lái fù!", fr: "Ne paie pas, je m'en charge !", en: "Don't pay, let me!"}

@@ -1,0 +1,100 @@
+id: 84
+kind: review
+slug: fuxi-shier
+title: "复习（十二）"
+title_py: "Fùxí (shí'èr)"
+title_fr: "Révision 12"
+title_en: "Review 12"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Marc et Lin Yue parlent de Paris."
+  en: "No new words. Marc and Lin Yue talk about Paris."
+recap:
+- fr: "**Ajouter.** 不仅…还, 并且 (L78 n.1). **Raconter.** 据说 (L79 n.1), 于是 (L79 n.2)."
+  en: "**Adding.** 不仅…还, 并且 (L78 n.1). **Telling.** 据说 (L79 n.1), 于是 (L79 n.2)."
+- fr: "**Dans un ensemble.** 以…为主 (L80 n.1), 其中 (L80 n.2)."
+  en: "**Within a group.** 以…为主 (L80 n.1), 其中 (L80 n.2)."
+- fr: "**S'impatienter, excuser.** 到底 (L81 n.1), 究竟 (L81 n.2), 毕竟 (L81 n.3)."
+  en: "**Losing patience, making allowances.** 到底 (L81 n.1), 究竟 (L81 n.2), 毕竟 (L81 n.3)."
+- fr: "**Nier avec précision.** 并不 (L82 n.1), 不是…而是… (L83 n.2)."
+  en: "**Precise negatives.** 并不 (L82 n.1), 不是…而是… (L83 n.2)."
+lines:
+- n: 1
+  who: "林月"
+  h: "马克，出版社来信了。他们录取我了。"
+  py: "Mǎkè, chū bǎn shè lái xìn le. Tā men lùqǔ wǒ le."
+  fr: "Marc, la maison d'édition a écrit. Ils me prennent."
+  en: "Marc, the publisher's written. They're taking me."
+- n: 2
+  who: "马克"
+  h: "太好了！……你怎么不高兴？"
+  py: "Tài hǎo le!… Nǐ zěnme bù gāoxìng?"
+  fr: "Génial ! … Tu n'as pas l'air contente ?"
+  en: "Great! …Why aren't you happy?"
+- n: 3
+  who: "林月"
+  h: "我不是不高兴，而是有点儿担心。你到底想不想回法国？"
+  py: "Wǒ bú shì bù gāoxìng, érshì yǒudiǎnr dānxīn. Nǐ dàodǐ xiǎng bù xiǎng huí Fǎguó?"
+  fr: "Ce n'est pas que je ne sois pas contente, je suis un peu inquiète. Au fond, tu as envie de rentrer en France ?"
+  en: "It's not that I'm not happy, I'm a bit worried. Do you really want to go back to France?"
+- n: 4
+  who: "马克"
+  h: "我不知道。毕竟，我在这儿有工作，有朋友，还有豆豆。"
+  py: "Wǒ bù zhīdào. Bìjìng, wǒ zài zhèr yǒu gōngzuò, yǒu péngyou, hái yǒu Dòudou."
+  fr: "Je ne sais pas. Après tout, j'ai ici mon travail, mes amis, et Doudou."
+  en: "I don't know. After all, I've got my job here, my friends, and Doudou."
+- n: 5
+  who: "林月"
+  h: "对，巴黎并没有早上卖包子的阿姨。"
+  py: "Duì, Bālí bìng méiyǒu zǎoshang mài bāozi de āyí."
+  fr: "Oui, et à Paris, pas de dame qui vend des petits pains farcis le matin."
+  en: "Right, and Paris hasn't got the lady who sells steamed buns in the morning."
+- n: 6
+  who: "马克"
+  h: "可是巴黎有我妈妈。据说她每天在家里跳舞，邻居都不高兴了。"
+  py: "Kěshì Bālí yǒu wǒ māma. Jùshuō tā měitiān zài jiā lǐ tiàowǔ, línjū dōu bù gāoxìng le."
+  fr: "Mais à Paris il y a ma mère. Il paraît qu'elle danse tous les jours chez elle, les voisins se plaignent."
+  en: "But Paris has my mum. Apparently she dances at home every day and the neighbours are annoyed."
+- n: 7
+  who: "林月"
+  h: "哈哈！那我们不仅要去，还要快点儿去！"
+  py: "Hāhā! Nà wǒmen bùjǐn yào qù, hái yào kuàidiǎn'ér qù!"
+  fr: "Ha ha ! Alors il faut non seulement y aller, mais vite !"
+  en: "Ha ha! Then we must not only go, but go soon!"
+- n: 8
+  who: "马克"
+  h: "你的意思是……你答应了？"
+  py: "Nǐ de yìsi shì… nǐ dāying le?"
+  fr: "Tu veux dire que… tu acceptes ?"
+  en: "You mean… you're saying yes?"
+- n: 9
+  who: "林月"
+  h: "我们先去一年，好不好？"
+  py: "Wǒmen xiān qù yì nián, hǎo bù hǎo?"
+  fr: "On y va d'abord pour un an, d'accord ?"
+  en: "Let's go for a year first, OK?"
+- n: 10
+  who: "马克"
+  h: "好！豆豆呢？"
+  py: "Hǎo! Dòudou ne?"
+  fr: "D'accord ! Et Doudou ?"
+  en: "OK! What about Doudou?"
+- n: 11
+  who: "林月"
+  h: "当然跟我们一起去！它要学法语了！"
+  py: "Dāngrán gēn wǒmen yìqǐ qù! Tā yào xué fǎyǔ le!"
+  fr: "Il vient avec nous, bien sûr ! Il va apprendre le français !"
+  en: "He's coming with us, of course! He'll have to learn French!"
+exercise:
+  translate:
+  - {h: "我并不是不喜欢这个菜，而是吃饱了。", py: "Wǒ bìngbúshì bù xǐhuan zhège cài, érshì chī bǎo le.", fr: "Ce n'est pas que je n'aime pas ce plat, je n'ai plus faim.", en: "It's not that I don't like this dish, I'm full."}
+  - {h: "据说这家店以面条为主。", py: "Jùshuō zhè jiā diàn yǐ miàntiáo wèi zhǔ.", fr: "On dit que ce restaurant sert surtout des nouilles.", en: "They say this place mainly does noodles."}
+  - {h: "你到底喝茶还是喝咖啡？", py: "Nǐ dàodǐ hē chá háishi hē kāfēi?", fr: "Alors, thé ou café, à la fin ?", en: "So is it tea or coffee?"}
+  - {h: "她毕竟没有经验，我们帮帮她吧。", py: "Tā bìjìng méiyǒu jīngyàn, wǒmen bāng bāng tā ba.", fr: "Elle n'a pas d'expérience, après tout, aidons-la.", en: "She has no experience, after all. Let's help her."}
+  - {h: "他申请了五个职位，其中两个在上海。", py: "Tā shēnqǐngle wǔ ge zhíwèi, qízhōng liǎng ge zài Shànghǎi.", fr: "Il a postulé à cinq postes, dont deux à Shanghai.", en: "He applied for five positions, two of them in Shanghai."}
+  choose:
+  - {h: "没有出租车，＿＿我们走路回家。", opts: ["于是", "毕竟", "其中"], a: "于是", py: "Méiyǒu chūzūchē, yúshì wǒmen zǒulù huíjiā.", fr: "Il n'y avait pas de taxi, alors nous sommes rentrés à pied.", en: "There were no taxis, so we walked home."}
+  - {h: "她不仅漂亮，＿＿聪明。", opts: ["并不", "而是", "还"], a: "还", py: "Tā bùjǐn piàoliang, hái cōngming.", fr: "Elle est non seulement belle, mais intelligente.", en: "She's not only pretty but clever."}
+  - {h: "你＿＿去过没有？", opts: ["毕竟", "究竟", "据说"], a: "究竟", py: "Nǐ jiūjìng qùguo méiyǒu?", fr: "Y es-tu allé, oui ou non ?", en: "Have you been there or not?"}
+  - {h: "我＿＿不认识他。", opts: ["据", "并", "其"], a: "并", py: "Wǒ bìng bú rènshi tā.", fr: "Je ne le connais pas du tout.", en: "I don't actually know him."}
+  - {h: "不是我错了，＿＿你听错了。", opts: ["可见", "但是", "而是"], a: "而是", py: "Bú shì wǒ cuò le, érshì nǐ tīng cuò le.", fr: "Ce n'est pas moi qui me suis trompé, c'est toi qui as mal entendu.", en: "It's not that I was wrong, you misheard."}

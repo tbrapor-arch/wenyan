@@ -1,0 +1,139 @@
+id: 54
+slug: jiran-lai-le-jiu-duo-zhu-ji-tian
+title: "既然来了，就多住几天"
+title_py: "Jìrán lái le, jiù duō zhù jǐ tiān"
+title_fr: "Puisque tu es là, reste quelques jours"
+title_en: "Since you're here, stay a few days"
+status: draft
+setting:
+  fr: "Une semaine plus tard, à la gare. La mère de Lin Yue est venue pour deux jours. Lin Yue travaille : Marc va la chercher, avec une pancarte."
+  en: "At the station a week later. Lin Yue's mother has come for two days. Lin Yue is working, so Marc goes to meet her with a sign."
+lines:
+- n: 1
+  who: "马克"
+  h: "您是林月的妈妈吗？我是来接您的，我叫马克。"
+  py: "Nín shì Lín Yuè de māma ma? Wǒ shì lái jiē nín de, wǒ jiào Mǎkè."
+  fr: "Êtes-vous la mère de Lin Yue ? Je viens vous chercher, je m'appelle Marc."
+  en: "Are you Lin Yue's mother? I've come to meet you. I'm Marc."
+- n: 2
+  who: "林月妈妈"
+  h: "哦！你就是马克！我见过你的照片，嘴开着的那张！"
+  py: "Ò! Nǐ jiù shì Mǎkè! Wǒ jiànguò nǐ de zhàopiàn, zuǐ kāizhe de nà zhāng!"
+  fr: "Oh ! C'est toi, Marc ! J'ai vu ta photo, celle avec la bouche ouverte !"
+  en: "Oh! So you're Marc! I've seen your photo, the one with your mouth open!"
+- n: 3
+  who: "马克"
+  h: "……伯母，我帮您拿行李吧。您打算住几天？"
+  py: "… Bómǔ, wǒ bāng nín ná xíngli ba. Nín dǎsuàn zhù jǐ tiān?"
+  fr: "… Je vais porter vos bagages, madame. Vous comptez rester combien de temps ?"
+  en: "…Let me take your luggage. How long are you planning to stay?"
+- n: 4
+  who: "林月妈妈"
+  h: "两天。太麻烦你们了。"
+  py: "Liǎng tiān. Tài máfan nǐmen le."
+  fr: "Deux jours. Je vous donne bien du mal."
+  en: "Two days. I'm putting you to so much trouble."
+- n: 5
+  who: "马克"
+  h: "不麻烦！既然来了，就多住几天吧！"
+  py: "Bù máfan! Jìrán lái le, jiù duō zhù jǐ tiān ba!"
+  fr: "Pas du tout ! Puisque vous êtes là, restez donc quelques jours de plus !"
+  en: "Not at all! Since you're here, stay a few more days!"
+- n: 6
+  who: "林月妈妈"
+  h: "你们都要上班，我不想打扰你们。"
+  py: "Nǐmen dōu yào shàngbān, wǒ bù xiǎng dǎrǎo nǐmen."
+  fr: "Vous travaillez tous, je ne veux pas vous déranger."
+  en: "You're all working, I don't want to disturb you."
+- n: 7
+  who: "马克"
+  h: "既然我明天休息，我就陪您去动物园看熊猫！"
+  py: "Jìrán wǒ míngtiān xiūxi, wǒ jiù péi nín qù dòngwùyuán kàn xióngmāo!"
+  fr: "Puisque je ne travaille pas demain, je vous emmène au zoo voir les pandas !"
+  en: "Since I'm off tomorrow, I'll take you to the zoo to see the pandas!"
+- n: 8
+  who: "林月妈妈"
+  h: "好主意！马克，你喜欢喝茶吗？我带了我们湖南的茶叶。"
+  py: "Hǎo zhǔyi! Mǎkè, nǐ xǐhuan hē chá ma? Wǒ dàile wǒmen Húnán de cháyè."
+  fr: "Bonne idée ! Marc, tu aimes le thé ? J'ai apporté du thé de chez nous, du Hunan."
+  en: "Good idea! Marc, do you like tea? I've brought tea from Hunan."
+- n: 9
+  who: "马克"
+  h: "太感谢您了！晚上我们一起吃火锅，好吗？"
+  py: "Tài gǎnxiè nín le! Wǎnshang wǒmen yìqǐ chī huǒguō, hǎo ma?"
+  fr: "Merci infiniment ! Ce soir, on mange une fondue tous ensemble ?"
+  en: "Thank you so much! Shall we all have hotpot tonight?"
+- n: 10
+  who: "林月妈妈"
+  h: "好！你能吃辣的吗？"
+  py: "Hǎo! Nǐ néng chī là de ma?"
+  fr: "Bien ! Tu manges épicé ?"
+  en: "Lovely! Can you eat spicy food?"
+- n: 11
+  who: "马克"
+  h: "能吃一点儿……"
+  py: "Néng chī yìdiǎnr…"
+  fr: "Un peu…"
+  en: "A little…"
+- n: 12
+  who: "林月妈妈"
+  h: "既然能吃，那我就放很多辣椒！"
+  py: "Jìrán néng chī, nà wǒ jiù fàng hěn duō làjiāo!"
+  fr: "Puisque tu en manges, je mettrai plein de piments !"
+  en: "Since you can, I'll put in lots of chillies!"
+notes:
+- n: 1
+  line: 5
+  topic: grammar
+  fr: "**既然**… **就**… « puisque… (alors)… » : on part d'un fait admis pour en tirer une conclusion. 如果 suppose, 既然 constate."
+  en: "**既然**… **就**… \"since… (then)…\": you start from an accepted fact and draw a conclusion. 如果 supposes, 既然 takes as given."
+- n: 2
+  line: 1
+  topic: grammar
+  fr: "我是**来接**您的 : 来 + verbe = « venir pour ». 是…的 (L41 n.1) insiste sur le but."
+  en: "我是**来接**您的: 来 + verb = \"come to do\". 是…的 (L41 n.1) stresses the purpose."
+- n: 3
+  line: 4
+  topic: vocab
+  fr: "**麻烦** máfan « ennui ; déranger » : 麻烦你了 « merci, je te donne du mal », 麻烦您… « pourriez-vous… »."
+  en: "**麻烦** máfan \"trouble\": 麻烦你了 \"thanks, sorry for the trouble\", 麻烦您… \"could you please…\"."
+- n: 4
+  line: 3
+  topic: vocab
+  fr: "**伯母** bómǔ : la mère d'un ami, plus respectueux que 阿姨. Le père : 伯父 bófù."
+  en: "**伯母** bómǔ: a friend's mother, more respectful than 阿姨. The father: 伯父 bófù."
+- n: 5
+  line: 8
+  topic: culture
+  fr: "On n'arrive pas les mains vides : 特产, la spécialité de sa région, est le cadeau obligé du voyageur."
+  en: "You don't arrive empty-handed: 特产, your home region's speciality, is the traveller's standard gift."
+words:
+- {w: "既然", py: "jìrán", fr: "puisque", en: "since"}
+- {w: "接", py: "jiē", fr: "aller chercher", en: "to pick up"}
+- {w: "伯母", py: "bómǔ", fr: "madame (mère d'un ami)", en: "ma'am (friend's mother)"}
+- {w: "麻烦", py: "máfan", fr: "déranger ; ennui", en: "to trouble; trouble"}
+- {w: "顿", py: "dùn", fr: "(classificateur des repas)", en: "(measure word for meals)"}
+- {w: "打扰", py: "dǎrǎo", fr: "déranger", en: "to disturb"}
+- {w: "火锅", py: "huǒguō", fr: "fondue chinoise", en: "hotpot"}
+- {w: "见过", py: "jiànguò", fr: "avoir déjà vu", en: "to have seen"}
+- {w: "茶叶", py: "cháyè", fr: "thé (feuilles)", en: "tea leaves"}
+- {w: "动物园", py: "dòngwùyuán", fr: "zoo", en: "zoo"}
+- {w: "熊猫", py: "xióngmāo", fr: "panda", en: "panda"}
+- {w: "主意", py: "zhǔyi", fr: "idée", en: "idea"}
+- {w: "感谢", py: "gǎnxiè", fr: "remercier", en: "to thank"}
+- {w: "愿意", py: "yuànyì", fr: "être d'accord pour", en: "to be willing"}
+- {w: "打算", py: "dǎsuàn", fr: "compter faire", en: "to plan"}
+- {w: "辣椒", py: "làjiāo", fr: "piment", en: "chilli"}
+- {w: "车站", py: "chēzhàn", fr: "gare, station", en: "station"}
+- {w: "明年", py: "míngnián", fr: "l'an prochain", en: "next year"}
+exercise:
+  translate:
+  - {h: "既然你不舒服，就别去上班了。", py: "Jìrán nǐ bù shūfu, jiù bié qù shàngbān le.", fr: "Puisque tu ne te sens pas bien, ne va pas travailler.", en: "Since you're not well, don't go to work."}
+  - {h: "你能去机场接我吗？", py: "Nǐ néng qù jīchǎng jiē wǒ ma?", fr: "Tu peux venir me chercher à l'aéroport ?", en: "Can you pick me up at the airport?"}
+  - {h: "麻烦您帮我拍一张照片。", py: "Máfan nín bāng wǒ pāi yì zhāng zhàopiàn.", fr: "Pourriez-vous me prendre en photo ?", en: "Could you take a photo of me, please?"}
+  - {h: "你愿意跟我一起去吗？", py: "Nǐ yuànyì gēn wǒ yìqǐ qù ma?", fr: "Tu veux bien venir avec moi ?", en: "Would you like to come with me?"}
+  choose:
+  - {h: "＿＿大家都到了，我们就开始吧。", opts: ["除了", "既然", "虽然"], a: "既然", py: "Jìrán dàjiā dōu dào le, wǒmen jiù kāishǐ ba.", fr: "Puisque tout le monde est là, commençons.", en: "Since everyone's here, let's start."}
+  - {h: "我去车站＿＿妈妈。", opts: ["带", "接", "借"], a: "接", py: "Wǒ qù chēzhàn jiē māma.", fr: "Je vais chercher maman à la gare.", en: "I'm going to meet mum at the station."}
+  - {h: "我请你吃一＿＿饭吧。", opts: ["件", "顿", "遍"], a: "顿", py: "Wǒ qǐng nǐ chī yí dùn fàn ba.", fr: "Je t'invite à un repas.", en: "Let me treat you to a meal."}
+  - {h: "他＿＿明年去中国。", opts: ["打算", "打扰", "打折"], a: "打算", py: "Tā dǎsuàn míngnián qù Zhōngguó.", fr: "Il compte aller en Chine l'an prochain.", en: "He plans to go to China next year."}

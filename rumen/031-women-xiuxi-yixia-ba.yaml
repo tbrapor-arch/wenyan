@@ -1,0 +1,160 @@
+id: 31
+slug: women-xiuxi-yixia-ba
+title: "我们休息一下吧"
+title_py: "Wǒmen xiūxi yíxià ba"
+title_fr: "Faisons une pause"
+title_en: "Let's take a break"
+status: draft
+setting:
+  fr: "Dimanche au parc Beihai. Le lac est gelé : Marc et Lin Yue louent un petit traîneau, que l'on pousse avec deux bâtons."
+  en: "Sunday in Beihai Park. The lake is frozen: Marc and Lin Yue have hired a little ice sled, pushed along with two sticks."
+names:
+- {w: "北海公园", py: "Běihǎi Gōngyuán", fr: "le parc Beihai", en: "Beihai Park"}
+lines:
+- n: 1
+  who: "林月"
+  h: "我们休息一下吧。你滑了半个小时了。"
+  py: "Wǒmen xiūxi yíxià ba. Nǐ huále bàn ge xiǎoshí le."
+  fr: "Reposons-nous un peu. Ça fait une demi-heure que tu pousses."
+  en: "Let's rest a bit. You've been pushing us along for half an hour."
+- n: 2
+  who: "马克"
+  h: "好，休息休息。手有点儿疼。"
+  py: "Hǎo, xiūxi xiūxi. Shǒu yǒudiǎnr téng."
+  fr: "D'accord, une petite pause. J'ai un peu mal aux mains."
+  en: "OK, a little break. My hands hurt a bit."
+- n: 3
+  who: "林月"
+  h: "你尝尝这个点心，我自己做的。"
+  py: "Nǐ cháng cháng zhège diǎnxin, wǒ zìjǐ zuò de."
+  fr: "Goûte ce gâteau, c'est moi qui l'ai fait."
+  en: "Try this pastry, I made it myself."
+- n: 4
+  who: "马克"
+  h: "真好吃！我可以拍一张照片吗？"
+  py: "Zhēn hǎochī! Wǒ kěyǐ pāi yì zhāng zhàopiàn ma?"
+  fr: "Que c'est bon ! Je peux prendre une photo ?"
+  en: "Delicious! Can I take a photo?"
+- n: 5
+  who: "林月"
+  h: "点心的照片？"
+  py: "Diǎnxin de zhàopiàn?"
+  fr: "Du gâteau ?"
+  en: "Of the pastry?"
+- n: 6
+  who: "马克"
+  h: "不，你的！笑一笑！"
+  py: "Bù, nǐ de! Xiào yí xiào!"
+  fr: "Non, de toi ! Souris !"
+  en: "No, of you! Smile!"
+- n: 7
+  who: "林月"
+  h: "等一下，等一下！你看看，那是什么？"
+  py: "Děng yíxià, děng yíxià! Nǐ kàn kàn, nà shì shénme?"
+  fr: "Attends, attends ! Regarde, c'est quoi, ça ?"
+  en: "Wait, wait! Look, what's that?"
+- n: 8
+  who: "马克"
+  h: "哪儿？"
+  py: "Nǎr?"
+  fr: "Où ça ?"
+  en: "Where?"
+- n: 9
+  who: "林月"
+  h: "冰上。那是我们的棍子吧？"
+  py: "Bīng shàng. Nà shì wǒmen de gùnzi ba?"
+  fr: "Sur la glace. Ce ne sont pas nos bâtons ?"
+  en: "On the ice. Aren't those our sticks?"
+- n: 10
+  who: "马克"
+  h: "糟糕！掉在冰上，滑走了！"
+  py: "Zāogāo! Diào zài bīng shàng, huázǒu le!"
+  fr: "Catastrophe ! Ils sont tombés et ils ont glissé au loin !"
+  en: "Oh no! They fell on the ice and slid away!"
+- n: 11
+  who: "林月"
+  h: "我们现在在湖中间……怎么办？"
+  py: "Wǒmen xiànzài zài hú zhōngjiān… zěnme bàn?"
+  fr: "On est au milieu du lac… Qu'est-ce qu'on fait ?"
+  en: "We're in the middle of the lake… What do we do?"
+- n: 12
+  who: "马克"
+  h: "我想想……你会滑冰吗？"
+  py: "Wǒ xiǎng xiǎng… nǐ huì huábīng ma?"
+  fr: "Laisse-moi réfléchir… Tu sais patiner ?"
+  en: "Let me think… Can you skate?"
+- n: 13
+  who: "林月"
+  h: "不会！你呢？"
+  py: "Bú huì! Nǐ ne?"
+  fr: "Non ! Et toi ?"
+  en: "No! You?"
+- n: 14
+  who: "马克"
+  h: "我也不会。那我们聊聊天儿吧！"
+  py: "Wǒ yě bú huì. Nà wǒmen liáo liáotiānr ba!"
+  fr: "Moi non plus. Bon, alors bavardons !"
+  en: "Neither can I. Well, let's have a chat then!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Verbe + **一下** « un coup, un instant » : 休息一下, 等一下, 看一下. La demande devient légère."
+  en: "Verb + **一下** \"briefly\": 休息一下, 等一下, 看一下. It makes the request light."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**Verbe redoublé** : même effet. 尝尝 « goûte donc », 看看 « jette un œil », 想想 « réfléchir un peu ». Avec un verbe d'une syllabe, 一 peut s'intercaler : 笑一笑."
+  en: "**Doubled verb**: same effect. 尝尝 \"have a taste\", 看看 \"have a look\", 想想 \"think a bit\". With a one-syllable verb, 一 can go in between: 笑一笑."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "Un verbe de deux syllabes se redouble en entier : 休息休息. Mais 聊天儿 est verbe + objet : seul le verbe se répète, 聊聊天儿."
+  en: "A two-syllable verb is doubled whole: 休息休息. But 聊天儿 is verb + object: only the verb repeats, 聊聊天儿."
+- n: 4
+  line: 1
+  topic: grammar
+  fr: "**吧** transforme la phrase en proposition (L1 n.10)."
+  en: "**吧** turns the sentence into a suggestion (L1 n.10)."
+- n: 5
+  line: 4
+  topic: vocab
+  fr: "**张** zhāng compte ce qui est plat : 一张照片, 一张票, 一张桌子."
+  en: "**张** zhāng counts flat things: 一张照片, 一张票, 一张桌子."
+- n: 6
+  line: 10
+  topic: grammar
+  fr: "掉在冰上 « tomber sur la glace » : 在 + lieu **après** le verbe dit où la chose aboutit. Leçon 34."
+  en: "掉在冰上 \"fall on the ice\": 在 + place **after** the verb says where the thing ends up. See lesson 34."
+words:
+- {w: "一下", py: "yíxià", fr: "un peu, un coup", en: "briefly, a bit"}
+- {w: "冰", py: "bīng", fr: "glace", en: "ice"}
+- {w: "滑", py: "huá", fr: "glisser", en: "to slide"}
+- {w: "试", py: "shì", fr: "essayer", en: "to try"}
+- {w: "手", py: "shǒu", fr: "main", en: "hand"}
+- {w: "照片", py: "zhàopiàn", fr: "photo", en: "photo"}
+- {w: "拍", py: "pāi", fr: "prendre (une photo)", en: "to take (a photo)"}
+- {w: "尝", py: "cháng", fr: "goûter", en: "to taste"}
+- {w: "点心", py: "diǎnxin", fr: "petit gâteau", en: "snack, pastry"}
+- {w: "聊天儿", py: "liáotiānr", fr: "bavarder", en: "to chat"}
+- {w: "中间", py: "zhōngjiān", fr: "milieu", en: "middle"}
+- {w: "湖", py: "hú", fr: "lac", en: "lake"}
+- {w: "滑冰", py: "huábīng", fr: "patiner", en: "to ice-skate"}
+- {w: "掉", py: "diào", fr: "tomber", en: "to fall, to drop"}
+- {w: "笑", py: "xiào", fr: "rire", en: "to laugh"}
+- {w: "小心", py: "xiǎoxīn", fr: "attention ; prudent", en: "careful"}
+- {w: "棍子", py: "gùnzi", fr: "bâton", en: "stick"}
+- {w: "滑走", py: "huázǒu", fr: "glisser au loin", en: "to slide away"}
+- {w: "聊", py: "liáo", fr: "bavarder", en: "to chat"}
+- {w: "张", py: "zhāng", fr: "(classificateur des objets plats)", en: "(measure word for flat things)"}
+exercise:
+  translate:
+  - {h: "你试试这件衣服。", py: "Nǐ shì shì zhè jiàn yīfu.", fr: "Essaie ce vêtement.", en: "Try this on."}
+  - {h: "请等一下，我马上来。", py: "Qǐng děng yíxià, wǒ mǎshàng lái.", fr: "Attendez un instant, j'arrive.", en: "Wait a moment, I'm coming."}
+  - {h: "我们去公园走走吧。", py: "Wǒmen qù gōngyuán zǒu zǒu ba.", fr: "Allons faire un tour au parc.", en: "Let's go for a walk in the park."}
+  - {h: "我可以看一下你的票吗？", py: "Wǒ kěyǐ kàn yíxià nǐ de piào ma?", fr: "Je peux voir votre billet ?", en: "May I see your ticket?"}
+  choose:
+  - {h: "你尝＿＿这个菜！", opts: ["尝", "一下儿吗", "试"], a: "尝", py: "Nǐ cháng cháng zhège cài!", fr: "Goûte ce plat !", en: "Try this dish!"}
+  - {h: "我想买两＿＿票。", opts: ["本", "张", "件"], a: "张", py: "Wǒ xiǎng mǎi liǎng zhāng piào.", fr: "Je voudrais deux billets.", en: "I'd like two tickets."}
+  - {h: "休息＿＿吧，你太累了。", opts: ["一点儿", "一下", "一起"], a: "一下", py: "Xiūxi yíxià ba, nǐ tài lèi le.", fr: "Repose-toi un peu, tu es épuisé.", en: "Take a break, you're too tired."}
+  - {h: "＿＿！水很热。", opts: ["开心", "担心", "小心"], a: "小心", py: "Xiǎoxīn! Shuǐ hěn rè.", fr: "Attention ! L'eau est très chaude.", en: "Careful! The water's hot."}

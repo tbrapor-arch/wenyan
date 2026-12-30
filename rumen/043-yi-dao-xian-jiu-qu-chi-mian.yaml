@@ -1,0 +1,161 @@
+id: 43
+slug: yi-dao-xian-jiu-qu-chi-mian
+title: "一到西安就去吃面"
+title_py: "Yí dào Xī'ān jiù qù chī miàn"
+title_fr: "Des nouilles dès l'arrivée à Xi'an"
+title_en: "Noodles as soon as we reach Xi'an"
+status: draft
+setting:
+  fr: "Xi'an, sept heures du soir. À peine descendu du train, Marc n'a qu'une idée."
+  en: "Xi'an, seven in the evening. Marc has one thing on his mind the moment he's off the train."
+names:
+- {w: "西安", py: "Xī'ān", fr: "Xi'an", en: "Xi'an"}
+- {w: "兵马俑", py: "Bīngmǎyǒng", fr: "l'armée de terre cuite", en: "the Terracotta Army"}
+lines:
+- n: 1
+  who: "小雨"
+  h: "我们先去宾馆，把行李放好，然后……"
+  py: "Wǒmen xiān qù bīnguǎn, bǎ xíngli fàng hǎo, ránhòu…"
+  fr: "Allons d'abord à l'hôtel poser les bagages, ensuite…"
+  en: "Let's go to the hotel first, drop the luggage, and then…"
+- n: 2
+  who: "马克"
+  h: "不！我一出来就闻到了，好香！那边有面！"
+  py: "Bù! Wǒ yì chūlái jiù wén dào le, hǎo xiāng! Nàbian yǒu miàn!"
+  fr: "Non ! À peine sorti, j'ai senti cette odeur ! Il y a des nouilles là-bas !"
+  en: "No! I smelled it as soon as I came out. So good! There are noodles over there!"
+- n: 3
+  who: "林月"
+  h: "马克一到西安就想吃面！"
+  py: "Mǎkè yí dào Xī'ān jiù xiǎng chī miàn!"
+  fr: "À peine à Xi'an, Marc veut des nouilles !"
+  en: "Marc's no sooner in Xi'an than he wants noodles!"
+- n: 4
+  who: "陈明"
+  h: "他说得对，我也饿了。老板，这儿最有名的面是什么？"
+  py: "Tā shuō de duì, wǒ yě è le. Lǎobǎn, zhèr zuì yǒumíng de miàn shì shénme?"
+  fr: "Il a raison, j'ai faim aussi. Patron, quelles sont vos nouilles les plus réputées ?"
+  en: "He's right, I'm hungry too. What are your most famous noodles?"
+- n: 5
+  who: "老板"
+  h: "我们的面很宽，一根就是一碗！三米长！"
+  py: "Wǒmen de miàn hěn kuān, yì gēn jiù shì yì wǎn! Sān mǐ cháng!"
+  fr: "Les nôtres sont très larges : une seule nouille, un bol ! Trois mètres de long !"
+  en: "Ours are very wide: one noodle is a whole bowl! Three metres long!"
+- n: 6
+  who: "马克"
+  h: "三米？！我要一根！"
+  py: "Sān mǐ?! Wǒ yào yì gēn!"
+  fr: "Trois mètres ?! J'en veux une !"
+  en: "Three metres?! I'll have one!"
+- n: 7
+  who: "老板"
+  h: "要辣的吗？"
+  py: "Yào là de ma?"
+  fr: "Pimenté ?"
+  en: "Spicy?"
+- n: 8
+  who: "马克"
+  h: "要！再放一点儿醋。"
+  py: "Yào! Zài fàng yìdiǎnr cù."
+  fr: "Oui ! Et un peu de vinaigre."
+  en: "Yes! And a little vinegar."
+- n: 9
+  who: "林月"
+  h: "马克，你怎么站起来了？"
+  py: "Mǎkè, nǐ zěnme zhànqǐlái le?"
+  fr: "Marc, pourquoi tu te lèves ?"
+  en: "Marc, why are you standing up?"
+- n: 10
+  who: "马克"
+  h: "坐着吃不了，这根面太长了！"
+  py: "Zuòzhe chībuliǎo, zhè gēn miàn tài cháng le!"
+  fr: "Impossible assis, cette nouille est trop longue !"
+  en: "I can't eat it sitting down, it's too long!"
+- n: 11
+  who: "小雨"
+  h: "哈哈！大家快拍照片！"
+  py: "Hāhā! Dàjiā kuài pāi zhàopiàn!"
+  fr: "Ha ha ! Vite, tout le monde, une photo !"
+  en: "Ha ha! Quick, everyone, take a photo!"
+- n: 12
+  who: "陈明"
+  h: "吃完就去宾馆吧。怎么走？"
+  py: "Chī wán jiù qù bīnguǎn ba. Zěnme zǒu?"
+  fr: "On finit et on va à l'hôtel. C'est par où ?"
+  en: "Let's go to the hotel when we're done. Which way?"
+- n: 13
+  who: "老板"
+  h: "往北走，到了第二个路口往东拐，就到了。"
+  py: "Wǎng běi zǒu, dàole dì èr ge lùkǒu wǎng dōng guǎi, jiù dào le."
+  fr: "Vers le nord, et au deuxième carrefour, tournez vers l'est, vous y êtes."
+  en: "Head north, turn east at the second crossing, and you're there."
+- n: 14
+  who: "马克"
+  h: "北……在哪儿？"
+  py: "Běi… zài nǎr?"
+  fr: "Le nord… c'est où ?"
+  en: "Which way… is north?"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**一**…**就**… « dès que… » : 一出来就闻到了. Le sujet se met avant 一 ; s'il change, le second vient avant 就 : 他一来，我**就**走."
+  en: "**一**…**就**… \"as soon as\": 一出来就闻到了. The subject goes before 一; if it changes, the second one goes before 就: 他一来，我**就**走."
+- n: 2
+  line: 2
+  topic: vocab
+  fr: "好香！ : à l'oral, **好** devant un adjectif veut dire « comme c'est… ! ». 好冷！好多人！"
+  en: "好香！: in speech, **好** before an adjective means \"so…!\". 好冷！好多人！"
+- n: 3
+  line: 10
+  topic: grammar
+  fr: "吃不**了** chī bu **liǎo** « ne pas pouvoir manger (tout ça) ». 了 se lit liǎo : 去不了 « ne pas pouvoir y aller »."
+  en: "吃不**了** chī bu **liǎo** \"can't manage to eat\". Here 了 is read liǎo: 去不了 \"can't go\"."
+- n: 4
+  line: 13
+  topic: grammar
+  fr: "**往** wǎng + direction + verbe : 往北走 « aller vers le nord », 往左拐 « tourner à gauche »."
+  en: "**往** wǎng + direction + verb: 往北走 \"go north\", 往左拐 \"turn left\"."
+- n: 5
+  line: 13
+  topic: culture
+  fr: "Dans le Nord, on indique le chemin avec les points cardinaux, parfois même à table : « pousse-toi un peu vers l'est »."
+  en: "In northern China people give directions by compass points, even at table: \"move a bit to the east\"."
+words:
+- {w: "长", py: "cháng", fr: "long", en: "long"}
+- {w: "宾馆", py: "bīnguǎn", fr: "hôtel", en: "hotel"}
+- {w: "面", py: "miàn", fr: "nouilles", en: "noodles"}
+- {w: "闻", py: "wén", fr: "sentir", en: "to smell"}
+- {w: "香", py: "xiāng", fr: "qui sent bon", en: "fragrant"}
+- {w: "路口", py: "lùkǒu", fr: "carrefour", en: "crossroads"}
+- {w: "拐", py: "guǎi", fr: "tourner", en: "to turn"}
+- {w: "往", py: "wǎng", fr: "vers", en: "towards"}
+- {w: "东", py: "dōng", fr: "est", en: "east"}
+- {w: "西", py: "xī", fr: "ouest", en: "west"}
+- {w: "南", py: "nán", fr: "sud", en: "south"}
+- {w: "北", py: "běi", fr: "nord", en: "north"}
+- {w: "地图", py: "dìtú", fr: "plan, carte", en: "map"}
+- {w: "筷子", py: "kuàizi", fr: "baguettes", en: "chopsticks"}
+- {w: "宽", py: "kuān", fr: "large", en: "wide"}
+- {w: "根", py: "gēn", fr: "(classificateur : brin)", en: "(measure word for strands)"}
+- {w: "醋", py: "cù", fr: "vinaigre", en: "vinegar"}
+- {w: "米", py: "mǐ", fr: "mètre", en: "metre"}
+- {w: "老板", py: "lǎobǎn", fr: "patron", en: "owner, boss"}
+- {w: "迷路", py: "mílù", fr: "se perdre", en: "to get lost"}
+- {w: "然后", py: "ránhòu", fr: "ensuite", en: "then"}
+- {w: "大家", py: "dàjiā", fr: "tout le monde", en: "everybody"}
+- {w: "吃不了", py: "chībuliǎo", fr: "ne pas pouvoir manger", en: "can't eat"}
+- {w: "那边", py: "nàbian", fr: "là-bas", en: "over there"}
+- {w: "酒", py: "jiǔ", fr: "alcool", en: "alcohol"}
+exercise:
+  translate:
+  - {h: "我一到家就吃饭。", py: "Wǒ yí dào jiā jiù chī fàn.", fr: "Je mange dès que j'arrive chez moi.", en: "I eat as soon as I get home."}
+  - {h: "先往南走，再往西走。", py: "Xiān wǎng nán zǒu, zài wǎng xī zǒu.", fr: "D'abord vers le sud, puis vers l'ouest.", en: "First go south, then west."}
+  - {h: "我看不懂这张地图，我们迷路了。", py: "Wǒ kàn bù dǒng zhè zhāng dìtú, wǒmen mílù le.", fr: "Je ne comprends pas ce plan, nous sommes perdus.", en: "I can't read this map, we're lost."}
+  - {h: "她不会用筷子。", py: "Tā bú huì yòng kuàizi.", fr: "Elle ne sait pas se servir de baguettes.", en: "She can't use chopsticks."}
+  choose:
+  - {h: "他一喝酒脸＿＿红。", opts: ["再", "就", "才"], a: "就", py: "Tā yì hē jiǔ liǎn jiù hóng.", fr: "Dès qu'il boit, il a le visage rouge.", en: "As soon as he drinks, his face goes red."}
+  - {h: "到了路口＿＿左拐。", opts: ["往", "在", "从"], a: "往", py: "Dàole lùkǒu wǎng zuǒ guǎi.", fr: "Au carrefour, tournez à gauche.", en: "Turn left at the crossing."}
+  - {h: "这个面很＿＿，我想再吃一碗。", opts: ["聪明", "宽了", "香"], a: "香", py: "Zhège miàn hěn xiāng, wǒ xiǎng zài chī yì wǎn.", fr: "Ces nouilles sentent si bon, j'en veux encore un bol.", en: "These noodles smell great, I want another bowl."}
+  - {h: "太多了，我吃不＿＿！", opts: ["见", "了", "到"], a: "了", py: "Tài duō le, wǒ chībuliǎo!", fr: "Il y en a trop, je ne peux pas tout manger !", en: "It's too much, I can't eat it all!"}

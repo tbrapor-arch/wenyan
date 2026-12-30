@@ -1,0 +1,152 @@
+id: 46
+slug: chule-jiaozi-yiwai
+title: "除了饺子以外"
+title_py: "Chúle jiǎozi yǐwài"
+title_fr: "À part les raviolis"
+title_en: "Apart from dumplings"
+status: draft
+setting:
+  fr: "Quartier musulman de Xi'an, le soir. Chen Ming, en vrai cuisinier, passe en revue les stands. Lin Yue ne mange pas de viande."
+  en: "Xi'an's Muslim quarter, in the evening. Chen Ming, a true chef, inspects the stalls. Lin Yue doesn't eat meat."
+lines:
+- n: 1
+  who: "陈明"
+  h: "这条街真热闹！除了牛肉以外，还有羊肉、鸡肉……"
+  py: "Zhè tiáo jiē zhēn rènao! Chúle niúròu yǐwài, hái yǒu yángròu, jīròu…"
+  fr: "Quelle animation ! À part le bœuf, il y a aussi du mouton, du poulet…"
+  en: "This street's so lively! Besides beef, there's mutton, chicken…"
+- n: 2
+  who: "林月"
+  h: "陈明，除了肉以外，还有什么？我不吃肉！"
+  py: "Chén Míng, chúle ròu yǐwài, hái yǒu shénme? Wǒ bù chī ròu!"
+  fr: "Chen Ming, et à part la viande ? Je n'en mange pas !"
+  en: "Chen Ming, what else is there apart from meat? I don't eat meat!"
+- n: 3
+  who: "陈明"
+  h: "哦，对！师傅，有素的吗？"
+  py: "Ò, duì! Shīfu, yǒu sù de ma?"
+  fr: "Ah oui ! Chef, vous avez du végétarien ?"
+  en: "Oh, right! Do you have anything vegetarian?"
+- n: 4
+  who: "师傅"
+  h: "除了这个，都有肉。"
+  py: "Chúle zhège, dōu yǒu ròu."
+  fr: "Tout contient de la viande, sauf ça."
+  en: "Everything's got meat in it except this."
+- n: 5
+  who: "林月"
+  h: "这是什么？甜的还是咸的？"
+  py: "Zhè shì shénme? Tián de háishi xián de?"
+  fr: "Qu'est-ce que c'est ? Sucré ou salé ?"
+  en: "What is it? Sweet or salty?"
+- n: 6
+  who: "师傅"
+  h: "核桃蛋糕，甜的，只放一点儿糖。"
+  py: "Hétao dàngāo, tián de, zhǐ fàng yìdiǎnr táng."
+  fr: "Un gâteau aux noix, sucré, avec très peu de sucre."
+  en: "Walnut cake. Sweet, with just a little sugar."
+- n: 7
+  who: "林月"
+  h: "给我一块！……味道真好！再要两块！"
+  py: "Gěi wǒ yí kuài!… Wèidao zhēn hǎo! Zài yào liǎng kuài!"
+  fr: "Un morceau, s'il vous plaît ! … Délicieux ! Encore deux !"
+  en: "One piece, please! …Tastes great! Two more!"
+- n: 8
+  who: "马克"
+  h: "我除了面条，什么都没吃。我也要！"
+  py: "Wǒ chúle miàntiáo, shénmedōu méi chī. Wǒ yě yào!"
+  fr: "Moi, à part des nouilles, je n'ai rien mangé. J'en veux aussi !"
+  en: "Apart from noodles I've eaten nothing. I want some too!"
+- n: 9
+  who: "陈明"
+  h: "别吃甜的！先尝尝这种烤羊肉。盐放得不多，正好！"
+  py: "Bié chī tián de! Xiān cháng cháng zhè zhǒng kǎo yángròu. Yán fàng de bù duō, zhènghǎo!"
+  fr: "Pas de sucré ! Goûte d'abord ce mouton grillé. Pas trop de sel, parfait !"
+  en: "No sweets! Try this grilled mutton first. Not too much salt, just right!"
+- n: 10
+  who: "马克"
+  h: "啊，好吃！那个白色的呢？"
+  py: "A, hǎochī! Nàge báisè de ne?"
+  fr: "Mmm, c'est bon ! Et ça, le blanc ?"
+  en: "Mm, delicious! What about that white thing?"
+- n: 11
+  who: "陈明"
+  h: "酸奶，有点儿酸。"
+  py: "Suānnǎi, yǒudiǎnr suān."
+  fr: "Du yaourt, un peu acide."
+  en: "Yogurt, a bit sour."
+- n: 12
+  who: "林月"
+  h: "陈明，你怎么什么都吃过？"
+  py: "Chén Míng, nǐ zěnme shénmedōu chīguo?"
+  fr: "Chen Ming, comment se fait-il que tu aies déjà tout goûté ?"
+  en: "Chen Ming, how come you've tried everything?"
+- n: 13
+  who: "陈明"
+  h: "因为你们在排队的时候，我已经逛了两遍了！"
+  py: "Yīnwèi nǐmen zài pái duì de shíhou, wǒ yǐjīng guàngle liǎng biàn le!"
+  fr: "Parce que pendant que vous faisiez la queue, j'ai déjà fait deux fois le tour !"
+  en: "Because while you were queuing, I'd already been round twice!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**除了**… (**以外**)，**还 / 也**… : « en plus de » ; on ajoute. 除了牛肉以外，还有羊肉."
+  en: "**除了**… (**以外**)，**还 / 也**…: \"besides\"; you are adding. 除了牛肉以外，还有羊肉."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**除了**…，**都**… : « sauf » ; on exclut. 除了这个，都有肉 « tout, sauf ceci, contient de la viande »."
+  en: "**除了**…，**都**…: \"except\"; you are excluding. 除了这个，都有肉 \"everything but this has meat\"."
+- n: 3
+  line: 9
+  topic: vocab
+  fr: "**种** zhǒng « sorte » compte les variétés : 这种茶 « ce thé-ci », 三种颜色."
+  en: "**种** zhǒng \"kind\" counts varieties: 这种茶 \"this kind of tea\", 三种颜色."
+- n: 4
+  line: 4
+  topic: vocab
+  fr: "**师傅** shīfu « maître » : pour s'adresser à un cuisinier, un chauffeur, un réparateur."
+  en: "**师傅** shīfu \"master\": how to address a cook, a driver, a repairman."
+- n: 5
+  line: 8
+  topic: culture
+  fr: "Les Hui, musulmans de langue chinoise, tiennent ce quartier depuis plus de mille ans. On n'y sert ni porc ni alcool."
+  en: "The Hui, Chinese-speaking Muslims, have lived in this quarter for over a thousand years. No pork or alcohol is served."
+words:
+- {w: "除了", py: "chúle", fr: "à part, sauf", en: "apart from"}
+- {w: "以外", py: "yǐwài", fr: "en dehors de", en: "besides"}
+- {w: "素", py: "sù", fr: "végétarien", en: "vegetarian"}
+- {w: "甜", py: "tián", fr: "sucré", en: "sweet"}
+- {w: "咸", py: "xián", fr: "salé", en: "salty"}
+- {w: "酸", py: "suān", fr: "acide", en: "sour"}
+- {w: "苦", py: "kǔ", fr: "amer", en: "bitter"}
+- {w: "味道", py: "wèidao", fr: "goût, odeur", en: "taste"}
+- {w: "种", py: "zhǒng", fr: "sorte", en: "kind"}
+- {w: "烤", py: "kǎo", fr: "griller, rôtir", en: "to grill"}
+- {w: "蛋糕", py: "dàngāo", fr: "gâteau", en: "cake"}
+- {w: "酸奶", py: "suānnǎi", fr: "yaourt", en: "yogurt"}
+- {w: "核桃", py: "hétao", fr: "noix", en: "walnut"}
+- {w: "糖", py: "táng", fr: "sucre, bonbon", en: "sugar, sweet"}
+- {w: "师傅", py: "shīfu", fr: "maître (artisan)", en: "master (craftsman)"}
+- {w: "随便", py: "suíbiàn", fr: "comme on veut, n'importe", en: "as you like"}
+- {w: "逛", py: "guàng", fr: "flâner", en: "to stroll around"}
+- {w: "热闹", py: "rènao", fr: "animé", en: "lively"}
+- {w: "什么都", py: "shénmedōu", fr: "n'importe quoi, tout", en: "anything"}
+- {w: "盐", py: "yán", fr: "sel", en: "salt"}
+- {w: "街", py: "jiē", fr: "rue", en: "street"}
+- {w: "鸡肉", py: "jīròu", fr: "poulet (viande)", en: "chicken (meat)"}
+- {w: "羊肉", py: "yángròu", fr: "mouton", en: "mutton"}
+- {w: "正好", py: "zhènghǎo", fr: "juste comme il faut", en: "just right"}
+- {w: "水果", py: "shuǐguǒ", fr: "fruit", en: "fruit"}
+exercise:
+  translate:
+  - {h: "除了星期天，我每天都上班。", py: "Chúle Xīngqītiān, wǒ měitiān dōu shàngbān.", fr: "Je travaille tous les jours sauf le dimanche.", en: "I work every day except Sunday."}
+  - {h: "除了汉语以外，他还会说英语。", py: "Chúle Hànyǔ yǐwài, tā hái huì shuō yīngyǔ.", fr: "En plus du chinois, il parle anglais.", en: "Besides Chinese, he speaks English too."}
+  - {h: "这种药很苦。", py: "Zhè zhǒng yào hěn kǔ.", fr: "Ce médicament est très amer.", en: "This medicine is very bitter."}
+  - {h: "你想吃什么？ — 随便，什么都可以。", py: "Nǐ xiǎng chī shénme? — Suíbiàn, shénmedōu kěyǐ.", fr: "Qu'est-ce que tu veux manger ? — Ce que tu veux, tout me va.", en: "What do you want to eat? — Whatever, anything's fine."}
+  choose:
+  - {h: "＿＿小雨，大家都来了。", opts: ["除了", "因为", "把"], a: "除了", py: "Chúle Xiǎoyǔ, dàjiā dōu lái le.", fr: "Tout le monde est venu, sauf Xiaoyu.", en: "Everyone came except Xiaoyu."}
+  - {h: "除了茶以外，我＿＿喝咖啡。", opts: ["都", "还", "就"], a: "还", py: "Chúle chá yǐwài, wǒ hái hē kāfēi.", fr: "En plus du thé, je bois aussi du café.", en: "Besides tea, I also drink coffee."}
+  - {h: "你喜欢哪＿＿水果？", opts: ["只", "个人", "种"], a: "种", py: "Nǐ xǐhuan nǎ zhǒng shuǐguǒ?", fr: "Quelle sorte de fruit aimes-tu ?", en: "What kind of fruit do you like?"}
+  - {h: "汤太＿＿，你放了多少盐？", opts: ["苦了", "咸", "甜了"], a: "咸", py: "Tāng tài xián, nǐ fàngle duōshao yán?", fr: "La soupe est trop salée, tu as mis combien de sel ?", en: "The soup's too salty, how much salt did you put in?"}

@@ -1,0 +1,148 @@
+id: 25
+slug: wo-ganmao-le
+title: "我感冒了"
+title_py: "Wǒ gǎnmào le"
+title_fr: "J'ai attrapé un rhume"
+title_en: "I've caught a cold"
+status: draft
+setting:
+  fr: "Marc ne vient pas au bureau. Xiaoyu l'appelle."
+  en: "Marc isn't at the office. Xiaoyu calls him."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，你怎么没来上班？"
+  py: "Mǎkè, nǐ zěnme méi lái shàngbān?"
+  fr: "Marc, pourquoi tu n'es pas venu travailler ?"
+  en: "Marc, why didn't you come to work?"
+- n: 2
+  who: "马克"
+  h: "我感冒了。头疼，嗓子也疼。"
+  py: "Wǒ gǎnmào le. Tóu téng, sǎngzi yě téng."
+  fr: "J'ai attrapé un rhume. J'ai mal à la tête, et à la gorge aussi."
+  en: "I've caught a cold. My head hurts, and my throat too."
+- n: 3
+  who: "小雨"
+  h: "发烧了吗？"
+  py: "Fāshāole ma?"
+  fr: "Tu as de la fièvre ?"
+  en: "Do you have a fever?"
+- n: 4
+  who: "马克"
+  h: "有一点儿，三十八度。"
+  py: "Yǒu yìdiǎnr, sānshíbā dù."
+  fr: "Un peu, trente-huit."
+  en: "A little, thirty-eight."
+- n: 5
+  who: "小雨"
+  h: "你为什么感冒了？"
+  py: "Nǐ wèishénme gǎnmào le?"
+  fr: "Comment tu as attrapé ça ?"
+  en: "How did you catch it?"
+- n: 6
+  who: "马克"
+  h: "因为昨天跳舞以后太热了，所以我没穿大衣。"
+  py: "Yīnwèi zuótiān tiàowǔ yǐhòu tài rè le, suǒyǐ wǒ méi chuān dàyī."
+  fr: "Hier, après la danse, j'avais trop chaud, alors je n'ai pas mis mon manteau."
+  en: "I was too hot after dancing yesterday, so I didn't put my coat on."
+- n: 7
+  who: "小雨"
+  h: "零下三度，没穿大衣？！你要多喝热水！"
+  py: "Língxià sān dù, méi chuān dàyī?! Nǐ yào duō hē rèshuǐ!"
+  fr: "Par moins trois, sans manteau ?! Bois beaucoup d'eau chaude !"
+  en: "Minus three, and no coat?! You must drink lots of hot water!"
+- n: 8
+  who: "马克"
+  h: "我不喜欢喝热水。有药吗？"
+  py: "Wǒ bù xǐhuan hē rèshuǐ. Yǒu yào ma?"
+  fr: "Je n'aime pas l'eau chaude. Il y a un médicament ?"
+  en: "I don't like hot water. Is there any medicine?"
+- n: 9
+  who: "小雨"
+  h: "热水就是药！"
+  py: "Rèshuǐ jiù shì yào!"
+  fr: "L'eau chaude, c'est ça, le médicament !"
+  en: "Hot water is the medicine!"
+- n: 10
+  who: "马克"
+  h: "张伟已经给我五杯了……我不喝了！"
+  py: "Zhāng Wěi yǐjīng gěi wǒ wǔ bēi le… wǒ bù hē le!"
+  fr: "Zhang Wei m'en a déjà donné cinq verres… Je n'en boirai plus !"
+  en: "Zhang Wei's already given me five cups… No more!"
+- n: 11
+  who: "小雨"
+  h: "那你去医院吧。"
+  py: "Nà nǐ qù yīyuàn ba."
+  fr: "Alors va à l'hôpital."
+  en: "Then go to the hospital."
+- n: 12
+  who: "马克"
+  h: "医生可能也让我喝热水！"
+  py: "Yīshēng kěnéng yě ràng wǒ hē rèshuǐ!"
+  fr: "Le médecin aussi me dira sûrement de boire de l'eau chaude !"
+  en: "The doctor will probably tell me to drink hot water too!"
+- n: 13
+  who: "小雨"
+  h: "哈哈！别担心，你好好睡觉，明天就好了。"
+  py: "Hāhā! Bié dānxīn, nǐ hǎo hǎo shuìjiào, míngtiān jiù hǎo le."
+  fr: "Ha ha ! Ne t'inquiète pas, dors bien, demain ce sera passé."
+  en: "Ha ha! Don't worry, get a good sleep and you'll be fine tomorrow."
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**了** à la **fin** de la phrase signale une situation nouvelle : 我感冒了 « (ça y est,) je suis enrhumé ». Ce n'est pas le même emploi qu'après le verbe (L18 n.1)."
+  en: "**了** at the **end** of the sentence signals a new situation: 我感冒了 \"I've got a cold (now)\". It's not the same as 了 after the verb (L18 n.1)."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "头疼 tóu téng « (ma) tête fait mal » : partie du corps + 疼, sans possessif ni « avoir »."
+  en: "头疼 tóu téng \"(my) head hurts\": body part + 疼, with no possessive."
+- n: 3
+  line: 6
+  topic: grammar
+  fr: "**因为…所以…** « parce que… donc… » : le chinois met volontiers les deux mots, là où le français n'en garde qu'un."
+  en: "**因为…所以…** \"because… so…\": Chinese happily uses both words where English keeps only one."
+- n: 4
+  line: 10
+  topic: grammar
+  fr: "**不…了** « ne… plus » : 不喝了 « je ne bois plus ». C'est la même idée de changement."
+  en: "**不…了** \"not… any more\": 不喝了 \"I'm not drinking any more\". Again the idea of a change."
+- n: 5
+  line: 7
+  topic: culture
+  fr: "多喝热水 « bois beaucoup d'eau chaude » : le conseil universel, pour le rhume, la fatigue ou les peines de cœur. On en plaisante beaucoup en Chine."
+  en: "多喝热水 \"drink lots of hot water\": universal advice, for colds, tiredness or heartbreak. The Chinese joke about it a lot."
+- n: 6
+  line: 13
+  topic: grammar
+  fr: "Adjectif redoublé + verbe : **好好**睡觉 « bien dormir », **好好**学习 « bien étudier »."
+  en: "Doubled adjective + verb: **好好**睡觉 \"sleep well\", **好好**学习 \"study hard\"."
+words:
+- {w: "感冒", py: "gǎnmào", fr: "rhume ; être enrhumé", en: "cold; to have a cold"}
+- {w: "因为", py: "yīnwèi", fr: "parce que", en: "because"}
+- {w: "所以", py: "suǒyǐ", fr: "donc", en: "so"}
+- {w: "舒服", py: "shūfu", fr: "à l'aise, bien", en: "comfortable, well"}
+- {w: "头", py: "tóu", fr: "tête", en: "head"}
+- {w: "疼", py: "téng", fr: "avoir mal", en: "to hurt"}
+- {w: "发烧", py: "fāshāo", fr: "avoir de la fièvre", en: "to have a fever"}
+- {w: "药", py: "yào", fr: "médicament", en: "medicine"}
+- {w: "休息", py: "xiūxi", fr: "se reposer", en: "to rest"}
+- {w: "热水", py: "rèshuǐ", fr: "eau chaude", en: "hot water"}
+- {w: "医院", py: "yīyuàn", fr: "hôpital", en: "hospital"}
+- {w: "生病", py: "shēngbìng", fr: "être malade", en: "to be ill"}
+- {w: "担心", py: "dānxīn", fr: "s'inquiéter", en: "to worry"}
+- {w: "嗓子", py: "sǎngzi", fr: "gorge", en: "throat"}
+- {w: "已经", py: "yǐjīng", fr: "déjà", en: "already"}
+- {w: "三十八", py: "sānshíbā", fr: "38", en: "38"}
+exercise:
+  translate:
+  - {h: "因为下雨，所以我们没去公园。", py: "Yīnwèi xiàyǔ, suǒyǐ wǒmen méi qù gōngyuán.", fr: "Comme il pleuvait, nous ne sommes pas allés au parc.", en: "Because it was raining, we didn't go to the park."}
+  - {h: "我不想吃了。", py: "Wǒ bù xiǎng chī le.", fr: "Je n'ai plus envie de manger.", en: "I don't want to eat any more."}
+  - {h: "你哪儿不舒服？", py: "Nǐ nǎr bù shūfu?", fr: "Où est-ce que tu as mal ?", en: "Where does it hurt?"}
+  - {h: "她生病了，在家休息。", py: "Tā shēngbìng le, zài jiā xiūxi.", fr: "Elle est malade, elle se repose chez elle.", en: "She's ill, resting at home."}
+  choose:
+  - {h: "＿＿我生病了，所以没来。", opts: ["因为", "可是", "所以"], a: "因为", py: "Yīnwèi wǒ shēngbìng le, suǒyǐ méi lái.", fr: "Je ne suis pas venu parce que j'étais malade.", en: "I didn't come because I was ill."}
+  - {h: "天气冷＿＿，多穿衣服！", opts: ["过", "了", "吗"], a: "了", py: "Tiānqì lěng le, duō chuān yīfu!", fr: "Il commence à faire froid, couvre-toi !", en: "It's getting cold, dress warmly!"}
+  - {h: "我头＿＿。", opts: ["疼", "累", "忙"], a: "疼", py: "Wǒ tóu téng.", fr: "J'ai mal à la tête.", en: "I have a headache."}
+  - {h: "你＿＿吃药了吗？", opts: ["已经", "别", "还没"], a: "已经", py: "Nǐ yǐjīng chī yàole ma?", fr: "Tu as déjà pris le médicament ?", en: "Have you already taken the medicine?"}

@@ -1,0 +1,153 @@
+id: 16
+slug: di-yi-jie-hanyu-ke
+title: "第一节汉语课"
+title_py: "Dì yī jié Hànyǔ kè"
+title_fr: "Premier cours de chinois"
+title_en: "First Chinese class"
+status: draft
+setting:
+  fr: "Premier cours avec Mme Li, le soir au bureau. Marc veut poser une question. Tout est dans le ton."
+  en: "First class with Ms Li, in the evening at the office. Marc wants to ask a question. It's all in the tone."
+lines:
+- n: 1
+  who: "李老师"
+  h: "这是我们的第一节汉语课。这本书是你的。"
+  py: "Zhè shì wǒmen de dì yī jié Hànyǔ kè. Zhè běn shū shì nǐ de."
+  fr: "C'est notre premier cours de chinois. Ce livre est à toi."
+  en: "This is our first Chinese class. This book is yours."
+- n: 2
+  who: "马克"
+  h: "谢谢老师！书很新，也很漂亮。"
+  py: "Xièxie lǎoshī! Shū hěn xīn, yě hěn piàoliang."
+  fr: "Merci ! Il est tout neuf, et très beau."
+  en: "Thank you! It's brand new, and very nice."
+- n: 3
+  who: "李老师"
+  h: "我们开始吧。汉语不难。"
+  py: "Wǒmen kāishǐ ba. Hànyǔ bù nán."
+  fr: "Commençons. Le chinois n'est pas difficile."
+  en: "Let's begin. Chinese isn't hard."
+- n: 4
+  who: "马克"
+  h: "老师，汉字太难了！"
+  py: "Lǎoshī, hànzì tài nán le!"
+  fr: "Les caractères sont trop difficiles, madame !"
+  en: "But the characters are too hard!"
+- n: 5
+  who: "李老师"
+  h: "不难！你看，“一、二、三”，很容易吧？"
+  py: "Bù nán! Nǐ kàn, “yī, èr, sān”, hěn róngyì ba?"
+  fr: "Mais non ! Regarde : « un, deux, trois », facile, non ?"
+  en: "Not at all! Look: \"one, two, three\", easy, isn't it?"
+- n: 6
+  who: "马克"
+  h: "那“四”呢？"
+  py: "Nà “sì” ne?"
+  fr: "Et « quatre » ?"
+  en: "And \"four\"?"
+- n: 7
+  who: "李老师"
+  h: "“四”……有一点儿难。你有问题吗？"
+  py: "“Sì”… yǒu yìdiǎnr nán. Nǐ yǒu wèntí ma?"
+  fr: "« Quatre »… c'est un peu difficile. Tu as des questions ?"
+  en: "\"Four\"… is a bit hard. Do you have any questions?"
+- n: 8
+  who: "马克"
+  h: "有。老师，我想吻您。"
+  py: "Yǒu. Lǎoshī, wǒ xiǎng wěn nín."
+  fr: "Oui. Madame, je voudrais vous embrasser."
+  en: "Yes. Ms Li, I'd like to kiss you."
+- n: 9
+  who: "李老师"
+  h: "什么？你想吻我？"
+  py: "Shénme? Nǐ xiǎng wěn wǒ?"
+  fr: "Quoi ? Tu veux m'embrasser ?"
+  en: "What? You want to kiss me?"
+- n: 10
+  who: "马克"
+  h: "对！可以吗？"
+  py: "Duì! Kěyǐ ma?"
+  fr: "Oui ! Je peux ?"
+  en: "Yes! May I?"
+- n: 11
+  who: "李老师"
+  h: "马克！是“问”，四声！不是“吻”，三声！"
+  py: "Mǎkè! Shì “wèn”, sì shēng! Bú shì “wěn”, sān shēng!"
+  fr: "Marc ! C'est « wèn », quatrième ton ! Pas « wěn », troisième ton !"
+  en: "Marc! It's \"wèn\", fourth tone! Not \"wěn\", third tone!"
+- n: 12
+  who: "马克"
+  h: "哦！对不起，对不起！我想问您……"
+  py: "Ò! Duìbuqǐ, duìbuqǐ! Wǒ xiǎng wèn nín…"
+  fr: "Oh ! Pardon, pardon ! Je voudrais vous demander…"
+  en: "Oh! Sorry, sorry! I'd like to ask you…"
+- n: 13
+  who: "李老师"
+  h: "学生都很可爱。你问吧！"
+  py: "Xuésheng dōu hěn kě'ài. Nǐ wèn ba!"
+  fr: "Les élèves sont tous adorables. Vas-y, demande !"
+  en: "Students are all adorable. Go on, ask!"
+- n: 14
+  who: "马克"
+  h: "汉语真的不难吗？"
+  py: "Hànyǔ zhēn de bù nán ma?"
+  fr: "C'est vrai que le chinois n'est pas difficile ?"
+  en: "Is Chinese really not hard?"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**第** dì devant un nombre fait l'ordinal : 第一 « premier », 第二 « deuxième ». Et il faut toujours le classificateur : 第一节课."
+  en: "**第** dì before a number makes it ordinal: 第一 \"first\", 第二 \"second\". The measure word stays: 第一节课."
+- n: 2
+  line: 1
+  topic: vocab
+  fr: "**本** běn compte les livres, **节** jié les heures de cours : 两本书, 三节课."
+  en: "**本** běn counts books, **节** jié class periods: 两本书, 三节课."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "**太** + adjectif + **了** : « trop… », ou simplement « vraiment très ! ». 太贵了！« trop cher ! », 太好了！« super ! ». À la forme négative, pas de 了 : 不太难 « pas très difficile »."
+  en: "**太** + adjective + **了**: \"too…\", or just \"so…!\". 太贵了！\"too expensive!\", 太好了！\"great!\". In the negative there is no 了: 不太难 \"not very hard\"."
+- n: 4
+  line: 3
+  topic: grammar
+  fr: "Au neutre, un adjectif seul compare ou contredit ; pour simplement décrire, on met 很 (L1 n.9) : 书很新. Avec 不 ou 太, pas besoin de 很."
+  en: "A bare adjective compares or contradicts; to simply describe, use 很 (L1 n.9): 书很新. With 不 or 太 there is no need for 很."
+- n: 5
+  line: 11
+  topic: pron
+  fr: "**问** wèn « demander », **吻** wěn « embrasser » : seul le ton change. L'erreur est un classique ; tous les professeurs l'ont entendue."
+  en: "**问** wèn \"to ask\", **吻** wěn \"to kiss\": only the tone differs. It's a classic slip; every teacher has heard it."
+- n: 6
+  line: 11
+  topic: pron
+  fr: "**声** shēng « son » sert à nommer les tons : 一声, 二声, 三声, 四声 (L1 n.1)."
+  en: "**声** shēng \"sound\" is used to name the tones: 一声, 二声, 三声, 四声 (L1 n.1)."
+words:
+- {w: "节", py: "jié", fr: "(classificateur des cours)", en: "(measure word for classes)"}
+- {w: "课", py: "kè", fr: "cours, leçon", en: "class, lesson"}
+- {w: "第", py: "dì", fr: "(ordinal : le n-ième)", en: "(ordinal: number…)"}
+- {w: "太", py: "tài", fr: "trop", en: "too"}
+- {w: "难", py: "nán", fr: "difficile", en: "difficult"}
+- {w: "了", py: "le", fr: "(particule)", en: "(particle)"}
+- {w: "学生", py: "xuésheng", fr: "élève", en: "student"}
+- {w: "吻", py: "wěn", fr: "embrasser", en: "to kiss"}
+- {w: "声", py: "shēng", fr: "ton", en: "tone"}
+- {w: "四", py: "sì", fr: "quatre", en: "four"}
+- {w: "本", py: "běn", fr: "(classificateur des livres)", en: "(measure word for books)"}
+- {w: "书", py: "shū", fr: "livre", en: "book"}
+- {w: "容易", py: "róngyì", fr: "facile", en: "easy"}
+- {w: "开始", py: "kāishǐ", fr: "commencer", en: "to begin"}
+- {w: "问题", py: "wèntí", fr: "question, problème", en: "question, problem"}
+exercise:
+  translate:
+  - {h: "这个问题太难了！", py: "Zhège wèntí tài nán le!", fr: "Cette question est trop difficile !", en: "This question is too hard!"}
+  - {h: "我有两本汉语书。", py: "Wǒ yǒu liǎng běn Hànyǔ shū.", fr: "J'ai deux livres de chinois.", en: "I have two Chinese books."}
+  - {h: "今天的课不太难。", py: "Jīntiān de kè bú tài nán.", fr: "Le cours d'aujourd'hui n'est pas très difficile.", en: "Today's class isn't very hard."}
+  - {h: "这是我第一个工作。", py: "Zhè shì wǒ dì yī ge gōngzuò.", fr: "C'est mon premier travail.", en: "This is my first job."}
+  choose:
+  - {h: "苹果太贵＿＿！", opts: ["吗", "了", "的"], a: "了", py: "Píngguǒ tài guì le!", fr: "Les pommes sont trop chères !", en: "Apples are too expensive!"}
+  - {h: "这＿＿书是谁的？", opts: ["个", "节", "本"], a: "本", py: "Zhè běn shū shì shéi de?", fr: "À qui est ce livre ?", en: "Whose book is this?"}
+  - {h: "我想＿＿您一个问题。", opts: ["问", "吻", "听"], a: "问", py: "Wǒ xiǎng wèn nín yí ge wèntí.", fr: "Je voudrais vous poser une question.", en: "I'd like to ask you a question."}
+  - {h: "今天是我的＿＿一天。", opts: ["半", "几", "第"], a: "第", py: "Jīntiān shì wǒ de dì yī tiān.", fr: "Aujourd'hui, c'est mon premier jour.", en: "Today is my first day."}

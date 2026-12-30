@@ -1,0 +1,145 @@
+id: 45
+slug: ruguo-xiayu-zenme-ban
+title: "如果下雨怎么办？"
+title_py: "Rúguǒ xiàyǔ zěnme bàn?"
+title_fr: "Et s'il pleut ?"
+title_en: "What if it rains?"
+status: draft
+setting:
+  fr: "Devant la carte météo, à l'hôtel. Demain, l'armée de terre cuite. Marc aime prévoir."
+  en: "At the hotel, looking at the forecast. Tomorrow, the Terracotta Army. Marc likes to plan."
+names:
+- {w: "兵马俑", py: "Bīngmǎyǒng", fr: "l'armée de terre cuite", en: "the Terracotta Army"}
+lines:
+- n: 1
+  who: "马克"
+  h: "明天的计划很重要。如果下雨怎么办？"
+  py: "Míngtiān de jìhuà hěn zhòng yào. Rúguǒ xiàyǔ zěnme bàn?"
+  fr: "Le programme de demain, c'est important. Et s'il pleut ?"
+  en: "Tomorrow's plan is important. What if it rains?"
+- n: 2
+  who: "小雨"
+  h: "如果下雨，我们就带雨伞。"
+  py: "Rúguǒ xiàyǔ, wǒmen jiù dài yǔsǎn."
+  fr: "S'il pleut, on prendra des parapluies."
+  en: "If it rains, we'll take umbrellas."
+- n: 3
+  who: "马克"
+  h: "如果堵车呢？"
+  py: "Rúguǒ dǔchē ne?"
+  fr: "Et s'il y a des embouteillages ?"
+  en: "And if there's a traffic jam?"
+- n: 4
+  who: "小雨"
+  h: "那就坐地铁。"
+  py: "Nà jiù zuò dìtiě."
+  fr: "Alors on prendra le métro."
+  en: "Then we'll take the metro."
+- n: 5
+  who: "马克"
+  h: "要是人太多，买不到门票呢？"
+  py: "Yàoshi rén tài duō, mǎi bú dào ménpiào ne?"
+  fr: "Et s'il y a trop de monde et plus de billets ?"
+  en: "What if it's too crowded and we can't get tickets?"
+- n: 6
+  who: "小雨"
+  h: "我已经在网上买了。"
+  py: "Wǒ yǐjīng zài wǎngshàng mǎi le."
+  fr: "Je les ai déjà pris en ligne."
+  en: "I've already bought them online."
+- n: 7
+  who: "马克"
+  h: "如果你睡过头……"
+  py: "Rúguǒ nǐ shuìguòtóu…"
+  fr: "Si tu ne te réveilles pas…"
+  en: "If you oversleep…"
+- n: 8
+  who: "小雨"
+  h: "马克！你再问，我就生气了！"
+  py: "Mǎkè! Nǐ zài wèn, wǒ jiù shēngqì le!"
+  fr: "Marc ! Encore une question et je me fâche !"
+  en: "Marc! One more question and I'll get angry!"
+- n: 9
+  who: "马克"
+  h: "好，好。冷静。明天八点见。"
+  py: "Hǎo, hǎo. Lěngjìng. Míngtiān bā diǎn jiàn."
+  fr: "D'accord, d'accord. Du calme. Demain à huit heures."
+  en: "OK, OK. Calm down. See you at eight tomorrow."
+- n: 10
+  who: "小雨"
+  h: "喂？马克？九点了！你在哪儿？"
+  py: "Wéi? Mǎkè? Jiǔ diǎn le! Nǐ zài nǎr?"
+  fr: "Allô ? Marc ? Il est neuf heures ! Tu es où ?"
+  en: "Hello? Marc? It's nine! Where are you?"
+- n: 11
+  who: "马克"
+  h: "九点？！我的闹钟没响！"
+  py: "Jiǔ diǎn?! Wǒ de nàozhōng méi xiǎng!"
+  fr: "Neuf heures ?! Mon réveil n'a pas sonné !"
+  en: "Nine?! My alarm didn't go off!"
+- n: 12
+  who: "小雨"
+  h: "外面是晴天，没堵车，门票也有了，可是没有马克！"
+  py: "Wàimiàn shì qíngtiān, méi dǔchē, ménpiào yě yǒu le, kěshì méiyǒu Mǎkè!"
+  fr: "Il fait beau, ça roule bien, on a les billets, mais pas de Marc !"
+  en: "It's sunny, there's no traffic, we've got the tickets, but no Marc!"
+- n: 13
+  who: "马克"
+  h: "如果你们等我十分钟，我就请你们吃面！"
+  py: "Rúguǒ nǐmen děng wǒ shí fēnzhōng, wǒ jiù qǐng nǐmen chī miàn!"
+  fr: "Si vous m'attendez dix minutes, je vous offre des nouilles !"
+  en: "If you wait ten minutes, I'll treat you to noodles!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**如果**… **就**… « si… (alors)… ». Le 就 se place juste avant le verbe, après le sujet : 我们**就**带伞."
+  en: "**如果**… **就**… \"if… (then)…\". 就 goes right before the verb, after the subject: 我们**就**带伞."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "**要是** dit la même chose, plus familier. On peut aussi terminer par **的话** : (如果)下雨的话."
+  en: "**要是** means the same, more casual. You can also end with **的话**: (如果)下雨的话."
+- n: 3
+  line: 8
+  topic: grammar
+  fr: "你再问，我就生气了 : la condition se passe souvent de « si » (L11 n.8)."
+  en: "你再问，我就生气了: conditions often do without \"if\" (L11 n.8)."
+- n: 4
+  line: 7
+  topic: grammar
+  fr: "睡**过头** « dormir trop longtemps », litt. « dépasser la limite ». 坐过站 « rater son arrêt »."
+  en: "睡**过头** \"oversleep\", lit. \"past the limit\". 坐过站 \"miss one's stop\"."
+words:
+- {w: "如果", py: "rúguǒ", fr: "si", en: "if"}
+- {w: "要是", py: "yàoshi", fr: "si", en: "if"}
+- {w: "的话", py: "dehuà", fr: "si (en fin de phrase)", en: "if (at the end)"}
+- {w: "雨伞", py: "yǔsǎn", fr: "parapluie", en: "umbrella"}
+- {w: "参观", py: "cānguān", fr: "visiter", en: "to visit"}
+- {w: "门票", py: "ménpiào", fr: "billet d'entrée", en: "admission ticket"}
+- {w: "堵车", py: "dǔchē", fr: "embouteillage", en: "traffic jam"}
+- {w: "计划", py: "jìhuà", fr: "projet, plan", en: "plan"}
+- {w: "早点儿", py: "zǎodiǎn'ér", fr: "plus tôt", en: "earlier"}
+- {w: "改", py: "gǎi", fr: "modifier", en: "to change"}
+- {w: "晴天", py: "qíngtiān", fr: "beau temps", en: "sunny day"}
+- {w: "冷静", py: "lěngjìng", fr: "calme, sang-froid", en: "calm"}
+- {w: "烦", py: "fán", fr: "agacer, énervé", en: "to annoy"}
+- {w: "闹钟", py: "nàozhōng", fr: "réveil", en: "alarm clock"}
+- {w: "响", py: "xiǎng", fr: "sonner", en: "to ring"}
+- {w: "网上", py: "wǎngshàng", fr: "en ligne", en: "online"}
+- {w: "睡过头", py: "shuìguòtóu", fr: "se réveiller trop tard", en: "to oversleep"}
+- {w: "排", py: "pái", fr: "faire la queue, ranger", en: "to line up"}
+- {w: "队", py: "duì", fr: "file", en: "queue"}
+- {w: "上午", py: "shàngwǔ", fr: "matin", en: "morning"}
+- {w: "下午", py: "xiàwǔ", fr: "après-midi", en: "afternoon"}
+exercise:
+  translate:
+  - {h: "如果你有时间，就来我家吃饭吧。", py: "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā chī fàn ba.", fr: "Si tu as le temps, viens manger chez moi.", en: "If you have time, come and eat at my place."}
+  - {h: "要是不舒服的话，你就早点儿回去。", py: "Yàoshi bù shūfu dehuà, nǐ jiù zǎodiǎn'ér huí qù.", fr: "Si tu ne te sens pas bien, rentre plus tôt.", en: "If you don't feel well, go home early."}
+  - {h: "我们排了一个小时的队。", py: "Wǒmen páile yí ge xiǎoshí de duì.", fr: "Nous avons fait la queue une heure.", en: "We queued for an hour."}
+  - {h: "参观的时间改了，不是上午，是下午。", py: "Cānguān de shíjiān gǎi le, bú shì shàngwǔ, shì xiàwǔ.", fr: "L'heure de la visite a changé : ce n'est pas le matin, c'est l'après-midi.", en: "The visit's been changed: not the morning, the afternoon."}
+  choose:
+  - {h: "＿＿明天是晴天，我们就去公园。", opts: ["虽然", "因为", "如果"], a: "如果", py: "Rúguǒ míngtiān shì qíngtiān, wǒmen jiù qù gōngyuán.", fr: "S'il fait beau demain, nous irons au parc.", en: "If it's sunny tomorrow, we'll go to the park."}
+  - {h: "要是堵车，我们＿＿坐地铁。", opts: ["就", "还是", "才"], a: "就", py: "Yàoshi dǔchē, wǒmen jiù zuò dìtiě.", fr: "S'il y a des embouteillages, on prendra le métro.", en: "If there's a traffic jam, we'll take the metro."}
+  - {h: "早上我的＿＿没响。", opts: ["计划", "导游", "闹钟"], a: "闹钟", py: "Zǎoshang wǒ de nàozhōng méi xiǎng.", fr: "Mon réveil n'a pas sonné ce matin.", en: "My alarm didn't go off this morning."}
+  - {h: "别＿＿我，我在工作！", opts: ["烦", "响", "改"], a: "烦", py: "Bié fán wǒ, wǒ zài gōngzuò!", fr: "Ne m'embête pas, je travaille !", en: "Don't bother me, I'm working!"}

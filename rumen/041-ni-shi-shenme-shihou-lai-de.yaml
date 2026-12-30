@@ -1,0 +1,143 @@
+id: 41
+slug: ni-shi-shenme-shihou-lai-de
+title: "你是什么时候来的？"
+title_py: "Nǐ shì shénme shíhou lái de?"
+title_fr: "Tu es arrivé quand ?"
+title_en: "When did you arrive?"
+status: draft
+setting:
+  fr: "Dans le train de Xi'an. Marc a récupéré son passeport. Une passagère curieuse l'interroge."
+  en: "On the train to Xi'an. Marc has got his passport back. A curious passenger questions him."
+lines:
+- n: 1
+  who: "阿姨"
+  h: "小伙子，你是什么时候来中国的？"
+  py: "Xiǎohuǒzi, nǐ shì shénme shíhou lái Zhōngguó de?"
+  fr: "Jeune homme, quand es-tu arrivé en Chine ?"
+  en: "Young man, when did you come to China?"
+- n: 2
+  who: "马克"
+  h: "我是去年九月来的。"
+  py: "Wǒ shì qùnián jiǔ yuè lái de."
+  fr: "En septembre dernier."
+  en: "Last September."
+- n: 3
+  who: "阿姨"
+  h: "是一个人来的吗？"
+  py: "Shì yígèrén lái de ma?"
+  fr: "Tu es venu seul ?"
+  en: "Did you come alone?"
+- n: 4
+  who: "马克"
+  h: "对，一个人。"
+  py: "Duì, yígèrén."
+  fr: "Oui, tout seul."
+  en: "Yes, alone."
+- n: 5
+  who: "阿姨"
+  h: "你父母不想你吗？"
+  py: "Nǐ fùmǔ bù xiǎng nǐ ma?"
+  fr: "Tu ne manques pas à tes parents ?"
+  en: "Don't your parents miss you?"
+- n: 6
+  who: "马克"
+  h: "想。我每个星期天给他们打电话。"
+  py: "Xiǎng. Wǒ měi ge Xīngqītiān gěi tā men dǎ diànhuà."
+  fr: "Si. Je leur téléphone tous les dimanches."
+  en: "They do. I call them every Sunday."
+- n: 7
+  who: "阿姨"
+  h: "好孩子！这位姑娘是你女朋友吧？你们是怎么认识的？"
+  py: "Hǎo háizi! Zhè wèi gūniang shì nǐ nǚpéngyou ba? Nǐmen shì zěnme rènshi de?"
+  fr: "Bon garçon ! Cette jeune fille est ta petite amie, non ? Comment vous êtes-vous connus ?"
+  en: "Good boy! This young lady's your girlfriend, isn't she? How did you meet?"
+- n: 8
+  who: "马克"
+  h: "我们是在火车上认识的，可是……"
+  py: "Wǒmen shì zài huǒchē shàng rènshi de, kěshì…"
+  fr: "On s'est connus dans un train, mais…"
+  en: "We met on a train, but…"
+- n: 9
+  who: "林月"
+  h: "他坐错了车，坐在我的座位上！"
+  py: "Tā zuò cuòle chē, zuò zài wǒ de zuòwèi shàng!"
+  fr: "Il s'était trompé de train et était assis à ma place !"
+  en: "He got on the wrong train and sat in my seat!"
+- n: 10
+  who: "阿姨"
+  h: "真的？我跟我丈夫也是在火车上认识的！是四十年前，春天……"
+  py: "Zhēnde? Wǒ gēn wǒ zhàngfu yě shì zài huǒchē shàng rènshi de! Shì sì shí nián qián, chūntiān…"
+  fr: "Vraiment ? Mon mari et moi, c'est aussi dans un train ! C'était il y a quarante ans, au printemps…"
+  en: "Really? My husband and I met on a train too! It was forty years ago, in spring…"
+- n: 11
+  who: "马克"
+  h: "他也坐错车了吗？"
+  py: "Tā yě zuò cuò chēle ma?"
+  fr: "Il s'était trompé de train, lui aussi ?"
+  en: "Was he on the wrong train too?"
+- n: 12
+  who: "阿姨"
+  h: "没有。是我坐错的！你们什么时候结婚？"
+  py: "Méiyǒu. Shì wǒ zuò cuò de! Nǐmen shénme shíhou jiéhūn?"
+  fr: "Non. C'est moi qui m'étais trompée ! Alors, à quand le mariage ?"
+  en: "No. I was! So, when's the wedding?"
+- n: 13
+  who: "林月"
+  h: "阿姨，我们只是朋友！"
+  py: "Āyí, wǒmen zhǐshì péngyou!"
+  fr: "Madame, nous sommes seulement amis !"
+  en: "Ma'am, we're just friends!"
+- n: 14
+  who: "阿姨"
+  h: "我以前也是这么说的！"
+  py: "Wǒ yǐqián yě shì zhème shuō de!"
+  fr: "C'est ce que je disais aussi, à l'époque !"
+  en: "That's just what I used to say!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**是…的** encadre un détail d'un fait **déjà connu** : quand, où, comment, avec qui. 你是什么时候来的？ On sait qu'il est venu ; on demande quand. Avec 了, on annoncerait le fait lui-même."
+  en: "**是…的** frames a detail about an event **already known**: when, where, how, with whom. 你是什么时候来的？ We know he came; we ask when. With 了 you would be announcing the event itself."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "是 peut tomber, 的 jamais : 我去年来的. Au négatif, 是 revient : 我**不是**一个人来的."
+  en: "是 can be dropped, 的 never: 我去年来的. In the negative 是 comes back: 我**不是**一个人来的."
+- n: 3
+  line: 5
+  topic: vocab
+  fr: "**想** + personne : « elle me manque ». 我想你 « tu me manques » : le sujet est celui qui ressent le manque."
+  en: "**想** + person: \"to miss\". 我想你 \"I miss you\"."
+- n: 4
+  line: 9
+  topic: grammar
+  fr: "坐**错**车 « se tromper de train » : verbe + 错. De même 打错 (faux numéro), 走错, 写错."
+  en: "坐**错**车 \"take the wrong train\": verb + 错. Likewise 打错 (wrong number), 走错, 写错."
+- n: 5
+  line: 10
+  topic: grammar
+  fr: "四十年**前** « il y a quarante ans » : durée + 前 (ou 以前)."
+  en: "四十年**前** \"forty years ago\": duration + 前 (or 以前)."
+words:
+- {w: "去年", py: "qùnián", fr: "l'an dernier", en: "last year"}
+- {w: "春天", py: "chūntiān", fr: "printemps", en: "spring"}
+- {w: "妻子", py: "qīzi", fr: "épouse", en: "wife"}
+- {w: "丈夫", py: "zhàngfu", fr: "mari", en: "husband"}
+- {w: "姑娘", py: "gūniang", fr: "jeune fille", en: "girl, young lady"}
+- {w: "一个人", py: "yígèrén", fr: "seul", en: "alone"}
+- {w: "习惯", py: "xíguàn", fr: "habitude ; être habitué", en: "habit; to be used to"}
+- {w: "父母", py: "fùmǔ", fr: "parents", en: "parents"}
+- {w: "前", py: "qián", fr: "avant, il y a", en: "ago, before"}
+- {w: "骑车", py: "qíchē", fr: "faire du vélo", en: "to cycle"}
+exercise:
+  translate:
+  - {h: "你是怎么来的？ — 我是骑车来的。", py: "Nǐ shì zěnme lái de? — Wǒ shì qíchē lái de.", fr: "Comment es-tu venu ? — À vélo.", en: "How did you get here? — By bike."}
+  - {h: "这个包是在哪儿买的？", py: "Zhège bāo shì zài nǎr mǎi de?", fr: "Où as-tu acheté ce sac ?", en: "Where was this bag bought?"}
+  - {h: "我很想我的妻子和孩子。", py: "Wǒ hěn xiǎng wǒ de qīzi hé háizi.", fr: "Ma femme et mes enfants me manquent beaucoup.", en: "I miss my wife and children very much."}
+  - {h: "我还没习惯这儿的天气。", py: "Wǒ háiméi xíguàn zhèr de tiānqì.", fr: "Je ne suis pas encore habitué au temps d'ici.", en: "I'm not used to the weather here yet."}
+  choose:
+  - {h: "他是昨天到＿＿。", opts: ["了", "过", "的"], a: "的", py: "Tā shì zuótiān dào de.", fr: "C'est hier qu'il est arrivé.", en: "It was yesterday that he arrived."}
+  - {h: "你们＿＿在哪儿认识的？", opts: ["在", "是", "有"], a: "是", py: "Nǐmen shì zài nǎr rènshi de?", fr: "Où vous êtes-vous connus ?", en: "Where did you meet?"}
+  - {h: "对不起，我打＿＿电话了。", opts: ["错", "坏", "完"], a: "错", py: "Duìbuqǐ, wǒ dǎ cuò diànhuà le.", fr: "Pardon, je me suis trompé de numéro.", en: "Sorry, I've got the wrong number."}
+  - {h: "我是三年＿＿学的汉语。", opts: ["前", "以后", "后面"], a: "前", py: "Wǒ shì sān nián qián xué de Hànyǔ.", fr: "J'ai appris le chinois il y a trois ans.", en: "I learned Chinese three years ago."}

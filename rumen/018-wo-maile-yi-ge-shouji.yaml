@@ -1,0 +1,165 @@
+id: 18
+slug: wo-maile-yi-ge-shouji
+title: "我买了一个手机"
+title_py: "Wǒ mǎile yí ge shǒujī"
+title_fr: "J'ai acheté un téléphone"
+title_en: "I bought a phone"
+status: draft
+setting:
+  fr: "Lundi, au bureau. Marc a perdu son téléphone hier et vient d'en acheter un autre."
+  en: "Monday, at the office. Marc lost his phone yesterday and has just bought another."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，你看！昨天我买了一个手机。"
+  py: "Xiǎoyǔ, nǐ kàn! Zuótiān wǒ mǎile yí ge shǒujī."
+  fr: "Regarde, Xiaoyu ! J'ai acheté un téléphone hier."
+  en: "Look, Xiaoyu! I bought a phone yesterday."
+- n: 2
+  who: "小雨"
+  h: "白色的！很漂亮。你的旧手机呢？"
+  py: "Báisè de! Hěn piàoliang. Nǐ de jiù shǒujī ne?"
+  fr: "Un blanc ! Très joli. Et ton ancien ?"
+  en: "A white one! Very nice. And your old one?"
+- n: 3
+  who: "马克"
+  h: "我忘在出租车里了。"
+  py: "Wǒ wàng zài chūzūchē lǐ le."
+  fr: "Je l'ai oublié dans un taxi."
+  en: "I left it in a taxi."
+- n: 4
+  who: "小雨"
+  h: "你给司机打电话了吗？"
+  py: "Nǐ gěi sījī dǎ diànhuàle ma?"
+  fr: "Tu as appelé le chauffeur ?"
+  en: "Did you call the driver?"
+- n: 5
+  who: "马克"
+  h: "没有。我没有手机，怎么打电话？"
+  py: "Méiyǒu. Wǒ méiyǒu shǒujī, zěnme dǎ diànhuà?"
+  fr: "Non. Sans téléphone, comment j'aurais appelé ?"
+  en: "No. I had no phone, so how could I call?"
+- n: 6
+  who: "小雨"
+  h: "对……新的多少钱？"
+  py: "Duì… xīn de duōshao qián?"
+  fr: "C'est vrai… Le nouveau, il coûte combien ?"
+  en: "True… How much was the new one?"
+- n: 7
+  who: "马克"
+  h: "三千五百块。"
+  py: "Sān qiān wǔ bǎi kuài."
+  fr: "Trois mille cinq cents yuans."
+  en: "Three thousand five hundred."
+- n: 8
+  who: "小雨"
+  h: "太贵了！你在哪儿买的？"
+  py: "Tài guì le! Nǐ zài nǎr mǎi de?"
+  fr: "C'est trop cher ! Tu l'as acheté où ?"
+  en: "That's a lot! Where did you buy it?"
+- n: 9
+  who: "马克"
+  h: "在公司旁边的商店。我只看了一个，就买了！"
+  py: "Zài gōngsī pángbiān de shāngdiàn. Wǒ zhǐ kànle yí ge, jiù mǎi le!"
+  fr: "Au magasin à côté de la société. J'en ai regardé un seul, et je l'ai acheté !"
+  en: "At the shop next to the office. I only looked at one, and bought it!"
+- n: 10
+  who: "小雨"
+  h: "我给你的旧手机打电话，好吗？"
+  py: "Wǒ gěi nǐ de jiù shǒujī dǎ diànhuà, hǎo ma?"
+  fr: "Je vais appeler ton ancien numéro, d'accord ?"
+  en: "Let me call your old phone, OK?"
+- n: 11
+  who: "马克"
+  h: "好，你打吧。"
+  py: "Hǎo, nǐ dǎ ba."
+  fr: "Vas-y, appelle."
+  en: "Sure, go ahead."
+- n: 12
+  who: "小雨"
+  h: "真奇怪……你听见了吗？你的包里有声音！"
+  py: "Zhēn qíguài… nǐ tīngjiànle ma? Nǐ de bāo lǐ yǒu shēngyīn!"
+  fr: "Bizarre… Tu as entendu ? Il y a un bruit dans ton sac !"
+  en: "That's strange… Did you hear that? There's a sound in your bag!"
+- n: 13
+  who: "马克"
+  h: "我的包？哦……是我的旧手机。"
+  py: "Wǒ de bāo? Ò… shì wǒ de jiù shǒujī."
+  fr: "Mon sac ? Oh… C'est mon ancien téléphone."
+  en: "My bag? Oh… It's my old phone."
+- n: 14
+  who: "小雨"
+  h: "你没看包里面吗？"
+  py: "Nǐ méi kàn bāo lǐmiàn ma?"
+  fr: "Tu n'as pas regardé dans ton sac ?"
+  en: "Didn't you look inside your bag?"
+- n: 15
+  who: "马克"
+  h: "没看……现在怎么办？"
+  py: "Méi kàn… xiànzài zěnme bàn?"
+  fr: "Non… Et maintenant, qu'est-ce que je fais ?"
+  en: "No… What do I do now?"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**了** le après le verbe indique que l'action est faite : 买了一个手机 « (j')ai acheté un téléphone ». Ce n'est pas un passé : avec un état ou une habitude, pas de 了 : 昨天我很忙."
+  en: "**了** le after a verb shows the action is done: 买了一个手机 \"bought a phone\". It is not a past tense: with a state or a habit there is no 了: 昨天我很忙."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "你的旧手机呢？ : **呢** tout seul après un nom demande « et… ? où est… ? » (L2 n.4)."
+  en: "你的旧手机呢？: **呢** right after a noun asks \"what about…? where is…?\" (L2 n.4)."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "**给** + personne + verbe : « à, pour » quelqu'un. 给司机打电话 « téléphoner au chauffeur ». C'est le même 给 que « donner » (L9 n.8)."
+  en: "**给** + person + verb: \"to, for\" someone. 给司机打电话 \"call the driver\". The same 给 as \"to give\" (L9 n.8)."
+- n: 4
+  line: 5
+  topic: grammar
+  fr: "Au négatif, **没** (ou 没有) devant le verbe, et 了 disparaît : 我没看 « je n'ai pas regardé ». Jamais 不 pour un fait passé."
+  en: "In the negative, **没** (or 没有) goes before the verb and 了 disappears: 我没看 \"I didn't look\". Never 不 for a past event."
+- n: 5
+  line: 7
+  topic: vocab
+  fr: "Les grands nombres : 三千五百 « 3 500 ». 百 bǎi « cent », 千 qiān « mille ». Il faut dire le « un » : 一百, 一千."
+  en: "Large numbers: 三千五百 \"3,500\". 百 bǎi \"hundred\", 千 qiān \"thousand\". The \"one\" must be said: 一百, 一千."
+- n: 6
+  line: 9
+  topic: grammar
+  fr: "Deux actions de suite : 看了一个，就买了 « j'en ai regardé un, et hop, acheté ». 就 marque l'enchaînement rapide (L11 n.8)."
+  en: "Two actions in a row: 看了一个，就买了 \"I looked at one and straight away bought it\". 就 marks how quickly one follows the other (L11 n.8)."
+words:
+- {w: "里", py: "lǐ", fr: "dans", en: "in, inside"}
+- {w: "饭", py: "fàn", fr: "repas ; riz", en: "meal; rice"}
+- {w: "打", py: "dǎ", fr: "appeler (au téléphone) ; frapper", en: "to call; to hit"}
+- {w: "手机", py: "shǒujī", fr: "téléphone portable", en: "mobile phone"}
+- {w: "商店", py: "shāngdiàn", fr: "magasin", en: "shop"}
+- {w: "白色", py: "báisè", fr: "blanc", en: "white"}
+- {w: "旧", py: "jiù", fr: "vieux, usagé", en: "old, used"}
+- {w: "忘", py: "wàng", fr: "oublier", en: "to forget"}
+- {w: "听见", py: "tīngjiàn", fr: "entendre", en: "to hear"}
+- {w: "声音", py: "shēngyīn", fr: "bruit, son", en: "sound"}
+- {w: "包", py: "bāo", fr: "sac", en: "bag"}
+- {w: "里面", py: "lǐmiàn", fr: "à l'intérieur", en: "inside"}
+- {w: "只", py: "zhǐ", fr: "seulement", en: "only"}
+- {w: "千", py: "qiān", fr: "mille", en: "thousand"}
+- {w: "百", py: "bǎi", fr: "cent", en: "hundred"}
+- {w: "怎么办", py: "zěnme bàn", fr: "que faire", en: "what to do"}
+- {w: "打电话", py: "dǎ diànhuà", fr: "téléphoner", en: "to phone"}
+- {w: "奇怪", py: "qíguài", fr: "bizarre", en: "strange"}
+- {w: "公司", py: "gōngsī", fr: "société, entreprise", en: "company"}
+- {w: "司机", py: "sījī", fr: "chauffeur", en: "driver"}
+- {w: "上课", py: "shàngkè", fr: "aller en cours", en: "to go to class"}
+exercise:
+  translate:
+  - {h: "我昨天买了两本书。", py: "Wǒ zuótiān mǎile liǎng běn shū.", fr: "Hier j'ai acheté deux livres.", en: "I bought two books yesterday."}
+  - {h: "他没给我打电话。", py: "Tā méi gěi wǒ dǎ diànhuà.", fr: "Il ne m'a pas téléphoné.", en: "He didn't call me."}
+  - {h: "你吃饭了吗？", py: "Nǐ chī fànle ma?", fr: "Tu as mangé ?", en: "Have you eaten?"}
+  - {h: "这个包一千二百块。", py: "Zhège bāo yì qiān èr bǎi kuài.", fr: "Ce sac coûte mille deux cents yuans.", en: "This bag is twelve hundred yuan."}
+  choose:
+  - {h: "昨天晚上我看＿＿一个电影。", opts: ["的", "了", "呢"], a: "了", py: "Zuótiān wǎnshang wǒ kànle yí ge diànyǐng.", fr: "J'ai vu un film hier soir.", en: "I watched a film last night."}
+  - {h: "他＿＿来上课。", opts: ["没", "太", "不"], a: "没", py: "Tā méi lái shàngkè.", fr: "Il n'est pas venu en cours.", en: "He didn't come to class."}
+  - {h: "我＿＿妈妈打电话。", opts: ["在", "对", "给"], a: "给", py: "Wǒ gěi māma dǎ diànhuà.", fr: "Je téléphone à ma mère.", en: "I'm calling my mum."}
+  - {h: "我忘了，现在怎么＿＿？", opts: ["样", "办", "做"], a: "办", py: "Wǒ wàng le, xiànzài zěnme bàn?", fr: "J'ai oublié, qu'est-ce que je fais maintenant ?", en: "I forgot. What do I do now?"}

@@ -1,0 +1,171 @@
+id: 19
+slug: ni-quguo-changcheng-ma
+title: "你去过长城吗？"
+title_py: "Nǐ qùguo Chángchéng ma?"
+title_fr: "Tu es déjà allé à la Grande Muraille ?"
+title_en: "Have you been to the Great Wall?"
+status: draft
+setting:
+  fr: "Pause de midi. Marc veut voir la Grande Muraille et cherche un guide. Xiaoyu est née à Pékin : elle doit la connaître par cœur."
+  en: "Lunch break. Marc wants to see the Great Wall and needs a guide. Xiaoyu was born in Beijing: she must know it by heart."
+names:
+- {w: "长城", py: "Chángchéng", fr: "la Grande Muraille", en: "the Great Wall"}
+- {w: "故宫", py: "Gùgōng", fr: "la Cité interdite", en: "the Forbidden City"}
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，你去过长城吗？"
+  py: "Xiǎoyǔ, nǐ qùguo Chángchéng ma?"
+  fr: "Xiaoyu, tu es déjà allée à la Grande Muraille ?"
+  en: "Xiaoyu, have you ever been to the Great Wall?"
+- n: 2
+  who: "小雨"
+  h: "长城……听说很漂亮。"
+  py: "Chángchéng… tīngshuō hěn piàoliang."
+  fr: "La Grande Muraille… Il paraît que c'est très beau."
+  en: "The Great Wall… I hear it's beautiful."
+- n: 3
+  who: "马克"
+  h: "听说？你没去过？"
+  py: "Tīngshuō? Nǐ méi qùguo?"
+  fr: "Il paraît ? Tu n'y es jamais allée ?"
+  en: "You hear? You haven't been?"
+- n: 4
+  who: "小雨"
+  h: "不好意思，我从来没去过。"
+  py: "Bù hǎoyìsi, wǒ cónglái méi qùguo."
+  fr: "J'ai un peu honte, je n'y suis jamais allée."
+  en: "It's embarrassing, I've never been."
+- n: 5
+  who: "马克"
+  h: "可是你是在北京出生的！"
+  py: "Kěshì nǐ shì zài Běijīng chūshēng de!"
+  fr: "Mais tu es née à Pékin !"
+  en: "But you were born in Beijing!"
+- n: 6
+  who: "小雨"
+  h: "对啊！北京人不去长城，游客去。"
+  py: "Duì a! Běijīng rén bú qù Chángchéng, yóukè qù."
+  fr: "Justement ! Les Pékinois ne vont pas à la Muraille, ce sont les touristes qui y vont."
+  en: "Exactly! Beijingers don't go to the Great Wall. Tourists do."
+- n: 7
+  who: "马克"
+  h: "那故宫呢？"
+  py: "Nà Gùgōng ne?"
+  fr: "Et la Cité interdite, alors ?"
+  en: "What about the Forbidden City?"
+- n: 8
+  who: "小雨"
+  h: "当然去过！小时候去过一次。"
+  py: "Dāngrán qùguo! Xiǎoshíhou qùguo yí cì."
+  fr: "Bien sûr que j'y suis allée ! Une fois, quand j'étais petite."
+  en: "Of course I've been! Once, when I was little."
+- n: 9
+  who: "马克"
+  h: "一次？！为什么？"
+  py: "Yí cì?! Wèishénme?"
+  fr: "Une fois ?! Pourquoi ?"
+  en: "Once?! Why?"
+- n: 10
+  who: "小雨"
+  h: "离我家太近了，什么时候都可以去。"
+  py: "Lí wǒ jiā tài jìn le, shénme shíhou dōu kěyǐ qù."
+  fr: "C'est trop près de chez moi, je peux y aller n'importe quand."
+  en: "It's too close to home. I can go any time."
+- n: 11
+  who: "小雨"
+  h: "你呢？你去过巴黎的那个……很高的那个地方吗？"
+  py: "Nǐ ne? Nǐ qùguo Bālí de nàge… hěn gāo de nàge dìfang ma?"
+  fr: "Et toi ? Tu es déjà allé à ce truc à Paris… le truc très haut ?"
+  en: "What about you? Have you been to that thing in Paris… the really tall one?"
+- n: 12
+  who: "马克"
+  h: "哦……我是里昂人。"
+  py: "Ò… wǒ shì Lǐ'áng rén."
+  fr: "Euh… Je suis lyonnais, moi."
+  en: "Um… I'm from Lyon."
+- n: 13
+  who: "小雨"
+  h: "你没去过！"
+  py: "Nǐ méi qùguo!"
+  fr: "Tu n'y es jamais allé !"
+  en: "You haven't been!"
+- n: 14
+  who: "马克"
+  h: "没去过。别告诉别人！"
+  py: "Méi qùguo. Bié gàosu biéren!"
+  fr: "Non, jamais. Ne le dis à personne !"
+  en: "No, I haven't. Don't tell anyone!"
+- n: 15
+  who: "小雨"
+  h: "好。星期天我们一起去长城吧！"
+  py: "Hǎo. Xīngqītiān wǒmen yìqǐ qù Chángchéng ba!"
+  fr: "D'accord. Dimanche, on va à la Muraille ensemble !"
+  en: "Deal. On Sunday, let's go to the Great Wall together!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Verbe + **过** guo : l'avoir déjà fait au moins une fois dans sa vie. 你去过长城吗？ Au négatif : 没去过 « jamais allé ». Le 过 reste, au contraire de 了."
+  en: "Verb + **过** guo: having done it at least once in your life. 你去过长城吗？ In the negative: 没去过 \"never been\". 过 stays, unlike 了."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**从来没**… 过 « jamais de ma vie » renforce 没…过. Pour une habitude : 从来不喝咖啡 « ne boit jamais de café »."
+  en: "**从来没**… 过 \"never in my life\" strengthens 没…过. For a habit: 从来不喝咖啡 \"never drinks coffee\"."
+- n: 3
+  line: 5
+  topic: grammar
+  fr: "你是在北京出生的 : 是…的 encadre le lieu ou le moment d'un fait passé. On le détaille en leçon 41."
+  en: "你是在北京出生的: 是…的 frames the place or time of a past event. More in lesson 41."
+- n: 4
+  line: 8
+  topic: grammar
+  fr: "**次** cì « fois » se place après le verbe : 去过一次 « y être allé une fois », 去过很多次 « de nombreuses fois »."
+  en: "**次** cì \"time(s)\" goes after the verb: 去过一次 \"been once\", 去过很多次 \"been many times\"."
+- n: 5
+  line: 10
+  topic: grammar
+  fr: "A **离** B + 远 / 近 « A est loin / près de B » : 我家离公司很近. Pas de verbe « être », et 离 vient avant l'adjectif."
+  en: "A **离** B + 远 / 近 \"A is far from / near B\": 我家离公司很近. No verb \"to be\", and 离 comes before the adjective."
+- n: 6
+  line: 14
+  topic: grammar
+  fr: "**别** bié + verbe : défense, « ne… pas ». 别笑！« ne ris pas ! ». Attention à 别人 « les autres », où 别 veut dire « autre » (comme 别的, L9)."
+  en: "**别** bié + verb: \"don't\". 别笑！\"don't laugh!\". Compare 别人 \"other people\", where 别 means \"other\" (as in 别的, L9)."
+- n: 7
+  line: 6
+  topic: culture
+  fr: "« Qui n'est pas allé à la Grande Muraille n'est pas un brave », dit une formule célèbre. En attendant, bien des Pékinois remettent la visite au week-end prochain."
+  en: "\"He who has never been to the Great Wall is no true man\", as the famous line goes. Meanwhile many Beijingers put off the visit until next weekend."
+words:
+- {w: "过", py: "guo", fr: "(expérience : avoir déjà…)", en: "(experience: ever…)"}
+- {w: "次", py: "cì", fr: "fois", en: "time (occasion)"}
+- {w: "听说", py: "tīngshuō", fr: "il paraît que, avoir entendu dire", en: "to hear that"}
+- {w: "当然", py: "dāngrán", fr: "bien sûr", en: "of course"}
+- {w: "从来", py: "cónglái", fr: "jamais (avec 没 / 不)", en: "ever, never (with 没 / 不)"}
+- {w: "为什么", py: "wèishénme", fr: "pourquoi", en: "why"}
+- {w: "地方", py: "dìfang", fr: "endroit", en: "place"}
+- {w: "小时候", py: "xiǎoshíhou", fr: "enfance ; quand on était petit", en: "childhood; as a child"}
+- {w: "出生", py: "chūshēng", fr: "naître", en: "to be born"}
+- {w: "不好意思", py: "bù hǎoyìsi", fr: "être gêné ; désolé", en: "embarrassed; sorry"}
+- {w: "游客", py: "yóukè", fr: "touriste", en: "tourist"}
+- {w: "离", py: "lí", fr: "(distance) de", en: "from (distance)"}
+- {w: "别人", py: "biéren", fr: "les autres", en: "other people"}
+- {w: "告诉", py: "gàosu", fr: "dire (à quelqu'un)", en: "to tell"}
+- {w: "近", py: "jìn", fr: "proche", en: "near"}
+- {w: "高", py: "gāo", fr: "haut, grand", en: "high, tall"}
+- {w: "什么时候", py: "shénme shíhou", fr: "quand", en: "when"}
+- {w: "别", py: "bié", fr: "ne… pas (défense)", en: "don't"}
+- {w: "星期天", py: "Xīngqītiān", fr: "dimanche", en: "Sunday"}
+exercise:
+  translate:
+  - {h: "你吃过饺子吗？", py: "Nǐ chīguo jiǎozi ma?", fr: "Tu as déjà mangé des raviolis chinois ?", en: "Have you ever eaten dumplings?"}
+  - {h: "我去过两次上海。", py: "Wǒ qùguo liǎng cì Shànghǎi.", fr: "Je suis allé deux fois à Shanghai.", en: "I've been to Shanghai twice."}
+  - {h: "我家离地铁站很近。", py: "Wǒ jiā lí dìtiě zhàn hěn jìn.", fr: "Ma maison est tout près du métro.", en: "My home is very near the metro."}
+  - {h: "他从来没坐过飞机。", py: "Tā cónglái méi zuòguo fēijī.", fr: "Il n'a jamais pris l'avion.", en: "He has never been on a plane."}
+  choose:
+  - {h: "你看＿＿这本书吗？", opts: ["在", "过", "吧"], a: "过", py: "Nǐ kànguo zhè běn shū ma?", fr: "Tu as déjà lu ce livre ?", en: "Have you read this book?"}
+  - {h: "我＿＿没喝过这个茶。", opts: ["从来", "别", "只"], a: "从来", py: "Wǒ cónglái méi hēguo zhège chá.", fr: "Je n'ai jamais bu ce thé.", en: "I've never drunk this tea."}
+  - {h: "超市＿＿这儿不远。", opts: ["离", "在", "去"], a: "离", py: "Chāoshì lí zhèr bù yuǎn.", fr: "Le supermarché n'est pas loin d'ici.", en: "The supermarket isn't far from here."}
+  - {h: "＿＿说话，她在睡觉！", opts: ["没", "别", "太"], a: "别", py: "Bié shuōhuà, tā zài shuìjiào!", fr: "Ne parle pas, elle dort !", en: "Don't talk, she's asleep!"}

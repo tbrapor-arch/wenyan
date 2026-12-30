@@ -1,0 +1,154 @@
+id: 15
+slug: ni-hui-shuo-hanyu-ma
+title: "你会说汉语吗？"
+title_py: "Nǐ huì shuō Hànyǔ ma?"
+title_fr: "Tu parles chinois ?"
+title_en: "Do you speak Chinese?"
+status: draft
+setting:
+  fr: "Un samedi, Marc rentre chez lui en taxi. La conductrice est ravie : enfin un client étranger qui parle chinois !"
+  en: "One Saturday, Marc takes a taxi home. The driver is delighted: at last, a foreign customer who speaks Chinese!"
+lines:
+- n: 1
+  who: "司机"
+  h: "你好！你会说汉语吗？"
+  py: "Nǐ hǎo! Nǐ huì shuō Hànyǔ ma?"
+  fr: "Bonjour ! Vous parlez chinois ?"
+  en: "Hello! Do you speak Chinese?"
+- n: 2
+  who: "马克"
+  h: "会一点儿。"
+  py: "Huì yìdiǎnr."
+  fr: "Un petit peu."
+  en: "A little."
+- n: 3
+  who: "司机"
+  h: "你说得很好！会写汉字吗？"
+  py: "Nǐ shuō de hěn hǎo! Huì xiě hànzì ma?"
+  fr: "Vous parlez très bien ! Vous savez écrire les caractères ?"
+  en: "You speak very well! Can you write characters?"
+- n: 4
+  who: "马克"
+  h: "不会。汉字真多！"
+  py: "Bú huì. Hànzì zhēn duō!"
+  fr: "Non. Il y en a tellement !"
+  en: "No. There are so many!"
+- n: 5
+  who: "司机"
+  h: "你在北京工作吗？"
+  py: "Nǐ zài Běijīng gōngzuò ma?"
+  fr: "Vous travaillez à Pékin ?"
+  en: "Do you work in Beijing?"
+- n: 6
+  who: "马克"
+  h: "对。"
+  py: "Duì."
+  fr: "Oui."
+  en: "Yes."
+- n: 7
+  who: "司机"
+  h: "你也喜欢北京菜吧？"
+  py: "Nǐ yě xǐhuan Běijīng cài ba?"
+  fr: "Et vous aimez la cuisine de Pékin, j'imagine ?"
+  en: "And you like Beijing food, I guess?"
+- n: 8
+  who: "马克"
+  h: "对，对！"
+  py: "Duì, duì!"
+  fr: "Oui, oui !"
+  en: "Yes, yes!"
+- n: 9
+  who: "司机"
+  h: "我们现在去机场，对吗？"
+  py: "Wǒmen xiànzài qù jīchǎng, duì ma?"
+  fr: "Là on va à l'aéroport, c'est ça ?"
+  en: "We're going to the airport now, right?"
+- n: 10
+  who: "马克"
+  h: "对，对，对！"
+  py: "Duì, duì, duì!"
+  fr: "Oui, oui, oui !"
+  en: "Yes, yes, yes!"
+- n: 11
+  who: "司机"
+  h: "好！你坐飞机去哪儿？"
+  py: "Hǎo! Nǐ zuò fēijī qù nǎr?"
+  fr: "Très bien ! Vous prenez l'avion pour où ?"
+  en: "Great! Where are you flying to?"
+- n: 12
+  who: "马克"
+  h: "飞机？对不起，我听不懂……您能再说吗？"
+  py: "Fēijī? Duìbuqǐ, wǒ tīng bu dǒng… nín néng zài shuō ma?"
+  fr: "L'avion ? Pardon, je ne comprends pas… Vous pouvez répéter ?"
+  en: "Plane? Sorry, I don't understand… Can you say that again?"
+- n: 13
+  who: "司机"
+  h: "飞机！机场！"
+  py: "Fēijī! Jīchǎng!"
+  fr: "L'avion ! L'aéroport !"
+  en: "Plane! Airport!"
+- n: 14
+  who: "马克"
+  h: "不，不！我要回家！可以吗？"
+  py: "Bù, bù! Wǒ yào huí jiā! Kěyǐ ma?"
+  fr: "Non, non ! Je veux rentrer chez moi ! C'est possible ?"
+  en: "No, no! I want to go home! Is that OK?"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**会** huì « savoir faire » quelque chose qu'on a appris : une langue, la conduite, la cuisine. 你会说汉语吗？ — 会。/ 不会。"
+  en: "**会** huì \"can\" for something you have learned: a language, driving, cooking. 你会说汉语吗？ — 会。/ 不会。"
+- n: 2
+  line: 2
+  topic: vocab
+  fr: "**一点儿** yìdiǎnr « un peu » suit le verbe : 会一点儿, 喝一点儿茶 « boire un peu de thé »."
+  en: "**一点儿** yìdiǎnr \"a little\" follows the verb: 会一点儿, 喝一点儿茶 \"drink a little tea\"."
+- n: 3
+  line: 3
+  topic: grammar
+  fr: "说得很好 « (vous) parlez très bien » : 得 de relie le verbe à l'appréciation. Retenez la formule, la leçon 32 l'explique."
+  en: "说得很好 \"(you) speak very well\": 得 de links the verb to the comment on it. Learn it as a phrase for now; lesson 32 explains it."
+- n: 4
+  line: 12
+  topic: grammar
+  fr: "听不懂 tīng bu dǒng, litt. « écouter-pas-comprendre » : on entend, mais on ne comprend pas. La phrase la plus utile de la leçon !"
+  en: "听不懂 tīng bu dǒng, lit. \"listen-not-understand\": you hear it but don't get it. The most useful phrase in this lesson!"
+- n: 5
+  line: 12
+  topic: grammar
+  fr: "**能** néng « pouvoir » parce que les circonstances le permettent ; 会 parce qu'on a appris. 我会开车，今天不能开 « je sais conduire, mais aujourd'hui je ne peux pas »."
+  en: "**能** néng \"can\" because circumstances allow it; 会 because you have learned how. 我会开车，今天不能开 \"I can drive, but not today\"."
+- n: 6
+  line: 14
+  topic: grammar
+  fr: "**可以** kěyǐ demande ou donne la permission. En fin de phrase, 可以吗？ « c'est possible ? » rend toute demande polie."
+  en: "**可以** kěyǐ asks for or gives permission. At the end, 可以吗？ \"is that OK?\" makes any request polite."
+words:
+- {w: "得", py: "de", fr: "(particule après le verbe)", en: "(particle after a verb)"}
+- {w: "会", py: "huì", fr: "savoir (faire)", en: "can, to know how to"}
+- {w: "说", py: "shuō", fr: "parler, dire", en: "to speak, to say"}
+- {w: "一点儿", py: "yìdiǎnr", fr: "un peu", en: "a little"}
+- {w: "听", py: "tīng", fr: "écouter", en: "to listen"}
+- {w: "懂", py: "dǒng", fr: "comprendre", en: "to understand"}
+- {w: "可以", py: "kěyǐ", fr: "pouvoir (permission)", en: "may, can"}
+- {w: "能", py: "néng", fr: "pouvoir", en: "can, to be able to"}
+- {w: "飞机", py: "fēijī", fr: "avion", en: "plane"}
+- {w: "机场", py: "jīchǎng", fr: "aéroport", en: "airport"}
+- {w: "工作", py: "gōngzuò", fr: "travailler ; travail", en: "to work; work"}
+- {w: "写", py: "xiě", fr: "écrire", en: "to write"}
+- {w: "汉字", py: "hànzì", fr: "caractère chinois", en: "Chinese character"}
+- {w: "再", py: "zài", fr: "de nouveau", en: "again"}
+- {w: "回", py: "huí", fr: "rentrer, retourner", en: "to go back"}
+- {w: "法语", py: "fǎyǔ", fr: "français (langue)", en: "French (language)"}
+exercise:
+  translate:
+  - {h: "我会说一点儿汉语。", py: "Wǒ huì shuō yìdiǎnr Hànyǔ.", fr: "Je parle un peu chinois.", en: "I speak a little Chinese."}
+  - {h: "你会开车吗？", py: "Nǐ huì kāichē ma?", fr: "Tu sais conduire ?", en: "Can you drive?"}
+  - {h: "明天我不能来。", py: "Míngtiān wǒ bù néng lái.", fr: "Je ne peux pas venir demain.", en: "I can't come tomorrow."}
+  - {h: "我可以坐这儿吗？", py: "Wǒ kěyǐ zuò zhèr ma?", fr: "Je peux m'asseoir ici ?", en: "May I sit here?"}
+  choose:
+  - {h: "他＿＿说法语吗？他是法国人！", opts: ["会", "在", "要"], a: "会", py: "Tā huì shuō fǎyǔ ma? Tā shì Fǎguó rén!", fr: "Il parle français ? Il est français !", en: "Does he speak French? He's French!"}
+  - {h: "对不起，我听不＿＿。", opts: ["会", "懂", "好"], a: "懂", py: "Duìbuqǐ, wǒ tīng bu dǒng.", fr: "Pardon, je ne comprends pas.", en: "Sorry, I don't understand."}
+  - {h: "您能＿＿说吗？", opts: ["也", "再", "还"], a: "再", py: "Nín néng zài shuō ma?", fr: "Vous pouvez répéter ?", en: "Can you say that again?"}
+  - {h: "你会写＿＿吗？", opts: ["名", "汉语", "汉字"], a: "汉字", py: "Nǐ huì xiě hànzì ma?", fr: "Tu sais écrire les caractères ?", en: "Can you write characters?"}

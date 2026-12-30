@@ -1,0 +1,158 @@
+id: 57
+slug: chunjie-kuai-dao-le
+title: "春节快到了"
+title_py: "Chūnjié kuài dào le"
+title_fr: "Le Nouvel An approche"
+title_en: "Spring Festival is near"
+status: draft
+setting:
+  fr: "Fin janvier. Les bureaux se vident. Xiaoyu a une proposition pour Marc."
+  en: "Late January. The offices are emptying. Xiaoyu has an invitation for Marc."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，公司里怎么没有人了？"
+  py: "Xiǎoyǔ, gōngsī lǐ zěnme méiyǒu rén le?"
+  fr: "Xiaoyu, pourquoi n'y a-t-il plus personne au bureau ?"
+  en: "Xiaoyu, why's there nobody in the office?"
+- n: 2
+  who: "小雨"
+  h: "春节快到了，大家都回老家过年了。"
+  py: "Chūnjié kuài dào le, dàjiā dōu huí lǎojiā guònián le."
+  fr: "Le Nouvel An approche, tout le monde est rentré au pays."
+  en: "Spring Festival's coming, everyone's gone home for New Year."
+- n: 3
+  who: "马克"
+  h: "张伟呢？"
+  py: "Zhāng Wěi ne?"
+  fr: "Et Zhang Wei ?"
+  en: "What about Zhang Wei?"
+- n: 4
+  who: "小雨"
+  h: "他抢了三天，才买到回上海的高铁票！"
+  py: "Tā qiǎngle sān tiān, cái mǎi dào huí Shànghǎi de gāotiě piào!"
+  fr: "Il s'est battu trois jours pour avoir un billet de TGV pour Shanghai !"
+  en: "It took him three days' fighting to get a high-speed ticket to Shanghai!"
+- n: 5
+  who: "马克"
+  h: "票这么难买，为什么一定要回去？"
+  py: "Piào zhème nán mǎi, wèishénme yí dìng yào huí qù?"
+  fr: "Si c'est si dur d'avoir un billet, pourquoi tiennent-ils tant à rentrer ?"
+  en: "If tickets are so hard to get, why must they go back?"
+- n: 6
+  who: "小雨"
+  h: "不管多远，不管多累，除夕都要跟家人团圆。这是传统。"
+  py: "Bùguǎn duōyuǎn, bùguǎn duō lèi, Chúxī dōu yào gēn jiārén tuányuán. Zhè shì chuántǒng."
+  fr: "Peu importe la distance, peu importe la fatigue, le soir du réveillon on se réunit en famille. C'est la tradition."
+  en: "However far, however tired, you spend New Year's Eve with your family. It's tradition."
+- n: 7
+  who: "马克"
+  h: "那我只能一个人过年了……"
+  py: "Nà wǒ zhǐ néng yígèrén guònián le…"
+  fr: "Alors je le passerai tout seul…"
+  en: "Then I'll have to spend it alone…"
+- n: 8
+  who: "小雨"
+  h: "不行！你必须来我家！不管你说什么，我都不听！"
+  py: "Bùxíng! Nǐ bìxū lái wǒ jiā! Bùguǎn nǐ shuō shénme, wǒ dōu bù tīng!"
+  fr: "Pas question ! Tu viens chez moi ! Dis ce que tu veux, je n'écoute pas !"
+  en: "No way! You must come to my place! Whatever you say, I'm not listening!"
+- n: 9
+  who: "马克"
+  h: "太好了，谢谢你！我应该做什么？"
+  py: "Tài hǎo le, xièxie nǐ! Wǒ yīnggāi zuò shénme?"
+  fr: "Génial, merci ! Qu'est-ce que je dois faire ?"
+  en: "Great, thank you! What should I do?"
+- n: 10
+  who: "小雨"
+  h: "先跟我一起打扫房间，再把这个“福”字贴在门上。"
+  py: "Xiān gēn wǒ yìqǐ dǎsǎo fángjiān, zài bǎ zhège “fú” zì tiē zài mén shàng."
+  fr: "D'abord m'aider à faire le ménage, puis coller ce caractère « bonheur » sur la porte."
+  en: "First help me clean, then stick this \"fortune\" character on the door."
+- n: 11
+  who: "马克"
+  h: "好，贴好了！"
+  py: "Hǎo, tiē hǎo le!"
+  fr: "Voilà, c'est collé !"
+  en: "Right, done!"
+- n: 12
+  who: "小雨"
+  h: "马克，你贴倒了！……不过，没错！"
+  py: "Mǎkè, nǐ tiē dào le!… Búguò, méicuò!"
+  fr: "Marc, tu l'as mis à l'envers ! … Mais c'est parfait !"
+  en: "Marc, it's upside down! …But that's right!"
+- n: 13
+  who: "马克"
+  h: "为什么倒了也没错？"
+  py: "Wèishénme dàole yě méicuò?"
+  fr: "Pourquoi c'est bien, à l'envers ?"
+  en: "Why's upside down right?"
+- n: 14
+  who: "小雨"
+  h: "因为“福倒了”，听起来就是“福到了”！"
+  py: "Yīnwèi “fú dào le”, tīngqǐlái jiù shì “fú dào le”!"
+  fr: "Parce que « le bonheur est renversé » sonne comme « le bonheur est arrivé » !"
+  en: "Because \"fortune is upside down\" sounds like \"fortune has arrived\"!"
+notes:
+- n: 1
+  line: 6
+  topic: grammar
+  fr: "**不管** + mot interrogatif (ou alternative) + **都** : « peu importe…, quel que soit… ». 不管多远…都… Il faut une vraie question après 不管 : 不管**谁**, 不管**下不下雨**."
+  en: "**不管** + question word (or alternative) + **都**: \"no matter…\". 不管多远…都… A real question must follow 不管: 不管**谁**, 不管**下不下雨**."
+- n: 2
+  line: 14
+  topic: pron
+  fr: "倒 dào « à l'envers » et 到 dào « arriver » se prononcent pareil : 福倒了 = 福到了. D'où tous ces 福 collés la tête en bas."
+  en: "倒 dào \"upside down\" and 到 dào \"arrive\" sound the same: 福倒了 = 福到了. Hence all the 福 stuck on doors head down."
+- n: 3
+  line: 14
+  topic: grammar
+  fr: "Verbe + **起来** « à le faire, on trouve que… » : 听起来 « à l'entendre », 看起来 « à le voir, on dirait », 吃起来 « au goût »."
+  en: "Verb + **起来** \"when you…, it seems\": 听起来 \"sounds\", 看起来 \"looks\", 吃起来 \"tastes\"."
+- n: 4
+  line: 4
+  topic: grammar
+  fr: "三天**才**买到 : 才 marque l'effort et le retard (L52 n.2)."
+  en: "三天**才**买到: 才 shows effort and delay (L52 n.2)."
+- n: 5
+  line: 2
+  topic: culture
+  fr: "春运 chūnyùn, le grand retour du Nouvel An, est la plus grande migration annuelle du monde : des milliards de trajets en quarante jours."
+  en: "春运 chūnyùn, the New Year travel rush, is the largest yearly migration on earth: billions of trips in forty days."
+words:
+- {w: "春节", py: "chūnjié", fr: "Nouvel An chinois", en: "Spring Festival"}
+- {w: "过年", py: "guònián", fr: "fêter le Nouvel An", en: "to celebrate New Year"}
+- {w: "不管", py: "bùguǎn", fr: "peu importe", en: "no matter"}
+- {w: "老家", py: "lǎojiā", fr: "pays natal, région d'origine", en: "home town"}
+- {w: "抢", py: "qiǎng", fr: "s'arracher", en: "to grab, to snatch"}
+- {w: "高铁", py: "gāotiě", fr: "TGV", en: "high-speed train"}
+- {w: "打扫", py: "dǎsǎo", fr: "faire le ménage", en: "to clean"}
+- {w: "贴", py: "tiē", fr: "coller", en: "to stick"}
+- {w: "福", py: "fú", fr: "bonheur, bonne fortune", en: "good fortune"}
+- {w: "倒", py: "dào", fr: "à l'envers", en: "upside down"}
+- {w: "传统", py: "chuántǒng", fr: "tradition", en: "tradition"}
+- {w: "团圆", py: "tuányuán", fr: "se réunir en famille", en: "to reunite"}
+- {w: "除夕", py: "Chúxī", fr: "réveillon du Nouvel An", en: "New Year's Eve"}
+- {w: "多远", py: "duōyuǎn", fr: "à quelle distance", en: "how far"}
+- {w: "必须", py: "bìxū", fr: "devoir absolument", en: "must"}
+- {w: "祝", py: "zhù", fr: "souhaiter", en: "to wish"}
+- {w: "新年", py: "xīnnián", fr: "nouvelle année", en: "New Year"}
+- {w: "家人", py: "jiārén", fr: "famille", en: "family members"}
+- {w: "不过", py: "búguò", fr: "cependant", en: "however"}
+- {w: "听起来", py: "tīngqǐlái", fr: "à l'oreille, ça sonne", en: "to sound like"}
+- {w: "没错", py: "méicuò", fr: "c'est juste", en: "that's right"}
+- {w: "不行", py: "bùxíng", fr: "pas question", en: "no way"}
+- {w: "跑步", py: "pǎobù", fr: "courir", en: "to run, to jog"}
+- {w: "快乐", py: "kuàilè", fr: "joyeux", en: "happy"}
+- {w: "老", py: "lǎo", fr: "vieux", en: "old"}
+exercise:
+  translate:
+  - {h: "不管天气怎么样，他每天都跑步。", py: "Bùguǎn tiānqì zěnmeyàng, tā měitiān dōu pǎobù.", fr: "Quel que soit le temps, il court tous les jours.", en: "Whatever the weather, he runs every day."}
+  - {h: "你看起来很累。", py: "Nǐ kàn qǐlai hěn lèi.", fr: "Tu as l'air fatigué.", en: "You look tired."}
+  - {h: "祝你新年快乐！", py: "Zhù nǐ xīnnián kuàilè!", fr: "Bonne année !", en: "Happy New Year!"}
+  - {h: "我们放七天假。", py: "Wǒmen fàng qī tiān jiǎ.", fr: "Nous avons sept jours de congé.", en: "We have seven days off."}
+  choose:
+  - {h: "＿＿多忙，他都给妈妈打电话。", opts: ["只要", "虽然", "不管"], a: "不管", py: "Bùguǎn duō máng, tā dōu gěi māma dǎ diànhuà.", fr: "Aussi occupé soit-il, il téléphone à sa mère.", en: "However busy he is, he calls his mum."}
+  - {h: "这首歌听＿＿很老。", opts: ["上去了", "出来", "起来"], a: "起来", py: "Zhè shǒu gē tīngqǐlái hěn lǎo.", fr: "Cette chanson a l'air ancienne.", en: "This song sounds old."}
+  - {h: "不管谁来，我＿＿高兴。", opts: ["都", "就", "才"], a: "都", py: "Bùguǎn shéi lái, wǒ dōu gāoxìng.", fr: "Peu importe qui vient, je suis content.", en: "Whoever comes, I'm happy."}
+  - {h: "我把照片＿＿在墙上了。", opts: ["倒", "贴", "抢"], a: "贴", py: "Wǒ bǎ zhàopiàn tiē zài qiáng shàng le.", fr: "J'ai collé la photo au mur.", en: "I stuck the photo on the wall."}

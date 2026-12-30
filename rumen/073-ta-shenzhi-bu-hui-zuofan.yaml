@@ -1,0 +1,145 @@
+id: 73
+slug: ta-shenzhi-bu-hui-zuofan
+title: "他甚至不会做饭"
+title_py: "Tā shènzhì bú huì zuòfàn"
+title_fr: "Il ne sait même pas cuisiner"
+title_en: "He can't even cook"
+status: draft
+setting:
+  fr: "Anniversaire de Xiaoyu. Chen Ming, cuisinier, a une main bandée. C'est Marc qui fera le dîner."
+  en: "Xiaoyu's birthday. Chen Ming, the chef, has a bandaged hand. Marc will be making dinner."
+lines:
+- n: 1
+  who: "陈明"
+  h: "我的手受伤了，今天你来做饭吧。"
+  py: "Wǒ de shǒu shòushāng le, jīntiān nǐ lái zuòfàn ba."
+  fr: "Je me suis blessé à la main, c'est toi qui cuisines aujourd'hui."
+  en: "I've hurt my hand. You cook today."
+- n: 2
+  who: "马克"
+  h: "我？！我甚至不会煮面条，何况做四个菜！"
+  py: "Wǒ?! Wǒ shènzhì bú huì zhǔ miàntiáo, hékuàng zuò sì ge cài!"
+  fr: "Moi ?! Je ne sais même pas cuire des nouilles, alors quatre plats !"
+  en: "Me?! I can't even boil noodles, let alone cook four dishes!"
+- n: 3
+  who: "陈明"
+  h: "别怕，我指挥。先切葱，要细一点儿。"
+  py: "Bié pà, wǒ zhǐhuī. Xiān qiē cōng, yào xì yìdiǎnr."
+  fr: "N'aie pas peur, je dirige. D'abord, coupe la ciboule, bien fin."
+  en: "Don't worry, I'll direct. First cut the spring onions, nice and thin."
+- n: 4
+  who: "马克"
+  h: "切好了。"
+  py: "Qiē hǎo le."
+  fr: "C'est coupé."
+  en: "Done."
+- n: 5
+  who: "陈明"
+  h: "这么粗？！……好吧。放油，开火。"
+  py: "Zhème cū?!… Hǎo ba. Fàng yóu, kāihuǒ."
+  fr: "Aussi gros ?! … Bon. Mets l'huile, allume le feu."
+  en: "That thick?! …OK. Add oil, turn on the heat."
+- n: 6
+  who: "马克"
+  h: "然后呢？"
+  py: "Ránhòu ne?"
+  fr: "Et après ?"
+  en: "Then what?"
+- n: 7
+  who: "陈明"
+  h: "等油热了，把肉放进去炒。快炒！快！"
+  py: "Děng yóu rè le, bǎ ròu fàng jìnqù chǎo. Kuài chǎo! Kuài!"
+  fr: "Quand l'huile est chaude, mets la viande et fais sauter. Vite !"
+  en: "When the oil's hot, put the meat in and stir-fry. Quick! Quick!"
+- n: 8
+  who: "马克"
+  h: "陈明，有烟！"
+  py: "Chén Míng, yǒu yān!"
+  fr: "Chen Ming, il y a de la fumée !"
+  en: "Chen Ming, there's smoke!"
+- n: 9
+  who: "陈明"
+  h: "关火，关火！……都糊了。连锅也糊了。"
+  py: "Guānhuǒ, guānhuǒ!… Dōu hú le. Lián guō yě hú le."
+  fr: "Éteins, éteins ! … Tout est brûlé. Même le wok."
+  en: "Turn it off! …It's all burnt. Even the wok."
+- n: 10
+  who: "小雨"
+  h: "我回来了！什么味儿？"
+  py: "Wǒ huílai le! Shénme wèir?"
+  fr: "Me voilà ! C'est quoi, cette odeur ?"
+  en: "I'm home! What's that smell?"
+- n: 11
+  who: "马克"
+  h: "生日快乐！这是我们给你的惊喜……"
+  py: "Shēngrì kuàilè! Zhè shì wǒmen gěi nǐ de jīngxǐ…"
+  fr: "Joyeux anniversaire ! C'est notre surprise…"
+  en: "Happy birthday! This is our surprise…"
+- n: 12
+  who: "小雨"
+  h: "陈明，你是厨师，甚至你也做失败了？"
+  py: "Chén Míng, nǐ shì chúshī, shènzhì nǐ yě zuò shībài le?"
+  fr: "Chen Ming, tu es cuisinier, et même toi, tu as raté ?"
+  en: "Chen Ming, you're a chef. Even you failed?"
+- n: 13
+  who: "陈明"
+  h: "不是我！……我已经叫外卖了。"
+  py: "Bú shì wǒ!… Wǒ yǐjīng jiào wàimài le."
+  fr: "Ce n'est pas moi ! … J'ai déjà commandé des plats."
+  en: "It wasn't me! …I've already ordered a takeaway."
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**甚至** shènzhì « même, jusqu'à » : plus fort que 连…都 (L47 n.1), et qui peut s'y ajouter : 甚至连我都知道."
+  en: "**甚至** shènzhì \"even\": stronger than 连…都 (L47 n.1), and can be added to it: 甚至连我都知道."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "…，**何况** hékuàng … « alors a fortiori… » : 大人都不会，何况小孩 « les adultes ne savent pas, alors un enfant ! »."
+  en: "…，**何况** hékuàng … \"let alone…\": 大人都不会，何况小孩 \"adults can't do it, let alone a child\"."
+- n: 3
+  line: 7
+  topic: grammar
+  fr: "**等** + événement + (就)… : « quand… (sera arrivé) ». 等油热了 « une fois l'huile chaude »."
+  en: "**等** + event + (就)…: \"when… (has happened)\". 等油热了 \"once the oil's hot\"."
+- n: 4
+  line: 3
+  topic: vocab
+  fr: "Les verbes de la cuisine : 切 couper, 炒 sauter, 煮 bouillir, 炸 zhá frire, 烤 rôtir."
+  en: "Kitchen verbs: 切 cut, 炒 stir-fry, 煮 boil, 炸 zhá deep-fry, 烤 roast."
+words:
+- {w: "甚至", py: "shènzhì", fr: "même", en: "even"}
+- {w: "何况", py: "hékuàng", fr: "à plus forte raison", en: "let alone"}
+- {w: "切", py: "qiē", fr: "couper", en: "to cut"}
+- {w: "刀", py: "dāo", fr: "couteau", en: "knife"}
+- {w: "受伤", py: "shòushāng", fr: "se blesser", en: "to be injured"}
+- {w: "锅", py: "guō", fr: "casserole, wok", en: "wok, pan"}
+- {w: "油", py: "yóu", fr: "huile", en: "oil"}
+- {w: "葱", py: "cōng", fr: "ciboule", en: "spring onion"}
+- {w: "炒", py: "chǎo", fr: "sauter (au wok)", en: "to stir-fry"}
+- {w: "煮", py: "zhǔ", fr: "faire bouillir", en: "to boil"}
+- {w: "糊", py: "hú", fr: "brûlé", en: "burnt"}
+- {w: "烟", py: "yān", fr: "fumée ; cigarette", en: "smoke; cigarette"}
+- {w: "酱油", py: "jiàngyóu", fr: "sauce de soja", en: "soy sauce"}
+- {w: "勺", py: "sháo", fr: "cuillère", en: "spoon"}
+- {w: "指挥", py: "zhǐhuī", fr: "diriger", en: "to direct"}
+- {w: "外卖", py: "wàimài", fr: "plat à emporter", en: "takeaway"}
+- {w: "惊喜", py: "jīngxǐ", fr: "(bonne) surprise", en: "surprise"}
+- {w: "失败", py: "shībài", fr: "échouer", en: "to fail"}
+- {w: "粗", py: "cū", fr: "grossier, épais", en: "thick"}
+- {w: "细", py: "xì", fr: "fin", en: "thin"}
+- {w: "关火", py: "guānhuǒ", fr: "éteindre le feu", en: "to turn off the heat"}
+- {w: "味儿", py: "wèir", fr: "odeur, goût", en: "smell, taste"}
+- {w: "开火", py: "kāihuǒ", fr: "allumer le feu", en: "to turn on the heat"}
+exercise:
+  translate:
+  - {h: "他很忙，甚至没有时间睡觉。", py: "Tā hěn máng, shènzhì méiyǒu shíjiān shuìjiào.", fr: "Il est très occupé, il n'a même pas le temps de dormir.", en: "He's so busy he doesn't even have time to sleep."}
+  - {h: "汤里再放一勺酱油。", py: "Tāng lǐ zài fàng yì sháo jiàngyóu.", fr: "Rajoute une cuillère de sauce de soja dans la soupe.", en: "Add another spoonful of soy sauce to the soup."}
+  - {h: "等你来了，我们再吃。", py: "Děng nǐ lái le, wǒmen zài chī.", fr: "On mangera quand tu seras là.", en: "We'll eat when you get here."}
+  - {h: "小心，刀很快！", py: "Xiǎoxīn, dāo hěn kuài!", fr: "Attention, le couteau coupe bien !", en: "Careful, the knife's sharp!"}
+  choose:
+  - {h: "老师都不认识这个字，＿＿我呢！", opts: ["甚至", "何况", "除了"], a: "何况", py: "Lǎoshī dōu bú rènshi zhège zì, hékuàng wǒ ne!", fr: "Même le professeur ne connaît pas ce caractère, alors moi !", en: "Even the teacher doesn't know this character, let alone me!"}
+  - {h: "鸡蛋要＿＿十分钟。", opts: ["切", "煮", "抽"], a: "煮", py: "Jīdàn yào zhǔ shí fēnzhōng.", fr: "Il faut faire cuire l'œuf dix minutes.", en: "Boil the egg for ten minutes."}
+  - {h: "今天太累了，叫＿＿吧。", opts: ["外卖", "蜡烛", "惊喜"], a: "外卖", py: "Jīntiān tài lèi le, jiào wàimài ba.", fr: "Je suis trop fatigué, commandons à emporter.", en: "I'm too tired, let's order a takeaway."}
+  - {h: "菜＿＿了，不能吃了。", opts: ["糊", "粗", "湿"], a: "糊", py: "Cài hú le, bù néng chī le.", fr: "Le plat est brûlé, on ne peut plus le manger.", en: "The food's burnt, we can't eat it."}

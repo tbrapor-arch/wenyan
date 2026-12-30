@@ -1,0 +1,152 @@
+id: 20
+slug: beijing-bi-bali-da
+title: "北京比巴黎大"
+title_py: "Běijīng bǐ Bālí dà"
+title_fr: "Pékin est plus grand que Paris"
+title_en: "Beijing is bigger than Paris"
+status: draft
+setting:
+  fr: "Dimanche, dans le bus pour la Grande Muraille. Deux heures de route : de quoi comparer Pékin et Paris."
+  en: "Sunday, on the bus to the Great Wall. Two hours on the road: time to compare Beijing and Paris."
+lines:
+- n: 1
+  who: "马克"
+  h: "这个公交车要坐多少时间？"
+  py: "Zhège gōngjiāochē yào zuò duōshao shíjiān?"
+  fr: "Il y en a pour combien de temps, avec ce bus ?"
+  en: "How long does this bus take?"
+- n: 2
+  who: "小雨"
+  h: "两个小时。"
+  py: "Liǎng ge xiǎoshí."
+  fr: "Deux heures."
+  en: "Two hours."
+- n: 3
+  who: "马克"
+  h: "两个小时，还在北京？"
+  py: "Liǎng ge xiǎoshí, hái zài Běijīng?"
+  fr: "Deux heures, et on est encore à Pékin ?"
+  en: "Two hours, and we're still in Beijing?"
+- n: 4
+  who: "小雨"
+  h: "对啊！北京比巴黎大得多。"
+  py: "Duì a! Běijīng bǐ Bālí dà de duō."
+  fr: "Eh oui ! Pékin est beaucoup plus grand que Paris."
+  en: "Yes! Beijing is much bigger than Paris."
+- n: 5
+  who: "马克"
+  h: "北京人也比巴黎人多。"
+  py: "Běijīng rén yě bǐ Bālí rén duō."
+  fr: "Et il y a plus de Pékinois que de Parisiens."
+  en: "And there are more Beijingers than Parisians."
+- n: 6
+  who: "小雨"
+  h: "可是巴黎比北京漂亮吧？"
+  py: "Kěshì Bālí bǐ Běijīng piàoliang ba?"
+  fr: "Mais Paris est plus beau que Pékin, non ?"
+  en: "But Paris is prettier than Beijing, isn't it?"
+- n: 7
+  who: "马克"
+  h: "我觉得里昂更漂亮。"
+  py: "Wǒ juéde Lǐ'áng gèng piàoliang."
+  fr: "Moi, je trouve Lyon encore plus beau."
+  en: "I think Lyon is even prettier."
+- n: 8
+  who: "小雨"
+  h: "夏天呢？北京的夏天很热。"
+  py: "Xiàtiān ne? Běijīng de xiàtiān hěn rè."
+  fr: "Et l'été ? L'été à Pékin est très chaud."
+  en: "And summer? Beijing summers are very hot."
+- n: 9
+  who: "马克"
+  h: "巴黎没有北京那么热。"
+  py: "Bālí méiyǒu Běijīng nàme rè."
+  fr: "Il ne fait pas aussi chaud à Paris qu'à Pékin."
+  en: "Paris isn't as hot as Beijing."
+- n: 10
+  who: "小雨"
+  h: "你看，前面就是长城！"
+  py: "Nǐ kàn, qiánmiàn jiù shì Chángchéng!"
+  fr: "Regarde, la Muraille est juste devant !"
+  en: "Look, the Great Wall's right ahead!"
+- n: 11
+  who: "马克"
+  h: "哇，真大！比我大两千岁！"
+  py: "Wā, zhēn dà! Bǐ wǒ dà liǎng qiān suì!"
+  fr: "Waouh, elle est immense ! Elle a deux mille ans de plus que moi !"
+  en: "Wow, it's huge! It's two thousand years older than me!"
+- n: 12
+  who: "小雨"
+  h: "哈哈！今天人不太多吧？"
+  py: "Hāhā! Jīntiān rén bú tài duō ba?"
+  fr: "Ha ha ! Il n'y a pas trop de monde aujourd'hui, non ?"
+  en: "Ha ha! Not too crowded today, is it?"
+- n: 13
+  who: "马克"
+  h: "不太多？人比面包店的面包还多！"
+  py: "Bú tài duō? Rén bǐ miànbāo diàn de miànbāo hái duō!"
+  fr: "Pas trop de monde ? Il y a encore plus de gens que de pain dans une boulangerie !"
+  en: "Not too crowded? There are more people than loaves in a bakery!"
+- n: 14
+  who: "小雨"
+  h: "星期天，北京人都在家，游客都在长城上！"
+  py: "Xīngqītiān, Běijīng rén dōu zài jiā, yóukè dōu zài Chángchéng shàng!"
+  fr: "Le dimanche, les Pékinois sont tous chez eux, et les touristes, tous sur la Muraille !"
+  en: "On Sundays, Beijingers are all at home and tourists are all on the wall!"
+notes:
+- n: 1
+  line: 1
+  topic: vocab
+  fr: "**小时** xiǎoshí « heure » de durée, avec 个 : 两个小时 « deux heures », à distinguer de 两点 « deux heures (à l'horloge) » (L10 n.1)."
+  en: "**小时** xiǎoshí \"hour\" of duration, with 个: 两个小时 \"two hours\", not to be confused with 两点 \"two o'clock\" (L10 n.1)."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "A **比** B + adjectif : « A est plus… que B ». 北京比巴黎大. **Jamais 很** dans cette phrase ; pour « beaucoup plus », on ajoute **得多** à la fin."
+  en: "A **比** B + adjective: \"A is more… than B\". 北京比巴黎大. **Never 很** in this pattern; for \"much more\", add **得多** at the end."
+- n: 3
+  line: 7
+  topic: vocab
+  fr: "**更** gèng « encore plus » : 里昂更漂亮. Le terme de comparaison peut rester sous-entendu."
+  en: "**更** gèng \"even more\": 里昂更漂亮. What you compare with can be left unsaid."
+- n: 4
+  line: 9
+  topic: grammar
+  fr: "A **没有** B (**那么**) + adjectif : « A n'est pas aussi… que B ». C'est la négation habituelle de 比."
+  en: "A **没有** B (**那么**) + adjective: \"A is not as… as B\". This is the usual negative of 比."
+- n: 5
+  line: 11
+  topic: grammar
+  fr: "La différence vient après l'adjectif : 比我大两千岁 « deux mille ans de plus que moi », 比我大三岁 « trois ans de plus »."
+  en: "The difference goes after the adjective: 比我大两千岁 \"two thousand years older than me\", 比我大三岁 \"three years older\"."
+- n: 6
+  line: 13
+  topic: grammar
+  fr: "比…**还** hái + adjectif : « encore plus… que », pour exagérer."
+  en: "比…**还** hái + adjective: \"even more… than\", for exaggeration."
+words:
+- {w: "比", py: "bǐ", fr: "(comparaison) que ; comparer", en: "than; to compare"}
+- {w: "小时", py: "xiǎoshí", fr: "heure (durée)", en: "hour"}
+- {w: "公交车", py: "gōngjiāochē", fr: "bus", en: "bus"}
+- {w: "那么", py: "nàme", fr: "aussi, tellement", en: "so, that"}
+- {w: "更", py: "gèng", fr: "encore plus", en: "even more"}
+- {w: "面包", py: "miànbāo", fr: "pain", en: "bread"}
+- {w: "得多", py: "de duō", fr: "beaucoup (plus)", en: "much (more)"}
+- {w: "热", py: "rè", fr: "chaud", en: "hot"}
+- {w: "夏天", py: "xiàtiān", fr: "été", en: "summer"}
+- {w: "觉得", py: "juéde", fr: "trouver, penser que", en: "to think, to feel"}
+- {w: "哇", py: "wā", fr: "waouh", en: "wow"}
+- {w: "哈哈", py: "hāhā", fr: "ha ha", en: "ha ha"}
+- {w: "店", py: "diàn", fr: "magasin", en: "shop"}
+- {w: "上", py: "shàng", fr: "sur, dessus", en: "on, on top"}
+exercise:
+  translate:
+  - {h: "今天比昨天热。", py: "Jīntiān bǐ zuótiān rè.", fr: "Il fait plus chaud aujourd'hui qu'hier.", en: "It's hotter today than yesterday."}
+  - {h: "我姐姐比我大两岁。", py: "Wǒ jiějie bǐ wǒ dà liǎng suì.", fr: "Ma sœur a deux ans de plus que moi.", en: "My sister is two years older than me."}
+  - {h: "咖啡没有茶那么便宜。", py: "Kāfēi méiyǒu chá nàme piányi.", fr: "Le café n'est pas aussi bon marché que le thé.", en: "Coffee isn't as cheap as tea."}
+  - {h: "我觉得这本书更容易。", py: "Wǒ juéde zhè běn shū gèng róngyì.", fr: "Je trouve ce livre encore plus facile.", en: "I think this book is even easier."}
+  choose:
+  - {h: "地铁＿＿公交车快。", opts: ["离", "很", "比"], a: "比", py: "Dìtiě bǐ gōngjiāochē kuài.", fr: "Le métro est plus rapide que le bus.", en: "The metro is faster than the bus."}
+  - {h: "他没有我＿＿高。", opts: ["那么", "更", "得多"], a: "那么", py: "Tā méiyǒu wǒ nàme gāo.", fr: "Il n'est pas aussi grand que moi.", en: "He's not as tall as me."}
+  - {h: "上海比里昂大＿＿。", opts: ["很", "太", "得多"], a: "得多", py: "Shànghǎi bǐ Lǐ'áng dà de duō.", fr: "Shanghai est beaucoup plus grand que Lyon.", en: "Shanghai is much bigger than Lyon."}
+  - {h: "坐飞机要两个＿＿。", opts: ["分", "小时", "点"], a: "小时", py: "Zuò fēijī yào liǎng ge xiǎoshí.", fr: "En avion, il faut deux heures.", en: "It takes two hours by plane."}

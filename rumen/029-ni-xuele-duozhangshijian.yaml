@@ -1,0 +1,150 @@
+id: 29
+slug: ni-xuele-duozhangshijian
+title: "你学了多长时间？"
+title_py: "Nǐ xuéle duōzhǎngshíjiān?"
+title_fr: "Depuis combien de temps tu étudies ?"
+title_en: "How long have you studied?"
+status: draft
+setting:
+  fr: "Au bureau, un visiteur important s'étonne du chinois de Marc. Une photo circule."
+  en: "At the office, an important visitor is amazed by Marc's Chinese."
+names:
+- {w: "王经理", py: "Wáng jīnglǐ", fr: "M. Wang, le directeur", en: "Mr Wang, the manager"}
+lines:
+- n: 1
+  who: "王经理"
+  h: "你的汉语很流利！学了多长时间了？"
+  py: "Nǐ de Hànyǔ hěn liúlì! Xuéle duōzhǎngshíjiān le?"
+  fr: "Votre chinois est fluide ! Vous apprenez depuis combien de temps ?"
+  en: "Your Chinese is fluent! How long have you been learning?"
+- n: 2
+  who: "马克"
+  h: "学了三个月了。"
+  py: "Xuéle sān ge yuè le."
+  fr: "Depuis trois mois."
+  en: "For three months."
+- n: 3
+  who: "王经理"
+  h: "才三个月？真的吗？我儿子学英语学了十年，还不会说！"
+  py: "Cái sān ge yuè? Zhēnde ma? Wǒ érzi xué yīngyǔ xuéle shí nián, hái bú huì shuō!"
+  fr: "Trois mois seulement ? Vraiment ? Mon fils a étudié l'anglais dix ans et ne sait toujours pas parler !"
+  en: "Only three months? Really? My son studied English for ten years and still can't speak it!"
+- n: 4
+  who: "马克"
+  h: "哪里，哪里。我每天都练习。"
+  py: "Nǎli, nǎli. Wǒ měitiān dōu liànxí."
+  fr: "Vous êtes trop aimable. Je m'exerce tous les jours."
+  en: "You're too kind. I practise every day."
+- n: 5
+  who: "王经理"
+  h: "每天练习多长时间？"
+  py: "Měitiān liànxí duōzhǎngshíjiān?"
+  fr: "Combien de temps par jour ?"
+  en: "How long each day?"
+- n: 6
+  who: "马克"
+  h: "两个小时。"
+  py: "Liǎng ge xiǎoshí."
+  fr: "Deux heures."
+  en: "Two hours."
+- n: 7
+  who: "王经理"
+  h: "太好了！你来北京多长时间了？"
+  py: "Tài hǎo le! Nǐ lái Běijīng duōzhǎngshíjiān le?"
+  fr: "Formidable ! Et vous êtes à Pékin depuis combien de temps ?"
+  en: "Excellent! And how long have you been in Beijing?"
+- n: 8
+  who: "马克"
+  h: "学了三个月了。"
+  py: "Xuéle sān ge yuè le."
+  fr: "Depuis trois mois."
+  en: "I've been learning for three months."
+- n: 9
+  who: "王经理"
+  h: "……你喜欢北京吗？"
+  py: "… Nǐ xǐhuan Běijīng ma?"
+  fr: "… Vous aimez Pékin ?"
+  en: "…Do you like Beijing?"
+- n: 10
+  who: "马克"
+  h: "两个小时！"
+  py: "Liǎng ge xiǎoshí!"
+  fr: "Deux heures !"
+  en: "Two hours!"
+- n: 11
+  who: "王经理"
+  h: "小雨，他真的懂汉语吗？"
+  py: "Xiǎoyǔ, tā zhēnde dǒng Hànyǔ ma?"
+  fr: "Xiaoyu, il comprend vraiment le chinois ?"
+  en: "Xiaoyu, does he really understand Chinese?"
+- n: 12
+  who: "小雨"
+  h: "经理，他昨天晚上练习了五句话……"
+  py: "Jīnglǐ, tā zuótiān wǎnshang liànxíle wǔ jù huà…"
+  fr: "Monsieur, hier soir il s'est entraîné sur cinq phrases…"
+  en: "Sir, last night he practised five sentences…"
+- n: 13
+  who: "马克"
+  h: "糟糕！哪一句错了？"
+  py: "Zāogāo! Nǎ yí jù cuò le?"
+  fr: "Catastrophe ! Laquelle était fausse ?"
+  en: "Oh no! Which one was wrong?"
+- n: 14
+  who: "王经理"
+  h: "哈哈！这一句最好！"
+  py: "Hāhā! Zhè yí jù zuì hǎo!"
+  fr: "Ha ha ! Celle-ci est la meilleure !"
+  en: "Ha ha! That one's the best!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "La durée suit le verbe et 了 : 学了三个月 « (j')ai étudié trois mois » (c'est fini). Avec un **second 了** à la fin, cela continue : 学了三个月**了** « j'étudie depuis trois mois »."
+  en: "Duration follows the verb and 了: 学了三个月 \"studied for three months\" (finished). With a **second 了** at the end it is still going on: 学了三个月**了** \"have been studying for three months\"."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "Avec un objet, on répète souvent le verbe : 学英语学了十年 « (pour ce qui est d')étudier l'anglais, étudié dix ans ». On dit aussi 学了十年英语 (L27 n.3)."
+  en: "With an object the verb is often repeated: 学英语学了十年 \"studied English for ten years\". You can also say 学了十年英语 (L27 n.3)."
+- n: 3
+  line: 3
+  topic: grammar
+  fr: "**才** cái devant une quantité : « seulement, à peine ». Le parleur trouve que c'est peu."
+  en: "**才** cái before an amount: \"only\". The speaker finds it little."
+- n: 4
+  line: 7
+  topic: grammar
+  fr: "来北京多长时间了 : avec 来, l'action est instantanée ; la durée compte depuis l'arrivée, sans 了 après le verbe."
+  en: "来北京多长时间了: 来 is over in an instant, so the duration counts from the arrival, with no 了 after the verb."
+- n: 5
+  line: 14
+  topic: grammar
+  fr: "**最** zuì + adjectif : « le plus ». 最好 « le meilleur », 最难 « le plus difficile »."
+  en: "**最** zuì + adjective: \"the most\". 最好 \"best\", 最难 \"hardest\"."
+words:
+- {w: "多长时间", py: "duōzhǎngshíjiān", fr: "combien de temps", en: "how long"}
+- {w: "经理", py: "jīnglǐ", fr: "directeur", en: "manager"}
+- {w: "真的", py: "zhēnde", fr: "vraiment", en: "really"}
+- {w: "才", py: "cái", fr: "seulement", en: "only"}
+- {w: "每天", py: "měitiān", fr: "chaque jour", en: "every day"}
+- {w: "练习", py: "liànxí", fr: "s'exercer ; exercice", en: "to practise; exercise"}
+- {w: "流利", py: "liúlì", fr: "couramment", en: "fluent"}
+- {w: "年", py: "nián", fr: "an, année", en: "year"}
+- {w: "儿子", py: "érzi", fr: "fils", en: "son"}
+- {w: "英语", py: "yīngyǔ", fr: "anglais", en: "English"}
+- {w: "句", py: "jù", fr: "(classificateur des phrases)", en: "(measure word for sentences)"}
+- {w: "糟糕", py: "zāogāo", fr: "quelle catastrophe", en: "oh no, terrible"}
+- {w: "话", py: "huà", fr: "parole, phrase", en: "words, speech"}
+- {w: "最", py: "zuì", fr: "le plus", en: "most"}
+- {w: "睡", py: "shuì", fr: "dormir", en: "to sleep"}
+exercise:
+  translate:
+  - {h: "你等了多长时间？", py: "Nǐ děngle duōzhǎngshíjiān?", fr: "Tu as attendu combien de temps ?", en: "How long did you wait?"}
+  - {h: "我在这个公司工作了两年了。", py: "Wǒ zài zhège gōngsī gōngzuòle liǎng nián le.", fr: "Je travaille dans cette société depuis deux ans.", en: "I've worked at this company for two years."}
+  - {h: "这是我最喜欢的菜。", py: "Zhè shì wǒ zuì xǐhuan de cài.", fr: "C'est mon plat préféré.", en: "This is my favourite dish."}
+  - {h: "昨天我只睡了五个小时。", py: "Zuótiān wǒ zhǐ shuìle wǔ ge xiǎoshí.", fr: "Hier je n'ai dormi que cinq heures.", en: "I only slept five hours yesterday."}
+  choose:
+  - {h: "我学汉语学＿＿一年了。", opts: ["了", "过", "呢"], a: "了", py: "Wǒ xué Hànyǔ xuéle yì nián le.", fr: "J'apprends le chinois depuis un an.", en: "I've been learning Chinese for a year."}
+  - {h: "他＿＿三岁，已经会写字了！", opts: ["都", "就", "才"], a: "才", py: "Tā cái sān suì, yǐjīng huì xiě zì le!", fr: "Il n'a que trois ans et sait déjà écrire !", en: "He's only three and can already write!"}
+  - {h: "哪个汉字＿＿难？", opts: ["最", "很", "太"], a: "最", py: "Nǎge hànzì zuì nán?", fr: "Quel caractère est le plus difficile ?", en: "Which character is the hardest?"}
+  - {h: "你每天练习多长＿＿？", opts: ["时候", "小时", "时间"], a: "时间", py: "Nǐ měitiān liànxí duōzhǎngshíjiān?", fr: "Tu t'exerces combien de temps par jour ?", en: "How long do you practise each day?"}

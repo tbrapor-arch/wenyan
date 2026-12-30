@@ -1,0 +1,147 @@
+id: 68
+slug: xingkui-ni-tixing-wo
+title: "幸亏你提醒我"
+title_py: "Xìngkuī nǐ tíxǐng wǒ"
+title_fr: "Heureusement que tu m'as prévenu"
+title_en: "Good thing you reminded me"
+status: draft
+setting:
+  fr: "À l'aéroport. Lin Yue accompagne Marc : ce matin, le premier groupe de Français arrive. Parmi eux, sa mère."
+  en: "At the airport. Lin Yue is with Marc: the first French group lands this morning. His mother is one of them."
+lines:
+- n: 1
+  who: "林月"
+  h: "飞机几点到？"
+  py: "Fēijī jǐ diǎn dào?"
+  fr: "L'avion arrive à quelle heure ?"
+  en: "What time does the plane land?"
+- n: 2
+  who: "马克"
+  h: "十点。"
+  py: "Shí diǎn."
+  fr: "À dix heures."
+  en: "At ten."
+- n: 3
+  who: "林月"
+  h: "你再检查一下，万一提前了呢？"
+  py: "Nǐ zài jiǎnchá yíxià, wànyī tíqiánle ne?"
+  fr: "Vérifie encore, et s'il était en avance ?"
+  en: "Check again. What if it's early?"
+- n: 4
+  who: "马克"
+  h: "哎呀！航班提前了，九点二十就到了！"
+  py: "Āiyā! Hángbān tíqián le, jiǔ diǎn èr shí jiù dào le!"
+  fr: "Mince ! Le vol est en avance, il arrive à neuf heures vingt !"
+  en: "Oh no! The flight's early, it lands at nine twenty!"
+- n: 5
+  who: "林月"
+  h: "现在九点一刻，快！"
+  py: "Xiànzài jiǔ diǎn yíkè, kuài!"
+  fr: "Il est neuf heures et quart, vite !"
+  en: "It's a quarter past nine, quick!"
+- n: 6
+  who: "马克"
+  h: "幸亏你提醒我，否则我妈妈要自己坐地铁了！"
+  py: "Xìngkuī nǐ tíxǐng wǒ, fǒuzé wǒ māma yào zìjǐ zuò dìtiě le!"
+  fr: "Heureusement que tu me l'as rappelé, sinon ma mère aurait dû prendre le métro toute seule !"
+  en: "Good thing you reminded me, or my mum would've had to take the metro on her own!"
+- n: 7
+  who: "林月"
+  h: "我有点儿紧张。见到你妈妈，我应该握手还是拥抱？"
+  py: "Wǒ yǒudiǎnr jǐnzhāng. Jiàndào nǐ māma, wǒ yīnggāi wòshǒu háishi yōngbào?"
+  fr: "Je suis un peu nerveuse. Avec ta mère, je serre la main ou je la prends dans mes bras ?"
+  en: "I'm a bit nervous. When I meet your mum, should I shake hands or hug her?"
+- n: 8
+  who: "马克"
+  h: "法国人见面要亲脸。"
+  py: "Fǎguó rén jiànmiàn yào qīn liǎn."
+  fr: "En France, on se fait la bise."
+  en: "French people kiss on the cheek."
+- n: 9
+  who: "林月"
+  h: "亲脸？！我不敢！万一亲错了怎么办？"
+  py: "Qīn liǎn?! Wǒ bù gǎn! Wànyī qīn cuòle zěnme bàn?"
+  fr: "La bise ?! Je n'oserai jamais ! Et si je me trompe ?"
+  en: "On the cheek?! I wouldn't dare! What if I get it wrong?"
+- n: 10
+  who: "马克"
+  h: "别担心，她学了一句中文，练了一个月了。"
+  py: "Bié dānxīn, tā xuéle yí jù Zhōngwén, liànle yí ge yuè le."
+  fr: "Ne t'inquiète pas, elle a appris une phrase en chinois, elle la répète depuis un mois."
+  en: "Don't worry, she's learned a sentence in Chinese. She's been practising for a month."
+- n: 11
+  who: "马克妈妈"
+  h: "马克！你长胖了！这位是林月吧？"
+  py: "Mǎkè! Nǐ zhǎngpàng le! Zhè wèi shì Lín Yuè ba?"
+  fr: "Marc ! Tu as grossi ! Et voici Lin Yue, n'est-ce pas ?"
+  en: "Marc! You've put on weight! And this must be Lin Yue?"
+- n: 12
+  who: "林月"
+  h: "阿姨好！欢迎您来北京！"
+  py: "Āyí hǎo! Huānyíng nín lái Běijīng!"
+  fr: "Bonjour madame ! Bienvenue à Pékin !"
+  en: "Hello! Welcome to Beijing!"
+- n: 13
+  who: "马克妈妈"
+  h: "你好！认识你很高兴！……多少钱一斤？"
+  py: "Nǐ hǎo! Rènshi nǐ hěn gāoxìng!… Duōshao qián yì jīn?"
+  fr: "Bonjour ! Enchantée ! … C'est combien la livre ?"
+  en: "Hello! Pleased to meet you! …How much is a jin?"
+- n: 14
+  who: "马克"
+  h: "妈，你学了两句……"
+  py: "Mā, nǐ xuéle liǎng jù…"
+  fr: "Maman, tu as appris deux phrases…"
+  en: "Mum, that's two sentences you've learned…"
+notes:
+- n: 1
+  line: 6
+  topic: grammar
+  fr: "**幸亏** xìngkuī « heureusement que » : un malheur évité de justesse. Souvent suivi de **否则** ou 不然 : « …, sinon… »."
+  en: "**幸亏** xìngkuī \"luckily\": a narrow escape. Often followed by **否则** or 不然: \"…, otherwise…\"."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**万一** wànyī, litt. « un sur dix mille » : « et si jamais… ». On envisage le pire. 万一…怎么办？"
+  en: "**万一** wànyī, lit. \"one in ten thousand\": \"what if…\". You imagine the worst. 万一…怎么办？"
+- n: 3
+  line: 11
+  topic: pron
+  fr: "**长** se lit zhǎng quand il veut dire « grandir, pousser » : 长胖 « grossir », 长大 « grandir ». Et cháng pour « long »."
+  en: "**长** is read zhǎng when it means \"to grow\": 长胖 \"put on weight\", 长大 \"grow up\". And cháng for \"long\"."
+- n: 4
+  line: 11
+  topic: culture
+  fr: "你长胖了 « tu as grossi » se dit sans malice en Chine : tu as l'air en bonne santé. La mère de Marc a bien étudié."
+  en: "你长胖了 \"you've put on weight\" is said without malice in China: you look well. Marc's mother has done her homework."
+words:
+- {w: "幸亏", py: "xìngkuī", fr: "heureusement que", en: "luckily"}
+- {w: "万一", py: "wànyī", fr: "au cas où", en: "just in case"}
+- {w: "否则", py: "fǒuzé", fr: "sinon", en: "otherwise"}
+- {w: "提醒", py: "tíxǐng", fr: "rappeler", en: "to remind"}
+- {w: "航班", py: "hángbān", fr: "vol", en: "flight"}
+- {w: "提前", py: "tíqián", fr: "en avance", en: "ahead of time"}
+- {w: "拥抱", py: "yōngbào", fr: "serrer dans ses bras", en: "to hug"}
+- {w: "握手", py: "wòshǒu", fr: "serrer la main", en: "to shake hands"}
+- {w: "印象", py: "yìnxiàng", fr: "impression", en: "impression"}
+- {w: "充电", py: "chōngdiàn", fr: "recharger", en: "to charge"}
+- {w: "检查", py: "jiǎnchá", fr: "vérifier", en: "to check"}
+- {w: "亲", py: "qīn", fr: "embrasser", en: "to kiss"}
+- {w: "长胖", py: "zhǎngpàng", fr: "grossir", en: "to put on weight"}
+- {w: "一刻", py: "yíkè", fr: "un quart d'heure", en: "a quarter (hour)"}
+- {w: "练", py: "liàn", fr: "s'entraîner", en: "to practise"}
+- {w: "见到", py: "jiàndào", fr: "rencontrer", en: "to meet"}
+- {w: "够", py: "gòu", fr: "suffire", en: "enough"}
+- {w: "留下", py: "liúxià", fr: "laisser", en: "to leave (behind)"}
+- {w: "起不来", py: "qǐbulái", fr: "ne pas arriver à se lever", en: "can't get up"}
+exercise:
+  translate:
+  - {h: "幸亏我带了伞，否则就麻烦了。", py: "Xìngkuī wǒ dàile sǎn, fǒuzé jiù máfan le.", fr: "Heureusement que j'avais un parapluie, sinon j'étais mal.", en: "Luckily I had an umbrella, or I'd have been in trouble."}
+  - {h: "你多带点儿钱，万一不够呢？", py: "Nǐ duō dài diǎn'ér qián, wànyī bú gòu ne?", fr: "Prends un peu plus d'argent, au cas où.", en: "Take some more money, just in case."}
+  - {h: "请提醒我明天早上开会。", py: "Qǐng tíxǐng wǒ míngtiān zǎoshang kāihuì.", fr: "Rappelle-moi la réunion de demain matin.", en: "Remind me about tomorrow morning's meeting."}
+  - {h: "他给我留下了很好的印象。", py: "Tā gěi wǒ liúxiàle hěn hǎode yìnxiàng.", fr: "Il m'a fait très bonne impression.", en: "He made a very good impression on me."}
+  choose:
+  - {h: "＿＿没下雨，我没带伞。", opts: ["幸亏", "否则", "万一"], a: "幸亏", py: "Xìngkuī méi xiàyǔ, wǒ méi dài sǎn.", fr: "Heureusement qu'il n'a pas plu, je n'avais pas de parapluie.", en: "Luckily it didn't rain, I had no umbrella."}
+  - {h: "早点儿睡，＿＿明天起不来。", opts: ["幸亏", "否则", "即使"], a: "否则", py: "Zǎodiǎn'ér shuì, fǒuzé míngtiān qǐbulái.", fr: "Couche-toi tôt, sinon tu ne te lèveras pas demain.", en: "Go to bed early, or you won't get up tomorrow."}
+  - {h: "手机快没电了，我要＿＿。", opts: ["检查", "充电", "提前"], a: "充电", py: "Shǒujī kuài méi diàn le, wǒ yào chōngdiàn.", fr: "Mon téléphone n'a presque plus de batterie, je dois le charger.", en: "My phone's dying, I need to charge it."}
+  - {h: "小孩＿＿得真快！", opts: ["长{zhǎng}", "变", "成"], a: "长{zhǎng}", py: "Xiǎohái zhǎng de zhēn kuài!", fr: "Comme les enfants grandissent vite !", en: "Kids grow so fast!"}

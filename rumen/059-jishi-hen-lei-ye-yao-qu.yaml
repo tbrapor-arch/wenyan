@@ -1,0 +1,133 @@
+id: 59
+slug: jishi-hen-lei-ye-yao-qu
+title: "即使很累也要去"
+title_py: "Jíshǐ hěn lèi yě yào qù"
+title_fr: "Même fatigué, il faut y aller"
+title_en: "Even if tired, we go"
+status: draft
+setting:
+  fr: "Le cinquième jour de l'année. Marc a déjeuné et dîné chez les autres sans arrêt. Xiaoyu passe le prendre."
+  en: "The fifth day of the New Year. Marc has been eating at other people's homes non-stop. Xiaoyu comes to fetch him."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，快起来！今天去我舅舅家拜年！"
+  py: "Mǎkè, kuài qǐlai! Jīntiān qù wǒ jiùjiu jiā bàinián!"
+  fr: "Marc, debout ! Aujourd'hui, on va présenter nos vœux à mon oncle !"
+  en: "Marc, get up! We're visiting my uncle for New Year today!"
+- n: 2
+  who: "马克"
+  h: "还要去？！昨天去了三家，吃了五顿饭！"
+  py: "Hái yào qù?! Zuótiān qùle sān jiā, chīle wǔ dùn fàn!"
+  fr: "Encore ?! Hier on a fait trois maisons et mangé cinq fois !"
+  en: "Again?! Yesterday we did three houses and five meals!"
+- n: 3
+  who: "小雨"
+  h: "即使很累，也要去。舅舅等着你呢！"
+  py: "Jíshǐ hěn lèi, yě yào qù. Jiùjiu děngzhe nǐ ne!"
+  fr: "Même fatigué, il faut y aller. Mon oncle t'attend !"
+  en: "Even if you're tired, you have to go. My uncle's waiting for you!"
+- n: 4
+  who: "马克"
+  h: "我的胃很难受，裤子也紧了……"
+  py: "Wǒ de wèi hěn nánshòu, kùzi yě jǐn le…"
+  fr: "Mon estomac souffre, et mon pantalon me serre…"
+  en: "My stomach feels awful, and my trousers are tight…"
+- n: 5
+  who: "小雨"
+  h: "不去不礼貌。"
+  py: "Bú qù bù lǐmào."
+  fr: "Ne pas y aller serait impoli."
+  en: "It would be rude not to go."
+- n: 6
+  who: "马克"
+  h: "好吧……即使我不想吃，他们也会给我夹菜，对吗？"
+  py: "Hǎo ba… jíshǐ wǒ bù xiǎng chī, tā men yě huì gěi wǒ jiācài, duì ma?"
+  fr: "Bon… Même si je ne veux pas manger, ils me serviront, c'est ça ?"
+  en: "OK… Even if I don't want to eat, they'll fill my bowl, right?"
+- n: 7
+  who: "小雨"
+  h: "对！舅舅还会让你喝白酒。"
+  py: "Duì! Jiùjiu hái huì ràng nǐ hē báijiǔ."
+  fr: "Oui ! Et mon oncle te fera boire de l'alcool blanc."
+  en: "Yes! And my uncle will make you drink spirits."
+- n: 8
+  who: "马克"
+  h: "救命！我能不能拒绝？"
+  py: "Jiùmìng! Wǒ néng bù néng jùjué?"
+  fr: "Au secours ! Je peux refuser ?"
+  en: "Help! Can I refuse?"
+- n: 9
+  who: "小雨"
+  h: "你就说你在吃药。"
+  py: "Nǐ jiù shuō nǐ zài chī yào."
+  fr: "Dis que tu prends des médicaments."
+  en: "Just say you're on medication."
+- n: 10
+  who: "舅舅"
+  h: "马克！来，喝一杯！"
+  py: "Mǎkè! Lái, hē yì bēi!"
+  fr: "Marc ! Allez, un verre !"
+  en: "Marc! Come on, have a drink!"
+- n: 11
+  who: "马克"
+  h: "对不起，舅舅，我在吃药，不能喝酒。"
+  py: "Duìbuqǐ, jiùjiu, wǒ zài chī yào, bù néng hē jiǔ."
+  fr: "Désolé, mon oncle, je prends des médicaments, je ne peux pas boire."
+  en: "Sorry, uncle, I'm on medication, I can't drink."
+- n: 12
+  who: "舅舅"
+  h: "哦，病了？没关系！白酒就是药！"
+  py: "Ò, bìng le? Méi guānxi! Báijiǔ jiù shì yào!"
+  fr: "Oh, malade ? Ce n'est rien ! L'alcool blanc, c'est un médicament !"
+  en: "Oh, ill? No problem! Spirits are medicine!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**即使**… **也**… « même si…, quand même » : la condition n'y change rien. Pour un fait réel, 虽然…但是 (L33 n.1) ; 即使 envisage un cas."
+  en: "**即使**… **也**… \"even if…, still\": the condition changes nothing. For a real fact use 虽然…但是 (L33 n.1); 即使 imagines a case."
+- n: 2
+  line: 6
+  topic: grammar
+  fr: "他们**会**给我夹菜 : 会 exprime aussi ce qui va arriver, une quasi-certitude. 明天会下雨."
+  en: "他们**会**给我夹菜: 会 also says what is going to happen, near certainty. 明天会下雨."
+- n: 3
+  line: 5
+  topic: grammar
+  fr: "不去不礼貌 « (si on) n'y va pas, (c'est) impoli » : deux négations mises bout à bout."
+  en: "不去不礼貌 \"(if you) don't go, (it's) rude\": two negatives side by side."
+- n: 4
+  line: 6
+  topic: culture
+  fr: "夹菜 : l'hôte dépose les meilleurs morceaux dans votre bol. Un bol vide appelle à être rempli ; pour arrêter, laissez-en un peu."
+  en: "夹菜: the host puts the best pieces in your bowl. An empty bowl asks to be filled; to stop, leave a little."
+words:
+- {w: "即使", py: "jíshǐ", fr: "même si", en: "even if"}
+- {w: "拜年", py: "bàinián", fr: "présenter ses vœux", en: "to pay a New Year visit"}
+- {w: "舅舅", py: "jiùjiu", fr: "oncle maternel", en: "maternal uncle"}
+- {w: "白酒", py: "báijiǔ", fr: "alcool blanc", en: "white spirit"}
+- {w: "醉", py: "zuì", fr: "ivre", en: "drunk"}
+- {w: "礼貌", py: "lǐmào", fr: "politesse", en: "good manners"}
+- {w: "拒绝", py: "jùjué", fr: "refuser", en: "to refuse"}
+- {w: "胃", py: "wèi", fr: "estomac", en: "stomach"}
+- {w: "难受", py: "nánshòu", fr: "se sentir mal", en: "to feel awful"}
+- {w: "紧", py: "jǐn", fr: "serré", en: "tight"}
+- {w: "减肥", py: "jiǎnféi", fr: "maigrir", en: "to lose weight"}
+- {w: "假装", py: "jiǎzhuāng", fr: "faire semblant", en: "to pretend"}
+- {w: "最后", py: "zuìhòu", fr: "dernier ; enfin", en: "last; finally"}
+- {w: "只好", py: "zhǐhǎo", fr: "ne pouvoir que", en: "to have no choice but"}
+- {w: "夹菜", py: "jiācài", fr: "servir (avec les baguettes)", en: "to put food in someone's bowl"}
+- {w: "救命", py: "jiùmìng", fr: "au secours !", en: "help!"}
+- {w: "打车", py: "dǎchē", fr: "prendre un taxi", en: "to take a taxi"}
+exercise:
+  translate:
+  - {h: "即使下雪，我也骑车上班。", py: "Jíshǐ xiàxuě, wǒ yě qíchē shàngbān.", fr: "Même s'il neige, je vais travailler à vélo.", en: "Even if it snows, I cycle to work."}
+  - {h: "我最后只好打车回家。", py: "Wǒ zuìhòu zhǐhǎo dǎchē huíjiā.", fr: "Finalement, je n'ai pu que rentrer en taxi.", en: "In the end I had no choice but to take a taxi home."}
+  - {h: "他假装没看见我。", py: "Tā jiǎzhuāng méi kànjiàn wǒ.", fr: "Il a fait semblant de ne pas me voir.", en: "He pretended not to see me."}
+  - {h: "我想减肥，可是今天有蛋糕。", py: "Wǒ xiǎng jiǎnféi, kěshì jīntiān yǒu dàngāo.", fr: "Je veux maigrir, mais aujourd'hui il y a du gâteau.", en: "I want to lose weight, but there's cake today."}
+  choose:
+  - {h: "即使很贵，我＿＿要买。", opts: ["也", "就", "才"], a: "也", py: "Jíshǐ hěn guì, wǒ yě yào mǎi.", fr: "Même si c'est cher, je l'achèterai.", en: "Even if it's expensive, I'll buy it."}
+  - {h: "下次你＿＿更好！", opts: ["过", "在", "会"], a: "会", py: "Xiàcì nǐ huì gèng hǎo!", fr: "La prochaine fois, tu feras mieux !", en: "You'll do better next time!"}
+  - {h: "没有公交车了，我＿＿走路。", opts: ["只好", "实在", "即使"], a: "只好", py: "Méiyǒu gōngjiāochē le, wǒ zhǐhǎo zǒulù.", fr: "Il n'y avait plus de bus, j'ai dû marcher.", en: "There were no more buses, so I had to walk."}
+  - {h: "他喝＿＿了，别让他开车。", opts: ["完全", "紧", "醉"], a: "醉", py: "Tā hē zuì le, bié ràng tā kāichē.", fr: "Il est ivre, ne le laisse pas conduire.", en: "He's drunk, don't let him drive."}

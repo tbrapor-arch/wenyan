@@ -1,0 +1,100 @@
+id: 77
+kind: review
+slug: fuxi-shiyi
+title: "复习（十一）"
+title_py: "Fùxí (shíyī)"
+title_fr: "Révision 11"
+title_en: "Review 11"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Marc et Lin Yue annoncent la nouvelle à Xiaoyu."
+  en: "No new words. Marc and Lin Yue break the news to Xiaoyu."
+recap:
+- fr: "**Le but.** 为了 en tête (L71 n.2), 以便 au milieu (L71 n.1)."
+  en: "**Purpose.** 为了 first (L71 n.2), 以便 in the middle (L71 n.1)."
+- fr: "**Préférer.** 与其…不如 (L72 n.1), 宁可…也不 (L72 n.2)."
+  en: "**Preferring.** 与其…不如 (L72 n.1), 宁可…也不 (L72 n.2)."
+- fr: "**Renchérir, contredire.** 甚至 (L73 n.1), 何况 (L73 n.2), 尽管 (L75 n.1), 反而 (L75 n.2)."
+  en: "**Going further, going against.** 甚至 (L73 n.1), 何况 (L73 n.2), 尽管 (L75 n.1), 反而 (L75 n.2)."
+- fr: "**Comme.** 像…一样, 似的 (L76 n.1), 简直 (L76 n.2). Et 随着, 在…下 (L74 n.1, L74 n.2)."
+  en: "**Like.** 像…一样, 似的 (L76 n.1), 简直 (L76 n.2). Also 随着, 在…下 (L74 n.1, L74 n.2)."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，我们有一个好消息。"
+  py: "Xiǎoyǔ, wǒmen yǒu yí ge hǎo xiāoxi."
+  fr: "Xiaoyu, on a une bonne nouvelle."
+  en: "Xiaoyu, we've got good news."
+- n: 2
+  who: "小雨"
+  h: "等一下，我猜猜！你们……买车了？"
+  py: "Děng yíxià, wǒ cāi cāi! Nǐmen… mǎi chē le?"
+  fr: "Attends, je devine ! Vous… avez acheté une voiture ?"
+  en: "Wait, let me guess! You've… bought a car?"
+- n: 3
+  who: "马克"
+  h: "不是！我求婚了！"
+  py: "Bú shì! Wǒ qiú hūn le!"
+  fr: "Non ! J'ai fait ma demande !"
+  en: "No! I proposed!"
+- n: 4
+  who: "小雨"
+  h: "真的？！在哪儿？"
+  py: "Zhēnde?! Zài nǎr?"
+  fr: "C'est vrai ?! Où ça ?"
+  en: "Really?! Where?"
+- n: 5
+  who: "马克"
+  h: "在黄山上，看日出的时候。简直像电影一样！"
+  py: "Zài Huángshān shàng, kàn rì chū de shíhou. Jiǎnzhí xiàng diànyǐng yí yàng!"
+  fr: "Sur les monts Huangshan, au lever du soleil. Comme au cinéma !"
+  en: "On Huangshan, at sunrise. Just like in a film!"
+- n: 6
+  who: "小雨"
+  h: "太美了！戒指呢？让我看看！"
+  py: "Tài měi le! Jièzhi ne? Ràng wǒ kàn kàn!"
+  fr: "Que c'est romantique ! Et la bague ? Fais voir !"
+  en: "How romantic! And the ring? Let me see!"
+- n: 7
+  who: "马克"
+  h: "戒指……尽管我们用三根香蕉换，猴子也不还。"
+  py: "Jièzhi… jǐnguǎn wǒmen yòng sān gēn xiāngjiāo huàn, hóuzi yě bù huán."
+  fr: "La bague… on a eu beau offrir trois bananes en échange, le singe ne l'a pas rendue."
+  en: "The ring… even though we offered three bananas, the monkey wouldn't give it back."
+- n: 8
+  who: "小雨"
+  h: "猴子？！"
+  py: "Hóuzi?!"
+  fr: "Le singe ?!"
+  en: "The monkey?!"
+- n: 9
+  who: "马克"
+  h: "对。它宁可不吃香蕉，也要戴戒指！"
+  py: "Duì. Tā nìngkě bù chī xiāngjiāo, yě yào dài jièzhi!"
+  fr: "Oui. Il a préféré se passer de bananes et porter la bague !"
+  en: "Yes. It would rather go without bananas and wear the ring!"
+- n: 10
+  who: "小雨"
+  h: "哈哈！那林月生气了吗？"
+  py: "Hāhā! Nà Lín Yuè shēngqìle ma?"
+  fr: "Ha ha ! Et Lin Yue s'est fâchée ?"
+  en: "Ha ha! Was Lin Yue angry?"
+- n: 11
+  who: "马克"
+  h: "没有，她反而很高兴。她说，与其戴戒指，不如给别人讲这个故事！"
+  py: "Méiyǒu, tā fǎn'ér hěn gāoxìng. Tā shuō, yǔqí dài jièzhi, bùrú gěi biéren jiǎng zhège gùshi!"
+  fr: "Non, au contraire, elle était ravie. Elle a dit que mieux valait raconter cette histoire que porter une bague !"
+  en: "No, just the opposite. She said this story's better than wearing a ring!"
+exercise:
+  translate:
+  - {h: "为了看日出，我们三点就起床了。", py: "Wèile kàn rì chū, wǒmen sān diǎn jiù qǐchuáng le.", fr: "Pour voir le lever du soleil, nous nous sommes levés dès trois heures.", en: "To see the sunrise we got up at three."}
+  - {h: "他甚至忘了自己的生日。", py: "Tā shènzhì wàngle zìjǐ de shēngrì.", fr: "Il a même oublié son propre anniversaire.", en: "He even forgot his own birthday."}
+  - {h: "与其买外卖，不如自己做饭。", py: "Yǔqí mǎi wàimài, bùrú zìjǐ zuòfàn.", fr: "Plutôt que de commander, mieux vaut cuisiner soi-même.", en: "Better to cook than order a takeaway."}
+  - {h: "随着时间的变化，大家都忘记了这件事。", py: "Suízhe shíjiān de biànhuà, dàjiā dōu wàngjìle zhè jiàn shì.", fr: "Avec le temps, tout le monde a oublié cette histoire.", en: "As time went by, everyone forgot about it."}
+  - {h: "尽管输了，他还是很高兴。", py: "Jǐnguǎn shū le, tā háishi hěn gāoxìng.", fr: "Bien qu'il ait perdu, il est content.", en: "Even though he lost, he's still happy."}
+  choose:
+  - {h: "我宁可走路，＿＿不坐他的车。", opts: ["才", "也", "就"], a: "也", py: "Wǒ nìngkě zǒulù, yě bú zuò tā de chē.", fr: "Je préfère marcher que monter dans sa voiture.", en: "I'd rather walk than get in his car."}
+  - {h: "他长得＿＿爸爸一样高。", opts: ["随着", "跟着", "像"], a: "像", py: "Tā zhǎng de xiàng bàba yí yàng gāo.", fr: "Il est aussi grand que son père.", en: "He's grown as tall as his father."}
+  - {h: "我都搬不动，＿＿你！", opts: ["反而", "甚至", "何况"], a: "何况", py: "Wǒ dōu bān bú dòng, hékuàng nǐ!", fr: "Même moi, je n'arrive pas à le porter, alors toi !", en: "Even I can't move it, let alone you!"}
+  - {h: "请提前通知我，＿＿我准备。", opts: ["因为", "以便", "为了"], a: "以便", py: "Qǐng tíqián tōngzhī wǒ, yǐbiàn wǒ zhǔnbèi.", fr: "Préviens-moi à l'avance, que je puisse me préparer.", en: "Let me know in advance so I can prepare."}
+  - {h: "在大夫的帮助＿＿，他恢复了健康。", opts: ["前", "下", "里"], a: "下", py: "Zài dàifu de bāngzhù xià, tā huī fùle jiànkāng.", fr: "Avec l'aide du médecin, il a retrouvé la santé.", en: "With the doctor's help he recovered."}

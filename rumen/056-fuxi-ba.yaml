@@ -1,0 +1,102 @@
+id: 56
+kind: review
+slug: fuxi-ba
+title: "复习（八）"
+title_py: "Fùxí (bā)"
+title_fr: "Révision 8"
+title_en: "Review 8"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Dimanche, au zoo, avec la mère de Lin Yue."
+  en: "No new words. Sunday at the zoo with Lin Yue's mother."
+recap:
+- fr: "**Tout, rien.** 什么都, 谁都, 哪儿都 (L50 n.1) ; 一分钱都没有 (L50 n.4)."
+  en: "**Everything, nothing.** 什么都, 谁都, 哪儿都 (L50 n.1); 一分钱都没有 (L50 n.4)."
+- fr: "**Deux conditions.** 只要…就 : il suffit (L51 n.1). 只有…才 : il faut absolument (L52 n.1)."
+  en: "**Two conditions.** 只要…就: enough (L51 n.1). 只有…才: indispensable (L52 n.1)."
+- fr: "**Puisque.** 既然…就 (L54 n.1), à côté de 如果 « si » et de 因为 « parce que »."
+  en: "**Since.** 既然…就 (L54 n.1), next to 如果 \"if\" and 因为 \"because\"."
+- fr: "**对.** Pour quelqu'un : 对…来说 (L55 n.1) ; s'intéresser : 对…感兴趣 (L55 n.2) ; l'attitude (L55 n.3)."
+  en: "**对.** For someone: 对…来说 (L55 n.1); interest: 对…感兴趣 (L55 n.2); attitude (L55 n.3)."
+- fr: "**Fausses questions.** 难道 (L53 n.1), 哪儿红了 (L53 n.2)."
+  en: "**Questions that aren't.** 难道 (L53 n.1), 哪儿红了 (L53 n.2)."
+lines:
+- n: 1
+  who: "林月妈妈"
+  h: "熊猫呢？我怎么什么都看不见？"
+  py: "Xióngmāo ne? Wǒ zěnme shénmedōu kànbújiàn?"
+  fr: "Et les pandas ? Pourquoi je ne vois rien ?"
+  en: "Where are the pandas? Why can't I see anything?"
+- n: 2
+  who: "马克"
+  h: "在那儿，睡着呢。熊猫每天睡十几个小时。"
+  py: "Zài nàr, shuìzháo ne. Xióngmāo měitiān shuì shí jǐ ge xiǎoshí."
+  fr: "Là-bas, ils dorment. Un panda dort plus de dix heures par jour."
+  en: "Over there, sleeping. Pandas sleep more than ten hours a day."
+- n: 3
+  who: "林月妈妈"
+  h: "跟你在书店里一样！"
+  py: "Gēn nǐ zài shūdiàn lǐ yí yàng!"
+  fr: "Comme toi dans la librairie !"
+  en: "Just like you in the bookshop!"
+- n: 4
+  who: "马克"
+  h: "伯母，难道谁都看过那张照片吗？"
+  py: "Bómǔ, nándào shéi dōu kànguo nà zhāng zhàopiàn ma?"
+  fr: "Madame, tout le monde a donc vu cette photo ?"
+  en: "Has absolutely everybody seen that photo?"
+- n: 5
+  who: "林月妈妈"
+  h: "对，我们家的人都看过，连奶奶都看了！"
+  py: "Duì, wǒmen jiā de rén dōu kànguo, lián nǎinai dōu kàn le!"
+  fr: "Oui, toute la famille, même la grand-mère !"
+  en: "Yes, the whole family, even grandma!"
+- n: 6
+  who: "马克"
+  h: "真丢脸……"
+  py: "Zhēn diūliǎn…"
+  fr: "Quelle honte…"
+  en: "How embarrassing…"
+- n: 7
+  who: "林月妈妈"
+  h: "没有！奶奶说，这个孩子很认真，只有认真工作的人才会这么累。"
+  py: "Méiyǒu! Nǎinai shuō, zhège háizi hěn rèn zhēn, zhǐyǒu rèn zhēn gōngzuò de rén cái huì zhème lèi."
+  fr: "Mais non ! Grand-mère a dit : ce garçon est sérieux, il n'y a que les gens qui travaillent sérieusement pour être aussi fatigués."
+  en: "Not at all! Grandma said: that boy's serious. Only people who work hard get that tired."
+- n: 8
+  who: "马克"
+  h: "您奶奶……对我真好！"
+  py: "Nín nǎinai… duì wǒ zhēn hǎo!"
+  fr: "Votre grand-mère… est vraiment gentille !"
+  en: "Your grandmother's… very kind to me!"
+- n: 9
+  who: "林月妈妈"
+  h: "你看，那只熊猫站起来了！"
+  py: "Nǐ kàn, nà zhǐ xióngmāo zhànqǐlái le!"
+  fr: "Regarde, ce panda se lève !"
+  en: "Look, that panda's getting up!"
+- n: 10
+  who: "马克"
+  h: "它在吃东西。只要有吃的，它就高兴。"
+  py: "Tā zài chī dōngxi. Zhǐyào yǒu chī de, tā jiù gāoxìng."
+  fr: "Il mange. Du moment qu'il a à manger, il est content."
+  en: "He's eating. As long as there's food, he's happy."
+- n: 11
+  who: "林月妈妈"
+  h: "也跟你一样！既然你们这么像，你们就一起拍一张吧！"
+  py: "Yě gēn nǐ yí yàng! Jìrán nǐmen zhème xiàng, nǐmen jiù yìqǐ pāi yì zhāng ba!"
+  fr: "Là aussi, comme toi ! Puisque vous vous ressemblez tant, faites une photo ensemble !"
+  en: "Just like you again! Since you two are so alike, have a photo together!"
+exercise:
+  translate:
+  - {h: "只要天气好，我们就去爬山。", py: "Zhǐyào tiānqì hǎo, wǒmen jiù qù pá shān.", fr: "S'il fait beau, nous irons en montagne.", en: "As long as the weather's good, we'll go hiking."}
+  - {h: "他什么都不懂，可是什么都说。", py: "Tā shénmedōu bù dǒng, kěshì shénmedōu shuō.", fr: "Il ne comprend rien à rien, mais il parle de tout.", en: "He understands nothing but talks about everything."}
+  - {h: "既然你对话剧感兴趣，我们一起去看吧。", py: "Jìrán nǐ duì huàjù gǎnxìngqù, wǒmen yìqǐ qù kàn ba.", fr: "Puisque tu t'intéresses au théâtre, allons-y ensemble.", en: "Since you're interested in plays, let's go together."}
+  - {h: "对他来说，家庭比工作重要。", py: "Duì tā láishuō, jiā tíng bǐ gōngzuò zhòngyào.", fr: "Pour lui, la famille compte plus que le travail.", en: "For him, family matters more than work."}
+  - {h: "只有妈妈才知道我最喜欢吃什么。", py: "Zhǐyǒu māma cái zhīdào wǒ zuì xǐhuan chī shénme.", fr: "Seule maman sait ce que je préfère manger.", en: "Only mum knows what I like eating best."}
+  choose:
+  - {h: "只要你说慢一点儿，我＿＿听得懂。", opts: ["才", "就", "都"], a: "就", py: "Zhǐyào nǐ shuō màn yìdiǎnr, wǒ jiù tīng de dǒng.", fr: "Si tu parles un peu plus lentement, je comprends.", en: "As long as you speak slower, I understand."}
+  - {h: "只有在北京，＿＿吃得到这种烤鸭。", opts: ["才", "就", "也"], a: "才", py: "Zhǐyǒu zài Běijīng, cái chī de dào zhè zhǒng kǎoyā.", fr: "Il n'y a qu'à Pékin qu'on mange un tel canard.", en: "Only in Beijing can you get this kind of duck."}
+  - {h: "我＿＿都不认识，有点儿紧张。", opts: ["谁", "什么", "哪"], a: "谁", py: "Wǒ shéi dōu bú rènshi, yǒudiǎnr jǐnzhāng.", fr: "Je ne connais personne, je suis un peu nerveux.", en: "I don't know anyone, I'm a bit nervous."}
+  - {h: "既然下雨了，我们＿＿不去了。", opts: ["都", "就", "才"], a: "就", py: "Jìrán xiàyǔ le, wǒmen jiù bú qù le.", fr: "Puisqu'il pleut, nous n'irons pas.", en: "Since it's raining, we won't go."}
+  - {h: "＿＿你一次都没去过吗？", opts: ["难道", "如果", "只要"], a: "难道", py: "Nándào nǐ yí cì dōu méi qùguo ma?", fr: "Tu n'y es donc jamais allé une seule fois ?", en: "You mean you've never been, not once?"}

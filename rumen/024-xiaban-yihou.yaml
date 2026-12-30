@@ -1,0 +1,158 @@
+id: 24
+slug: xiaban-yihou
+title: "下班以后"
+title_py: "Xiàbān yǐhòu"
+title_fr: "Après le travail"
+title_en: "After work"
+status: draft
+setting:
+  fr: "Six heures du soir, au bureau. Marc cherche quoi faire de ses soirées ; Zhang Wei a une réponse toute prête, Xiaoyu en a une autre."
+  en: "Six p.m. at the office. Marc wonders what to do in the evenings. Xiaoyu has an idea."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，下班以后你一般做什么？"
+  py: "Xiǎoyǔ, xiàbān yǐhòu nǐ yìbān zuò shénme?"
+  fr: "Xiaoyu, qu'est-ce que tu fais en général après le travail ?"
+  en: "Xiaoyu, what do you usually do after work?"
+- n: 2
+  who: "小雨"
+  h: "回家以前，我先去公园运动。"
+  py: "Huíjiā yǐqián, wǒ xiān qù gōngyuán yùndòng."
+  fr: "Avant de rentrer, je vais d'abord faire du sport au parc."
+  en: "Before going home, I go to the park to exercise."
+- n: 3
+  who: "马克"
+  h: "什么运动？"
+  py: "Shénme yùndòng?"
+  fr: "Quel sport ?"
+  en: "What kind?"
+- n: 4
+  who: "小雨"
+  h: "跳舞！你来吗？很有意思！"
+  py: "Tiàowǔ! Nǐ lái ma? Hěn yǒuyìsi!"
+  fr: "De la danse ! Tu viens ? C'est très amusant !"
+  en: "Dancing! Want to come? It's great fun!"
+- n: 5
+  who: "马克"
+  h: "好啊！我以前在法国也常常跳舞。"
+  py: "Hǎo a! Wǒ yǐqián zài Fǎguó yě chángcháng tiàowǔ."
+  fr: "D'accord ! Je dansais souvent en France, avant."
+  en: "Sure! I used to dance a lot in France."
+- n: 6
+  who: "小雨"
+  h: "那走吧！"
+  py: "Nà zǒu ba!"
+  fr: "Alors allons-y !"
+  en: "Then let's go!"
+- n: 7
+  who: "马克"
+  h: "可是……这里都是老人！"
+  py: "Kěshì… zhèlǐ dōu shì lǎorén!"
+  fr: "Mais… il n'y a que des personnes âgées ici !"
+  en: "But… they're all old people here!"
+- n: 8
+  who: "小雨"
+  h: "对，奶奶们每天晚上都来。我刚来的时候，什么都不会。"
+  py: "Duì, nǎinai men měi tiān wǎnshang dōu lái. Wǒ gāng lái de shíhou, shénme dōu bú huì."
+  fr: "Oui, les mamies viennent tous les soirs. Quand j'ai commencé, je ne savais rien faire."
+  en: "Yes, the grannies come every evening. When I first came, I couldn't do a thing."
+- n: 9
+  who: "奶奶"
+  h: "小伙子，你是新来的？跟着我！左，右，左！"
+  py: "Xiǎohuǒzi, nǐ shì xīn lái de? Gēnzhe wǒ! Zuǒ, yòu, zuǒ!"
+  fr: "Jeune homme, tu es nouveau ? Suis-moi ! Gauche, droite, gauche !"
+  en: "Young man, are you new? Follow me! Left, right, left!"
+- n: 10
+  who: "马克"
+  h: "太快了！我听音乐的时候，忘了看您！"
+  py: "Tài kuài le! Wǒ tīng yīnyuè de shíhou, wàngle kàn nín!"
+  fr: "C'est trop rapide ! Quand j'écoute la musique, j'oublie de vous regarder !"
+  en: "Too fast! When I listen to the music, I forget to watch you!"
+- n: 11
+  who: "奶奶"
+  h: "错了！是右！你今年多大？"
+  py: "Cuò le! Shì yòu! Nǐ jīnnián duō dà?"
+  fr: "Faux ! C'est à droite ! Tu as quel âge ?"
+  en: "Wrong! Right! How old are you?"
+- n: 12
+  who: "马克"
+  h: "二十五岁。您呢？"
+  py: "Èr shí wǔ suì. Nín ne?"
+  fr: "Vingt-cinq ans. Et vous ?"
+  en: "Twenty-five. And you?"
+- n: 13
+  who: "奶奶"
+  h: "八十一！明天下班以后再来！"
+  py: "Bā shí yī! Míngtiān xiàbān yǐhòu zài lái!"
+  fr: "Quatre-vingt-un ! Reviens demain après le travail !"
+  en: "Eighty-one! Come back tomorrow after work!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**以后** yǐhòu « après » et **以前** yǐqián « avant » suivent ce qu'ils situent : 下班以后 « après le travail », 回家以前 « avant de rentrer ». L'ordre est l'inverse du français."
+  en: "**以后** yǐhòu \"after\" and **以前** yǐqián \"before\" come after what they refer to: 下班以后 \"after work\", 回家以前 \"before going home\". The reverse of English."
+- n: 2
+  line: 5
+  topic: vocab
+  fr: "Seul en tête de phrase, 以前 = « autrefois, avant », 以后 = « plus tard, à l'avenir »."
+  en: "On its own, 以前 means \"in the past\", 以后 \"later, in future\"."
+- n: 3
+  line: 8
+  topic: grammar
+  fr: "**…的时候** « quand… » vient aussi à la fin : 我刚来的时候 « quand je venais d'arriver »."
+  en: "**…的时候** \"when…\" also comes at the end: 我刚来的时候 \"when I had just come\"."
+- n: 4
+  line: 8
+  topic: grammar
+  fr: "什么都不会 « ne rien savoir faire » : 什么都不 + verbe = « rien du tout ». Leçon 50."
+  en: "什么都不会 \"can't do anything\": 什么都不 + verb = \"nothing at all\". See lesson 50."
+- n: 5
+  line: 8
+  topic: culture
+  fr: "广场舞 guǎngchǎng wǔ, la « danse de place » : le soir, des millions de Chinoises (et quelques Chinois) dansent en rang dans les parcs. Les nouveaux sont toujours les bienvenus."
+  en: "广场舞 guǎngchǎng wǔ, \"square dancing\": in the evening millions of Chinese women (and some men) dance in rows in parks. Newcomers are always welcome."
+- n: 6
+  line: 9
+  topic: vocab
+  fr: "**小伙子** xiǎohuǒzi « jeune homme », affectueux, dans la bouche d'une personne plus âgée."
+  en: "**小伙子** xiǎohuǒzi \"young man\", friendly, from someone older."
+words:
+- {w: "们", py: "men", fr: "(pluriel des personnes)", en: "(plural for people)"}
+- {w: "下班", py: "xiàbān", fr: "quitter le travail", en: "to finish work"}
+- {w: "以后", py: "yǐhòu", fr: "après", en: "after"}
+- {w: "以前", py: "yǐqián", fr: "avant", en: "before"}
+- {w: "时候", py: "shíhou", fr: "moment", en: "time, moment"}
+- {w: "一般", py: "yìbān", fr: "en général", en: "usually"}
+- {w: "运动", py: "yùndòng", fr: "faire du sport ; sport", en: "to do sport; sport"}
+- {w: "公园", py: "gōngyuán", fr: "parc", en: "park"}
+- {w: "跳舞", py: "tiàowǔ", fr: "danser", en: "to dance"}
+- {w: "老人", py: "lǎorén", fr: "personne âgée", en: "old person"}
+- {w: "音乐", py: "yīnyuè", fr: "musique", en: "music"}
+- {w: "刚", py: "gāng", fr: "venir de", en: "just (now)"}
+- {w: "回家", py: "huíjiā", fr: "rentrer chez soi", en: "to go home"}
+- {w: "有意思", py: "yǒuyìsi", fr: "intéressant, amusant", en: "interesting, fun"}
+- {w: "奶奶", py: "nǎinai", fr: "grand-mère", en: "grandmother"}
+- {w: "跟着", py: "gēnzhe", fr: "suivre", en: "to follow"}
+- {w: "左", py: "zuǒ", fr: "gauche", en: "left"}
+- {w: "右", py: "yòu", fr: "droite", en: "right"}
+- {w: "错", py: "cuò", fr: "se tromper ; faux", en: "wrong"}
+- {w: "先", py: "xiān", fr: "d'abord", en: "first"}
+- {w: "常常", py: "chángcháng", fr: "souvent", en: "often"}
+- {w: "这里", py: "zhèlǐ", fr: "ici", en: "here"}
+- {w: "小伙子", py: "xiǎohuǒzi", fr: "jeune homme", en: "young man"}
+- {w: "杯", py: "bēi", fr: "verre, tasse (classificateur)", en: "cup, glass (measure word)"}
+- {w: "下课", py: "xiàkè", fr: "finir les cours", en: "to finish class"}
+- {w: "小", py: "xiǎo", fr: "petit", en: "small"}
+exercise:
+  translate:
+  - {h: "上班以前我喝一杯咖啡。", py: "Shàngbān yǐqián wǒ hē yì bēi kāfēi.", fr: "Avant le travail, je bois un café.", en: "Before work I drink a coffee."}
+  - {h: "吃饭的时候别看手机！", py: "Chī fàn de shíhou bié kàn shǒujī!", fr: "Ne regarde pas ton téléphone en mangeant !", en: "Don't look at your phone while eating!"}
+  - {h: "我以前不喜欢运动。", py: "Wǒ yǐqián bù xǐhuan yùndòng.", fr: "Avant, je n'aimais pas le sport.", en: "I didn't use to like sport."}
+  - {h: "下课以后，我们去喝茶吧。", py: "Xiàkè yǐhòu, wǒmen qù hē chá ba.", fr: "Après le cours, allons boire un thé.", en: "After class, let's go for tea."}
+  choose:
+  - {h: "下班＿＿我去超市。", opts: ["的", "以后", "呢"], a: "以后", py: "Xiàbān yǐhòu wǒ qù chāoshì.", fr: "Après le travail, je vais au supermarché.", en: "After work I go to the supermarket."}
+  - {h: "我小的＿＿住在里昂。", opts: ["以后", "时候", "时间"], a: "时候", py: "Wǒ xiǎo de shíhou zhù zài Lǐ'áng.", fr: "Quand j'étais petit, j'habitais à Lyon.", en: "When I was little I lived in Lyon."}
+  - {h: "睡觉＿＿别喝咖啡。", opts: ["以前", "以后", "的时候"], a: "以前", py: "Shuìjiào yǐqián bié hē kāfēi.", fr: "Ne bois pas de café avant de dormir.", en: "Don't drink coffee before bed."}
+  - {h: "＿＿写汉字，再听音乐。", opts: ["先", "再", "刚"], a: "先", py: "Xiān xiě hànzì, zài tīng yīnyuè.", fr: "Écris d'abord les caractères, ensuite écoute la musique.", en: "Write the characters first, then listen to music."}

@@ -1,0 +1,151 @@
+id: 67
+slug: wangshang-gouwu
+title: "网上购物"
+title_py: "Wǎngshàng gòuwù"
+title_fr: "Acheter en ligne"
+title_en: "Shopping online"
+status: draft
+setting:
+  fr: "Trois heures du matin. Marc ne dort pas : il achète. Une semaine plus tard, les colis arrivent."
+  en: "Three in the morning. Marc isn't sleeping: he's shopping. A week later the parcels arrive."
+lines:
+- n: 1
+  who: "快递员"
+  h: "马克先生吗？您有八个快递，请签字。"
+  py: "Mǎkè xiānsheng ma? Nín yǒu bā ge kuàidì, qǐng qiānzì."
+  fr: "Monsieur Marc ? Vous avez huit colis, signez ici."
+  en: "Mr Marc? Eight parcels for you, please sign."
+- n: 2
+  who: "马克"
+  h: "八个？！"
+  py: "Bā ge?!"
+  fr: "Huit ?!"
+  en: "Eight?!"
+- n: 3
+  who: "林月"
+  h: "马克，你网购了什么？"
+  py: "Mǎkè, nǐ wǎnggòule shénme?"
+  fr: "Marc, qu'est-ce que tu as acheté en ligne ?"
+  en: "Marc, what did you buy online?"
+- n: 4
+  who: "马克"
+  h: "我也不记得了。那天晚上睡不着，无论看见什么都想买……"
+  py: "Wǒ yě bú jìde le. Nàtiān wǎnshang shuìbuzháo, wúlùn kànjiàn shénmedōu xiǎng mǎi…"
+  fr: "Je ne sais plus. Cette nuit-là, je n'arrivais pas à dormir, tout ce que je voyais, je voulais l'acheter…"
+  en: "I don't remember. I couldn't sleep that night, and whatever I saw, I wanted…"
+- n: 5
+  who: "林月"
+  h: "我们打开看看吧。这是……三双拖鞋？"
+  py: "Wǒmen dǎkāi kàn kàn ba. Zhè shì… sān shuāng tuōxié?"
+  fr: "Ouvrons pour voir. Ça, c'est… trois paires de chaussons ?"
+  en: "Let's open them. This is… three pairs of slippers?"
+- n: 6
+  who: "马克"
+  h: "打五折！"
+  py: "Dǎ wǔ zhé!"
+  fr: "Moitié prix !"
+  en: "Half price!"
+- n: 7
+  who: "林月"
+  h: "这个呢？这么小的盒子。"
+  py: "Zhège ne? Zhème xiǎo de hézi."
+  fr: "Et ça ? Une si petite boîte."
+  en: "And this? Such a small box."
+- n: 8
+  who: "马克"
+  h: "太好了！这是我买的沙发！"
+  py: "Tài hǎo le! Zhè shì wǒ mǎi de shāfā!"
+  fr: "Ah ! C'est le canapé que j'ai acheté !"
+  en: "Great! That's the sofa I bought!"
+- n: 9
+  who: "林月"
+  h: "沙发？这个盒子才十厘米……"
+  py: "Shāfā? Zhège hézi cái shí límǐ…"
+  fr: "Un canapé ? Cette boîte fait à peine dix centimètres…"
+  en: "A sofa? This box is only ten centimetres…"
+- n: 10
+  who: "马克"
+  h: "怎么可能？只要三十九块，质量特别好！"
+  py: "Zěnmekěnéng? Zhǐyào sān shí jiǔ kuài, zhìliàng tèbié hǎo!"
+  fr: "Comment est-ce possible ? Trente-neuf yuans, excellente qualité !"
+  en: "How can that be? Only thirty-nine, top quality!"
+- n: 11
+  who: "林月"
+  h: "你仔细看商品说明了吗？“玩具沙发，给猫玩儿”。"
+  py: "Nǐ zǐxì kàn shāngpǐn shuōmíngle ma? “Wánjù shāfā, gěi māo wán'ér”."
+  fr: "Tu as bien lu la description ? « Canapé jouet, pour chat »."
+  en: "Did you read the description carefully? \"Toy sofa, for cats\"."
+- n: 12
+  who: "马克"
+  h: "……无论如何，豆豆会喜欢的！"
+  py: "… Wúlùnrúhé, Dòudou huì xǐhuan de!"
+  fr: "… Quoi qu'il en soit, Doudou va adorer !"
+  en: "…Anyway, Doudou will love it!"
+- n: 13
+  who: "林月"
+  h: "可以退货吗？"
+  py: "Kěyǐ tuìhuò ma?"
+  fr: "On peut le renvoyer ?"
+  en: "Can you return it?"
+- n: 14
+  who: "马克"
+  h: "晚了。你看，它已经睡在上面了！"
+  py: "Wǎn le. Nǐ kàn, tā yǐjīng shuì zài shàngmiàn le!"
+  fr: "Trop tard. Regarde, il dort déjà dessus !"
+  en: "Too late. Look, he's already asleep on it!"
+notes:
+- n: 1
+  line: 4
+  topic: grammar
+  fr: "**无论**… **都**… « quel que soit… », même construction que 不管 (L57 n.1), en plus soigné."
+  en: "**无论**… **都**… \"no matter…\", the same pattern as 不管 (L57 n.1), more formal."
+- n: 2
+  line: 12
+  topic: grammar
+  fr: "**无论如何** wúlùn rúhé « quoi qu'il en soit » : expression figée."
+  en: "**无论如何** wúlùn rúhé \"in any case\": a set phrase."
+- n: 3
+  line: 4
+  topic: vocab
+  fr: "**网购** wǎnggòu = 网上购物, réduit à deux syllabes. Le chinois abrège volontiers ainsi : 高速铁路 → 高铁."
+  en: "**网购** wǎnggòu = 网上购物, cut to two syllables. Chinese likes to shorten this way: 高速铁路 → 高铁."
+- n: 4
+  line: 12
+  topic: grammar
+  fr: "豆豆**会**喜欢**的** : 会…的 exprime l'assurance, « tu verras, il aimera »."
+  en: "豆豆**会**喜欢**的**: 会…的 expresses confidence, \"he will, you'll see\"."
+- n: 5
+  line: 1
+  topic: culture
+  fr: "Tout se livre, souvent le lendemain, et pour presque rien. Le 11 novembre (双十一) est la plus grande journée de soldes au monde."
+  en: "Everything is delivered, often next day, for next to nothing. 11 November (双十一) is the biggest sales day in the world."
+words:
+- {w: "网购", py: "wǎnggòu", fr: "acheter en ligne", en: "to shop online"}
+- {w: "快递", py: "kuàidì", fr: "livraison express, colis", en: "express delivery"}
+- {w: "无论", py: "wúlùn", fr: "peu importe", en: "no matter"}
+- {w: "厘米", py: "límǐ", fr: "centimètre", en: "centimetre"}
+- {w: "商品", py: "shāngpǐn", fr: "article", en: "goods"}
+- {w: "大小", py: "dàxiǎo", fr: "taille", en: "size"}
+- {w: "盒子", py: "hézi", fr: "boîte", en: "box"}
+- {w: "玩具", py: "wánjù", fr: "jouet", en: "toy"}
+- {w: "签字", py: "qiānzì", fr: "signer", en: "to sign"}
+- {w: "仔细", py: "zǐxì", fr: "attentivement", en: "carefully"}
+- {w: "说明", py: "shuōmíng", fr: "description, notice", en: "description"}
+- {w: "退货", py: "tuìhuò", fr: "retourner un article", en: "to return goods"}
+- {w: "评价", py: "píngjià", fr: "évaluation, avis", en: "review"}
+- {w: "质量", py: "zhìliàng", fr: "qualité", en: "quality"}
+- {w: "玩儿", py: "wán'ér", fr: "jouer", en: "to play"}
+- {w: "无论如何", py: "wúlùnrúhé", fr: "quoi qu'il en soit", en: "in any case"}
+- {w: "怎么可能", py: "zěnmekěnéng", fr: "comment est-ce possible", en: "how is that possible"}
+- {w: "那天", py: "nàtiān", fr: "ce jour-là", en: "that day"}
+exercise:
+  translate:
+  - {h: "无论多贵，她都要买。", py: "Wúlùn duō guì, tā dōu yào mǎi.", fr: "Quel que soit le prix, elle veut l'acheter.", en: "However expensive, she wants it."}
+  - {h: "这件衣服太小了，我想退货。", py: "Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng tuìhuò.", fr: "Ce vêtement est trop petit, je veux le retourner.", en: "This is too small, I want to return it."}
+  - {h: "请在这儿签字。", py: "Qǐng zài zhèr qiānzì.", fr: "Signez ici, s'il vous plaît.", en: "Please sign here."}
+  - {h: "买东西以前，要仔细看评价。", py: "Mǎi dōngxi yǐqián, yào zǐxì kàn píngjià.", fr: "Avant d'acheter, il faut bien lire les avis.", en: "Read the reviews carefully before buying."}
+  choose:
+  - {h: "＿＿是谁，都要排队。", opts: ["虽然", "无论", "由于"], a: "无论", py: "Wúlùn shì shéi, dōu yào pái duì.", fr: "Qui que ce soit, il faut faire la queue.", en: "No matter who you are, you must queue."}
+  - {h: "我的＿＿到了吗？ — 到了，在门口。", opts: ["合同", "会议", "快递"], a: "快递", py: "Wǒ de kuàidì dàole ma? — Dào le, zài ménkǒu.", fr: "Mon colis est arrivé ? — Oui, devant la porte.", en: "Has my parcel come? — Yes, at the door."}
+  - {h: "别担心，他会来＿＿。", opts: ["的", "了吧", "过"], a: "的", py: "Bié dānxīn, tā huì lái de.", fr: "Ne t'inquiète pas, il viendra.", en: "Don't worry, he'll come."}
+  - {h: "这双鞋的＿＿不对，太大了。", opts: ["颜色红", "大小", "质量好"], a: "大小", py: "Zhè shuāng xié de dàxiǎo bú duì, tài dà le.", fr: "La pointure n'est pas la bonne, c'est trop grand.", en: "The size is wrong, they're too big."}

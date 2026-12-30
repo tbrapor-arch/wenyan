@@ -1,0 +1,94 @@
+id: 70
+kind: review
+slug: fuxi-shi
+title: "复习（十）"
+title_py: "Fùxí (shí)"
+title_fr: "Révision 10"
+title_en: "Review 10"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. La mère de Marc repart. Au téléphone, Mme Zhao veut savoir si le nouvel itinéraire a plu."
+  en: "No new words. Marc's mother has left. Ms Zhao wants to know how the new route went."
+recap:
+- fr: "**Au sujet de, en raison de, au moyen de.** 关于 (L64 n.1), 由于 (L64 n.2), 通过 (L64 n.3), 根据 et 按照 (L69 n.1)."
+  en: "**About, owing to, by means of.** 关于 (L64 n.1), 由于 (L64 n.2), 通过 (L64 n.3), 根据 and 按照 (L69 n.1)."
+- fr: "**L'obligation.** 不得不 (L66 n.1), 非…不可 (L66 n.2)."
+  en: "**Having to.** 不得不 (L66 n.1), 非…不可 (L66 n.2)."
+- fr: "**Sinon, au cas où.** 幸亏…否则 (L68 n.1), 万一 (L68 n.2), 不然 (L66 n.3), 一旦 (L69 n.2)."
+  en: "**Or else, in case.** 幸亏…否则 (L68 n.1), 万一 (L68 n.2), 不然 (L66 n.3), 一旦 (L69 n.2)."
+- fr: "**Donner son avis.** 认为, 觉得, 以为 (L65 n.1) ; conclure : 看来 (L65 n.2), 可见 (L65 n.3)."
+  en: "**Opinions.** 认为, 觉得, 以为 (L65 n.1); concluding: 看来 (L65 n.2), 可见 (L65 n.3)."
+lines:
+- n: 1
+  who: "赵经理"
+  h: "马克，关于这次的新路线，你妈妈有什么意见？"
+  py: "Mǎkè, guānyú zhè cì de xīn lùxiàn, nǐ māma yǒu shénme yìjiàn?"
+  fr: "Marc, au sujet du nouvel itinéraire, qu'en a pensé votre mère ?"
+  en: "Marc, about the new route, what did your mother think?"
+- n: 2
+  who: "马克"
+  h: "她认为非常精彩！不过，她的脚肿了。"
+  py: "Tā rènwéi fēicháng jīngcǎi! Búguò, tā de jiǎo zhǒng le."
+  fr: "Elle l'a trouvé formidable ! Mais elle a le pied enflé."
+  en: "She thought it was brilliant! But her foot's swollen."
+- n: 3
+  who: "赵经理"
+  h: "肿了？！严重吗？"
+  py: "Zhǒng le?! Yánzhòng ma?"
+  fr: "Enflé ?! C'est grave ?"
+  en: "Swollen?! Is it serious?"
+- n: 4
+  who: "马克"
+  h: "不严重。根据大夫说的，休息一个星期就好了。"
+  py: "Bù yánzhòng. Gēnjù dàifu shuō de, xiūxi yí ge xīngqī jiù hǎo le."
+  fr: "Non. D'après le médecin, une semaine de repos suffira."
+  en: "No. According to the doctor, a week's rest will do."
+- n: 5
+  who: "赵经理"
+  h: "那她不得不停止跳舞了？"
+  py: "Nà tā bùdébù tíngzhǐ tiàowǔ le?"
+  fr: "Alors elle a été obligée d'arrêter la danse ?"
+  en: "So she had to stop dancing?"
+- n: 6
+  who: "马克"
+  h: "没有。她无论如何都要去，坐在椅子上教奶奶们唱法国歌！"
+  py: "Méiyǒu. Tā wúlùnrúhé dōu yào qù, zuò zài yǐzi shàng jiāo nǎinai men chàng Fǎguó gē!"
+  fr: "Non. Elle a tenu à y aller quand même : assise sur une chaise, elle a appris des chansons françaises aux mamies !"
+  en: "No. She insisted on going anyway, and sat on a chair teaching the grannies French songs!"
+- n: 7
+  who: "赵经理"
+  h: "看来效果不错。其他客人呢？"
+  py: "Kànlai xiào guǒ búcuò. Qí tā kèrén ne?"
+  fr: "On dirait que ça a marché. Et les autres clients ?"
+  en: "It seems to have worked. And the other customers?"
+- n: 8
+  who: "马克"
+  h: "通过讲价，他们会用汉语说一百了。有一个人买了三十双筷子！"
+  py: "Tōngguò jiǎngjià, tā men huì yòng Hànyǔ shuō yì bǎi le. Yǒu yígèrén mǎile sān shí shuāng kuàizi!"
+  fr: "En marchandant, ils ont appris à compter jusqu'à cent. L'un d'eux a acheté trente paires de baguettes !"
+  en: "By bargaining they learned to count to a hundred. One of them bought thirty pairs of chopsticks!"
+- n: 9
+  who: "赵经理"
+  h: "好！这条路线，明年我们非增加不可！"
+  py: "Hǎo! Zhè tiáo lùxiàn, míngnián wǒmen fēi zēng jiā bùkě!"
+  fr: "Très bien ! Cet itinéraire, il faut absolument en proposer davantage l'an prochain !"
+  en: "Good! Next year we absolutely must run more of these!"
+- n: 10
+  who: "马克"
+  h: "太好了！经理，我妈妈问，她可以当导游吗？"
+  py: "Tài hǎo le! Jīnglǐ, wǒ māma wèn, tā kěyǐ dāng dǎo yóu ma?"
+  fr: "Super ! Madame, ma mère demande si elle peut être guide ?"
+  en: "Great! My mum's asking: can she be a guide?"
+exercise:
+  translate:
+  - {h: "关于工资，我们明天再讨论。", py: "Guānyú gōngzī, wǒmen míngtiān zài tǎolùn.", fr: "Au sujet du salaire, on en reparle demain.", en: "As for the salary, we'll discuss it tomorrow."}
+  - {h: "幸亏有你的帮助，不然我完成不了。", py: "Xìngkuī yǒu nǐ de bāngzhù, bùrán wǒ wánchéng bù le.", fr: "Heureusement que tu m'as aidé, sinon je n'aurais pas fini.", en: "Good thing you helped, or I couldn't have finished."}
+  - {h: "无论去哪儿，他都带着词典。", py: "Wúlùn qù nǎr, tā dōu dàizhe cídiǎn.", fr: "Où qu'il aille, il emporte son dictionnaire.", en: "Wherever he goes, he takes a dictionary."}
+  - {h: "我认为你应该仔细检查合同。", py: "Wǒ rènwéi nǐ yīnggāi zǐxì jiǎnchá hétong.", fr: "J'estime que tu devrais bien vérifier le contrat.", en: "I think you should check the contract carefully."}
+  - {h: "万一航班取消了，怎么办？", py: "Wànyī hángbān qǔxiāo le, zěnme bàn?", fr: "Et si le vol était annulé ?", en: "What if the flight's cancelled?"}
+  choose:
+  - {h: "＿＿加班，他没去约会。", opts: ["由于", "关于", "通过"], a: "由于", py: "Yóuyú jiābān, tā méi qù yuēhuì.", fr: "En raison des heures sup, il n'est pas allé au rendez-vous.", en: "Owing to overtime, he missed the date."}
+  - {h: "快一点儿，＿＿我们要迟到。", opts: ["幸亏", "看来", "否则"], a: "否则", py: "Kuài yìdiǎnr, fǒuzé wǒmen yào chídào.", fr: "Dépêche-toi, sinon on sera en retard.", en: "Hurry up, or we'll be late."}
+  - {h: "他天天迟到，＿＿他不喜欢这个工作。", opts: ["万一", "无论", "可见"], a: "可见", py: "Tā tiān tiān chídào, kějiàn tā bù xǐhuan zhège gōngzuò.", fr: "Il est en retard tous les jours, on voit bien qu'il n'aime pas ce travail.", en: "He's late every day, which shows he doesn't like the job."}
+  - {h: "这个会议很重要，你非参加＿＿。", opts: ["不可", "不得", "不行吗"], a: "不可", py: "Zhège huìyì hěn zhòngyào, nǐ fēi cānjiā bùkě.", fr: "Cette réunion est importante, tu dois absolument y être.", en: "This meeting's important, you must attend."}
+  - {h: "请＿＿说明做。", opts: ["关于", "按照", "由于"], a: "按照", py: "Qǐng ànzhào shuōmíng zuò.", fr: "Suis la notice, s'il te plaît.", en: "Please follow the instructions."}

@@ -1,0 +1,147 @@
+id: 22
+slug: jintian-tianqi-zenmeyang
+title: "今天天气怎么样？"
+title_py: "Jīntiān tiānqì zěnmeyàng?"
+title_fr: "Quel temps fait-il ?"
+title_en: "What's the weather like?"
+status: draft
+setting:
+  fr: "Un matin de novembre. Marc demande la météo à Xiaoyu avant de sortir, puis n'en fait qu'à sa tête."
+  en: "A November morning. Marc asks Xiaoyu about the weather before going out, then does as he pleases."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，今天天气怎么样？"
+  py: "Xiǎoyǔ, jīntiān tiānqì zěnmeyàng?"
+  fr: "Xiaoyu, quel temps fait-il aujourd'hui ?"
+  en: "Xiaoyu, what's the weather like today?"
+- n: 2
+  who: "小雨"
+  h: "有点儿冷，风也很大。"
+  py: "Yǒudiǎnr lěng, fēng yě hěn dà."
+  fr: "Un peu froid, et il y a beaucoup de vent."
+  en: "A bit cold, and very windy."
+- n: 3
+  who: "马克"
+  h: "多少度？"
+  py: "Duōshao dù?"
+  fr: "Combien de degrés ?"
+  en: "How many degrees?"
+- n: 4
+  who: "小雨"
+  h: "零下三度。晚上可能下雪。"
+  py: "Língxià sān dù. Wǎnshang kěnéng xiàxuě."
+  fr: "Moins trois. Il va peut-être neiger ce soir."
+  en: "Minus three. It might snow tonight."
+- n: 5
+  who: "马克"
+  h: "零下三度不太冷！"
+  py: "Língxià sān dù bú tài lěng!"
+  fr: "Moins trois, ce n'est pas si froid !"
+  en: "Minus three isn't that cold!"
+- n: 6
+  who: "小雨"
+  h: "你多穿一点儿吧。穿那件大衣！"
+  py: "Nǐ duō chuān yìdiǎnr ba. Chuān nà jiàn dàyī!"
+  fr: "Couvre-toi un peu plus. Mets ton manteau !"
+  en: "Dress a bit warmer. Wear that coat!"
+- n: 7
+  who: "马克"
+  h: "不用！我是法国人，我不怕冷。"
+  py: "Bú yòng! Wǒ shì Fǎguó rén, wǒ bú pà lěng."
+  fr: "Pas besoin ! Je suis français, je ne crains pas le froid."
+  en: "No need! I'm French, I'm not afraid of the cold."
+- n: 8
+  who: "小雨"
+  h: "北方的冬天，你还没见过呢！"
+  py: "Běifāng de dōngtiān, nǐ hái méi jiànguo ne!"
+  fr: "L'hiver du Nord, tu ne l'as pas encore vu !"
+  en: "You haven't seen a northern winter yet!"
+- n: 9
+  who: "马克"
+  h: "没关系，我走了！"
+  py: "Méi guānxi, wǒ zǒu le!"
+  fr: "Ça ne fait rien, j'y vais !"
+  en: "Never mind, I'm off!"
+- n: 10
+  who: "小雨"
+  h: "马克？你怎么回来了？你的脸真红！"
+  py: "Mǎkè? Nǐ zěnme huílai le? Nǐ de liǎn zhēn hóng!"
+  fr: "Marc ? Tu es déjà revenu ? Tu as le visage tout rouge !"
+  en: "Marc? Back already? Your face is so red!"
+- n: 11
+  who: "马克"
+  h: "外面……太……冷了！我的大衣呢？"
+  py: "Wàimiàn… tài… lěng le! Wǒ de dàyī ne?"
+  fr: "Dehors… il fait trop… froid ! Où est mon manteau ?"
+  en: "It's… too… cold outside! Where's my coat?"
+- n: 12
+  who: "小雨"
+  h: "在这儿。还有帽子！"
+  py: "Zài zhèr. Hái yǒu màozi!"
+  fr: "Le voilà. Et le bonnet !"
+  en: "Here it is. And the hat!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**怎么样** zěnmeyàng « comment est… ? » demande une appréciation : 天气怎么样？ 这个饭馆怎么样？ Il sert aussi à proposer : 我们去喝茶，怎么样？"
+  en: "**怎么样** zěnmeyàng \"how is…?\" asks for an opinion: 天气怎么样？ 这个饭馆怎么样？ It also makes suggestions: 我们去喝茶，怎么样？"
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "**有点儿** se place **avant** l'adjectif et exprime souvent un léger désagrément : 有点儿冷 « un peu (trop) froid ». **一点儿** vient **après** : 多穿一点儿 « habille-toi un peu plus » (L15 n.2)."
+  en: "**有点儿** goes **before** the adjective and often suggests something unwelcome: 有点儿冷 \"a bit (too) cold\". **一点儿** goes **after**: 多穿一点儿 \"dress a bit more\" (L15 n.2)."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "Le vent « grand » : 风很大. La pluie et la neige aussi : 雨很大 « il pleut fort »."
+  en: "Wind is \"big\": 风很大. So are rain and snow: 雨很大 \"it's raining hard\"."
+- n: 4
+  line: 6
+  topic: grammar
+  fr: "**多** devant un verbe : « davantage ». 多穿 « mettre plus de vêtements », 多吃一点儿 « mange un peu plus », la phrase de toutes les grands-mères."
+  en: "**多** before a verb: \"more\". 多穿 \"wear more\", 多吃一点儿 \"eat a bit more\", the line of every grandmother."
+- n: 5
+  line: 7
+  topic: vocab
+  fr: "**不用** búyòng « pas la peine », la réponse polie à une offre ou un conseil."
+  en: "**不用** búyòng \"no need\", the polite reply to an offer or advice."
+- n: 6
+  line: 10
+  topic: grammar
+  fr: "你怎么回来了？ : devant un fait inattendu, **怎么** veut dire « comment ça se fait que… ? »."
+  en: "你怎么回来了？: with something unexpected, **怎么** means \"how come…?\"."
+words:
+- {w: "雨", py: "yǔ", fr: "pluie", en: "rain"}
+- {w: "天气", py: "tiānqì", fr: "temps (météo)", en: "weather"}
+- {w: "怎么样", py: "zěnmeyàng", fr: "comment (est-ce) ?", en: "how (is it)?"}
+- {w: "有点儿", py: "yǒudiǎnr", fr: "un peu (trop)", en: "a bit (too)"}
+- {w: "风", py: "fēng", fr: "vent", en: "wind"}
+- {w: "度", py: "dù", fr: "degré", en: "degree"}
+- {w: "零下", py: "língxià", fr: "en dessous de zéro", en: "below zero"}
+- {w: "下雪", py: "xiàxuě", fr: "neiger", en: "to snow"}
+- {w: "可能", py: "kěnéng", fr: "peut-être, sans doute", en: "maybe"}
+- {w: "件", py: "jiàn", fr: "(classificateur des vêtements)", en: "(measure word for clothes)"}
+- {w: "大衣", py: "dàyī", fr: "manteau", en: "coat"}
+- {w: "帽子", py: "màozi", fr: "bonnet, chapeau", en: "hat"}
+- {w: "用", py: "yòng", fr: "utiliser ; avoir besoin de", en: "to use; to need"}
+- {w: "北方", py: "běifāng", fr: "le Nord", en: "the north"}
+- {w: "脸", py: "liǎn", fr: "visage", en: "face"}
+- {w: "红", py: "hóng", fr: "rouge", en: "red"}
+- {w: "雪", py: "xuě", fr: "neige", en: "snow"}
+- {w: "怕", py: "pà", fr: "craindre", en: "to be afraid of"}
+- {w: "冬天", py: "dōngtiān", fr: "hiver", en: "winter"}
+- {w: "回来", py: "huílai", fr: "revenir", en: "to come back"}
+exercise:
+  translate:
+  - {h: "明天天气怎么样？", py: "Míngtiān tiānqì zěnmeyàng?", fr: "Quel temps fera-t-il demain ?", en: "What will the weather be like tomorrow?"}
+  - {h: "这个菜有点儿辣。", py: "Zhège cài yǒudiǎnr là.", fr: "Ce plat est un peu trop épicé.", en: "This dish is a bit spicy."}
+  - {h: "你多吃一点儿吧！", py: "Nǐ duō chī yìdiǎnr ba!", fr: "Mange donc un peu plus !", en: "Do eat a bit more!"}
+  - {h: "外面雨很大，你别去了。", py: "Wàimiàn yǔ hěn dà, nǐ bié qù le.", fr: "Il pleut fort, n'y va pas.", en: "It's raining hard, don't go."}
+  - {h: "我喜欢雪，可是我怕冷。", py: "Wǒ xǐhuan xuě, kěshì wǒ pà lěng.", fr: "J'aime la neige, mais je suis frileux.", en: "I like snow, but I feel the cold."}
+  choose:
+  - {h: "今天＿＿冷。", opts: ["多", "一点儿", "有点儿"], a: "有点儿", py: "Jīntiān yǒudiǎnr lěng.", fr: "Il fait un peu froid aujourd'hui.", en: "It's a bit cold today."}
+  - {h: "你觉得这件衣服＿＿？", opts: ["怎么", "什么", "怎么样"], a: "怎么样", py: "Nǐ juéde zhè jiàn yīfu zěnmeyàng?", fr: "Comment tu trouves ce vêtement ?", en: "What do you think of this?"}
+  - {h: "外面风很＿＿。", opts: ["大", "高", "多"], a: "大", py: "Wàimiàn fēng hěn dà.", fr: "Il y a beaucoup de vent dehors.", en: "It's very windy outside."}
+  - {h: "＿＿买水，家里有。", opts: ["不", "没", "不用"], a: "不用", py: "Bú yòng mǎi shuǐ, jiā lǐ yǒu.", fr: "Pas besoin d'acheter de l'eau, il y en a à la maison.", en: "No need to buy water, there's some at home."}

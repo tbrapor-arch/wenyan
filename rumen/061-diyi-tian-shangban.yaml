@@ -1,0 +1,144 @@
+id: 61
+slug: diyi-tian-shangban
+title: "第一天上班"
+title_py: "Dìyī tiān shàngbān"
+title_fr: "Premier jour de travail"
+title_en: "First day at work"
+status: draft
+setting:
+  fr: "Septembre. L'été a passé, le stage est fini. Premier matin à l'agence de voyages. La directrice, Mme Zhao, n'aime pas les retards."
+  en: "September. Summer has gone by and the internship is over. First morning at the travel agency. The boss, Ms Zhao, doesn't like lateness."
+names:
+- {w: "赵经理", py: "Zhào jīnglǐ", fr: "Mme Zhao, la directrice", en: "Ms Zhao, the manager"}
+lines:
+- n: 1
+  who: "赵经理"
+  h: "你迟到了四十分钟。第一天上班就迟到！"
+  py: "Nǐ chídàole sì shí fēnzhōng. Dìyī tiān shàngbān jiù chídào!"
+  fr: "Vous avez quarante minutes de retard. Dès le premier jour !"
+  en: "You're forty minutes late. On your very first day!"
+- n: 2
+  who: "马克"
+  h: "对不起，经理！我被困在电梯里了！"
+  py: "Duìbuqǐ, jīnglǐ! Wǒ bèi kùn zài diàntī lǐ le!"
+  fr: "Pardon, madame ! J'étais coincé dans l'ascenseur !"
+  en: "I'm sorry! I was trapped in the lift!"
+- n: 3
+  who: "赵经理"
+  h: "哪个电梯？"
+  py: "Nǎge diàntī?"
+  fr: "Quel ascenseur ?"
+  en: "Which lift?"
+- n: 4
+  who: "马克"
+  h: "右边的那个。我叫了半天，谁都没听见。"
+  py: "Yòubian de nàge. Wǒ jiàole bàntiān, shéi dōu méi tīngjiàn."
+  fr: "Celui de droite. J'ai crié longtemps, personne n'a entendu."
+  en: "The one on the right. I shouted for ages, nobody heard."
+- n: 5
+  who: "赵经理"
+  h: "右边的电梯坏了一个月了。门口贴着通知，你没看见吗？"
+  py: "Yòubian de diàntī huàile yí ge yuè le. Ménkǒu tiēzhe tōngzhī, nǐ méi kànjiàn ma?"
+  fr: "Il est en panne depuis un mois. Il y a un avis sur la porte, vous ne l'avez pas vu ?"
+  en: "It's been broken for a month. There's a notice on the door, didn't you see it?"
+- n: 6
+  who: "马克"
+  h: "看见了……可是有三个字我不认识。"
+  py: "Kànjiàn le… kěshì yǒu sān ge zì wǒ bú rènshi."
+  fr: "Si… mais il y avait trois caractères que je ne connaissais pas."
+  en: "I did… but there were three characters I didn't know."
+- n: 7
+  who: "赵经理"
+  h: "哪三个字？"
+  py: "Nǎ sān ge zì?"
+  fr: "Lesquels ?"
+  en: "Which three?"
+- n: 8
+  who: "马克"
+  h: "“正在修”。"
+  py: "“Zhèngzài xiū”."
+  fr: "« En réparation »."
+  en: "\"Under repair\"."
+- n: 9
+  who: "赵经理"
+  h: "……今天我不批评你。这是你的办公桌和电脑。"
+  py: "… Jīntiān wǒ bù pīpíng nǐ. Zhè shì nǐ de bàngōngzhuō hé diànnǎo."
+  fr: "… Je ne vous gronderai pas aujourd'hui. Voici votre bureau et votre ordinateur."
+  en: "…I won't tell you off today. This is your desk and your computer."
+- n: 10
+  who: "马克"
+  h: "谢谢经理！我的任务是什么？"
+  py: "Xièxie jīnglǐ! Wǒ de rènwu shì shénme?"
+  fr: "Merci, madame ! Quelle est ma mission ?"
+  en: "Thank you! What's my task?"
+- n: 11
+  who: "赵经理"
+  h: "你负责法国来的旅行团。明天早上七点去机场接他们。"
+  py: "Nǐ fùzé Fǎguó lái de lǚxíng tuán. Míngtiān zǎoshang qī diǎn qù jīchǎng jiē tā men."
+  fr: "Vous vous occupez des groupes français. Demain, sept heures, à l'aéroport."
+  en: "You're in charge of the French groups. Meet them at the airport at seven tomorrow."
+- n: 12
+  who: "马克"
+  h: "没问题！我一定不迟到！"
+  py: "Méi wèntí! Wǒ yí dìng bù chídào!"
+  fr: "Pas de problème ! Je serai à l'heure, c'est promis !"
+  en: "No problem! I won't be late!"
+- n: 13
+  who: "赵经理"
+  h: "还有，走楼梯吧！"
+  py: "Hái yǒu, zǒu lóutī ba!"
+  fr: "Et prenez l'escalier !"
+  en: "And take the stairs!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "被困在… : 被 sans auteur (L40 n.1). À l'oral, **叫** et **让** peuvent remplacer 被 quand l'auteur est dit : 自行车**叫**人偷了."
+  en: "被困在…: 被 with no doer (L40 n.1). In speech **叫** and **让** can replace 被 when the doer is named: 自行车**叫**人偷了."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "坏了一个月了 : « en panne depuis un mois », les deux 了 de la leçon 29 (L29 n.1)."
+  en: "坏了一个月了: \"broken for a month\", the two 了 of lesson 29 (L29 n.1)."
+- n: 3
+  line: 1
+  topic: grammar
+  fr: "第一天上班**就**迟到 : 就 = « déjà, dès »."
+  en: "第一天上班**就**迟到: 就 = \"already, as early as\"."
+- n: 4
+  line: 13
+  topic: grammar
+  fr: "**被**… **所** + verbe appartient à l'écrit : 被大家所熟悉 « connu de tous ». À reconnaître seulement."
+  en: "**被**… **所** + verb belongs to writing: 被大家所熟悉 \"known to all\". Just recognise it."
+words:
+- {w: "电梯", py: "diàntī", fr: "ascenseur", en: "lift"}
+- {w: "困", py: "kùn", fr: "coincer", en: "to trap"}
+- {w: "修", py: "xiū", fr: "réparer", en: "to repair"}
+- {w: "批评", py: "pīpíng", fr: "critiquer, gronder", en: "to criticise"}
+- {w: "办公室", py: "bàngōngshì", fr: "bureau", en: "office"}
+- {w: "办公桌", py: "bàngōngzhuō", fr: "bureau (meuble)", en: "desk"}
+- {w: "电脑", py: "diànnǎo", fr: "ordinateur", en: "computer"}
+- {w: "密码", py: "mìmǎ", fr: "mot de passe", en: "password"}
+- {w: "复印", py: "fùyìn", fr: "photocopier", en: "to photocopy"}
+- {w: "文件", py: "wénjiàn", fr: "document, dossier", en: "document"}
+- {w: "欢迎", py: "huānyíng", fr: "bienvenue", en: "welcome"}
+- {w: "团", py: "tuán", fr: "groupe (de touristes)", en: "tour group"}
+- {w: "负责", py: "fùzé", fr: "être responsable de", en: "to be in charge of"}
+- {w: "遇到", py: "yùdào", fr: "rencontrer, tomber sur", en: "to run into"}
+- {w: "楼梯", py: "lóutī", fr: "escalier", en: "stairs"}
+- {w: "层", py: "céng", fr: "étage", en: "floor"}
+- {w: "任务", py: "rènwu", fr: "tâche, mission", en: "task"}
+- {w: "右边", py: "yòubian", fr: "à droite", en: "on the right"}
+- {w: "通知", py: "tōngzhī", fr: "avis", en: "notice"}
+- {w: "旅行", py: "lǚxíng", fr: "voyage", en: "travel"}
+exercise:
+  translate:
+  - {h: "他被经理批评了。", py: "Tā bèi jīnglǐ pīpíng le.", fr: "Il s'est fait gronder par le directeur.", en: "He was told off by the manager."}
+  - {h: "请帮我复印这份文件。", py: "Qǐng bāng wǒ fùyìn zhè fèn wénjiàn.", fr: "Photocopiez-moi ce document, s'il vous plaît.", en: "Please photocopy this document for me."}
+  - {h: "我的办公室在十二层。", py: "Wǒ de bàngōngshì zài shí èr céng.", fr: "Mon bureau est au douzième étage.", en: "My office is on the twelfth floor."}
+  - {h: "你忘了电脑的密码吗？", py: "Nǐ wàngle diànnǎo de mìmǎ ma?", fr: "Tu as oublié le mot de passe de l'ordinateur ?", en: "Have you forgotten the computer password?"}
+  choose:
+  - {h: "我的电脑＿＿妹妹弄坏了。", opts: ["被", "把", "从"], a: "被", py: "Wǒ de diànnǎo bèi mèimei nòng huài le.", fr: "Ma sœur a cassé mon ordinateur.", en: "My computer was broken by my sister."}
+  - {h: "今天早上我＿＿了李老师。", opts: ["负责", "批评", "遇到"], a: "遇到", py: "Jīntiān zǎoshang wǒ yùdàole Lǐ lǎoshī.", fr: "Ce matin, je suis tombé sur Mme Li.", en: "I ran into Ms Li this morning."}
+  - {h: "电梯坏了，走＿＿吧。", opts: ["文件", "楼梯", "办公室"], a: "楼梯", py: "Diàntī huài le, zǒu lóutī ba.", fr: "L'ascenseur est en panne, prends l'escalier.", en: "The lift's broken, take the stairs."}
+  - {h: "＿＿你们来北京！", opts: ["熟悉", "欢迎", "原谅"], a: "欢迎", py: "Huānyíng nǐmen lái Běijīng!", fr: "Bienvenue à Pékin !", en: "Welcome to Beijing!"}

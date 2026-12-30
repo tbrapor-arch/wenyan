@@ -1,0 +1,131 @@
+id: 79
+slug: kan-xinwen
+title: "看新闻"
+title_py: "Kàn xīnwén"
+title_fr: "Les informations"
+title_en: "The news"
+status: draft
+setting:
+  fr: "Au petit déjeuner, Marc lit les informations sur son téléphone. Lin Yue écoute à moitié."
+  en: "At breakfast Marc reads the news on his phone. Lin Yue half listens."
+lines:
+- n: 1
+  who: "马克"
+  h: "你听这条新闻：“黄山有一只戴戒指的猴子”！"
+  py: "Nǐ tīng zhè tiáo xīnwén: “Huángshān yǒu yì zhǐ dài jièzhi de hóuzi”!"
+  fr: "Écoute cette nouvelle : « Un singe à la bague sur les monts Huangshan » !"
+  en: "Listen to this: \"Monkey wearing ring on Huangshan\"!"
+- n: 2
+  who: "林月"
+  h: "什么？！念给我听听！"
+  py: "Shénme?! Niàn gěi wǒ tīng tīng!"
+  fr: "Quoi ?! Lis-moi ça !"
+  en: "What?! Read it to me!"
+- n: 3
+  who: "马克"
+  h: "“据说，一位外国游客求婚的时候，猴子抢走了他的戒指。”"
+  py: "“Jùshuō, yí wèi wàiguó yóukè qiúhūn de shíhou, hóuzi qiǎng zǒule tā de jièzhi.”"
+  fr: "« On raconte qu'un singe aurait volé la bague d'un touriste étranger pendant sa demande en mariage. »"
+  en: "\"It is said that a monkey stole a foreign tourist's ring as he was proposing.\""
+- n: 4
+  who: "林月"
+  h: "那是我们！还有呢？"
+  py: "Nà shì wǒmen! Hái yǒu ne?"
+  fr: "C'est nous ! Et la suite ?"
+  en: "That's us! What else?"
+- n: 5
+  who: "马克"
+  h: "“游客很伤心，于是哭了三天。”"
+  py: "“Yóukè hěn shāngxīn, yúshì kūle sān tiān.”"
+  fr: "« Désespéré, le touriste a pleuré trois jours durant. »"
+  en: "\"The heartbroken tourist then cried for three days.\""
+- n: 6
+  who: "林月"
+  h: "哈哈！你哭了吗？"
+  py: "Hāhā! Nǐ kūle ma?"
+  fr: "Ha ha ! Tu as pleuré ?"
+  en: "Ha ha! Did you cry?"
+- n: 7
+  who: "马克"
+  h: "没有！这个记者没采访过我！"
+  py: "Méiyǒu! Zhège jìzhě méi cǎifǎngguo wǒ!"
+  fr: "Non ! Ce journaliste ne m'a jamais interviewé !"
+  en: "No! This journalist never interviewed me!"
+- n: 8
+  who: "林月"
+  h: "网友怎么说？"
+  py: "Wǎngyǒu zěnme shuō?"
+  fr: "Et les internautes ?"
+  en: "What do people online say?"
+- n: 9
+  who: "马克"
+  h: "“据说戴了那只猴子的戒指，就能找到爱情。”于是，几万人要去黄山！"
+  py: "“Jùshuō dàile nà zhǐ hóuzi de jièzhi, jiù néng zhǎodào àiqíng.” Yúshì, jǐwàn rén yào qù Huángshān!"
+  fr: "« Il paraît que porter la bague de ce singe fait trouver l'amour. » Du coup, des dizaines de milliers de gens veulent y aller !"
+  en: "\"They say whoever wears the monkey's ring will find love.\" So tens of thousands of people want to go!"
+- n: 10
+  who: "林月"
+  h: "马克……你的旅行社应该开一条新路线！"
+  py: "Mǎkè… nǐ de lǚxíngshè yīnggāi kāi yì tiáo xīn lùxiàn!"
+  fr: "Marc… Ton agence devrait ouvrir un nouvel itinéraire !"
+  en: "Marc… Your agency should start a new route!"
+- n: 11
+  who: "马克"
+  h: "你说得对！我马上给赵经理打电话！"
+  py: "Nǐ shuō de duì! Wǒ mǎshàng gěi Zhào jīnglǐ dǎ diànhuà!"
+  fr: "Tu as raison ! J'appelle tout de suite Mme Zhao !"
+  en: "You're right! I'll call Ms Zhao right now!"
+- n: 12
+  who: "林月"
+  h: "等等，这儿还有一条：“猴子把戒指卖了，买了香蕉”。"
+  py: "Děngděng, zhèr hái yǒu yì tiáo: “hóuzi bǎ jièzhi mài le, mǎile xiāngjiāo”."
+  fr: "Attends, en voici une autre : « Le singe a vendu la bague pour acheter des bananes »."
+  en: "Wait, here's another: \"Monkey sells ring to buy bananas\"."
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**据说** jùshuō « à ce qu'on dit » : la source reste floue, style de presse. À l'oral : **听说**."
+  en: "**据说** jùshuō \"it is said\": the source stays vague, news style. In speech: **听说**."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "**于是** yúshì « sur ce, alors » : un fait en entraîne un autre, dans un récit. 所以 donne une cause logique, 于是 une suite."
+  en: "**于是** yúshì \"and so\": one event leads to the next in a story. 所以 gives a logical cause, 于是 a sequence."
+- n: 3
+  line: 1
+  topic: vocab
+  fr: "**条** compte aussi les nouvelles et les messages : 一条新闻, 一条微信."
+  en: "**条** also counts news items and messages: 一条新闻, 一条微信."
+- n: 4
+  line: 9
+  topic: vocab
+  fr: "几**万**人 « des dizaines de milliers de personnes » : le chinois compte par **万** (10 000). 十万 = 100 000, 一百万 = un million."
+  en: "几**万**人 \"tens of thousands of people\": Chinese counts in **万** (10,000). 十万 = 100,000, 一百万 = one million."
+words:
+- {w: "新闻", py: "xīnwén", fr: "nouvelles, informations", en: "news"}
+- {w: "据说", py: "jùshuō", fr: "à ce qu'on dit", en: "it is said that"}
+- {w: "于是", py: "yúshì", fr: "et alors, si bien que", en: "and so"}
+- {w: "记者", py: "jìzhě", fr: "journaliste", en: "journalist"}
+- {w: "发生", py: "fāshēng", fr: "se produire", en: "to happen"}
+- {w: "网友", py: "wǎngyǒu", fr: "internaute", en: "netizen"}
+- {w: "采访", py: "cǎifǎng", fr: "interviewer", en: "to interview"}
+- {w: "几万", py: "jǐwàn", fr: "des dizaines de milliers", en: "tens of thousands"}
+- {w: "真实", py: "zhēnshí", fr: "réel", en: "real"}
+- {w: "求婚", py: "qiúhūn", fr: "demander en mariage", en: "to propose"}
+- {w: "外国", py: "wàiguó", fr: "étranger", en: "foreign"}
+- {w: "伤心", py: "shāngxīn", fr: "triste, le cœur brisé", en: "heartbroken"}
+- {w: "念", py: "niàn", fr: "lire à voix haute", en: "to read aloud"}
+- {w: "爱情", py: "àiqíng", fr: "amour", en: "love"}
+- {w: "不一定", py: "bùyídìng", fr: "pas forcément", en: "not necessarily"}
+exercise:
+  translate:
+  - {h: "据说这个作家只写过一本书。", py: "Jùshuō zhège zuòjiā zhǐ xiěguo yì běn shū.", fr: "On dit que cet écrivain n'a écrit qu'un livre.", en: "They say this writer only wrote one book."}
+  - {h: "外面下雨了，于是我们又回去了。", py: "Wàimiàn xiàyǔ le, yúshì wǒmen yòu huí qù le.", fr: "Il s'est mis à pleuvoir, alors nous sommes rentrés.", en: "It started raining, so we went back."}
+  - {h: "发生了什么事？", py: "Fāshēngle shénme shì?", fr: "Que s'est-il passé ?", en: "What happened?"}
+  - {h: "网上的新闻不一定是真实的。", py: "Wǎngshàng de xīnwén bùyídìng shì zhēnshí de.", fr: "Les nouvelles en ligne ne sont pas forcément vraies.", en: "News online isn't always true."}
+  choose:
+  - {h: "＿＿明天会下大雪。", opts: ["于是", "据说", "可见"], a: "据说", py: "Jùshuō míngtiān huì xià dà xuě.", fr: "On dit qu'il neigera beaucoup demain.", en: "They say there'll be heavy snow tomorrow."}
+  - {h: "我找不到路，＿＿问了一位老人。", opts: ["于是", "据说", "反而"], a: "于是", py: "Wǒ zhǎo bú dào lù, yúshì wènle yí wèi lǎorén.", fr: "Je ne trouvais pas mon chemin, alors j'ai demandé à un vieil homme.", en: "I couldn't find the way, so I asked an old man."}
+  - {h: "我收到一＿＿微信。", opts: ["条", "件", "幅"], a: "条", py: "Wǒ shōudào yì tiáo wēixìn.", fr: "J'ai reçu un message WeChat.", en: "I got a WeChat message."}
+  - {h: "这个城市有八百＿＿人。", opts: ["块", "万", "千"], a: "万", py: "Zhège chéngshì yǒu bā bǎi wàn rén.", fr: "Cette ville a huit millions d'habitants.", en: "This city has eight million people."}

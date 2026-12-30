@@ -1,0 +1,134 @@
+id: 72
+slug: yuqi-deng-che-buru-zoulu
+title: "与其等车，不如走路"
+title_py: "Yǔqí děng chē, bùrú zǒulù"
+title_fr: "Plutôt marcher qu'attendre le bus"
+title_en: "Better to walk than wait"
+status: draft
+setting:
+  fr: "Dix-huit heures, sous la pluie. L'arrêt de bus déborde. Marc et Lin Yue hésitent."
+  en: "Six o'clock, in the rain. The bus stop's packed. Marc and Lin Yue hesitate."
+lines:
+- n: 1
+  who: "林月"
+  h: "我们等了四十分钟了，来了三辆车，都是满的！"
+  py: "Wǒmen děngle sì shí fēnzhōng le, láile sān liàng chē, dōu shì mǎn de!"
+  fr: "Quarante minutes qu'on attend, trois bus sont passés, tous pleins !"
+  en: "We've waited forty minutes. Three buses have come, all full!"
+- n: 2
+  who: "马克"
+  h: "现在是高峰。与其等车，不如走路吧！"
+  py: "Xiànzài shì gāofēng. Yǔqí děng chē, bùrú zǒulù ba!"
+  fr: "C'est l'heure de pointe. Plutôt que d'attendre, marchons !"
+  en: "It's rush hour. Rather than wait, let's walk!"
+- n: 3
+  who: "林月"
+  h: "下着雨呢！"
+  py: "Xiàzhe yǔ ne!"
+  fr: "Mais il pleut !"
+  en: "But it's raining!"
+- n: 4
+  who: "马克"
+  h: "我宁可淋雨，也不想再等了。我知道一条近路，穿过胡同就到了。"
+  py: "Wǒ nìngkě lín yǔ, yě bù xiǎng zài děng le. Wǒ zhīdào yì tiáo jìnlù, chuānguo hútòng jiù dào le."
+  fr: "Je préfère encore me mouiller que d'attendre. Je connais un raccourci : on traverse les hutongs et on y est."
+  en: "I'd rather get wet than wait any longer. I know a short cut, through the hutongs and we're there."
+- n: 5
+  who: "林月"
+  h: "你确定？"
+  py: "Nǐ quèdìng?"
+  fr: "Tu es sûr ?"
+  en: "Are you sure?"
+- n: 6
+  who: "马克"
+  h: "放心吧！先往左，再往右……咦？"
+  py: "Fàngxīn ba! Xiān wǎng zuǒ, zài wǎng yòu… yí?"
+  fr: "Tranquille ! À gauche, puis à droite… Tiens ?"
+  en: "Trust me! Left, then right… huh?"
+- n: 7
+  who: "林月"
+  h: "这是死路。"
+  py: "Zhè shì sǐlù."
+  fr: "C'est une impasse."
+  en: "It's a dead end."
+- n: 8
+  who: "马克"
+  h: "没关系，往回走，在那儿拐弯。"
+  py: "Méi guānxi, wǎng huí zǒu, zài nàr guǎiwān."
+  fr: "Ce n'est rien, on revient et on tourne là-bas."
+  en: "Never mind, go back and turn there."
+- n: 9
+  who: "林月"
+  h: "又是死路！马克，我的鞋都湿了！与其听你的，不如看地图！"
+  py: "Yòu shì sǐlù! Mǎkè, wǒ de xié dōu shī le! Yǔqí tīng nǐ de, bùrú kàn dìtú!"
+  fr: "Encore une impasse ! Marc, mes chaussures sont trempées ! Plutôt que t'écouter, mieux vaut regarder le plan !"
+  en: "Another dead end! Marc, my shoes are soaked! Better to look at the map than listen to you!"
+- n: 10
+  who: "马克"
+  h: "等等，你闻到了吗？好香！"
+  py: "Děngděng, nǐ wén dàole ma? Hǎo xiāng!"
+  fr: "Attends, tu sens ? Que ça sent bon !"
+  en: "Wait, do you smell that? So good!"
+- n: 11
+  who: "林月"
+  h: "是羊肉汤！那儿有一家小店！"
+  py: "Shì yángròu tāng! Nàr yǒu yì jiā xiǎodiàn!"
+  fr: "De la soupe de mouton ! Il y a une petite échoppe là-bas !"
+  en: "Mutton soup! There's a little place over there!"
+- n: 12
+  who: "马克"
+  h: "你看，我说过这是近路吧！"
+  py: "Nǐ kàn, wǒ shuōguo zhè shì jìnlù ba!"
+  fr: "Tu vois, je t'avais dit que c'était un raccourci !"
+  en: "See, I told you it was a short cut!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**与其** A，**不如** B « plutôt que A, mieux vaut B » : B est le bon choix."
+  en: "**与其** A，**不如** B \"rather than A, better B\": B is the better choice."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**宁可** A，**也不** B « je préfère encore A que B » : A n'est pas agréable, mais B est pire."
+  en: "**宁可** A，**也不** B \"I'd rather A than B\": A isn't pleasant, but B is worse."
+- n: 3
+  line: 9
+  topic: grammar
+  fr: "听你的 « (faire ce que) tu dis » : t'écouter, suivre ton avis."
+  en: "听你的 \"(do) what you say\": follow your lead."
+- n: 4
+  line: 4
+  topic: culture
+  fr: "Les **胡同** hútòng, ruelles grises du vieux Pékin, bordées de maisons à cour carrée. On s'y perd avec plaisir, sauf sous la pluie."
+  en: "The **胡同** hútòng are the grey lanes of old Beijing, lined with courtyard houses. Getting lost there is a pleasure, except in the rain."
+words:
+- {w: "与其", py: "yǔqí", fr: "plutôt que de", en: "rather than"}
+- {w: "不如", py: "bùrú", fr: "mieux vaut", en: "it'd be better to"}
+- {w: "宁可", py: "nìngkě", fr: "préférer (encore)", en: "would rather"}
+- {w: "高峰", py: "gāofēng", fr: "heure de pointe", en: "rush hour"}
+- {w: "挤", py: "jǐ", fr: "bondé ; se serrer", en: "crowded; to squeeze"}
+- {w: "淋", py: "lín", fr: "être trempé", en: "to get drenched"}
+- {w: "湿", py: "shī", fr: "mouillé", en: "wet"}
+- {w: "近路", py: "jìnlù", fr: "raccourci", en: "short cut"}
+- {w: "胡同", py: "hútòng", fr: "ruelle de Pékin", en: "hutong, alley"}
+- {w: "满", py: "mǎn", fr: "plein", en: "full"}
+- {w: "红绿灯", py: "hónglǜdēng", fr: "feu tricolore", en: "traffic lights"}
+- {w: "拐弯", py: "guǎiwān", fr: "tourner", en: "to turn"}
+- {w: "死路", py: "sǐlù", fr: "impasse", en: "dead end"}
+- {w: "平时", py: "píngshí", fr: "d'habitude", en: "usually"}
+- {w: "小店", py: "xiǎodiàn", fr: "petite boutique", en: "little shop"}
+- {w: "确定", py: "quèdìng", fr: "être sûr", en: "to be sure"}
+- {w: "咦", py: "yí", fr: "tiens ?", en: "huh?"}
+- {w: "路", py: "lù", fr: "route, chemin", en: "road"}
+exercise:
+  translate:
+  - {h: "与其在家看电视，不如出去走走。", py: "Yǔqí zài jiā kàn diànshì, bùrú chūqù zǒu zǒu.", fr: "Plutôt que de regarder la télé, mieux vaut sortir marcher.", en: "Better to go for a walk than watch TV at home."}
+  - {h: "他宁可饿着，也不吃素。", py: "Tā nìngkě èzhe, yě bù chī sù.", fr: "Il préfère encore avoir faim que manger végétarien.", en: "He'd rather go hungry than eat vegetarian."}
+  - {h: "平时我不坐这辆车，太挤了。", py: "Píngshí wǒ bú zuò zhè liàng chē, tài jǐ le.", fr: "D'habitude, je ne prends pas ce bus, il est bondé.", en: "I don't usually take this bus, it's too crowded."}
+  - {h: "路很滑，小心一点儿。", py: "Lù hěn huá, xiǎoxīn yìdiǎnr.", fr: "La route est glissante, fais attention.", en: "The road's slippery, be careful."}
+  choose:
+  - {h: "与其买新的，＿＿修旧的。", opts: ["不但", "不然", "不如"], a: "不如", py: "Yǔqí mǎi xīn de, bùrú xiū jiù de.", fr: "Plutôt que d'en acheter un neuf, mieux vaut réparer l'ancien.", en: "Better to repair the old one than buy a new one."}
+  - {h: "我＿＿走路，也不坐他的车！", opts: ["与其", "宁可", "幸亏"], a: "宁可", py: "Wǒ nìngkě zǒulù, yě bú zuò tā de chē!", fr: "Je préfère marcher que monter dans sa voiture !", en: "I'd rather walk than get in his car!"}
+  - {h: "杯子＿＿了，别倒了。", opts: ["湿", "满", "挤"], a: "满", py: "Bēizi mǎn le, bié dào le.", fr: "Le verre est plein, arrête de verser.", en: "The glass is full, stop pouring."}
+  - {h: "到了红绿灯往右＿＿。", opts: ["拐", "穿", "躲"], a: "拐", py: "Dàole hónglǜdēng wǎng yòu guǎi.", fr: "Au feu, tournez à droite.", en: "Turn right at the lights."}

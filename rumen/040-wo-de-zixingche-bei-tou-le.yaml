@@ -1,0 +1,155 @@
+id: 40
+slug: wo-de-zixingche-bei-tou-le
+title: "我的自行车被偷了"
+title_py: "Wǒ de zìxíngchē bèi tōu le"
+title_fr: "On m'a volé mon vélo"
+title_en: "My bike was stolen"
+status: draft
+setting:
+  fr: "Retour en arrière, une semaine avant le voyage : Marc sort du bureau et cherche son vélo."
+  en: "Back to the week before the trip: Marc leaves the office and looks for his bike."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨！我的自行车被偷了！"
+  py: "Xiǎoyǔ! Wǒ de zìxíngchē bèi tōu le!"
+  fr: "Xiaoyu ! On m'a volé mon vélo !"
+  en: "Xiaoyu! My bike's been stolen!"
+- n: 2
+  who: "小雨"
+  h: "什么时候？停在哪儿了？"
+  py: "Shénme shíhou? Tíng zài nǎr le?"
+  fr: "Quand ? Il était garé où ?"
+  en: "When? Where was it parked?"
+- n: 3
+  who: "马克"
+  h: "早上我把它停在公司门口。现在不见了！"
+  py: "Zǎoshang wǒ bǎ tā tíng zài gōngsī ménkǒu. Xiànzài bújiàn le!"
+  fr: "Ce matin, je l'ai garé devant la société. Et là, plus rien !"
+  en: "I parked it outside the office this morning. Now it's gone!"
+- n: 4
+  who: "小雨"
+  h: "别生气。是什么样的车？"
+  py: "Bié shēngqì. Shì shénmeyàng de chē?"
+  fr: "Ne t'énerve pas. C'est quel genre de vélo ?"
+  en: "Don't be angry. What sort of bike is it?"
+- n: 5
+  who: "马克"
+  h: "蓝色的，很旧。锁也被弄坏了，你看！"
+  py: "Lánsè de, hěn jiù. Suǒ yě bèi nòng huài le, nǐ kàn!"
+  fr: "Bleu, très vieux. Même l'antivol a été cassé, regarde !"
+  en: "Blue, very old. The lock's been broken too, look!"
+- n: 6
+  who: "小雨"
+  h: "我们去问问那位保安吧。"
+  py: "Wǒmen qù wèn wèn nà wèi bǎo'ān ba."
+  fr: "Allons demander au gardien."
+  en: "Let's ask the security guard."
+- n: 7
+  who: "保安"
+  h: "自行车？那辆蓝色的吗？是我搬走的。"
+  py: "Zìxíngchē? Nà liàng lánsè de ma? Shì wǒ bān zǒu de."
+  fr: "Un vélo ? Le bleu ? C'est moi qui l'ai déplacé."
+  en: "A bike? The blue one? I moved it."
+- n: 8
+  who: "马克"
+  h: "您搬走的？为什么？"
+  py: "Nín bān zǒu de? Wèishénme?"
+  fr: "Vous l'avez déplacé ? Pourquoi ?"
+  en: "You moved it? Why?"
+- n: 9
+  who: "保安"
+  h: "这儿不能停车。你没看见牌子吗？"
+  py: "Zhèr bù néng tíngchē. Nǐ méi kànjiàn páizi ma?"
+  fr: "On ne se gare pas ici. Vous n'avez pas vu le panneau ?"
+  en: "No parking here. Didn't you see the sign?"
+- n: 10
+  who: "马克"
+  h: "看见了……可是我以为写的是“这儿可以停车”。"
+  py: "Kànjiàn le… kěshì wǒ yǐwéi xiě de shì “zhèr kěyǐ tíngchē”."
+  fr: "Si… mais je croyais que ça disait « stationnement autorisé »."
+  en: "I did… but I thought it said \"parking allowed\"."
+- n: 11
+  who: "小雨"
+  h: "马克！那是“禁”字！"
+  py: "Mǎkè! Nà shì “jìn” zì!"
+  fr: "Marc ! C'est le caractère « interdit » !"
+  en: "Marc! That character means \"forbidden\"!"
+- n: 12
+  who: "保安"
+  h: "车在后面，没被偷。下次别停在这儿了。"
+  py: "Chē zài hòumian, méi bèi tōu. Xiàcì bié tíng zài zhèr le."
+  fr: "Il est derrière, il n'a pas été volé. Ne vous garez plus ici."
+  en: "It's round the back, it wasn't stolen. Don't park here again."
+- n: 13
+  who: "马克"
+  h: "谢谢您！那……锁呢？"
+  py: "Xièxie nín! Nà… suǒ ne?"
+  fr: "Merci ! Et… l'antivol ?"
+  en: "Thank you! And… the lock?"
+- n: 14
+  who: "保安"
+  h: "锁是被我弄坏的。不好意思！"
+  py: "Suǒ shì bèi wǒ nòng huài de. Bù hǎoyìsi!"
+  fr: "L'antivol, c'est moi qui l'ai cassé. Désolé !"
+  en: "I broke the lock. Sorry!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**被** bèi + (auteur) + verbe + autre chose : le passif. 自行车被偷了 « le vélo a été volé ». L'auteur peut manquer. Comme avec 把 (L39 n.1), le verbe n'est jamais nu."
+  en: "**被** bèi + (doer) + verb + something more: the passive. 自行车被偷了 \"the bike was stolen\". The doer can be left out. As with 把 (L39 n.1), the verb is never bare."
+- n: 2
+  line: 1
+  topic: grammar
+  fr: "Le passif chinois raconte le plus souvent un **ennui** : volé, cassé, mouillé, grondé. Pour « le livre est écrit en chinois », on n'emploie pas 被."
+  en: "The Chinese passive mostly reports **bad news**: stolen, broken, soaked, told off. It isn't used for \"the book is written in Chinese\"."
+- n: 3
+  line: 12
+  topic: grammar
+  fr: "Négation avant 被 : **没**被偷."
+  en: "The negative goes before 被: **没**被偷."
+- n: 4
+  line: 5
+  topic: vocab
+  fr: "**弄** nòng « faire » en verbe à tout faire : 弄坏 « casser », 弄丢 « perdre », 弄好 « réparer, arranger »."
+  en: "**弄** nòng is an all-purpose \"do\": 弄坏 \"break\", 弄丢 \"lose\", 弄好 \"fix\"."
+- n: 5
+  line: 11
+  topic: writing
+  fr: "**禁** jìn « interdire » : à reconnaître sur les panneaux, 禁止停车 « stationnement interdit », 禁止吸烟 « défense de fumer »."
+  en: "**禁** jìn \"forbid\": learn to spot it on signs, 禁止停车 \"no parking\", 禁止吸烟 \"no smoking\"."
+words:
+- {w: "自行车", py: "zìxíngchē", fr: "vélo", en: "bicycle"}
+- {w: "被", py: "bèi", fr: "(passif) par", en: "(passive) by"}
+- {w: "偷", py: "tōu", fr: "voler (dérober)", en: "to steal"}
+- {w: "辆", py: "liàng", fr: "(classificateur des véhicules)", en: "(measure word for vehicles)"}
+- {w: "锁", py: "suǒ", fr: "antivol ; verrouiller", en: "lock; to lock"}
+- {w: "颜色", py: "yánsè", fr: "couleur", en: "colour"}
+- {w: "蓝色", py: "lánsè", fr: "bleu", en: "blue"}
+- {w: "停", py: "tíng", fr: "s'arrêter, garer", en: "to stop, to park"}
+- {w: "应该", py: "yīnggāi", fr: "devoir", en: "should"}
+- {w: "骑", py: "qí", fr: "monter (à vélo, à cheval)", en: "to ride"}
+- {w: "生气", py: "shēngqì", fr: "se fâcher", en: "to be angry"}
+- {w: "弄", py: "nòng", fr: "faire, arranger", en: "to do, to make"}
+- {w: "坏", py: "huài", fr: "cassé, abîmé", en: "broken"}
+- {w: "搬", py: "bān", fr: "déplacer", en: "to move"}
+- {w: "牌子", py: "páizi", fr: "panneau ; marque", en: "sign; brand"}
+- {w: "丢", py: "diū", fr: "perdre", en: "to lose"}
+- {w: "保安", py: "bǎo'ān", fr: "gardien", en: "security guard"}
+- {w: "什么样", py: "shénmeyàng", fr: "quel genre", en: "what kind"}
+- {w: "停车", py: "tíngchē", fr: "se garer", en: "to park"}
+- {w: "禁", py: "jìn", fr: "interdire", en: "to forbid"}
+- {w: "钥匙", py: "yàoshi", fr: "clé", en: "key"}
+- {w: "杯子", py: "bēizi", fr: "verre, tasse", en: "cup, glass"}
+exercise:
+  translate:
+  - {h: "我的伞被人拿走了。", py: "Wǒ de sǎn bèi rén ná zǒu le.", fr: "Quelqu'un a pris mon parapluie.", en: "Someone took my umbrella."}
+  - {h: "我把钥匙弄丢了。", py: "Wǒ bǎ yàoshi nòng diū le.", fr: "J'ai perdu mes clés.", en: "I've lost my keys."}
+  - {h: "鱼被猫吃了！", py: "Yú bèi māo chī le!", fr: "Le chat a mangé le poisson !", en: "The fish was eaten by the cat!"}
+  - {h: "你应该骑自行车去，比开车快。", py: "Nǐ yīnggāi qí zìxíngchē qù, bǐ kāichē kuài.", fr: "Tu devrais y aller à vélo, c'est plus rapide qu'en voiture.", en: "You should cycle, it's faster than driving."}
+  choose:
+  - {h: "手机＿＿弟弟弄坏了。", opts: ["让给", "被", "把"], a: "被", py: "Shǒujī bèi dìdi nòng huài le.", fr: "Mon petit frère a cassé le téléphone.", en: "The phone was broken by my little brother."}
+  - {h: "我＿＿你的杯子弄坏了，对不起。", opts: ["对", "把", "被"], a: "把", py: "Wǒ bǎ nǐ de bēizi nòng huài le, duìbuqǐ.", fr: "J'ai cassé ton verre, pardon.", en: "I broke your glass, sorry."}
+  - {h: "他有两＿＿自行车。", opts: ["条", "只", "辆"], a: "辆", py: "Tā yǒu liǎng liàng zìxíngchē.", fr: "Il a deux vélos.", en: "He has two bikes."}
+  - {h: "你喜欢什么＿＿？蓝色还是红色？", opts: ["街", "牌子上", "颜色"], a: "颜色", py: "Nǐ xǐhuan shénme yánsè? Lánsè háishi hóngsè?", fr: "Quelle couleur préfères-tu ? Le bleu ou le rouge ?", en: "Which colour do you like? Blue or red?"}

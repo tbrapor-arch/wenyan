@@ -1,0 +1,143 @@
+id: 78
+slug: huanjing-baohu
+title: "环境保护"
+title_py: "Huánjìng bǎohù"
+title_fr: "Protéger l'environnement"
+title_en: "Protecting the environment"
+status: draft
+setting:
+  fr: "Dans la nouvelle résidence, quatre poubelles de couleurs différentes, et une dame du comité de quartier qui surveille."
+  en: "At the new housing estate: four bins in different colours, and a lady from the residents' committee keeping watch."
+lines:
+- n: 1
+  who: "大妈"
+  h: "站住！那是什么垃圾？"
+  py: "Zhànzhù! Nà shì shénme lājī?"
+  fr: "Halte ! C'est quoi, comme déchet ?"
+  en: "Stop! What kind of rubbish is that?"
+- n: 2
+  who: "马克"
+  h: "骨头。我放在湿垃圾里，对吗？"
+  py: "Gǔtou. Wǒ fàng zài shī lājī lǐ, duì ma?"
+  fr: "Un os. Je le mets dans les déchets humides, c'est bien ça ?"
+  en: "A bone. It goes in wet waste, right?"
+- n: 3
+  who: "大妈"
+  h: "什么骨头？"
+  py: "Shénme gǔtou?"
+  fr: "Quel os ?"
+  en: "What sort of bone?"
+- n: 4
+  who: "马克"
+  h: "有几种吗？"
+  py: "Yǒu jǐ zhǒng ma?"
+  fr: "Il y en a plusieurs sortes ?"
+  en: "Is there more than one kind?"
+- n: 5
+  who: "大妈"
+  h: "当然！鸡骨头是湿垃圾，牛骨头是干垃圾！"
+  py: "Dāngrán! Jī gǔtou shì shī lājī, niú gǔtou shì gàn lājī!"
+  fr: "Bien sûr ! Os de poulet : humide. Os de bœuf : sec !"
+  en: "Of course! Chicken bones are wet waste, beef bones are dry!"
+- n: 6
+  who: "马克"
+  h: "为什么？"
+  py: "Wèishénme?"
+  fr: "Pourquoi ?"
+  en: "Why?"
+- n: 7
+  who: "大妈"
+  h: "猪能吃的是湿垃圾，猪不能吃的是干垃圾，猪吃了会死的是有害垃圾！"
+  py: "Zhū néng chī de shì shī lājī, zhū bù néng chī de shì gàn lājī, zhū chīle huì sǐ de shì yǒuhài lājī!"
+  fr: "Ce que le cochon peut manger est humide, ce qu'il ne peut pas manger est sec, ce qui le tue est dangereux !"
+  en: "If a pig can eat it, it's wet; if a pig can't, it's dry; if it would kill a pig, it's hazardous!"
+- n: 8
+  who: "马克"
+  h: "那瓶子呢？"
+  py: "Nà píngzi ne?"
+  fr: "Et les bouteilles ?"
+  en: "And bottles?"
+- n: 9
+  who: "大妈"
+  h: "卖了可以买猪的，是可回收垃圾！"
+  py: "Màile kěyǐ mǎi zhū de, shì kě huíshōu lājī!"
+  fr: "Ce qu'on vend pour s'acheter un cochon, c'est recyclable !"
+  en: "If you can sell it to buy a pig, it's recyclable!"
+- n: 10
+  who: "马克"
+  h: "太聪明了！这样不仅好记，并且很有意思！"
+  py: "Tài cōngming le! Zhèyàng bùjǐn hǎojì, bìngqiě hěn yǒuyìsi!"
+  fr: "Malin ! C'est non seulement facile à retenir, mais amusant !"
+  en: "Clever! It's not only easy to remember but fun!"
+- n: 11
+  who: "大妈"
+  h: "垃圾分类不仅保护环境，还能节约。小伙子，你这个塑料袋呢？"
+  py: "Lājī fēnlèi bùjǐn bǎohù huánjìng, hái néng jiéyuē. Xiǎohuǒzi, nǐ zhège sùliàodài ne?"
+  fr: "Trier, c'est protéger l'environnement, et aussi économiser. Et ton sac en plastique, jeune homme ?"
+  en: "Sorting protects the environment and saves money too. What about that plastic bag of yours, young man?"
+- n: 12
+  who: "马克"
+  h: "我想想……猪不能吃。干垃圾！"
+  py: "Wǒ xiǎng xiǎng… zhū bù néng chī. Gàn lājī!"
+  fr: "Voyons… Le cochon ne peut pas le manger. Déchets secs !"
+  en: "Let me think… A pig can't eat it. Dry waste!"
+- n: 13
+  who: "大妈"
+  h: "正确！"
+  py: "Zhèngquè!"
+  fr: "Correct !"
+  en: "Correct!"
+notes:
+- n: 1
+  line: 10
+  topic: grammar
+  fr: "**不仅**… **还 / 并且**… : plus soigné que 不但…而且 (L48 n.1). **并且** relie deux verbes ou deux propositions, pas deux noms."
+  en: "**不仅**… **还 / 并且**…: more formal than 不但…而且 (L48 n.1). **并且** joins verbs or clauses, not nouns."
+- n: 2
+  line: 10
+  topic: grammar
+  fr: "**好** + verbe : « facile à, agréable à ». 好记 « facile à retenir », 好吃, 好看, 好听. Son contraire : **难**记, 难吃."
+  en: "**好** + verb: \"easy to, nice to\". 好记 \"easy to remember\", 好吃, 好看, 好听. The opposite: **难**记, 难吃."
+- n: 3
+  line: 9
+  topic: grammar
+  fr: "**可** + verbe : « -able ». 可回收 « recyclable », 可爱 « aimable »."
+  en: "**可** + verb: \"-able\". 可回收 \"recyclable\", 可爱 \"lovable\"."
+- n: 4
+  line: 7
+  topic: culture
+  fr: "La règle du cochon circule depuis que Shanghai a imposé le tri en 2019 ; elle a sauvé bien des habitants perplexes."
+  en: "The pig rule has gone round since Shanghai made sorting compulsory in 2019; it rescued many a puzzled resident."
+words:
+- {w: "环境", py: "huánjìng", fr: "environnement", en: "environment"}
+- {w: "保护", py: "bǎohù", fr: "protéger", en: "to protect"}
+- {w: "不仅", py: "bùjǐn", fr: "non seulement", en: "not only"}
+- {w: "并且", py: "bìngqiě", fr: "et de plus", en: "and also"}
+- {w: "分类", py: "fēnlèi", fr: "trier", en: "to sort"}
+- {w: "塑料袋", py: "sùliàodài", fr: "sac en plastique", en: "plastic bag"}
+- {w: "瓶子", py: "píngzi", fr: "bouteille", en: "bottle"}
+- {w: "纸", py: "zhǐ", fr: "papier", en: "paper"}
+- {w: "干", py: "gàn", fr: "sec", en: "dry"}
+- {w: "回收", py: "huíshōu", fr: "recycler", en: "to recycle"}
+- {w: "污染", py: "wūrǎn", fr: "polluer ; pollution", en: "to pollute; pollution"}
+- {w: "空气", py: "kōngqì", fr: "air", en: "air"}
+- {w: "浪费", py: "làngfèi", fr: "gaspiller", en: "to waste"}
+- {w: "节约", py: "jiéyuē", fr: "économiser", en: "to save"}
+- {w: "猪", py: "zhū", fr: "cochon", en: "pig"}
+- {w: "有害", py: "yǒuhài", fr: "nocif", en: "harmful"}
+- {w: "死", py: "sǐ", fr: "mourir", en: "to die"}
+- {w: "可", py: "kě", fr: "pouvoir être", en: "-able"}
+- {w: "站住", py: "zhànzhù", fr: "halte !", en: "stop!"}
+- {w: "好记", py: "hǎojì", fr: "facile à retenir", en: "easy to remember"}
+- {w: "牛", py: "niú", fr: "bœuf", en: "ox, cow"}
+exercise:
+  translate:
+  - {h: "请节约用水，别浪费。", py: "Qǐng jiéyuē yòng shuǐ, bié làngfèi.", fr: "Économisez l'eau, ne la gaspillez pas.", en: "Save water, don't waste it."}
+  - {h: "他不仅会说汉语，还会写汉字。", py: "Tā bùjǐn huì shuō Hànyǔ, hái huì xiě hànzì.", fr: "Il sait non seulement parler chinois, mais aussi écrire les caractères.", en: "He can not only speak Chinese but write characters."}
+  - {h: "今天空气污染很严重。", py: "Jīntiān kōngqì wūrǎn hěn yánzhòng.", fr: "Aujourd'hui, la pollution de l'air est grave.", en: "Air pollution's bad today."}
+  - {h: "这个字很难记。", py: "Zhège zì hěn nán jì.", fr: "Ce caractère est difficile à retenir.", en: "This character's hard to remember."}
+  choose:
+  - {h: "坐地铁＿＿便宜，还保护环境。", opts: ["由于", "尽管", "不仅"], a: "不仅", py: "Zuò dìtiě bùjǐn piányi, hái bǎohù huánjìng.", fr: "Prendre le métro est non seulement bon marché, mais bon pour l'environnement.", en: "Taking the metro is not only cheap but good for the environment."}
+  - {h: "这首歌真＿＿听。", opts: ["可", "好", "容易的"], a: "好", py: "Zhè shǒu gē zhēn hǎotīng.", fr: "Cette chanson est agréable à écouter.", en: "This song sounds nice."}
+  - {h: "垃圾要＿＿。", opts: ["污染", "分类", "罚款"], a: "分类", py: "Lājī yào fēnlèi.", fr: "Il faut trier les déchets.", en: "Rubbish must be sorted."}
+  - {h: "纸可以＿＿。", opts: ["死", "回收", "浪费"], a: "回收", py: "Zhǐ kěyǐ huíshōu.", fr: "Le papier se recycle.", en: "Paper can be recycled."}

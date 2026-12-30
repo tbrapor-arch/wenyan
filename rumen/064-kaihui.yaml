@@ -1,0 +1,144 @@
+id: 64
+slug: kaihui
+title: "开会"
+title_py: "Kāihuì"
+title_fr: "La réunion"
+title_en: "The meeting"
+status: draft
+setting:
+  fr: "À l'agence, réunion du lundi. Mme Zhao veut des idées ; Marc en a une."
+  en: "At the agency, the Monday meeting. Ms Zhao wants ideas; Marc has one."
+lines:
+- n: 1
+  who: "赵经理"
+  h: "开始开会。今天讨论关于法国旅行团的问题。"
+  py: "Kāishǐ kāihuì. Jīntiān tǎolùn guānyú Fǎguó lǚxíngtuán de wèntí."
+  fr: "Commençons. Aujourd'hui, parlons des groupes français."
+  en: "Let's begin. Today we're discussing the French tour groups."
+- n: 2
+  who: "马克"
+  h: "经理，有什么问题吗？"
+  py: "Jīnglǐ, yǒu shénme wèntí ma?"
+  fr: "Il y a un problème, madame ?"
+  en: "Is there a problem?"
+- n: 3
+  who: "赵经理"
+  h: "由于天气越来越冷，游客减少了。大家有什么建议？"
+  py: "Yóuyú tiānqì yuèláiyuè lěng, yóukè jiǎnshǎo le. Dàjiā yǒu shénme jiànyì?"
+  fr: "En raison du froid, il y a moins de touristes. Des suggestions ?"
+  en: "Owing to the cold weather there are fewer tourists. Any suggestions?"
+- n: 4
+  who: "马克"
+  h: "通过调查，我发现还有一个原因：他们不喜欢购物。"
+  py: "Tōngguò diàochá, wǒ fāxiàn hái yǒu yí ge yuányīn: tā men bù xǐhuan gòuwù."
+  fr: "Grâce à une enquête, j'ai découvert une autre raison : ils n'aiment pas le shopping."
+  en: "From a survey I found another reason: they don't like the shopping."
+- n: 5
+  who: "赵经理"
+  h: "什么调查？"
+  py: "Shénme diàochá?"
+  fr: "Quelle enquête ?"
+  en: "What survey?"
+- n: 6
+  who: "马克"
+  h: "我问了我妈妈。"
+  py: "Wǒ wènle wǒ māma."
+  fr: "J'ai demandé à ma mère."
+  en: "I asked my mum."
+- n: 7
+  who: "赵经理"
+  h: "……你妈妈有什么意见？"
+  py: "… Nǐ māma yǒu shénme yìjiàn?"
+  fr: "… Et qu'en pense votre mère ?"
+  en: "…And what does your mother think?"
+- n: 8
+  who: "马克"
+  h: "她说，关于长城，书上都有；她想看普通人的生活。"
+  py: "Tā shuō, guānyú Chángchéng, shū shàng dōu yǒu; tā xiǎng kàn pǔtōngrén de shēnghuó."
+  fr: "Elle dit que la Muraille, c'est dans tous les livres ; elle veut voir la vie des gens ordinaires."
+  en: "She says you can read about the Great Wall in books. She wants to see how ordinary people live."
+- n: 9
+  who: "赵经理"
+  h: "那你建议什么路线？"
+  py: "Nà nǐ jiànyì shénme lùxiàn?"
+  fr: "Alors, quel itinéraire proposez-vous ?"
+  en: "So what route do you suggest?"
+- n: 10
+  who: "马克"
+  h: "早上去菜市场讲价，中午学包饺子，晚上去公园跟奶奶们跳舞！"
+  py: "Zǎoshang qù càishìchǎng jiǎngjià, zhōngwǔ xué bāo jiǎozi, wǎnshang qù gōngyuán gēn nǎinai men tiàowǔ!"
+  fr: "Le matin, marchander au marché ; à midi, apprendre à faire des raviolis ; le soir, danser au parc avec les mamies !"
+  en: "Bargaining at the market in the morning, making dumplings at noon, dancing with the grannies in the park at night!"
+- n: 11
+  who: "赵经理"
+  h: "大家同意吗？……好，我们试一次。"
+  py: "Dàjiā tóngyì ma?… Hǎo, wǒmen shì yí cì."
+  fr: "Tout le monde est d'accord ? … Bien, essayons une fois."
+  en: "Does everyone agree? …All right, we'll try it once."
+- n: 12
+  who: "马克"
+  h: "太好了！"
+  py: "Tài hǎo le!"
+  fr: "Super !"
+  en: "Great!"
+- n: 13
+  who: "赵经理"
+  h: "马克，第一个参加的，就是你妈妈！"
+  py: "Mǎkè, dìyī ge cānjiā de, jiù shì nǐ māma!"
+  fr: "Marc, la première participante, ce sera votre mère !"
+  en: "Marc, the first customer will be your mother!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**关于** guānyú « au sujet de » : devant un nom avec 的 (关于旅行团**的**问题), ou en tête de phrase (关于长城，…). 对于 « à l'égard de » se place aussi après le sujet, 关于 non."
+  en: "**关于** guānyú \"about\": before a noun with 的 (关于旅行团**的**问题), or at the start (关于长城，…). 对于 \"regarding\" can also follow the subject; 关于 can't."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**由于** yóuyú « en raison de » : le 因为 de l'écrit et des réunions."
+  en: "**由于** yóuyú \"owing to\": the 因为 of writing and meetings."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "**通过** tōngguò « au moyen de, grâce à » + nom ou action : 通过朋友找到工作. Comme verbe : « réussir (un examen) » (L51)."
+  en: "**通过** tōngguò \"through, by means of\" + noun or action: 通过朋友找到工作. As a verb: \"to pass (an exam)\" (L51)."
+- n: 4
+  line: 8
+  topic: grammar
+  fr: "书**上** « dans les livres » : 上 pour les supports écrits. De même 网上, 报纸上."
+  en: "书**上** \"in books\": 上 for anything written. Likewise 网上, 报纸上."
+words:
+- {w: "开会", py: "kāihuì", fr: "être en réunion", en: "to have a meeting"}
+- {w: "会议", py: "huìyì", fr: "réunion", en: "meeting"}
+- {w: "关于", py: "guānyú", fr: "au sujet de", en: "about"}
+- {w: "由于", py: "yóuyú", fr: "en raison de", en: "owing to"}
+- {w: "讨论", py: "tǎolùn", fr: "discuter", en: "to discuss"}
+- {w: "旅行团", py: "lǚxíngtuán", fr: "groupe de voyageurs", en: "tour group"}
+- {w: "减少", py: "jiǎnshǎo", fr: "diminuer", en: "to decrease"}
+- {w: "原因", py: "yuányīn", fr: "raison", en: "reason"}
+- {w: "建议", py: "jiànyì", fr: "suggestion ; proposer", en: "suggestion; to suggest"}
+- {w: "路线", py: "lùxiàn", fr: "itinéraire", en: "route"}
+- {w: "购物", py: "gòuwù", fr: "faire des achats", en: "shopping"}
+- {w: "普通人", py: "pǔtōngrén", fr: "gens ordinaires", en: "ordinary people"}
+- {w: "生活", py: "shēnghuó", fr: "vie ; vivre", en: "life; to live"}
+- {w: "菜市场", py: "càishìchǎng", fr: "marché", en: "food market"}
+- {w: "调查", py: "diàochá", fr: "enquête", en: "survey"}
+- {w: "同意", py: "tóngyì", fr: "être d'accord", en: "to agree"}
+- {w: "意见", py: "yìjiàn", fr: "avis, critique", en: "opinion"}
+- {w: "中午", py: "zhōngwǔ", fr: "midi", en: "noon"}
+- {w: "看法", py: "kànfǎ", fr: "point de vue", en: "view"}
+- {w: "晚点", py: "wǎndiǎn", fr: "avoir du retard", en: "to be late (transport)"}
+- {w: "一会儿", py: "yíhuìr", fr: "un moment", en: "a while"}
+- {w: "取消", py: "qǔxiāo", fr: "annuler", en: "to cancel"}
+exercise:
+  translate:
+  - {h: "我想听听你关于这个问题的看法。", py: "Wǒ xiǎng tīng tīng nǐ guānyú zhège wèntí de kànfǎ.", fr: "J'aimerais entendre ton avis sur cette question.", en: "I'd like to hear your view on this question."}
+  - {h: "由于下大雪，高铁晚点了。", py: "Yóuyú xià dà xuě, gāotiě wǎndiǎn le.", fr: "En raison de fortes chutes de neige, le TGV a du retard.", en: "Owing to heavy snow the train's late."}
+  - {h: "我们是通过朋友认识的。", py: "Wǒmen shì tōngguò péngyou rènshi de.", fr: "On s'est connus par des amis.", en: "We met through friends."}
+  - {h: "他在开会，你等一会儿再打。", py: "Tā zài kāihuì, nǐ děng yíhuìr zài dǎ.", fr: "Il est en réunion, rappelle dans un moment.", en: "He's in a meeting, call back in a while."}
+  choose:
+  - {h: "这是一本＿＿中国历史的书。", opts: ["通过", "关于", "由于"], a: "关于", py: "Zhè shì yì běn guānyú Zhōngguó lìshǐ de shū.", fr: "C'est un livre sur l'histoire de Chine.", en: "This is a book about Chinese history."}
+  - {h: "＿＿他病了，会议取消了。", opts: ["由于", "关于", "除了"], a: "由于", py: "Yóuyú tā bìng le, huìyì qǔxiāo le.", fr: "En raison de sa maladie, la réunion est annulée.", en: "Owing to his illness, the meeting's cancelled."}
+  - {h: "＿＿看电影，我学了很多词。", opts: ["通过", "由于", "关于"], a: "通过", py: "Tōngguò kàn diànyǐng, wǒ xuéle hěn duō cí.", fr: "En regardant des films, j'ai appris beaucoup de mots.", en: "I learned many words by watching films."}
+  - {h: "我不＿＿你的意见。", opts: ["同意", "增加", "发言"], a: "同意", py: "Wǒ bù tóngyì nǐ de yìjiàn.", fr: "Je ne suis pas d'accord avec toi.", en: "I don't agree with you."}

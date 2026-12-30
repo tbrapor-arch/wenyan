@@ -1,0 +1,129 @@
+id: 81
+slug: bijing-shi-diyi-ci
+title: "毕竟是第一次"
+title_py: "Bìjìng shì dìyī cì"
+title_fr: "Après tout, c'est la première fois"
+title_en: "It's the first time, after all"
+status: draft
+setting:
+  fr: "Ouverture du restaurant de Chen Ming. Marc est serveur d'un soir."
+  en: "Opening night at Chen Ming's restaurant. Marc is a waiter for one evening."
+lines:
+- n: 1
+  who: "顾客"
+  h: "服务员，我们到底点了什么？这不是我们的菜！"
+  py: "Fúwùyuán, wǒmen dàodǐ diǎnle shénme? Zhè bú shì wǒmen de cài!"
+  fr: "Garçon, qu'est-ce qu'on a commandé au juste ? Ce n'est pas notre plat !"
+  en: "Waiter, what on earth did we order? This isn't ours!"
+- n: 2
+  who: "马克"
+  h: "对不起！是六号桌的，我弄错了！"
+  py: "Duìbuqǐ! Shì liù hào zhuō de, wǒ nòngcuò le!"
+  fr: "Pardon ! C'est pour la table six, je me suis trompé !"
+  en: "Sorry! It's table six's, I got it wrong!"
+- n: 3
+  who: "小雨"
+  h: "马克，六号桌说他们的菜被你端给三号桌了！"
+  py: "Mǎkè, liù hào zhuō shuō tā men de cài bèi nǐ duān gěi sān hào zhuō le!"
+  fr: "Marc, la six dit que tu as servi leur plat à la trois !"
+  en: "Marc, table six says you took their dish to table three!"
+- n: 4
+  who: "马克"
+  h: "究竟哪张是三号桌？"
+  py: "Jiūjìng nǎ zhāng shì sān hào zhuō?"
+  fr: "Mais c'est laquelle, la table trois ?"
+  en: "Which one exactly is table three?"
+- n: 5
+  who: "小雨"
+  h: "冷静！别手忙脚乱！"
+  py: "Lěngjìng! Bié shǒumángjiǎoluàn!"
+  fr: "Du calme ! Ne t'affole pas !"
+  en: "Calm down! Don't get in a muddle!"
+- n: 6
+  who: "马克"
+  h: "我把汤端来了……哎呀！"
+  py: "Wǒ bǎ tāng duān lái le… āiyā!"
+  fr: "Voilà la soupe… Aïe !"
+  en: "Here's the soup… Oh no!"
+- n: 7
+  who: "顾客"
+  h: "我的裤子！"
+  py: "Wǒ de kùzi!"
+  fr: "Mon pantalon !"
+  en: "My trousers!"
+- n: 8
+  who: "马克"
+  h: "非常抱歉！先生，今天您的菜免费！"
+  py: "Fēicháng bàoqiàn! Xiānsheng, jīntiān nín de cài miǎnfèi!"
+  fr: "Mille excuses ! Monsieur, votre repas est offert !"
+  en: "I'm so sorry! Your meal's free today, sir!"
+- n: 9
+  who: "陈明"
+  h: "免费？！马克，你到底是来帮忙的，还是来玩儿的？"
+  py: "Miǎnfèi?! Mǎkè, nǐ dàodǐ shì lái bāngmáng de, háishi lái wán'ér de?"
+  fr: "Offert ?! Marc, tu es là pour aider ou pour t'amuser, au juste ?"
+  en: "Free?! Marc, are you here to help or to play?"
+- n: 10
+  who: "小雨"
+  h: "算了，毕竟是第一次，他没有经验。"
+  py: "Suàn le, bìjìng shì dìyī cì, tā méiyǒu jīngyàn."
+  fr: "Laisse, après tout c'est sa première fois, il n'a pas d'expérience."
+  en: "Let it go. It's his first time, after all. He has no experience."
+- n: 11
+  who: "顾客"
+  h: "老板，没关系！汤很好喝！裤子也觉得很香！"
+  py: "Lǎobǎn, méi guānxi! Tāng hěn hǎohē! Kùzi yě juéde hěn xiāng!"
+  fr: "Patron, ce n'est rien ! La soupe est délicieuse ! Même mon pantalon la trouve bonne !"
+  en: "Never mind, boss! The soup's delicious! My trousers think so too!"
+- n: 12
+  who: "陈明"
+  h: "哈哈！祝您吃得愉快！马克，你……去洗碗吧。"
+  py: "Hāhā! Zhù nín chī de yúkuài! Mǎkè, nǐ… qù xǐ wǎn ba."
+  fr: "Ha ha ! Bon appétit ! Marc, toi… va faire la vaisselle."
+  en: "Ha ha! Enjoy your meal! Marc, you… go and wash the dishes."
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**到底** dàodǐ dans une question : « au juste, à la fin ». On s'impatiente. Il se place avant le verbe ou le mot interrogatif."
+  en: "**到底** dàodǐ in a question: \"on earth, exactly\". You're losing patience. It goes before the verb or question word."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**究竟** jiūjìng dit la même chose, plus soigné. Ni l'un ni l'autre ne va avec 吗."
+  en: "**究竟** jiūjìng means the same, more formal. Neither goes with 吗."
+- n: 3
+  line: 10
+  topic: grammar
+  fr: "**毕竟** bìjìng « après tout » : rappelle un fait qui excuse ou explique."
+  en: "**毕竟** bìjìng \"after all\": recalls a fact that excuses or explains."
+- n: 4
+  line: 5
+  topic: vocab
+  fr: "**手忙脚乱** « les mains s'affairent, les pieds s'emmêlent » : un premier 成语, expression figée de quatre caractères. Leçon 86."
+  en: "**手忙脚乱** \"hands busy, feet in a tangle\": a first 成语, a set phrase of four characters. See lesson 86."
+words:
+- {w: "毕竟", py: "bìjìng", fr: "après tout", en: "after all"}
+- {w: "究竟", py: "jiūjìng", fr: "au juste", en: "exactly, after all"}
+- {w: "到底", py: "dàodǐ", fr: "enfin, au juste", en: "on earth"}
+- {w: "端", py: "duān", fr: "porter (à deux mains)", en: "to carry"}
+- {w: "桌", py: "zhuō", fr: "table (classificateur)", en: "table (measure word)"}
+- {w: "弄错", py: "nòngcuò", fr: "se tromper", en: "to get wrong"}
+- {w: "抱歉", py: "bàoqiàn", fr: "désolé", en: "sorry"}
+- {w: "经验", py: "jīngyàn", fr: "expérience", en: "experience"}
+- {w: "生意", py: "shēngyi", fr: "affaires", en: "business"}
+- {w: "手忙脚乱", py: "shǒumángjiǎoluàn", fr: "être débordé, s'affoler", en: "to be all in a muddle"}
+- {w: "帮忙", py: "bāngmáng", fr: "aider", en: "to help"}
+- {w: "愉快", py: "yúkuài", fr: "agréable, joyeux", en: "pleasant"}
+- {w: "好喝", py: "hǎohē", fr: "bon (à boire)", en: "nice (to drink)"}
+exercise:
+  translate:
+  - {h: "你到底想说什么？", py: "Nǐ dàodǐ xiǎng shuō shénme?", fr: "Qu'est-ce que tu veux dire, à la fin ?", en: "What on earth do you mean?"}
+  - {h: "他毕竟是孩子，别生气。", py: "Tā bìjìng shì háizi, bié shēngqì.", fr: "C'est un enfant, après tout, ne te fâche pas.", en: "He's only a child, after all. Don't be angry."}
+  - {h: "祝你生意越来越好！", py: "Zhù nǐ shēngyi yuèláiyuè hǎo!", fr: "Je souhaite que tes affaires aillent de mieux en mieux !", en: "May your business go from strength to strength!"}
+  - {h: "他很有经验，大家都很满意。", py: "Tā hěn yǒu jīngyàn, dàjiā dōu hěn mǎnyì.", fr: "Il a beaucoup d'expérience, tout le monde est satisfait.", en: "He's very experienced, everyone's satisfied."}
+  choose:
+  - {h: "你＿＿来不来？", opts: ["毕竟", "据说", "到底"], a: "到底", py: "Nǐ dàodǐ lái bù lái?", fr: "Alors, tu viens ou pas, à la fin ?", en: "Are you coming or not?"}
+  - {h: "＿＿是冬天，当然冷。", opts: ["难道", "究竟", "毕竟"], a: "毕竟", py: "Bìjìng shì dōngtiān, dāngrán lěng.", fr: "C'est l'hiver, après tout, bien sûr qu'il fait froid.", en: "It's winter, after all. Of course it's cold."}
+  - {h: "服务员把菜＿＿来了。", opts: ["倒", "退", "端"], a: "端", py: "Fúwùyuán bǎ cài duān lái le.", fr: "Le serveur a apporté le plat.", en: "The waiter brought the dish."}
+  - {h: "他没有工作＿＿。", opts: ["生意", "经验", "小费"], a: "经验", py: "Tā méiyǒu gōngzuò jīngyàn.", fr: "Il n'a pas d'expérience professionnelle.", en: "He has no work experience."}

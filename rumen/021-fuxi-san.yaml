@@ -1,0 +1,108 @@
+id: 21
+kind: review
+slug: fuxi-san
+title: "复习（三）"
+title_py: "Fùxí (sān)"
+title_fr: "Révision 3"
+title_en: "Review 3"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Relisez ces points, puis le dialogue : le lundi, Zhang Wei et Xiaoyu interrogent Marc, qui marche bizarrement."
+  en: "No new words. Go over these points, then the dialogue: on Monday Xiaoyu finds Marc walking strangely."
+recap:
+- fr: "**Pouvoir.** 会 ce qu'on a appris (L15 n.1), 能 ce que la situation permet (L15 n.5), 可以 la permission (L15 n.6)."
+  en: "**Can.** 会 for what you've learned (L15 n.1), 能 for what the situation allows (L15 n.5), 可以 for permission (L15 n.6)."
+- fr: "**Trois petits mots après le verbe.** 了 : c'est fait (L18 n.1). 过 : déjà fait au moins une fois (L19 n.1). Et 在 devant le verbe : en train de (L17 n.1). Au négatif : 没看, 没看过, 没在看 (L18 n.4, L17 n.2)."
+  en: "**Three small words with the verb.** 了: it's done (L18 n.1). 过: done at least once (L19 n.1). And 在 before the verb: in progress (L17 n.1). In the negative: 没看, 没看过, 没在看 (L18 n.4, L17 n.2)."
+- fr: "**Comparer.** 比, et 得多 pour « beaucoup plus » (L20 n.2) ; 没有…那么 pour « moins » (L20 n.4) ; 更 « encore plus » (L20 n.3) ; 离 pour les distances (L19 n.5)."
+  en: "**Comparing.** 比, with 得多 for \"much more\" (L20 n.2); 没有…那么 for \"less\" (L20 n.4); 更 \"even more\" (L20 n.3); 离 for distances (L19 n.5)."
+- fr: "**Décrire.** 太…了 (L16 n.3) ; l'adjectif seul ou avec 很 (L16 n.4)."
+  en: "**Describing.** 太…了 (L16 n.3); the adjective alone or with 很 (L16 n.4)."
+- fr: "**Avant le verbe :** le lieu avec 在 (L17 n.5), la personne avec 给 (L18 n.3), la défense avec 别 (L19 n.6)."
+  en: "**Before the verb:** the place with 在 (L17 n.5), the person with 给 (L18 n.3), \"don't\" with 别 (L19 n.6)."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，你走路真慢！"
+  py: "Mǎkè, nǐ zǒulù zhēn màn!"
+  fr: "Marc, tu marches lentement !"
+  en: "Marc, you're walking so slowly!"
+- n: 2
+  who: "马克"
+  h: "昨天去了长城，今天不能走了……"
+  py: "Zuótiān qùle Chángchéng, jīntiān bù néng zǒu le…"
+  fr: "Hier je suis allé à la Muraille, et aujourd'hui je ne peux plus marcher…"
+  en: "I went to the Great Wall yesterday, and today I can't walk…"
+- n: 3
+  who: "小雨"
+  h: "我也去了！我不累。"
+  py: "Wǒ yě qù le! Wǒ bú lèi."
+  fr: "Moi aussi, j'y étais ! Je ne suis pas fatiguée."
+  en: "I went too! I'm not tired."
+- n: 4
+  who: "马克"
+  h: "你没有我那么累，你只走了半个小时！"
+  py: "Nǐ méiyǒu wǒ nàme lèi, nǐ zhǐ zǒule bàn ge xiǎoshí!"
+  fr: "Tu n'es pas aussi fatiguée que moi, tu n'as marché qu'une demi-heure !"
+  en: "You're not as tired as me, you only walked for half an hour!"
+- n: 5
+  who: "小雨"
+  h: "长城上太冷了。我在店里喝茶，等你。"
+  py: "Chángchéng shàng tài lěng le. Wǒ zài diàn lǐ hē chá, děng nǐ."
+  fr: "Il faisait trop froid sur la Muraille. Je buvais un thé au magasin en t'attendant."
+  en: "It was too cold up on the wall. I had tea in the shop and waited for you."
+- n: 6
+  who: "马克"
+  h: "我走了三个小时，给你打电话，你也没听见！"
+  py: "Wǒ zǒule sān ge xiǎoshí, gěi nǐ dǎ diànhuà, nǐ yě méi tīngjiàn!"
+  fr: "J'ai marché trois heures, je t'ai téléphoné, et tu n'as même pas entendu !"
+  en: "I walked for three hours, I called you, and you didn't even hear it!"
+- n: 7
+  who: "小雨"
+  h: "对不起！店里在看电视，声音太大了。"
+  py: "Duìbuqǐ! Diàn lǐ zài kàn diànshì, shēngyīn tài dà le."
+  fr: "Désolée ! Dans le magasin il y avait la télé, le son était trop fort."
+  en: "Sorry! The TV was on in the shop, it was too loud."
+- n: 8
+  who: "马克"
+  h: "那你也没去过长城！你去过长城的茶店！"
+  py: "Nà nǐ yě méi qùguo Chángchéng! Nǐ qùguo Chángchéng de chá diàn!"
+  fr: "Alors tu n'es toujours pas allée à la Muraille ! Tu es allée au salon de thé de la Muraille !"
+  en: "Then you still haven't been to the Great Wall! You've been to the Great Wall's tea shop!"
+- n: 9
+  who: "小雨"
+  h: "别告诉别人！"
+  py: "Bié gàosu biéren!"
+  fr: "Ne le dis à personne !"
+  en: "Don't tell anyone!"
+- n: 10
+  who: "马克"
+  h: "可以。你要给我买咖啡！"
+  py: "Kěyǐ. Nǐ yào gěi wǒ mǎi kāfēi!"
+  fr: "D'accord. Mais tu me payes un café !"
+  en: "OK. But you have to buy me a coffee!"
+- n: 11
+  who: "小雨"
+  h: "没问题！店离这儿很近。"
+  py: "Méi wèntí! Diàn lí zhèr hěn jìn."
+  fr: "Pas de problème ! Le café est tout près d'ici."
+  en: "No problem! The shop's very near here."
+- n: 12
+  who: "马克"
+  h: "很近？走路去？你去吧，我在这儿等你！"
+  py: "Hěn jìn? Zǒulù qù? Nǐ qù ba, wǒ zài zhèr děng nǐ!"
+  fr: "Tout près ? À pied ? Vas-y, toi, je t'attends ici !"
+  en: "Very near? On foot? You go, I'll wait for you here!"
+exercise:
+  translate:
+  - {h: "你会写你的中文名字吗？", py: "Nǐ huì xiě nǐ de Zhōngwén míngzi ma?", fr: "Tu sais écrire ton nom en chinois ?", en: "Can you write your name in Chinese?"}
+  - {h: "昨天我没去上班。", py: "Zuótiān wǒ méi qù shàngbān.", fr: "Hier je ne suis pas allé travailler.", en: "I didn't go to work yesterday."}
+  - {h: "她在学习呢，别说话。", py: "Tā zài xuéxí ne, bié shuōhuà.", fr: "Elle étudie, ne parle pas.", en: "She's studying, don't talk."}
+  - {h: "我觉得汉字比汉语难得多。", py: "Wǒ juéde hànzì bǐ Hànyǔ nán de duō.", fr: "Je trouve les caractères bien plus difficiles que la langue.", en: "I think the characters are much harder than the language."}
+  - {h: "你去过中国吗？", py: "Nǐ qùguo Zhōngguó ma?", fr: "Tu es déjà allé en Chine ?", en: "Have you ever been to China?"}
+  choose:
+  - {h: "我＿＿看过这个电影。", opts: ["没", "不", "别"], a: "没", py: "Wǒ méi kànguo zhège diànyǐng.", fr: "Je n'ai pas vu ce film.", en: "I haven't seen this film."}
+  - {h: "你＿＿开车吗？", opts: ["过", "会", "在"], a: "会", py: "Nǐ huì kāichē ma?", fr: "Tu sais conduire ?", en: "Can you drive?"}
+  - {h: "今天太冷＿＿！", opts: ["呢", "过", "了"], a: "了", py: "Jīntiān tài lěng le!", fr: "Il fait trop froid aujourd'hui !", en: "It's too cold today!"}
+  - {h: "机场＿＿我家很远。", opts: ["离", "比", "在"], a: "离", py: "Jīchǎng lí wǒ jiā hěn yuǎn.", fr: "L'aéroport est loin de chez moi.", en: "The airport is far from my home."}
+  - {h: "她＿＿你打电话了吗？", opts: ["在", "对", "给"], a: "给", py: "Tā gěi nǐ dǎ diànhuàle ma?", fr: "Elle t'a téléphoné ?", en: "Did she call you?"}

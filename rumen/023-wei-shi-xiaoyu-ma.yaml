@@ -1,0 +1,159 @@
+id: 23
+slug: wei-shi-xiaoyu-ma
+title: "喂，是小雨吗？"
+title_py: "Wéi, shì Xiǎoyǔ ma?"
+title_fr: "Allô, c'est Xiaoyu ?"
+title_en: "Hello, is that Xiaoyu?"
+status: draft
+setting:
+  fr: "Marc téléphone à Xiaoyu. C'est quelqu'un d'autre qui décroche."
+  en: "Marc phones Xiaoyu. Someone else picks up."
+lines:
+- n: 1
+  who: "马克"
+  h: "喂，是小雨吗？"
+  py: "Wéi, shì Xiǎoyǔ ma?"
+  fr: "Allô, c'est Xiaoyu ?"
+  en: "Hello, is that Xiaoyu?"
+- n: 2
+  who: "小雨妈妈"
+  h: "我是她妈妈。您是哪位？"
+  py: "Wǒ shì tā māma. Nín shì nǎ wèi?"
+  fr: "Je suis sa mère. Qui est à l'appareil ?"
+  en: "I'm her mother. Who's calling?"
+- n: 3
+  who: "马克"
+  h: "阿姨好！我叫马克，是小雨的同事。"
+  py: "Āyí hǎo! Wǒ jiào Mǎkè, shì Xiǎoyǔ de tóngshì."
+  fr: "Bonjour madame ! Je m'appelle Marc, je suis un collègue de Xiaoyu."
+  en: "Hello, ma'am! My name's Marc, I'm Xiaoyu's colleague."
+- n: 4
+  who: "小雨妈妈"
+  h: "哦，马克！小雨在洗澡呢。你有什么事？"
+  py: "Ò, Mǎkè! Xiǎoyǔ zài xǐzǎo ne. Nǐ yǒu shénme shì?"
+  fr: "Ah, Marc ! Xiaoyu est sous la douche. C'est à quel sujet ?"
+  en: "Oh, Marc! Xiaoyu's in the shower. What is it about?"
+- n: 5
+  who: "马克"
+  h: "没事。请您让她给我打电话，好吗？"
+  py: "Méishì. Qǐng nín ràng tā gěi wǒ dǎ diànhuà, hǎo ma?"
+  fr: "Rien d'important. Pouvez-vous lui dire de m'appeler ?"
+  en: "Nothing important. Could you have her call me?"
+- n: 6
+  who: "小雨妈妈"
+  h: "好。马克，你今年多大？"
+  py: "Hǎo. Mǎkè, nǐ jīnnián duō dà?"
+  fr: "D'accord. Marc, tu as quel âge ?"
+  en: "Sure. Marc, how old are you?"
+- n: 7
+  who: "马克"
+  h: "二十五岁……"
+  py: "Èr shí wǔ suì…"
+  fr: "Vingt-cinq ans…"
+  en: "Twenty-five…"
+- n: 8
+  who: "小雨妈妈"
+  h: "结婚了吗？"
+  py: "Jiéhūnle ma?"
+  fr: "Tu es marié ?"
+  en: "Are you married?"
+- n: 9
+  who: "马克"
+  h: "还没有。"
+  py: "Háiméi yǒu."
+  fr: "Pas encore."
+  en: "Not yet."
+- n: 10
+  who: "小雨妈妈"
+  h: "小雨也没结婚！你喜欢吃饺子吗？"
+  py: "Xiǎoyǔ yě méi jiéhūn! Nǐ xǐhuan chī jiǎozi ma?"
+  fr: "Xiaoyu non plus ! Tu aimes les raviolis ?"
+  en: "Neither is Xiaoyu! Do you like dumplings?"
+- n: 11
+  who: "小雨"
+  h: "妈！你在跟谁说话？"
+  py: "Mā! Nǐ zài gēn shéi shuōhuà?"
+  fr: "Maman ! Tu parles avec qui ?"
+  en: "Mum! Who are you talking to?"
+- n: 12
+  who: "小雨妈妈"
+  h: "跟你男朋友！"
+  py: "Gēn nǐ nánpéngyou!"
+  fr: "Avec ton petit ami !"
+  en: "To your boyfriend!"
+- n: 13
+  who: "小雨"
+  h: "他只是我的同事！快给我电话！"
+  py: "Tā zhǐshì wǒ de tóngshì! Kuài gěi wǒ diànhuà!"
+  fr: "C'est juste mon collègue ! Passe-moi le téléphone, vite !"
+  en: "He's just my colleague! Give me the phone, quick!"
+- n: 14
+  who: "马克"
+  h: "喂？喂？阿姨？"
+  py: "Wéi? Wéi? Āyí?"
+  fr: "Allô ? Allô ? Madame ?"
+  en: "Hello? Hello? Ma'am?"
+notes:
+- n: 1
+  line: 1
+  topic: pron
+  fr: "**喂** « allô » se lit wéi au téléphone, au deuxième ton, alors que le dictionnaire donne wèi."
+  en: "**喂** \"hello\" is said wéi on the phone, in the second tone, though dictionaries give wèi."
+- n: 2
+  line: 2
+  topic: vocab
+  fr: "您是哪位？ « qui est à l'appareil ? » : **位** wèi est le classificateur poli des personnes. 你是谁？ serait brutal."
+  en: "您是哪位？ \"who's calling?\": **位** wèi is the polite measure word for people. 你是谁？ would be blunt."
+- n: 3
+  line: 3
+  topic: culture
+  fr: "**阿姨** āyí « tante » : ainsi s'adresse-t-on à une femme de la génération de ses parents. Pour un homme : 叔叔 shūshu « oncle »."
+  en: "**阿姨** āyí \"auntie\": how you address a woman of your parents' generation. For a man: 叔叔 shūshu \"uncle\"."
+- n: 4
+  line: 5
+  topic: grammar
+  fr: "**让** ràng + personne + verbe : « faire faire, laisser faire ». 让她给我打电话 « qu'elle m'appelle »."
+  en: "**让** ràng + person + verb: \"have / let someone do\". 让她给我打电话 \"have her call me\"."
+- n: 5
+  line: 9
+  topic: grammar
+  fr: "**还没(有)** « pas encore », souvent suivi de 呢 : 我还没吃呢 « je n'ai pas encore mangé »."
+  en: "**还没(有)** \"not yet\", often with 呢: 我还没吃呢 \"I haven't eaten yet\"."
+- n: 6
+  line: 11
+  topic: grammar
+  fr: "**跟** gēn + personne + verbe : « avec ». 跟谁说话 « parler avec qui ». Comme 给 (L18 n.3), avant le verbe."
+  en: "**跟** gēn + person + verb: \"with\". 跟谁说话 \"talk to whom\". Like 给 (L18 n.3), it goes before the verb."
+- n: 7
+  line: 8
+  topic: culture
+  fr: "Âge, mariage, enfants : les questions d'une mère qui a une fille de vingt-neuf ans ne perdent pas de temps."
+  en: "Age, marriage, children: a mother with a twenty-nine-year-old daughter wastes no time."
+words:
+- {w: "喂", py: "wéi", fr: "allô", en: "hello (on the phone)"}
+- {w: "位", py: "wèi", fr: "(classificateur poli des personnes)", en: "(polite measure word for people)"}
+- {w: "阿姨", py: "āyí", fr: "tante ; madame (génération des parents)", en: "auntie; ma'am"}
+- {w: "洗澡", py: "xǐzǎo", fr: "prendre une douche", en: "to have a shower"}
+- {w: "事", py: "shì", fr: "affaire, chose", en: "matter, thing"}
+- {w: "让", py: "ràng", fr: "laisser, faire (faire)", en: "to let, to have (someone do)"}
+- {w: "男朋友", py: "nánpéngyou", fr: "petit ami", en: "boyfriend"}
+- {w: "只是", py: "zhǐshì", fr: "ce n'est que", en: "just, only"}
+- {w: "结婚", py: "jiéhūn", fr: "se marier", en: "to get married"}
+- {w: "号码", py: "hàomǎ", fr: "numéro", en: "number"}
+- {w: "电话", py: "diànhuà", fr: "téléphone", en: "phone"}
+- {w: "妈", py: "mā", fr: "maman", en: "mum"}
+- {w: "还没", py: "háiméi", fr: "pas encore", en: "not yet"}
+- {w: "没事", py: "méishì", fr: "ce n'est rien", en: "it's nothing"}
+- {w: "请", py: "qǐng", fr: "prier de, s'il vous plaît", en: "please, to ask"}
+- {w: "跟", py: "gēn", fr: "avec", en: "with"}
+exercise:
+  translate:
+  - {h: "喂，请问李老师在吗？", py: "Wéi, qǐngwèn Lǐ lǎoshī zài ma?", fr: "Allô, est-ce que Mme Li est là ?", en: "Hello, is Ms Li there, please?"}
+  - {h: "我还没给他打电话。", py: "Wǒ háiméi gěi tā dǎ diànhuà.", fr: "Je ne lui ai pas encore téléphoné.", en: "I haven't called him yet."}
+  - {h: "你有她的电话号码吗？", py: "Nǐ yǒu tā de diànhuà hàomǎ ma?", fr: "Tu as son numéro de téléphone ?", en: "Do you have her phone number?"}
+  - {h: "妈妈不让我喝咖啡。", py: "Māma bú ràng wǒ hē kāfēi.", fr: "Maman ne me laisse pas boire de café.", en: "Mum doesn't let me drink coffee."}
+  choose:
+  - {h: "您是哪＿＿？", opts: ["个", "本", "位"], a: "位", py: "Nín shì nǎ wèi?", fr: "Qui est à l'appareil ?", en: "Who's calling?"}
+  - {h: "请＿＿他等一等。", opts: ["在", "让", "给"], a: "让", py: "Qǐng ràng tā děng yì děng.", fr: "Dites-lui d'attendre un peu.", en: "Please have him wait a moment."}
+  - {h: "我＿＿朋友说话呢。", opts: ["让", "跟", "离"], a: "跟", py: "Wǒ gēn péngyou shuōhuà ne.", fr: "Je parle avec un ami.", en: "I'm talking with a friend."}
+  - {h: "我＿＿结婚。", opts: ["还没", "不太", "别"], a: "还没", py: "Wǒ háiméi jiéhūn.", fr: "Je ne suis pas encore marié.", en: "I'm not married yet."}

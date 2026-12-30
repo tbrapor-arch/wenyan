@@ -1,0 +1,159 @@
+id: 17
+slug: ni-zai-zuo-shenme-ne
+title: "你在做什么呢？"
+title_py: "Nǐ zài zuò shénme ne?"
+title_fr: "Qu'est-ce que tu fais ?"
+title_en: "What are you doing?"
+status: draft
+setting:
+  fr: "Dimanche, onze heures. Xiaoyu téléphone à Marc, qui ne veut pas avouer qu'il est encore au lit."
+  en: "Sunday, eleven o'clock. Xiaoyu phones Marc, who doesn't want to admit he's still in bed."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，你在做什么呢？"
+  py: "Mǎkè, nǐ zài zuò shénme ne?"
+  fr: "Marc, qu'est-ce que tu fais ?"
+  en: "Marc, what are you doing?"
+- n: 2
+  who: "马克"
+  h: "我？我在学习呢。"
+  py: "Wǒ? Wǒ zài xuéxí ne."
+  fr: "Moi ? J'étudie."
+  en: "Me? I'm studying."
+- n: 3
+  who: "小雨"
+  h: "你没在睡觉吗？"
+  py: "Nǐ méi zài shuìjiào ma?"
+  fr: "Tu n'es pas en train de dormir ?"
+  en: "You're not sleeping?"
+- n: 4
+  who: "马克"
+  h: "没有，没有！我正在看书。"
+  py: "Méiyǒu, méiyǒu! Wǒ zhèngzài kàn shū."
+  fr: "Non, non ! Je suis en train de lire."
+  en: "No, no! I'm in the middle of a book."
+- n: 5
+  who: "小雨"
+  h: "谁在说话？"
+  py: "Shéi zài shuōhuà?"
+  fr: "Qui est-ce qui parle ?"
+  en: "Who's that talking?"
+- n: 6
+  who: "马克"
+  h: "哦，是电视。张伟在看电影呢。"
+  py: "Ò, shì diànshì. Zhāng Wěi zài kàn diànyǐng ne."
+  fr: "Oh, c'est la télé. Zhang Wei regarde un film."
+  en: "Oh, it's the TV. Zhang Wei's watching a film."
+- n: 7
+  who: "小雨"
+  h: "是吗？张伟正在超市买菜呢！"
+  py: "Shì ma? Zhāng Wěi zhèngzài chāoshì mǎi cài ne!"
+  fr: "Ah bon ? Zhang Wei est au supermarché, en train de faire les courses !"
+  en: "Really? Zhang Wei's at the supermarket buying food!"
+- n: 8
+  who: "马克"
+  h: "哦……我在看中文电影，也是学习！"
+  py: "Ò… wǒ zài kàn Zhōngwén diànyǐng, yě shì xuéxí!"
+  fr: "Ah… Je regarde un film en chinois, c'est aussi étudier !"
+  en: "Oh… I'm watching a Chinese film, that's studying too!"
+- n: 9
+  who: "小雨"
+  h: "好吧。你家外面在下雨，很冷。"
+  py: "Hǎo ba. Nǐ jiā wàimiàn zài xiàyǔ, hěn lěng."
+  fr: "D'accord. Dehors, devant chez toi, il pleut, il fait froid."
+  en: "All right. It's raining outside your place, and it's cold."
+- n: 10
+  who: "马克"
+  h: "你怎么知道？"
+  py: "Nǐ zěnme zhīdào?"
+  fr: "Comment tu le sais ?"
+  en: "How do you know?"
+- n: 11
+  who: "小雨"
+  h: "我在你家门口呢！"
+  py: "Wǒ zài nǐ jiā ménkǒu ne!"
+  fr: "Je suis devant ta porte !"
+  en: "I'm at your front door!"
+- n: 12
+  who: "马克"
+  h: "门口？！"
+  py: "Ménkǒu?!"
+  fr: "Devant ma porte ?!"
+  en: "At my door?!"
+- n: 13
+  who: "小雨"
+  h: "对！开门吧！"
+  py: "Duì! Kāimén ba!"
+  fr: "Oui ! Ouvre !"
+  en: "Yes! Open up!"
+- n: 14
+  who: "马克"
+  h: "等一等！我在穿衣服呢！"
+  py: "Děng yì děng! Wǒ zài chuān yīfu ne!"
+  fr: "Attends ! Je suis en train de m'habiller !"
+  en: "Hang on! I'm getting dressed!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Action en cours : **在** + verbe (+ objet) + **呢** (L13 n.8). 呢 est facultatif et donne un ton familier : 我在学习呢."
+  en: "Action in progress: **在** + verb (+ object) + **呢** (L13 n.8). 呢 is optional and makes it conversational: 我在学习呢."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "La négation de l'action en cours est **没在** : 我没在睡觉 « je ne suis pas en train de dormir »."
+  en: "The negative of an action in progress is **没在**: 我没在睡觉 \"I'm not sleeping\"."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "**正在** zhèngzài insiste : « juste en train de, en ce moment même »."
+  en: "**正在** zhèngzài is stronger: \"right in the middle of\"."
+- n: 4
+  line: 4
+  topic: vocab
+  fr: "看书 kàn shū, litt. « regarder livre » : « lire ». Quand l'objet va de soi, le chinois le dit quand même : 看书, 唱歌 (L11 n.7), 吃饭."
+  en: "看书 kàn shū, lit. \"look book\": \"to read\". Chinese states even an obvious object: 看书, 唱歌 (L11 n.7), 吃饭."
+- n: 5
+  line: 7
+  topic: grammar
+  fr: "在超市买菜 : le lieu, introduit par 在, vient **avant** le verbe. « Je travaille à Pékin » = 我在北京工作."
+  en: "在超市买菜: the place, introduced by 在, comes **before** the verb. \"I work in Beijing\" = 我在北京工作."
+- n: 6
+  line: 10
+  topic: grammar
+  fr: "怎么知道 « comment (le) sais-tu ? » : 怎么 devant le verbe (L13 n.2)."
+  en: "怎么知道 \"how do you know?\": 怎么 before the verb (L13 n.2)."
+- n: 7
+  line: 14
+  topic: grammar
+  fr: "等一等 « attends un peu » : verbe + 一 + verbe adoucit la demande. On reverra ce redoublement en leçon 31."
+  en: "等一等 \"wait a moment\": verb + 一 + verb softens a request. More on this doubling in lesson 31."
+words:
+- {w: "没", py: "méi", fr: "ne… pas (action)", en: "not (action)"}
+- {w: "做", py: "zuò", fr: "faire", en: "to do"}
+- {w: "正在", py: "zhèngzài", fr: "être en train de", en: "(in progress)"}
+- {w: "学习", py: "xuéxí", fr: "étudier", en: "to study"}
+- {w: "睡觉", py: "shuìjiào", fr: "dormir", en: "to sleep"}
+- {w: "说话", py: "shuōhuà", fr: "parler", en: "to talk"}
+- {w: "电视", py: "diànshì", fr: "télévision", en: "TV"}
+- {w: "电影", py: "diànyǐng", fr: "film", en: "film"}
+- {w: "中文", py: "Zhōngwén", fr: "chinois (langue)", en: "Chinese (language)"}
+- {w: "门口", py: "ménkǒu", fr: "devant la porte", en: "at the door"}
+- {w: "外面", py: "wàimiàn", fr: "dehors", en: "outside"}
+- {w: "冷", py: "lěng", fr: "froid", en: "cold"}
+- {w: "开门", py: "kāimén", fr: "ouvrir la porte", en: "to open the door"}
+- {w: "穿", py: "chuān", fr: "mettre, porter (un vêtement)", en: "to put on, to wear"}
+- {w: "衣服", py: "yīfu", fr: "vêtement", en: "clothes"}
+- {w: "下雨", py: "xiàyǔ", fr: "pleuvoir", en: "to rain"}
+exercise:
+  translate:
+  - {h: "你在看什么书？", py: "Nǐ zài kàn shénme shū?", fr: "Quel livre tu lis ?", en: "What book are you reading?"}
+  - {h: "我妈妈在法国工作。", py: "Wǒ māma zài Fǎguó gōngzuò.", fr: "Ma mère travaille en France.", en: "My mother works in France."}
+  - {h: "他没在学习，他在看电视呢。", py: "Tā méi zài xuéxí, tā zài kàn diànshì ne.", fr: "Il n'étudie pas, il regarde la télé.", en: "He isn't studying, he's watching TV."}
+  - {h: "外面正在下雨。", py: "Wàimiàn zhèngzài xiàyǔ.", fr: "Il pleut dehors en ce moment.", en: "It's raining outside right now."}
+  choose:
+  - {h: "小雨＿＿穿衣服呢。", opts: ["在", "是", "有"], a: "在", py: "Xiǎoyǔ zài chuān yīfu ne.", fr: "Xiaoyu s'habille.", en: "Xiaoyu's getting dressed."}
+  - {h: "我＿＿在睡觉！", opts: ["太", "没", "不是"], a: "没", py: "Wǒ méi zài shuìjiào!", fr: "Je ne dors pas !", en: "I'm not sleeping!"}
+  - {h: "张伟在饭馆＿＿呢。", opts: ["吃饺子", "几点", "在"], a: "吃饺子", py: "Zhāng Wěi zài fànguǎn chī jiǎozi ne.", fr: "Zhang Wei mange des raviolis au restaurant.", en: "Zhang Wei's at a restaurant eating dumplings."}
+  - {h: "你在门口＿＿什么？", opts: ["去", "坐", "做"], a: "做", py: "Nǐ zài ménkǒu zuò shénme?", fr: "Qu'est-ce que tu fais devant la porte ?", en: "What are you doing at the door?"}

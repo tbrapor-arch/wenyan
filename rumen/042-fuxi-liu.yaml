@@ -1,0 +1,106 @@
+id: 42
+kind: review
+slug: fuxi-liu
+title: "复习（六）"
+title_py: "Fùxí (liù)"
+title_fr: "Révision 6"
+title_en: "Review 6"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Le train approche de Xi'an. Chen Ming a disparu."
+  en: "No new words. The train is nearing Xi'an. Chen Ming has disappeared."
+recap:
+- fr: "**Vers ici, vers là-bas.** 来 / 去 (L36 n.1), directions composées (L37 n.1), place du lieu (L36 n.2, L37 n.3)."
+  en: "**This way, that way.** 来 / 去 (L36 n.1), compound directions (L37 n.1), where the place goes (L36 n.2, L37 n.3)."
+- fr: "**Pouvoir, ne pas pouvoir.** 听得懂, 听不懂 (L38 n.1) ; à ne pas confondre avec 没听懂 (L38 n.3)."
+  en: "**Can and can't.** 听得懂, 听不懂 (L38 n.1); not to be confused with 没听懂 (L38 n.3)."
+- fr: "**把 et 被.** 把 : ce qu'on fait à l'objet (L39 n.1) ; 被 : ce que le sujet subit (L40 n.1). Dans les deux cas, le verbe n'est jamais seul."
+  en: "**把 and 被.** 把: what is done to the object (L39 n.1); 被: what the subject undergoes (L40 n.1). In both, the verb is never alone."
+- fr: "**是…的** pour le détail d'un fait connu (L41 n.1)."
+  en: "**是…的** for a detail of a known event (L41 n.1)."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，陈明呢？"
+  py: "Mǎkè, Chén Míng ne?"
+  fr: "Marc, où est Chen Ming ?"
+  en: "Marc, where's Chen Ming?"
+- n: 2
+  who: "马克"
+  h: "他刚才出去了，说要去买水。"
+  py: "Tā gāng cái chūqù le, shuō yào qù mǎi shuǐ."
+  fr: "Il est sorti tout à l'heure, il a dit qu'il allait acheter de l'eau."
+  en: "He went out just now, he said he was going to buy water."
+- n: 3
+  who: "小雨"
+  h: "他是什么时候出去的？"
+  py: "Tā shì shénme shíhou chūqù de?"
+  fr: "Il est sorti quand ?"
+  en: "When did he go out?"
+- n: 4
+  who: "马克"
+  h: "半个小时以前。"
+  py: "Bàn ge xiǎoshí yǐqián."
+  fr: "Il y a une demi-heure."
+  en: "Half an hour ago."
+- n: 5
+  who: "小雨"
+  h: "半个小时？！火车停过一次，他是不是下车了？"
+  py: "Bàn ge xiǎoshí?! Huǒchē tíngguo yí cì, tā shì bú shì xiàchē le?"
+  fr: "Une demi-heure ?! Le train s'est arrêté une fois, il ne serait pas descendu ?"
+  en: "Half an hour?! The train stopped once. He didn't get off, did he?"
+- n: 6
+  who: "马克"
+  h: "给他打电话吧！"
+  py: "Gěi tā dǎ diànhuà ba!"
+  fr: "Appelons-le !"
+  en: "Let's call him!"
+- n: 7
+  who: "小雨"
+  h: "他的手机在这儿，他把手机放在座位上了！"
+  py: "Tā de shǒujī zài zhèr, tā bǎ shǒujī fàng zài zuòwèi shàng le!"
+  fr: "Son téléphone est ici, il l'a laissé sur le siège !"
+  en: "His phone's here, he left it on the seat!"
+- n: 8
+  who: "马克"
+  h: "你看！他走过来了！"
+  py: "Nǐ kàn! Tā zǒu guòlái le!"
+  fr: "Regarde ! Le voilà !"
+  en: "Look! Here he comes!"
+- n: 9
+  who: "小雨"
+  h: "你去哪儿了？！我们以为你被火车留在天津了！"
+  py: "Nǐ qù nǎr le?! Wǒmen yǐwéi nǐ bèi huǒchē liú zài Tiānjīn le!"
+  fr: "Tu étais où ?! On a cru que le train t'avait laissé à Tianjin !"
+  en: "Where were you?! We thought the train had left you in Tianjin!"
+- n: 10
+  who: "陈明"
+  h: "我找不到水，就跑到厨房去了。那儿的厨师也是四川人，我们一起做菜了！"
+  py: "Wǒ zhǎo bú dào shuǐ, jiù pǎo dào chúfáng qù le. Nàr de chúshī yě shì Sìchuān rén, wǒmen yìqǐ zuò cài le!"
+  fr: "Je ne trouvais pas d'eau, alors j'ai couru jusqu'à la cuisine. Le cuisinier est du Sichuan aussi, on a cuisiné ensemble !"
+  en: "I couldn't find any water, so I ran to the kitchen. The chef there is from Sichuan too. We cooked together!"
+- n: 11
+  who: "马克"
+  h: "你把水买回来了吗？"
+  py: "Nǐ bǎ shuǐ mǎi huílaile ma?"
+  fr: "Tu as rapporté l'eau ?"
+  en: "Did you bring the water back?"
+- n: 12
+  who: "陈明"
+  h: "没有。可是我把豆腐带回来了！特别辣！"
+  py: "Méiyǒu. Kěshì wǒ bǎ dòufu dài huílai le! Tèbié là!"
+  fr: "Non. Mais j'ai rapporté du tofu ! Très épicé !"
+  en: "No. But I brought back tofu! Extra spicy!"
+exercise:
+  translate:
+  - {h: "雨这么大，我们回不去了。", py: "Yǔ zhème dà, wǒmen huí bú qù le.", fr: "Il pleut si fort que nous ne pouvons plus rentrer.", en: "It's raining so hard we can't get back."}
+  - {h: "谁把我的点心吃了？", py: "Shéi bǎ wǒ de diǎnxin chī le?", fr: "Qui a mangé mon gâteau ?", en: "Who ate my pastry?"}
+  - {h: "你是跟谁一起来的？", py: "Nǐ shì gēn shéi yìqǐ lái de?", fr: "Avec qui es-tu venu ?", en: "Who did you come with?"}
+  - {h: "他从楼上跑下来，把门打开了。", py: "Tā cóng lóushàng pǎo xiàlai, bǎ mén dǎkāi le.", fr: "Il est descendu en courant et a ouvert la porte.", en: "He ran downstairs and opened the door."}
+  - {h: "我的自行车没被偷，在公司后面。", py: "Wǒ de zìxíngchē méi bèi tōu, zài gōngsī hòumian.", fr: "On n'a pas volé mon vélo, il est derrière la société.", en: "My bike wasn't stolen, it's behind the office."}
+  choose:
+  - {h: "你把词典借＿＿谁了？", opts: ["给", "在", "到"], a: "给", py: "Nǐ bǎ cídiǎn jiè gěi shéi le?", fr: "À qui as-tu prêté le dictionnaire ?", en: "Who did you lend the dictionary to?"}
+  - {h: "我听＿＿懂，你说吧。", opts: ["得", "没", "不"], a: "得", py: "Wǒ tīng de dǒng, nǐ shuō ba.", fr: "Je comprends, vas-y, parle.", en: "I can understand, go on."}
+  - {h: "他是坐飞机来＿＿。", opts: ["过", "的", "了"], a: "的", py: "Tā shì zuò fēijī lái de.", fr: "C'est en avion qu'il est venu.", en: "He came by plane."}
+  - {h: "猫＿＿狗弄疼了吗？", opts: ["被", "把", "跟"], a: "被", py: "Māo bèi gǒu nòng téngle ma?", fr: "Le chien a fait mal au chat ?", en: "Was the cat hurt by the dog?"}
+  - {h: "快把箱子搬＿＿，外面下雨了！", opts: ["回", "进来", "起来"], a: "进来", py: "Kuài bǎ xiāngzi bān jìnlái, wàimiàn xiàyǔ le!", fr: "Rentre vite la valise, il pleut !", en: "Bring the suitcase in, quick, it's raining!"}

@@ -1,0 +1,134 @@
+id: 53
+slug: nandao-ni-bu-zhidao
+title: "难道你不知道？"
+title_py: "Nándào nǐ bù zhīdào?"
+title_fr: "Tu ne le savais pas ?"
+title_en: "Didn't you know?"
+status: draft
+setting:
+  fr: "Lundi. Tout le bureau sourit en voyant Marc arriver avec une écharpe jaune. Xiaoyu en sait plus que lui."
+  en: "Monday. The whole office smiles when Marc turns up in a yellow scarf. Xiaoyu knows more than he does."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，这条围巾是谁送的？"
+  py: "Mǎkè, zhè tiáo wéijīn shì shéi sòng de?"
+  fr: "Marc, qui t'a offert cette écharpe ?"
+  en: "Marc, who gave you that scarf?"
+- n: 2
+  who: "马克"
+  h: "林月。怎么了？"
+  py: "Lín Yuè. Zěnme le?"
+  fr: "Lin Yue. Pourquoi ?"
+  en: "Lin Yue. Why?"
+- n: 3
+  who: "小雨"
+  h: "难道你不知道吗？"
+  py: "Nándào nǐ bù zhīdào ma?"
+  fr: "Ne me dis pas que tu ne sais pas !"
+  en: "Don't tell me you don't know!"
+- n: 4
+  who: "马克"
+  h: "知道什么？"
+  py: "Zhīdào shénme?"
+  fr: "Savoir quoi ?"
+  en: "Know what?"
+- n: 5
+  who: "小雨"
+  h: "整个公司都知道了！林月喜欢你！"
+  py: "Zhěnggè gōngsī dōu zhīdào le! Lín Yuè xǐhuan nǐ!"
+  fr: "Toute la société est au courant ! Lin Yue t'aime bien !"
+  en: "The whole office knows! Lin Yue likes you!"
+- n: 6
+  who: "马克"
+  h: "什么？我们只是朋友！"
+  py: "Shénme? Wǒmen zhǐshì péngyou!"
+  fr: "Quoi ? On est seulement amis !"
+  en: "What? We're just friends!"
+- n: 7
+  who: "小雨"
+  h: "朋友？你陪她整理书，整理到十一点！"
+  py: "Péngyou? Nǐ péi tā zhěnglǐ shū, zhěnglǐ dào shí yī diǎn!"
+  fr: "Amis ? Tu l'as aidée à ranger des livres jusqu'à onze heures !"
+  en: "Friends? You stayed tidying books with her until eleven!"
+- n: 8
+  who: "马克"
+  h: "她太辛苦了，难道我不应该帮她吗？"
+  py: "Tā tài xīnkǔ le, nándào wǒ bù yīnggāi bāng tā ma?"
+  fr: "Elle a trop de travail, je ne devrais pas l'aider, peut-être ?"
+  en: "She works too hard. Shouldn't I help her?"
+- n: 9
+  who: "小雨"
+  h: "那你的脸为什么红了？"
+  py: "Nà nǐ de liǎn wèishénme hóng le?"
+  fr: "Alors pourquoi tu rougis ?"
+  en: "Then why's your face red?"
+- n: 10
+  who: "马克"
+  h: "哪儿红了？这里太热了！"
+  py: "Nǎr hóng le? Zhèlǐ tài rè le!"
+  fr: "Où ça, je rougis ? Il fait trop chaud ici !"
+  en: "Who's red? It's too hot in here!"
+- n: 11
+  who: "小雨"
+  h: "热？你还围着围巾呢！"
+  py: "Rè? Nǐ hái wéizhe wéijīn ne!"
+  fr: "Chaud ? Et tu gardes ton écharpe !"
+  en: "Hot? And you're still wearing your scarf!"
+- n: 12
+  who: "马克"
+  h: "……你是怎么发现的？"
+  py: "… Nǐ shì zěnme fāxiàn de?"
+  fr: "… Comment tu l'as découvert ?"
+  en: "…How did you find out?"
+- n: 13
+  who: "小雨"
+  h: "林月在微信上发了照片。你在书店里睡着了，嘴还开着！"
+  py: "Lín Yuè zài wēixìn shàng fāle zhàopiàn. Nǐ zài shūdiàn lǐ shuìzháo le, zuǐ hái kāizhe!"
+  fr: "Lin Yue a mis une photo sur WeChat. Tu t'étais endormi dans la librairie, la bouche ouverte !"
+  en: "Lin Yue posted a photo on WeChat. You'd fallen asleep in the bookshop with your mouth open!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**难道** nándào « se pourrait-il que… ?! » : question dont on croit connaître la réponse. 难道你不知道吗？ = « tu le sais forcément ». 吗 est facultatif."
+  en: "**难道** nándào \"surely not…?\": a question you think you know the answer to. 难道你不知道吗？ = \"you must know\". 吗 is optional."
+- n: 2
+  line: 10
+  topic: grammar
+  fr: "哪儿红了？ « où ça, rouge ? » = pas du tout. Un mot interrogatif sert à nier : 我哪儿知道！ « comment le saurais-je ! », 谁说的！ (L32)."
+  en: "哪儿红了？ \"red where?\" = not at all. A question word can deny: 我哪儿知道！ \"how would I know!\", 谁说的！ (L32)."
+- n: 3
+  line: 7
+  topic: grammar
+  fr: "Verbe + **到** + moment : 整理到十一点 « ranger jusqu'à onze heures »."
+  en: "Verb + **到** + time: 整理到十一点 \"tidy until eleven\"."
+- n: 4
+  line: 5
+  topic: vocab
+  fr: "**整个** zhěnggè + nom : « tout le… ». 整个公司, 整个晚上."
+  en: "**整个** zhěnggè + noun: \"the whole…\". 整个公司, 整个晚上."
+words:
+- {w: "难道", py: "nándào", fr: "est-ce que par hasard… ?!", en: "surely not…?"}
+- {w: "围", py: "wéi", fr: "enrouler autour du cou", en: "to wrap round"}
+- {w: "误会", py: "wùhuì", fr: "malentendu", en: "misunderstanding"}
+- {w: "关系", py: "guānxi", fr: "relation", en: "relationship"}
+- {w: "秘密", py: "mìmì", fr: "secret", en: "secret"}
+- {w: "整个", py: "zhěnggè", fr: "tout entier", en: "whole"}
+- {w: "发现", py: "fāxiàn", fr: "découvrir", en: "to discover"}
+- {w: "发", py: "fā", fr: "envoyer", en: "to send"}
+- {w: "微信", py: "wēixìn", fr: "WeChat", en: "WeChat"}
+- {w: "陪", py: "péi", fr: "accompagner", en: "to keep company"}
+- {w: "嘴", py: "zuǐ", fr: "bouche", en: "mouth"}
+- {w: "之间", py: "zhījiān", fr: "entre", en: "between"}
+exercise:
+  translate:
+  - {h: "难道你一个字都不认识？", py: "Nándào nǐ yí ge zì dōu bú rènshi?", fr: "Tu ne connais donc pas un seul caractère ?", en: "Don't you know a single character?"}
+  - {h: "这是我们的秘密，别告诉别人。", py: "Zhè shì wǒmen de mìmì, bié gàosu biéren.", fr: "C'est notre secret, ne le dis à personne.", en: "This is our secret, don't tell anyone."}
+  - {h: "我们之间有一个误会。", py: "Wǒmen zhījiān yǒu yí ge wùhuì.", fr: "Il y a un malentendu entre nous.", en: "There's a misunderstanding between us."}
+  - {h: "昨天我看书看到两点。", py: "Zuótiān wǒ kàn shū kàn dào liǎng diǎn.", fr: "Hier j'ai lu jusqu'à deux heures.", en: "I read until two last night."}
+  choose:
+  - {h: "＿＿你忘了我的生日吗？", opts: ["虽然", "难道", "只要"], a: "难道", py: "Nándào nǐ wàngle wǒ de shēngrì ma?", fr: "Tu aurais oublié mon anniversaire ?!", en: "Surely you haven't forgotten my birthday?"}
+  - {h: "他工作＿＿很晚。", opts: ["在", "着", "到"], a: "到", py: "Tā gōngzuò dào hěn wǎn.", fr: "Il travaille jusque tard.", en: "He works until late."}
+  - {h: "照片我发＿＿你了。", opts: ["对", "给", "让"], a: "给", py: "Zhàopiàn wǒ fā gěi nǐ le.", fr: "Je t'ai envoyé la photo.", en: "I've sent you the photo."}
+  - {h: "你跟他是什么＿＿？", opts: ["秘密", "关系", "感觉"], a: "关系", py: "Nǐ gēn tā shì shénme guānxi?", fr: "Quel est ton lien avec lui ?", en: "What's your relationship with him?"}

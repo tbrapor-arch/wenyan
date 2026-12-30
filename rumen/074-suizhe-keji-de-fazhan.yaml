@@ -1,0 +1,148 @@
+id: 74
+slug: suizhe-keji-de-fazhan
+title: "随着科技的发展"
+title_py: "Suízhe kējì de fāzhǎn"
+title_fr: "Avec les progrès de la technique"
+title_en: "As technology develops"
+status: draft
+setting:
+  fr: "Marc et Xiaoyu rendent visite au grand-père de celle-ci. Le vieil homme découvre l'intelligence artificielle."
+  en: "Marc visits Xiaoyu's grandfather with her. The old man is discovering artificial intelligence."
+lines:
+- n: 1
+  who: "爷爷"
+  h: "随着科技的发展，生活变化真大！我年轻的时候，写一封信要等一个月。"
+  py: "Suízhe kējì de fāzhǎn, shēnghuó biànhuà zhēn dà! Wǒ niánqīng de shíhou, xiě yì fēng xìn yào děng yí ge yuè."
+  fr: "Avec les progrès de la technologie, comme la vie a changé ! Quand j'étais jeune, une lettre mettait un mois."
+  en: "With all this technology, how life has changed! When I was young, a letter took a month."
+- n: 2
+  who: "马克"
+  h: "爷爷，您现在会用手机吗？"
+  py: "Yéye, nín xiànzài huì yòng shǒujī ma?"
+  fr: "Vous savez vous servir d'un téléphone, maintenant ?"
+  en: "Can you use a mobile now, Grandpa?"
+- n: 3
+  who: "爷爷"
+  h: "会！在孙女的帮助下，我学会了视频、支付，还有跟机器人下棋。"
+  py: "Huì! Zài sūnnǚ de bāngzhù xià, wǒ xuéhuìle shìpín, zhīfù, hái yǒu gēn jīqìrén xiàqí."
+  fr: "Oui ! Avec l'aide de ma petite-fille, j'ai appris les appels vidéo, le paiement, et même les échecs contre un robot."
+  en: "Yes! With my granddaughter's help I've learned video calls, paying, and playing chess against a robot."
+- n: 4
+  who: "马克"
+  h: "真厉害！您赢了吗？"
+  py: "Zhēn lìhai! Nín yíngle ma?"
+  fr: "Bravo ! Et vous gagnez ?"
+  en: "Impressive! Do you win?"
+- n: 5
+  who: "爷爷"
+  h: "我输了三百次。它从来不累，也不喝茶。"
+  py: "Wǒ shūle sān bǎi cì. Tā cónglái bú lèi, yě bù hē chá."
+  fr: "J'ai perdu trois cents fois. Il n'est jamais fatigué, et il ne boit pas de thé."
+  en: "I've lost three hundred times. It never gets tired, and it doesn't drink tea."
+- n: 6
+  who: "小雨"
+  h: "爷爷，您昨天不是赢了一次吗？"
+  py: "Yéye, nín zuótiān bú shì yíngle yí cì ma?"
+  fr: "Mais hier vous avez gagné une fois, non ?"
+  en: "Didn't you win once yesterday?"
+- n: 7
+  who: "爷爷"
+  h: "对！昨天家里停电了。它不能动了，所以我赢了！"
+  py: "Duì! Zuótiān jiā lǐ tíngdiàn le. Tā bù néng dòng le, suǒyǐ wǒ yíng le!"
+  fr: "Oui ! Il y a eu une panne de courant. Il ne bougeait plus, alors j'ai gagné !"
+  en: "Yes! The power went out. It couldn't move, so I won!"
+- n: 8
+  who: "马克"
+  h: "哈哈！爷爷，您认为机器人能代替朋友吗？"
+  py: "Hāhā! Yéye, nín rènwéi jīqìrén néng dàitì péngyou ma?"
+  fr: "Ha ha ! Pensez-vous qu'un robot puisse remplacer un ami ?"
+  en: "Ha ha! Do you think a robot can replace a friend?"
+- n: 9
+  who: "爷爷"
+  h: "永远不能！它下棋下得好，可是不会生气，没意思。"
+  py: "Yǒngyuǎn bù néng! Tā xiàqí xià de hǎo, kěshì bú huì shēngqì, méiyìsi."
+  fr: "Jamais ! Il joue bien, mais il ne se fâche pas, ce n'est pas drôle."
+  en: "Never! It plays well, but it doesn't get angry. No fun."
+- n: 10
+  who: "马克"
+  h: "那我跟您下一盘？"
+  py: "Nà wǒ gēn nín xià yì pán?"
+  fr: "Alors je fais une partie avec vous ?"
+  en: "Shall I play you, then?"
+- n: 11
+  who: "爷爷"
+  h: "好！你会下象棋吗？"
+  py: "Hǎo! Nǐ huì xià xiàngqí ma?"
+  fr: "Bien ! Tu sais jouer ?"
+  en: "Good! Can you play?"
+- n: 12
+  who: "马克"
+  h: "不会。"
+  py: "Bú huì."
+  fr: "Non."
+  en: "No."
+- n: 13
+  who: "爷爷"
+  h: "太好了！今天我不用等停电了！"
+  py: "Tài hǎo le! Jīntiān wǒ bú yòng děng tíngdiàn le!"
+  fr: "Parfait ! Aujourd'hui, je n'aurai pas besoin d'une panne !"
+  en: "Excellent! No need for a power cut today!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**随着** suízhe + nom + 的 + verbe nominal, … : « à mesure que, avec ». 随着天气的变化."
+  en: "**随着** suízhe + noun + 的 + verbal noun, …: \"along with, as…\". 随着天气的变化."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**在**… **下** « sous, avec » : 在孙女的帮助**下** « avec l'aide de… », 在这种情况下 « dans ces conditions »."
+  en: "**在**… **下** \"under, with\": 在孙女的帮助**下** \"with the help of…\", 在这种情况下 \"in these circumstances\"."
+- n: 3
+  line: 6
+  topic: grammar
+  fr: "**不是**… **吗**？ « ne… pas ? » : on rappelle un fait connu."
+  en: "**不是**… **吗**？ \"didn't…?\": a reminder of a known fact."
+- n: 4
+  line: 3
+  topic: grammar
+  fr: "学**会** « apprendre et savoir » : 会 comme résultat."
+  en: "学**会** \"learn and master\": 会 as a result."
+words:
+- {w: "随着", py: "suízhe", fr: "à mesure que", en: "along with"}
+- {w: "科技", py: "kējì", fr: "technologie", en: "technology"}
+- {w: "发展", py: "fāzhǎn", fr: "développement", en: "development"}
+- {w: "机器人", py: "jīqìrén", fr: "robot", en: "robot"}
+- {w: "变化", py: "biànhuà", fr: "changement", en: "change"}
+- {w: "改变", py: "gǎibiàn", fr: "changer", en: "to change"}
+- {w: "信", py: "xìn", fr: "lettre", en: "letter"}
+- {w: "视频", py: "shìpín", fr: "vidéo, appel vidéo", en: "video"}
+- {w: "互联网", py: "Hùliánwǎng", fr: "Internet", en: "the Internet"}
+- {w: "孙女", py: "sūnnǚ", fr: "petite-fille", en: "granddaughter"}
+- {w: "下棋", py: "xiàqí", fr: "jouer aux échecs", en: "to play chess"}
+- {w: "象棋", py: "xiàngqí", fr: "échecs chinois", en: "Chinese chess"}
+- {w: "输", py: "shū", fr: "perdre", en: "to lose"}
+- {w: "赢", py: "yíng", fr: "gagner", en: "to win"}
+- {w: "支付", py: "zhīfù", fr: "paiement ; payer", en: "payment; to pay"}
+- {w: "代替", py: "dàitì", fr: "remplacer", en: "to replace"}
+- {w: "永远", py: "yǒngyuǎn", fr: "toujours", en: "forever"}
+- {w: "封", py: "fēng", fr: "(classificateur des lettres)", en: "(measure word for letters)"}
+- {w: "厉害", py: "lìhai", fr: "fort, impressionnant", en: "impressive"}
+- {w: "停电", py: "tíngdiàn", fr: "panne de courant", en: "power cut"}
+- {w: "盘", py: "pán", fr: "partie ; plat", en: "game; dish"}
+- {w: "学会", py: "xuéhuì", fr: "apprendre (avec succès)", en: "to learn (successfully)"}
+- {w: "没意思", py: "méiyìsi", fr: "pas drôle, ennuyeux", en: "no fun"}
+- {w: "年龄", py: "niánlíng", fr: "âge", en: "age"}
+- {w: "比赛", py: "bǐsài", fr: "match, compétition", en: "match, competition"}
+- {w: "城市", py: "chéngshì", fr: "ville", en: "city"}
+exercise:
+  translate:
+  - {h: "随着年龄的增加，他越来越喜欢安静。", py: "Suízhe niánlíng de zēng jiā, tā yuèláiyuè xǐhuan ānjìng.", fr: "Avec l'âge, il aime de plus en plus le calme.", en: "As he gets older, he likes quiet more and more."}
+  - {h: "在老师的帮助下，我通过了考试。", py: "Zài lǎoshī de bāngzhù xià, wǒ tōngguòle kǎoshì.", fr: "Avec l'aide du professeur, j'ai réussi l'examen.", en: "With the teacher's help I passed the exam."}
+  - {h: "互联网改变了我们的生活。", py: "Hùliánwǎng gǎibiànle wǒmen de shēnghuó.", fr: "Internet a changé notre vie.", en: "The Internet has changed our lives."}
+  - {h: "你输了，别不高兴。", py: "Nǐ shū le, bié bù gāoxìng.", fr: "Tu as perdu, ne sois pas fâché.", en: "You lost, don't be upset."}
+  choose:
+  - {h: "＿＿城市的发展，车越来越多。", opts: ["通过", "按照", "随着"], a: "随着", py: "Suízhe chéngshì de fāzhǎn, chē yuèláiyuè duō.", fr: "Avec le développement de la ville, il y a de plus en plus de voitures.", en: "As the city develops, there are more and more cars."}
+  - {h: "在大家的帮助＿＿，他找到了家。", opts: ["下", "里", "上"], a: "下", py: "Zài dàjiā de bāngzhù xià, tā zhǎodàole jiā.", fr: "Avec l'aide de tous, il a retrouvé sa maison.", en: "With everyone's help he found his way home."}
+  - {h: "昨天的足球比赛，谁＿＿了？", opts: ["赢", "发明", "代替"], a: "赢", py: "Zuótiān de zúqiú bǐsài, shéi yíng le?", fr: "Qui a gagné le match de football hier ?", en: "Who won yesterday's football match?"}
+  - {h: "你＿＿说不来吗？", opts: ["不是", "不会", "没有"], a: "不是", py: "Nǐ bú shì shuō bù lái ma?", fr: "Tu n'avais pas dit que tu ne viendrais pas ?", en: "Didn't you say you weren't coming?"}

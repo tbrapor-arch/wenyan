@@ -1,0 +1,151 @@
+id: 39
+slug: ba-xingli-fang-zai-zher
+title: "把行李放在这儿"
+title_py: "Bǎ xíngli fàng zài zhèr"
+title_fr: "Pose les bagages ici"
+title_en: "Put the luggage here"
+status: draft
+setting:
+  fr: "Trois jours de congé pour le 1er janvier : Marc et Xiaoyu partent à Xi'an avec Chen Ming et Lin Yue. Première épreuve : la valise de Xiaoyu."
+  en: "Off to Xi'an: Marc and Xiaoyu are leaving with Chen Ming and Lin Yue. First challenge: Xiaoyu's suitcase."
+names:
+- {w: "西安", py: "Xī'ān", fr: "Xi'an", en: "Xi'an"}
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，你帮我把行李放在上面，好吗？"
+  py: "Mǎkè, nǐ bāng wǒ bǎ xíngli fàng zài shàngmiàn, hǎo ma?"
+  fr: "Marc, tu peux mettre mon bagage là-haut ?"
+  en: "Marc, could you put my luggage up there?"
+- n: 2
+  who: "马克"
+  h: "好。……这个箱子怎么这么重？"
+  py: "Hǎo.… Zhège xiāngzi zěnme zhème zhòng?"
+  fr: "D'accord. … Pourquoi cette valise est si lourde ?"
+  en: "Sure. …Why's this suitcase so heavy?"
+- n: 3
+  who: "小雨"
+  h: "里面只有一些衣服。"
+  py: "Lǐmiàn zhǐ yǒu yì xiē yīfu."
+  fr: "Il n'y a que quelques vêtements dedans."
+  en: "There are only some clothes in it."
+- n: 4
+  who: "马克"
+  h: "我抬不起来！我们把箱子打开看看吧。"
+  py: "Wǒ tái bù qǐlai! Wǒmen bǎ xiāngzi dǎkāi kàn kàn ba."
+  fr: "Je n'arrive pas à la soulever ! Ouvrons-la pour voir."
+  en: "I can't lift it! Let's open it and have a look."
+- n: 5
+  who: "小雨"
+  h: "好吧……"
+  py: "Hǎo ba…"
+  fr: "Bon…"
+  en: "All right…"
+- n: 6
+  who: "马克"
+  h: "五条裙子、四条裤子、六双鞋……我们只去三天！"
+  py: "Wǔ tiáo qúnzi, sì tiáo kùzi, liù shuāng xié… wǒmen zhǐ qù sān tiān!"
+  fr: "Cinq jupes, quatre pantalons, six paires de chaussures… On ne part que trois jours !"
+  en: "Five skirts, four pairs of trousers, six pairs of shoes… We're only going for three days!"
+- n: 7
+  who: "小雨"
+  h: "天气可能冷，也可能热，也可能下雨！"
+  py: "Tiānqì kěnéng lěng, yě kěnéng rè, yě kěnéng xiàyǔ!"
+  fr: "Il peut faire froid, ou chaud, ou pleuvoir !"
+  en: "It might be cold, or hot, or rainy!"
+- n: 8
+  who: "马克"
+  h: "把这些鞋留在家里吧。"
+  py: "Bǎ zhèxiē xié liú zài jiā lǐ ba."
+  fr: "Laisse ces chaussures à la maison."
+  en: "Leave these shoes at home."
+- n: 9
+  who: "小雨"
+  h: "我们已经在火车上了！"
+  py: "Wǒmen yǐjīng zài huǒchē shàng le!"
+  fr: "On est déjà dans le train !"
+  en: "We're already on the train!"
+- n: 10
+  who: "马克"
+  h: "对……那我把书拿出来，箱子就轻一点儿了。你带了什么书？"
+  py: "Duì… nà wǒ bǎ shū ná chūlái, xiāngzi jiù qīng yìdiǎnr le. Nǐ dàile shénme shū?"
+  fr: "C'est vrai… Alors je sors les livres, elle sera un peu plus légère. Tu as pris quoi ?"
+  en: "True… Then I'll take the books out, it'll be a bit lighter. What books did you bring?"
+- n: 11
+  who: "小雨"
+  h: "不是我的书，是你的！你让我把你的词典放在我的箱子里！"
+  py: "Bú shì wǒ de shū, shì nǐ de! Nǐ ràng wǒ bǎ nǐ de cídiǎn fàng zài wǒ de xiāngzi lǐ!"
+  fr: "Ce ne sont pas mes livres, ce sont les tiens ! Tu m'as demandé de mettre ton dictionnaire dans ma valise !"
+  en: "They're not mine, they're yours! You asked me to put your dictionary in my suitcase!"
+- n: 12
+  who: "马克"
+  h: "哦……你把护照带来了吗？"
+  py: "Ò… nǐ bǎ hùzhào dài láile ma?"
+  fr: "Oh… Tu as apporté ton passeport ?"
+  en: "Oh… Did you bring your passport?"
+- n: 13
+  who: "小雨"
+  h: "我是中国人，有身份证就可以了。你呢？"
+  py: "Wǒ shì Zhōngguó rén, yǒu shēnfènzhèng jiù kěyǐ le. Nǐ ne?"
+  fr: "Je suis chinoise, la carte d'identité suffit. Et toi ?"
+  en: "I'm Chinese, an ID card's enough. And you?"
+- n: 14
+  who: "马克"
+  h: "我的护照……在桌子上。家里的桌子上。"
+  py: "Wǒ de hùzhào… zài zhuōzi shàng. Jiā lǐ de zhuōzi shàng."
+  fr: "Mon passeport… est sur la table. La table de la maison."
+  en: "My passport… is on the table. The table at home."
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**把** bǎ + objet + verbe + **autre chose** : ce que l'on fait subir à l'objet. 把行李放在上面 « le bagage, mets-le en haut ». L'objet est connu, et le verbe n'est **jamais nu** : il faut un lieu, un résultat, une direction ou 了."
+  en: "**把** bǎ + object + verb + **something more**: what you do to the object. 把行李放在上面 \"put the luggage up there\". The object is known, and the verb is **never bare**: it needs a place, a result, a direction or 了."
+- n: 2
+  line: 8
+  topic: grammar
+  fr: "La négation et les verbes comme 想, 要, 能 viennent avant 把 : **别**把书放在这儿, 我**想**把它卖了."
+  en: "Negatives and verbs such as 想, 要, 能 go before 把: **别**把书放在这儿, 我**想**把它卖了."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "怎么这么重？ « comment ça se fait que c'est si lourd ? » : 怎么 (L22 n.6) + 这么 (L36 n.5)."
+  en: "怎么这么重？ \"how come it's so heavy?\": 怎么 (L22 n.6) + 这么 (L36 n.5)."
+- n: 4
+  line: 6
+  topic: vocab
+  fr: "**条** tiáo pour ce qui est long et souple : pantalon, jupe, rue, poisson. **双** shuāng pour les paires : 一双鞋."
+  en: "**条** tiáo for long, flexible things: trousers, skirts, streets, fish. **双** shuāng for pairs: 一双鞋."
+- n: 5
+  line: 13
+  topic: culture
+  fr: "Pour prendre le train, les étrangers montrent leur passeport : il remplace la carte d'identité jusque dans les hôtels. Marc aura affaire au guichet."
+  en: "To travel by train foreigners show their passport: it stands in for the ID card, hotels included. Marc has some explaining to do."
+words:
+- {w: "行李", py: "xíngli", fr: "bagages", en: "luggage"}
+- {w: "箱子", py: "xiāngzi", fr: "valise", en: "suitcase"}
+- {w: "轻", py: "qīng", fr: "léger", en: "light"}
+- {w: "打开", py: "dǎkāi", fr: "ouvrir", en: "to open"}
+- {w: "裙子", py: "qúnzi", fr: "jupe", en: "skirt"}
+- {w: "裤子", py: "kùzi", fr: "pantalon", en: "trousers"}
+- {w: "双", py: "shuāng", fr: "paire", en: "pair"}
+- {w: "护照", py: "hùzhào", fr: "passeport", en: "passport"}
+- {w: "身份证", py: "shēnfènzhèng", fr: "carte d'identité", en: "ID card"}
+- {w: "需要", py: "xūyào", fr: "avoir besoin de", en: "to need"}
+- {w: "些", py: "xiē", fr: "quelques", en: "some"}
+- {w: "抬", py: "tái", fr: "soulever (à plusieurs)", en: "to lift"}
+- {w: "留", py: "liú", fr: "laisser", en: "to leave (behind)"}
+- {w: "伞", py: "sǎn", fr: "parapluie", en: "umbrella"}
+- {w: "条", py: "tiáo", fr: "(classificateur des objets longs)", en: "(measure word for long things)"}
+- {w: "上面", py: "shàngmiàn", fr: "dessus, en haut", en: "on top, above"}
+exercise:
+  translate:
+  - {h: "请把门关上。", py: "Qǐng bǎ mén guānshàng.", fr: "Ferme la porte, s'il te plaît.", en: "Close the door, please."}
+  - {h: "我把手机忘在家里了。", py: "Wǒ bǎ shǒujī wàng zài jiā lǐ le.", fr: "J'ai oublié mon téléphone à la maison.", en: "I left my phone at home."}
+  - {h: "别把伞放在地上。", py: "Bié bǎ sǎn fàng zài dìshàng.", fr: "Ne pose pas le parapluie par terre.", en: "Don't put the umbrella on the floor."}
+  - {h: "你需要带一条裤子和一双鞋。", py: "Nǐ xūyào dài yì tiáo kùzi hé yì shuāng xié.", fr: "Il te faut un pantalon et une paire de chaussures.", en: "You need to bring trousers and a pair of shoes."}
+  choose:
+  - {h: "我＿＿作业写完了。", opts: ["给", "把", "被"], a: "把", py: "Wǒ bǎ zuòyè xiě wán le.", fr: "J'ai fini mes devoirs.", en: "I've finished my homework."}
+  - {h: "把书放＿＿桌子上。", opts: ["在", "着", "得"], a: "在", py: "Bǎ shū fàng zài zhuōzi shàng.", fr: "Pose le livre sur la table.", en: "Put the book on the table."}
+  - {h: "这个箱子太＿＿了，我拿不起来。", opts: ["重", "多", "轻"], a: "重", py: "Zhège xiāngzi tài zhòng le, wǒ ná bù qǐlai.", fr: "Cette valise est trop lourde, je n'arrive pas à la soulever.", en: "This suitcase is too heavy, I can't lift it."}
+  - {h: "我买了一＿＿新鞋。", opts: ["条", "件", "双"], a: "双", py: "Wǒ mǎile yì shuāng xīn xié.", fr: "J'ai acheté une paire de chaussures neuves.", en: "I bought a new pair of shoes."}

@@ -1,0 +1,145 @@
+id: 55
+slug: dui-wo-laishuo
+title: "对我来说"
+title_py: "Duì wǒ láishuō"
+title_fr: "Pour moi"
+title_en: "For me"
+status: draft
+setting:
+  fr: "La fondue du Hunan. Marc a la bouche en feu et la mère de Lin Yue, des questions."
+  en: "Hunan hotpot. Marc's mouth is on fire, and Lin Yue's mother has questions."
+lines:
+- n: 1
+  who: "林月妈妈"
+  h: "马克，对你来说，在中国什么最难？"
+  py: "Mǎkè, duì nǐ láishuō, zài Zhōngguó shénme zuì nán?"
+  fr: "Marc, pour toi, qu'est-ce qui est le plus difficile en Chine ?"
+  en: "Marc, what's hardest for you in China?"
+- n: 2
+  who: "马克"
+  h: "对我来说……这个火锅最难！"
+  py: "Duì wǒ láishuō… zhège huǒguō zuì nán!"
+  fr: "Pour moi… c'est cette fondue !"
+  en: "For me… this hotpot!"
+- n: 3
+  who: "林月"
+  h: "妈，你放了太多辣椒！他在出汗！"
+  py: "Mā, nǐ fàngle tài duō làjiāo! Tā zài chūhàn!"
+  fr: "Maman, tu as mis trop de piment ! Il transpire !"
+  en: "Mum, you put in too many chillies! He's sweating!"
+- n: 4
+  who: "林月妈妈"
+  h: "这对健康很好！马克，你学的是什么专业？"
+  py: "Zhè duì jiànkāng hěn hǎo! Mǎkè, nǐ xué de shì shénme zhuānyè?"
+  fr: "C'est très bon pour la santé ! Marc, qu'est-ce que tu as étudié ?"
+  en: "It's good for your health! Marc, what did you study?"
+- n: 5
+  who: "马克"
+  h: "经济。可是我对中国文化更感兴趣。"
+  py: "Jīngjì. Kěshì wǒ duì Zhōngguó wénhuà gèng gǎnxìngqù."
+  fr: "L'économie. Mais je m'intéresse davantage à la culture chinoise."
+  en: "Economics. But I'm more interested in Chinese culture."
+- n: 6
+  who: "林月妈妈"
+  h: "对文化感兴趣，好！那对我女儿呢？"
+  py: "Duì wénhuà gǎnxìngqù, hǎo! Nà duì wǒ nǚ'ér ne?"
+  fr: "À la culture, très bien ! Et à ma fille ?"
+  en: "Culture, good! And in my daughter?"
+- n: 7
+  who: "林月"
+  h: "妈！"
+  py: "Mā!"
+  fr: "Maman !"
+  en: "Mum!"
+- n: 8
+  who: "林月妈妈"
+  h: "我只是随便问问。你将来想回国还是留在中国？"
+  py: "Wǒ zhǐshì suíbiàn wèn wèn. Nǐ jiānglái xiǎng huíguó háishi liú zài Zhōngguó?"
+  fr: "Je demande, c'est tout. Plus tard, tu veux rentrer ou rester en Chine ?"
+  en: "I'm just asking. Later on, do you want to go home or stay in China?"
+- n: 9
+  who: "马克"
+  h: "我还不知道。实习九月就结束了，我正在找工作。"
+  py: "Wǒ hái bù zhīdào. Shíxí jiǔ yuè jiù jiéshù le, wǒ zhèngzài zhǎo gōngzuò."
+  fr: "Je ne sais pas encore. Mon stage finit en septembre, je cherche du travail."
+  en: "I don't know yet. My internship ends in September. I'm looking for a job."
+- n: 10
+  who: "林月妈妈"
+  h: "对年轻人来说，找工作压力很大。"
+  py: "Duì niánqīngrén láishuō, zhǎo gōngzuò yālì hěn dà."
+  fr: "Pour les jeunes, chercher du travail est très stressant."
+  en: "For young people, job-hunting is a lot of pressure."
+- n: 11
+  who: "马克"
+  h: "对。可是对我来说，跟朋友在一起最重要。"
+  py: "Duì. Kěshì duì wǒ láishuō, gēn péngyou zàiyìqǐ zuì zhòngyào."
+  fr: "Oui. Mais pour moi, le plus important, c'est d'être avec ses amis."
+  en: "Yes. But for me, being with friends matters most."
+- n: 12
+  who: "林月妈妈"
+  h: "说得好！来，再吃一点儿！"
+  py: "Shuō de hǎo! Lái, zài chī yìdiǎnr!"
+  fr: "Bien dit ! Allez, reprends-en !"
+  en: "Well said! Here, have some more!"
+- n: 13
+  who: "马克"
+  h: "伯母，您对我太好了……有水吗？"
+  py: "Bómǔ, nín duì wǒ tài hǎo le… yǒu shuǐ ma?"
+  fr: "Vous êtes trop bonne avec moi, madame… Il y a de l'eau ?"
+  en: "You're too good to me… Is there any water?"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**对** + personne + **来说** « pour…, du point de vue de… ». 对我来说, 对年轻人来说."
+  en: "**对** + person + **来说** \"for…, as far as… is concerned\". 对我来说, 对年轻人来说."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "**对**… **感兴趣** « s'intéresser à » : la chose vient avant, avec 对. Négation : 对运动**不**感兴趣."
+  en: "**对**… **感兴趣** \"be interested in\": the thing comes first, with 对. Negative: 对运动**不**感兴趣."
+- n: 3
+  line: 13
+  topic: grammar
+  fr: "**对** + personne + adjectif : l'attitude envers quelqu'un. 他对我很好 « il est gentil avec moi »."
+  en: "**对** + person + adjective: attitude towards someone. 他对我很好 \"he's kind to me\"."
+- n: 4
+  line: 8
+  topic: grammar
+  fr: "随便问问 « demander comme ça » : verbe redoublé pour l'air de rien (L31 n.2). Personne n'est dupe."
+  en: "随便问问 \"just asking\": the doubled verb sounds casual (L31 n.2). Nobody's fooled."
+- n: 5
+  line: 10
+  topic: vocab
+  fr: "压力**大** : la pression est « grande », comme le vent (L22 n.3)."
+  en: "压力**大**: pressure is \"big\", like the wind (L22 n.3)."
+words:
+- {w: "来说", py: "láishuō", fr: "pour ce qui est de", en: "as for"}
+- {w: "将来", py: "jiānglái", fr: "avenir", en: "future"}
+- {w: "感兴趣", py: "gǎnxìngqù", fr: "s'intéresser à", en: "to be interested"}
+- {w: "重要", py: "zhòngyào", fr: "important", en: "important"}
+- {w: "专业", py: "zhuānyè", fr: "spécialité (études)", en: "major, field"}
+- {w: "经济", py: "jīngjì", fr: "économie", en: "economics"}
+- {w: "健康", py: "jiànkāng", fr: "santé ; en bonne santé", en: "health; healthy"}
+- {w: "压力", py: "yālì", fr: "pression", en: "pressure"}
+- {w: "回国", py: "huíguó", fr: "rentrer au pays", en: "to go back home"}
+- {w: "毕业", py: "bìyè", fr: "être diplômé", en: "to graduate"}
+- {w: "热情", py: "rèqíng", fr: "chaleureux", en: "warm, friendly"}
+- {w: "出汗", py: "chūhàn", fr: "transpirer", en: "to sweat"}
+- {w: "实习", py: "shíxí", fr: "stage", en: "internship"}
+- {w: "结束", py: "jiéshù", fr: "finir", en: "to end"}
+- {w: "年轻人", py: "niánqīngrén", fr: "jeunes", en: "young people"}
+- {w: "在一起", py: "zàiyìqǐ", fr: "être ensemble", en: "to be together"}
+- {w: "足球", py: "zúqiú", fr: "football", en: "football"}
+- {w: "大学", py: "dàxué", fr: "université", en: "university"}
+exercise:
+  translate:
+  - {h: "对我来说，汉字比语法难。", py: "Duì wǒ láishuō, hànzì bǐ yǔfǎ nán.", fr: "Pour moi, les caractères sont plus difficiles que la grammaire.", en: "For me, characters are harder than grammar."}
+  - {h: "他对足球很感兴趣。", py: "Tā duì zúqiú hěn gǎnxìngqù.", fr: "Il s'intéresse beaucoup au football.", en: "He's very interested in football."}
+  - {h: "大学毕业以后，他留在了上海。", py: "Dàxué bìyè yǐhòu, tā liú zàile Shànghǎi.", fr: "Après son diplôme, il est resté à Shanghai.", en: "After graduating he stayed in Shanghai."}
+  - {h: "这家人对客人非常热情。", py: "Zhè jiā rén duì kèrén fēicháng rèqíng.", fr: "Cette famille est très chaleureuse avec ses invités.", en: "This family's very warm to guests."}
+  choose:
+  - {h: "＿＿老人来说，健康最重要。", opts: ["跟", "对", "把"], a: "对", py: "Duì lǎorén láishuō, jiànkāng zuì zhòngyào.", fr: "Pour les personnes âgées, le plus important est la santé.", en: "For old people, health matters most."}
+  - {h: "我对历史＿＿。", opts: ["喜欢", "有意思", "感兴趣"], a: "感兴趣", py: "Wǒ duì lìshǐ gǎnxìngqù.", fr: "Je m'intéresse à l'histoire.", en: "I'm interested in history."}
+  - {h: "同事们＿＿我很好。", opts: ["为了", "对", "给"], a: "对", py: "Tóngshì men duì wǒ hěn hǎo.", fr: "Mes collègues sont gentils avec moi.", en: "My colleagues are nice to me."}
+  - {h: "电影几点＿＿？", opts: ["结束", "毕业", "离开"], a: "结束", py: "Diànyǐng jǐ diǎn jiéshù?", fr: "À quelle heure finit le film ?", en: "What time does the film end?"}

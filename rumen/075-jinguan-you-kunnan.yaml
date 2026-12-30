@@ -1,0 +1,145 @@
+id: 75
+slug: jinguan-you-kunnan
+title: "尽管有困难"
+title_py: "Jǐnguǎn yǒu kùnnan"
+title_fr: "Malgré les difficultés"
+title_en: "Despite the difficulties"
+status: draft
+setting:
+  fr: "Semi-marathon de Pékin. Marc s'est inscrit après trois verres. Xiaoyu l'attend au bord de la route."
+  en: "The Beijing half-marathon. Marc signed up after three drinks. Xiaoyu's waiting by the roadside."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克！你怎么这么慢？比赛开始三个小时了！"
+  py: "Mǎkè! Nǐ zěnme zhème màn? Bǐsài kāishǐ sān ge xiǎoshí le!"
+  fr: "Marc ! Pourquoi tu es si lent ? La course a commencé il y a trois heures !"
+  en: "Marc! Why are you so slow? The race started three hours ago!"
+- n: 2
+  who: "马克"
+  h: "尽管……我每天都训练……可是……太难了！"
+  py: "Jǐnguǎn… wǒ měitiān dōu xùnliàn… kěshì… tài nán le!"
+  fr: "J'ai beau… m'être entraîné tous les jours… c'est… trop dur !"
+  en: "Even though… I trained every day… it's… too hard!"
+- n: 3
+  who: "小雨"
+  h: "你休息了吗？"
+  py: "Nǐ xiūxile ma?"
+  fr: "Tu t'es reposé ?"
+  en: "Did you rest?"
+- n: 4
+  who: "马克"
+  h: "休息了。休息以后，腿反而更疼了！"
+  py: "Xiūxi le. Xiūxi yǐhòu, tuǐ fǎn'ér gèng téng le!"
+  fr: "Oui. Et après, au contraire, j'avais encore plus mal aux jambes !"
+  en: "Yes. But afterwards my legs hurt even more!"
+- n: 5
+  who: "小雨"
+  h: "你想放弃吗？"
+  py: "Nǐ xiǎng fàngqì ma?"
+  fr: "Tu veux abandonner ?"
+  en: "Do you want to give up?"
+- n: 6
+  who: "马克"
+  h: "不！刚才一位老太太超过了我。她八十二岁！"
+  py: "Bù! Gāngcái yí wèi lǎotàitai chāoguòle wǒ. Tā bā shí èr suì!"
+  fr: "Non ! Une vieille dame vient de me dépasser. Elle a quatre-vingt-deux ans !"
+  en: "No! An old lady just overtook me. She's eighty-two!"
+- n: 7
+  who: "小雨"
+  h: "是公园里的那位奶奶吗？"
+  py: "Shì gōngyuán lǐ de nà wèi nǎinai ma?"
+  fr: "C'est la mamie du parc ?"
+  en: "The granny from the park?"
+- n: 8
+  who: "马克"
+  h: "就是她！她说：“小伙子，跟着我！左，右，左！”"
+  py: "Jiù shì tā! Tā shuō: “xiǎohuǒzi, gēnzhe wǒ! Zuǒ, yòu, zuǒ!”"
+  fr: "C'est elle ! Elle m'a dit : « Suis-moi, jeune homme ! Gauche, droite, gauche ! »"
+  en: "The very same! She said: \"Follow me, young man! Left, right, left!\""
+- n: 9
+  who: "小雨"
+  h: "那你快去追啊！终点就在前面！"
+  py: "Nà nǐ kuài qù zhuī a! Zhōngdiǎn jiù zài qiánmiàn!"
+  fr: "Alors rattrape-la ! L'arrivée est juste devant !"
+  en: "Then go after her! The finish is just ahead!"
+- n: 10
+  who: "马克"
+  h: "尽管有困难，我也要拿到奖牌！"
+  py: "Jǐnguǎn yǒu kùnnan, wǒ yě yào nádào jiǎngpái!"
+  fr: "Malgré les difficultés, j'aurai ma médaille !"
+  en: "Despite everything, I'm going to get my medal!"
+- n: 11
+  who: "小雨"
+  h: "马克！你到终点了！你是第几名？"
+  py: "Mǎkè! Nǐ dào zhōngdiǎn le! Nǐ shì dì jǐ míng?"
+  fr: "Marc ! Tu y es arrivé ! Tu es combientième ?"
+  en: "Marc! You made it! What place did you come?"
+- n: 12
+  who: "马克"
+  h: "倒数第二名！"
+  py: "Dàoshǔ dì èr míng!"
+  fr: "Avant-dernier !"
+  en: "Second to last!"
+- n: 13
+  who: "小雨"
+  h: "倒数第一名是谁？"
+  py: "Dàoshǔ dìyī míng shì shéi?"
+  fr: "Et le dernier ?"
+  en: "Who was last?"
+- n: 14
+  who: "马克"
+  h: "一只狗。"
+  py: "Yì zhǐ gǒu."
+  fr: "Un chien."
+  en: "A dog."
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**尽管**… **可是 / 也**… « bien que, malgré » : comme 虽然 (L33 n.1), en plus appuyé."
+  en: "**尽管**… **可是 / 也**… \"even though\": like 虽然 (L33 n.1), but stronger."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**反而** fǎn'ér « au contraire (de ce qu'on attendait) » : le repos devait soulager, il aggrave. Se place juste devant le verbe ou l'adjectif."
+  en: "**反而** fǎn'ér \"on the contrary\": rest should have helped but made it worse. It goes right before the verb or adjective."
+- n: 3
+  line: 12
+  topic: vocab
+  fr: "**倒数**第二 dàoshǔ « deuxième en comptant à rebours ». 倒数 : « compte à rebours »."
+  en: "**倒数**第二 dàoshǔ \"second counting backwards\". 倒数 is also \"countdown\"."
+- n: 4
+  line: 9
+  topic: grammar
+  fr: "快去追**啊** : 啊 en fin d'ordre presse amicalement."
+  en: "快去追**啊**: 啊 after an order is a friendly push."
+words:
+- {w: "尽管", py: "jǐnguǎn", fr: "bien que", en: "even though"}
+- {w: "反而", py: "fǎn'ér", fr: "au contraire", en: "on the contrary, instead"}
+- {w: "困难", py: "kùnnan", fr: "difficulté", en: "difficulty"}
+- {w: "训练", py: "xùnliàn", fr: "s'entraîner ; entraînement", en: "to train; training"}
+- {w: "放弃", py: "fàngqì", fr: "abandonner", en: "to give up"}
+- {w: "终点", py: "zhōngdiǎn", fr: "arrivée", en: "finish line"}
+- {w: "奖牌", py: "jiǎngpái", fr: "médaille", en: "medal"}
+- {w: "拿到", py: "nádào", fr: "obtenir", en: "to get"}
+- {w: "超过", py: "chāoguò", fr: "dépasser", en: "to overtake"}
+- {w: "老太太", py: "lǎotàitai", fr: "vieille dame", en: "old lady"}
+- {w: "失去", py: "shīqù", fr: "perdre", en: "to lose"}
+- {w: "信心", py: "xìnxīn", fr: "confiance", en: "confidence"}
+- {w: "目标", py: "mùbiāo", fr: "but", en: "goal"}
+- {w: "名", py: "míng", fr: "place (classement)", en: "place (rank)"}
+- {w: "倒数", py: "dàoshǔ", fr: "en partant de la fin", en: "from the end"}
+- {w: "追", py: "zhuī", fr: "poursuivre", en: "to chase"}
+- {w: "胜利", py: "shènglì", fr: "victoire", en: "victory"}
+exercise:
+  translate:
+  - {h: "尽管很晚了，他还在工作。", py: "Jǐnguǎn hěn wǎn le, tā hái zài gōngzuò.", fr: "Bien qu'il soit très tard, il travaille encore.", en: "Even though it's very late, he's still working."}
+  - {h: "吃了药，我反而更难受了。", py: "Chīle yào, wǒ fǎn'ér gèng nánshòu le.", fr: "J'ai pris le médicament, et je me sens encore plus mal.", en: "I took the medicine and felt even worse."}
+  - {h: "别失去信心，坚持就是胜利！", py: "Bié shīqù xìnxīn, jiānchí jiù shì shènglì!", fr: "Ne perds pas confiance : tenir, c'est vaincre !", en: "Don't lose heart: to persist is to win!"}
+  - {h: "我的目标是跑完二十一公里。", py: "Wǒ de mùbiāo shì pǎo wán èr shí yī gōnglǐ.", fr: "Mon but est de courir les vingt et un kilomètres.", en: "My goal is to run the full twenty-one kilometres."}
+  choose:
+  - {h: "＿＿很贵，买的人还是很多。", opts: ["如果", "尽管", "为了"], a: "尽管", py: "Jǐnguǎn hěn guì, mǎi de rén háishi hěn duō.", fr: "Bien que ce soit cher, il y a beaucoup d'acheteurs.", en: "Even though it's expensive, plenty of people buy it."}
+  - {h: "雨没停，＿＿越下越大。", opts: ["而且", "反而", "所以"], a: "反而", py: "Yǔ méi tíng, fǎn'ér yuè xià yuè dà.", fr: "La pluie n'a pas cessé, au contraire, elle redouble.", en: "The rain didn't stop; it got heavier instead."}
+  - {h: "有困难也别＿＿！", opts: ["训练", "放弃", "超过"], a: "放弃", py: "Yǒu kùnnan yě bié fàngqì!", fr: "Même si c'est difficile, n'abandonne pas !", en: "Don't give up even if it's hard!"}
+  - {h: "他跑得很快，得了第一＿＿。", opts: ["个人", "位", "名"], a: "名", py: "Tā pǎo de hěn kuài, dele dìyī míng.", fr: "Il court vite, il a fini premier.", en: "He's fast, he came first."}

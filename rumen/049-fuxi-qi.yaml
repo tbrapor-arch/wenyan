@@ -1,0 +1,100 @@
+id: 49
+kind: review
+slug: fuxi-qi
+title: "复习（七）"
+title_py: "Fùxí (qī)"
+title_fr: "Révision 7"
+title_en: "Review 7"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Marc a dix kilos de tomates. Il appelle Chen Ming au secours. À partir de la prochaine leçon commence la deuxième vague : avec chaque leçon nouvelle, vous referez une ancienne leçon à l'envers."
+  en: "No new words. Marc has ten kilos of tomatoes. He calls Chen Ming for help. From the next lesson the second wave begins: with each new lesson you'll redo an old one the other way round."
+recap:
+- fr: "**Dès que, de plus en plus.** 一…就… (L43 n.1), 越来越 (L44 n.1), 越…越… (L44 n.2)."
+  en: "**As soon as, more and more.** 一…就… (L43 n.1), 越来越 (L44 n.1), 越…越… (L44 n.2)."
+- fr: "**Si.** 如果…就… (L45 n.1), 要是, …的话 (L45 n.2)."
+  en: "**If.** 如果…就… (L45 n.1), 要是, …的话 (L45 n.2)."
+- fr: "**Ajouter, exclure.** 除了…还 et 除了…都 (L46 n.1, L46 n.2), 不但…而且… (L48 n.1), 连…都 (L47 n.1)."
+  en: "**Adding, excluding.** 除了…还 and 除了…都 (L46 n.1, L46 n.2), 不但…而且… (L48 n.1), 连…都 (L47 n.1)."
+- fr: "**才 et 就.** 才 trouve que c'est peu, ou tôt ; 就, que c'est déjà (L48 n.2)."
+  en: "**才 and 就.** 才 finds it little, or early; 就 finds it already so (L48 n.2)."
+lines:
+- n: 1
+  who: "马克"
+  h: "陈明，救救我！我家除了西红柿以外，什么都没有！"
+  py: "Chén Míng, jiù jiù wǒ! Wǒ jiā chúle xīhóngshì yǐwài, shénmedōu méiyǒu!"
+  fr: "Chen Ming, au secours ! Chez moi, il n'y a que des tomates !"
+  en: "Chen Ming, help! There's nothing in my flat but tomatoes!"
+- n: 2
+  who: "陈明"
+  h: "你买了多少？"
+  py: "Nǐ mǎile duōshao?"
+  fr: "Tu en as acheté combien ?"
+  en: "How many did you buy?"
+- n: 3
+  who: "马克"
+  h: "十公斤。我每天吃西红柿，连脸都越来越红了！"
+  py: "Shí gōngjīn. Wǒ měitiān chī xīhóngshì, lián liǎn dōu yuèláiyuè hóng le!"
+  fr: "Dix kilos. J'en mange tous les jours, même mon visage est de plus en plus rouge !"
+  en: "Ten kilos. I eat them every day. Even my face is getting redder!"
+- n: 4
+  who: "陈明"
+  h: "哈哈！如果你有鸡蛋，我就教你做西红柿鸡蛋。不但简单，而且好吃！"
+  py: "Hāhā! Rúguǒ nǐ yǒu jīdàn, wǒ jiù jiāo nǐ zuò xīhóngshì jīdàn. Búdàn jiǎndān, érqiě hǎochī!"
+  fr: "Ha ha ! Si tu as des œufs, je t'apprends les œufs aux tomates. C'est simple, et délicieux !"
+  en: "Ha ha! If you have eggs, I'll teach you tomato and eggs. Simple, and delicious!"
+- n: 5
+  who: "马克"
+  h: "太好了！先放什么？"
+  py: "Tài hǎo le! Xiān fàng shénme?"
+  fr: "Super ! On met quoi en premier ?"
+  en: "Great! What goes in first?"
+- n: 6
+  who: "陈明"
+  h: "鸡蛋一好，你就把它拿出来，再放西红柿。"
+  py: "Jīdàn yì hǎo, nǐ jiù bǎ tā ná chūlái, zài fàng xīhóngshì."
+  fr: "Dès que les œufs sont prêts, tu les sors, puis tu mets les tomates."
+  en: "As soon as the eggs are ready, take them out, then add the tomatoes."
+- n: 7
+  who: "马克"
+  h: "好。现在很香了！放盐吗？"
+  py: "Hǎo. Xiànzài hěn xiāng le! Fàng yán ma?"
+  fr: "D'accord. Ça sent bon ! Je mets du sel ?"
+  en: "OK. It smells good now! Do I add salt?"
+- n: 8
+  who: "陈明"
+  h: "放一点儿，还要放一点儿糖。"
+  py: "Fàng yìdiǎnr, hái yào fàng yìdiǎnr táng."
+  fr: "Un peu, et un peu de sucre aussi."
+  en: "A little, and a little sugar too."
+- n: 9
+  who: "马克"
+  h: "糖？我放错了，放了两次盐……"
+  py: "Táng? Wǒ fàng cuò le, fàngle liǎng cì yán…"
+  fr: "Du sucre ? Je me suis trompé, j'ai mis deux fois du sel…"
+  en: "Sugar? I got it wrong, I put salt in twice…"
+- n: 10
+  who: "陈明"
+  h: "那你多喝水吧！还有几公斤西红柿？"
+  py: "Nà nǐ duō hē shuǐ ba! Hái yǒu jǐ gōngjīn xīhóngshì?"
+  fr: "Alors bois beaucoup d'eau ! Il reste combien de kilos ?"
+  en: "Then drink lots of water! How many kilos are left?"
+- n: 11
+  who: "马克"
+  h: "九公斤半！"
+  py: "Jiǔ gōngjīn bàn!"
+  fr: "Neuf kilos et demi !"
+  en: "Nine and a half!"
+exercise:
+  translate:
+  - {h: "他一回家就看电视。", py: "Tā yì huíjiā jiù kàn diànshì.", fr: "Dès qu'il rentre, il regarde la télé.", en: "He watches TV as soon as he gets home."}
+  - {h: "要是你不想去，就告诉我。", py: "Yàoshi nǐ bù xiǎng qù, jiù gàosu wǒ.", fr: "Si tu ne veux pas y aller, dis-le-moi.", en: "If you don't want to go, tell me."}
+  - {h: "除了咖啡，我什么都没喝。", py: "Chúle kāfēi, wǒ shénmedōu méi hē.", fr: "Je n'ai rien bu à part du café.", en: "I've drunk nothing but coffee."}
+  - {h: "天越来越热，西瓜越来越便宜。", py: "Tiān yuèláiyuè rè, xīguā yuèláiyuè piányi.", fr: "Il fait de plus en plus chaud, et les pastèques sont de moins en moins chères.", en: "It's getting hotter, and watermelons are getting cheaper."}
+  - {h: "连我奶奶都会讲价。", py: "Lián wǒ nǎinai dōu huì jiǎngjià.", fr: "Même ma grand-mère sait marchander.", en: "Even my grandmother can bargain."}
+  choose:
+  - {h: "我＿＿看见他就笑。", opts: ["一", "越", "就"], a: "一", py: "Wǒ yí kànjiàn tā jiù xiào.", fr: "Je ris dès que je le vois.", en: "I laugh as soon as I see him."}
+  - {h: "除了他，我们＿＿是学生。", opts: ["还", "都", "就"], a: "都", py: "Chúle tā, wǒmen dōu shì xuésheng.", fr: "Nous sommes tous étudiants, sauf lui.", en: "We're all students except him."}
+  - {h: "才七点，天＿＿黑了。", opts: ["就", "越", "才"], a: "就", py: "Cái qī diǎn, tiān jiù hēi le.", fr: "Il n'est que sept heures et il fait déjà nuit.", en: "It's only seven and it's dark already."}
+  - {h: "汉字越写越＿＿。", opts: ["漂亮得多", "漂亮", "很漂亮"], a: "漂亮", py: "Hànzì yuè xiě yuè piàoliang.", fr: "Plus on écrit de caractères, plus ils sont beaux.", en: "The more you write characters, the nicer they look."}
+  - {h: "这种茶不但香，＿＿很便宜。", opts: ["虽然", "而且", "如果"], a: "而且", py: "Zhè zhǒng chá búdàn xiāng, érqiě hěn piányi.", fr: "Ce thé sent bon, et en plus il est bon marché.", en: "This tea smells good, and it's cheap too."}

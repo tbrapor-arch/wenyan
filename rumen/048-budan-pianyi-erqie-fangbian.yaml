@@ -1,0 +1,163 @@
+id: 48
+slug: budan-pianyi-erqie-fangbian
+title: "不但便宜，而且方便"
+title_py: "Búdàn piányi, érqiě fāngbiàn"
+title_fr: "Pas cher, et en plus pratique"
+title_en: "Cheap, and handy too"
+status: draft
+setting:
+  fr: "Marc compte ses sous. Xiaoyu lui livre ses secrets pour vivre à bon compte."
+  en: "Marc is counting his money. Xiaoyu shares her secrets for living cheaply."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨，才二十号，我就没钱了！"
+  py: "Xiǎoyǔ, cái èr shí hào, wǒ jiù méi qián le!"
+  fr: "Xiaoyu, on n'est que le vingt, et je n'ai plus d'argent !"
+  en: "Xiaoyu, it's only the twentieth and I'm out of money!"
+- n: 2
+  who: "小雨"
+  h: "你在哪儿买菜？"
+  py: "Nǐ zài nǎr mǎi cài?"
+  fr: "Tu fais tes courses où ?"
+  en: "Where do you buy food?"
+- n: 3
+  who: "马克"
+  h: "楼下的超市。不但贵，而且不新鲜。"
+  py: "Lóuxià de chāoshì. Búdàn guì, érqiě bù xīnxiān."
+  fr: "Au supermarché en bas. C'est cher, et en plus ce n'est pas frais."
+  en: "The supermarket downstairs. It's not just expensive, it's not fresh either."
+- n: 4
+  who: "小雨"
+  h: "去市场吧！那儿的菜不但便宜，而且新鲜，离你家也近。"
+  py: "Qù shìchǎng ba! Nàr de cài búdàn piányi, érqiě xīnxiān, lí nǐ jiā yě jìn."
+  fr: "Va au marché ! C'est non seulement moins cher, mais plus frais, et tout près de chez toi."
+  en: "Go to the market! It's not only cheap but fresh, and it's near you."
+- n: 5
+  who: "马克"
+  h: "大妈，西红柿怎么卖？"
+  py: "Dàmā, xīhóngshì zěnme mài?"
+  fr: "Madame, les tomates, c'est combien ?"
+  en: "How much are the tomatoes, ma'am?"
+- n: 6
+  who: "大妈"
+  h: "五块钱一斤。"
+  py: "Wǔ kuài qián yì jīn."
+  fr: "Cinq yuans la livre."
+  en: "Five a jin."
+- n: 7
+  who: "马克"
+  h: "太贵了！三块吧！"
+  py: "Tài guì le! Sān kuài ba!"
+  fr: "Trop cher ! Trois !"
+  en: "Too expensive! Three!"
+- n: 8
+  who: "大妈"
+  h: "哟，老外还会讲价！四块，不能再少了！"
+  py: "Yō, lǎowài hái huì jiǎngjià! Sì kuài, bù néng zài shǎo le!"
+  fr: "Tiens, un étranger qui marchande ! Quatre, je ne peux pas faire moins !"
+  en: "Oh, a foreigner who can bargain! Four, that's as low as I go!"
+- n: 9
+  who: "马克"
+  h: "我不但买西红柿，而且买土豆和白菜！三块五！"
+  py: "Wǒ búdàn mǎi xīhóngshì, érqiě mǎi tǔdòu hé báicài! Sān kuài wǔ!"
+  fr: "Je prends des tomates, mais aussi des pommes de terre et du chou ! Trois cinquante !"
+  en: "I'm buying not just tomatoes but potatoes and cabbage too! Three fifty!"
+- n: 10
+  who: "大妈"
+  h: "算了，算了，三块五就三块五！再送你两根香蕉！"
+  py: "Suàn le, suàn le, sān kuài wǔ jiù sān kuài wǔ! Zài sòng nǐ liǎng gēn xiāngjiāo!"
+  fr: "Allez, va pour trois cinquante ! Et je t'offre deux bananes !"
+  en: "All right, all right, three fifty it is! And two bananas for free!"
+- n: 11
+  who: "小雨"
+  h: "马克，你讲价讲得比我好！"
+  py: "Mǎkè, nǐ jiǎngjià jiǎng de bǐ wǒ hǎo!"
+  fr: "Marc, tu marchandes mieux que moi !"
+  en: "Marc, you bargain better than I do!"
+- n: 12
+  who: "马克"
+  h: "不但省了钱，而且有免费的香蕉！"
+  py: "Búdàn shěngle qián, érqiě yǒu miǎnfèi de xiāngjiāo!"
+  fr: "J'ai économisé, et en plus j'ai des bananes gratuites !"
+  en: "I saved money, and got free bananas too!"
+- n: 13
+  who: "小雨"
+  h: "你买了多少？"
+  py: "Nǐ mǎile duōshao?"
+  fr: "Tu en as pris combien ?"
+  en: "How much did you buy?"
+- n: 14
+  who: "马克"
+  h: "十公斤西红柿。"
+  py: "Shí gōngjīn xīhóngshì."
+  fr: "Dix kilos de tomates."
+  en: "Ten kilos of tomatoes."
+- n: 15
+  who: "小雨"
+  h: "十公斤？！你一个人怎么吃得完？"
+  py: "Shí gōngjīn?! Nǐ yígèrén zěnme chī de wán?"
+  fr: "Dix kilos ?! Comment vas-tu manger ça tout seul ?"
+  en: "Ten kilos?! How will you eat all that on your own?"
+notes:
+- n: 1
+  line: 4
+  topic: grammar
+  fr: "**不但**… **而且**… « non seulement… mais en plus… ». 也 ou 还 peut renforcer : 不但便宜，而且**也**新鲜."
+  en: "**不但**… **而且**… \"not only… but also…\". 也 or 还 can reinforce it: 不但便宜，而且**也**新鲜."
+- n: 2
+  line: 1
+  topic: grammar
+  fr: "**才** + moment = « il n'est que » ; **就** = « déjà ». 才二十号，就没钱了 : tôt dans le mois, et déjà à sec."
+  en: "**才** + time = \"it's only\"; **就** = \"already\". 才二十号，就没钱了: early in the month, and already broke."
+- n: 3
+  line: 5
+  topic: grammar
+  fr: "怎么卖？ « comment ça se vend ? » : la vraie question du marché, au kilo ou à la pièce."
+  en: "怎么卖？ \"how do you sell these?\": the real market question, by weight or by the piece."
+- n: 4
+  line: 10
+  topic: grammar
+  fr: "三块五**就**三块五 : A 就 A « va pour A », on accepte à contrecœur. 算了 « laisse tomber »."
+  en: "三块五**就**三块五: A 就 A \"A it is, then\", a grudging yes. 算了 \"forget it\"."
+- n: 5
+  line: 8
+  topic: vocab
+  fr: "**老外** lǎowài « étranger » : familier, le plus souvent sans méchanceté."
+  en: "**老外** lǎowài \"foreigner\": informal, usually without malice."
+words:
+- {w: "卖", py: "mài", fr: "vendre", en: "to sell"}
+- {w: "省", py: "shěng", fr: "économiser", en: "to save"}
+- {w: "不但", py: "búdàn", fr: "non seulement", en: "not only"}
+- {w: "而且", py: "érqiě", fr: "mais aussi, de plus", en: "but also"}
+- {w: "方便", py: "fāngbiàn", fr: "pratique", en: "convenient"}
+- {w: "市场", py: "shìchǎng", fr: "marché", en: "market"}
+- {w: "新鲜", py: "xīnxiān", fr: "frais", en: "fresh"}
+- {w: "西红柿", py: "xīhóngshì", fr: "tomate", en: "tomato"}
+- {w: "土豆", py: "tǔdòu", fr: "pomme de terre", en: "potato"}
+- {w: "白菜", py: "báicài", fr: "chou chinois", en: "Chinese cabbage"}
+- {w: "香蕉", py: "xiāngjiāo", fr: "banane", en: "banana"}
+- {w: "西瓜", py: "xīguā", fr: "pastèque", en: "watermelon"}
+- {w: "讲价", py: "jiǎngjià", fr: "marchander", en: "to bargain"}
+- {w: "算", py: "suàn", fr: "compter ; laisser tomber", en: "to count; forget it"}
+- {w: "免费", py: "miǎnfèi", fr: "gratuit", en: "free"}
+- {w: "袋", py: "dài", fr: "sac (classificateur)", en: "bag (measure word)"}
+- {w: "送", py: "sòng", fr: "offrir ; livrer", en: "to give; to deliver"}
+- {w: "公斤", py: "gōngjīn", fr: "kilo", en: "kilogram"}
+- {w: "大妈", py: "dàmā", fr: "madame (âgée)", en: "older lady"}
+- {w: "老外", py: "lǎowài", fr: "étranger (familier)", en: "foreigner (casual)"}
+- {w: "骗", py: "piàn", fr: "tromper", en: "to cheat"}
+- {w: "开玩笑", py: "kāiwánxiào", fr: "plaisanter", en: "to joke"}
+- {w: "哟", py: "yō", fr: "tiens !", en: "oh!"}
+- {w: "少", py: "shǎo", fr: "peu, moins", en: "few, less"}
+exercise:
+  translate:
+  - {h: "她不但会唱歌，而且会跳舞。", py: "Tā búdàn huì chàng gē, érqiě huì tiàowǔ.", fr: "Elle sait non seulement chanter, mais aussi danser.", en: "She can not only sing but dance."}
+  - {h: "我开玩笑呢，别生气！", py: "Wǒ kāiwánxiào ne, bié shēngqì!", fr: "Je plaisante, ne te fâche pas !", en: "I'm joking, don't be angry!"}
+  - {h: "他送我一袋苹果。", py: "Tā sòng wǒ yí dài píngguǒ.", fr: "Il m'offre un sac de pommes.", en: "He gave me a bag of apples."}
+  - {h: "西瓜多少钱一公斤？", py: "Xīguā duōshao qián yì gōngjīn?", fr: "Combien le kilo de pastèque ?", en: "How much is a kilo of watermelon?"}
+  choose:
+  - {h: "这儿的水果不但新鲜，＿＿便宜。", opts: ["而且", "但是", "所以"], a: "而且", py: "Zhèr de shuǐguǒ búdàn xīnxiān, érqiě piányi.", fr: "Les fruits d'ici sont frais, et en plus bon marché.", en: "The fruit here is fresh, and cheap too."}
+  - {h: "坐地铁很＿＿，十分钟就到了。", opts: ["方便", "免费了", "新鲜"], a: "方便", py: "Zuò dìtiě hěn fāngbiàn, shí fēnzhōng jiù dào le.", fr: "Le métro est très pratique, on y est en dix minutes.", en: "The metro's handy, you're there in ten minutes."}
+  - {h: "你别＿＿我，这不是新的！", opts: ["骗", "送", "剩"], a: "骗", py: "Nǐ bié piàn wǒ, zhè bú shì xīn de!", fr: "N'essaie pas de me tromper, il n'est pas neuf !", en: "Don't try to cheat me, this isn't new!"}
+  - {h: "我家离市场很近，买菜很＿＿。", opts: ["便宜得", "方便", "简单得"], a: "方便", py: "Wǒ jiā lí shìchǎng hěn jìn, mǎi cài hěn fāngbiàn.", fr: "J'habite près du marché, c'est pratique pour les courses.", en: "I live near the market, it's handy for shopping."}

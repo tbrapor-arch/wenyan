@@ -1,0 +1,145 @@
+id: 50
+slug: shenmedou-xiang-mai
+title: "什么都想买"
+title_py: "Shénmedōu xiǎng mǎi"
+title_fr: "On veut tout acheter"
+title_en: "Wanting to buy everything"
+status: draft
+setting:
+  fr: "Mercredi, centre commercial. Lin Yue cherche un cadeau pour sa mère et a demandé à Marc de l'accompagner."
+  en: "Wednesday, at a shopping centre. Lin Yue needs a present for her mother and has asked Marc along."
+lines:
+- n: 1
+  who: "林月"
+  h: "今天商场打折，什么都便宜！"
+  py: "Jīntiān shāngchǎng dǎzhé, shénmedōu piányi!"
+  fr: "Il y a des soldes aujourd'hui, tout est bon marché !"
+  en: "There's a sale today, everything's cheap!"
+- n: 2
+  who: "马克"
+  h: "你想给妈妈买什么？"
+  py: "Nǐ xiǎng gěi māma mǎi shénme?"
+  fr: "Tu veux acheter quoi à ta mère ?"
+  en: "What do you want to buy your mum?"
+- n: 3
+  who: "林月"
+  h: "不知道，我什么都想买！"
+  py: "Bù zhīdào, wǒ shénmedōu xiǎng mǎi!"
+  fr: "Je ne sais pas, j'ai envie de tout acheter !"
+  en: "I don't know, I want to buy everything!"
+- n: 4
+  who: "马克"
+  h: "这条围巾怎么样？黄色的。"
+  py: "Zhè tiáo wéijīn zěnmeyàng? Huángsè de."
+  fr: "Que dis-tu de cette écharpe ? La jaune."
+  en: "How about this scarf? The yellow one."
+- n: 5
+  who: "林月"
+  h: "不错。你帮我戴上看看。"
+  py: "Búcuò. Nǐ bāng wǒ dài shàng kàn kàn."
+  fr: "Pas mal. Mets-la pour que je voie."
+  en: "Not bad. Put it on so I can see."
+- n: 6
+  who: "马克"
+  h: "我？"
+  py: "Wǒ?"
+  fr: "Moi ?"
+  en: "Me?"
+- n: 7
+  who: "林月"
+  h: "对，这儿没有镜子，我什么都看不见！哎……你戴黄色的太年轻了。"
+  py: "Duì, zhèr méiyǒu jìngzi, wǒ shénmedōu kànbújiàn! Āi… nǐ dài huángsè de tài niánqīng le."
+  fr: "Oui, il n'y a pas de miroir, je ne vois rien ! Hmm… Le jaune te rajeunit trop."
+  en: "Yes, there's no mirror, I can't see a thing! Hmm… Yellow makes you look too young."
+- n: 8
+  who: "营业员"
+  h: "先生，您戴哪条都好看！"
+  py: "Xiānsheng, nín dài nǎ tiáo dōu hǎokàn!"
+  fr: "Monsieur, toutes vous vont bien !"
+  en: "Sir, any of them looks good on you!"
+- n: 9
+  who: "马克"
+  h: "我哪条都不要！是给她妈妈买的！"
+  py: "Wǒ nǎ tiáo dōu bú yào! Shì gěi tā māma mǎi de!"
+  fr: "Je n'en veux aucune ! C'est pour sa mère !"
+  en: "I don't want any of them! It's for her mother!"
+- n: 10
+  who: "营业员"
+  h: "妈妈戴红色的最合适。今天打八折！"
+  py: "Māma dài hóngsè de zuì héshì. Jīntiān dǎ bā zhé!"
+  fr: "Le rouge, c'est ce qui va le mieux à une maman. Moins vingt pour cent aujourd'hui !"
+  en: "Red suits a mother best. Twenty per cent off today!"
+- n: 11
+  who: "林月"
+  h: "好，我决定了，就买这条。马克，你呢？"
+  py: "Hǎo, wǒ juédìng le, jiù mǎi zhè tiáo. Mǎkè, nǐ ne?"
+  fr: "Bien, c'est décidé, je prends celle-ci. Et toi, Marc ?"
+  en: "Right, I've decided, I'll take this one. And you, Marc?"
+- n: 12
+  who: "马克"
+  h: "我什么都不买。月底了，我一分钱都没有！"
+  py: "Wǒ shénmedōu bù mǎi. Yuèdǐ le, wǒ yì fēn qián dōu méiyǒu!"
+  fr: "Je n'achète rien. C'est la fin du mois, je n'ai plus un sou !"
+  en: "I'm not buying anything. It's the end of the month, I haven't a cent!"
+- n: 13
+  who: "林月"
+  h: "那条黄色的，我送你！谢谢你来帮我。"
+  py: "Nà tiáo huángsè de, wǒ sòng nǐ! Xièxie nǐ lái bāng wǒ."
+  fr: "La jaune, je te l'offre ! Merci d'être venu m'aider."
+  en: "The yellow one's a present from me! Thanks for coming to help."
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Un mot interrogatif + **都** = « tout, n'importe… » : **什么**都 « tout », **谁**都 « tout le monde », **哪儿**都 « partout ». Au négatif, « rien, personne, nulle part » : 什么都看不见."
+  en: "A question word + **都** = \"any, every\": **什么**都 \"everything\", **谁**都 \"everyone\", **哪儿**都 \"everywhere\". In the negative, \"nothing, nobody, nowhere\": 什么都看不见."
+- n: 2
+  line: 8
+  topic: grammar
+  fr: "哪条都好看 « n'importe laquelle est jolie » : **哪** + classificateur + 都."
+  en: "哪条都好看 \"whichever one looks good\": **哪** + measure word + 都."
+- n: 3
+  line: 10
+  topic: vocab
+  fr: "打**八**折, litt. « faire huit dixièmes » : on dit ce qui **reste** à payer. 八折 = moins 20 %, 五折 = moitié prix."
+  en: "打**八**折, lit. \"do eight tenths\": you state what is **left** to pay. 八折 = 20% off, 五折 = half price."
+- n: 4
+  line: 12
+  topic: grammar
+  fr: "一分钱都没有 « pas même un centime » : 一 + classificateur + nom + 都 / 也 + négation (L47 n.2, sans 连)."
+  en: "一分钱都没有 \"not even a cent\": 一 + measure word + noun + 都 / 也 + negative (L47 n.2, without 连)."
+- n: 5
+  line: 5
+  topic: grammar
+  fr: "戴**上** : 上 comme résultat, « mis, en place ». 穿上 « enfiler », 关上 « fermer »."
+  en: "戴**上**: 上 as a result, \"on, in place\". 穿上 \"put on\", 关上 \"shut\"."
+words:
+- {w: "商场", py: "shāngchǎng", fr: "centre commercial", en: "shopping centre"}
+- {w: "打折", py: "dǎzhé", fr: "faire une remise", en: "to be on sale"}
+- {w: "折", py: "zhé", fr: "dixième (de remise)", en: "tenth (discount)"}
+- {w: "围巾", py: "wéijīn", fr: "écharpe", en: "scarf"}
+- {w: "镜子", py: "jìngzi", fr: "miroir", en: "mirror"}
+- {w: "年轻", py: "niánqīng", fr: "jeune", en: "young"}
+- {w: "合适", py: "héshì", fr: "qui va bien, adapté", en: "suitable"}
+- {w: "衬衫", py: "chènshān", fr: "chemise", en: "shirt"}
+- {w: "黄色", py: "huángsè", fr: "jaune", en: "yellow"}
+- {w: "绿色", py: "lǜsè", fr: "vert", en: "green"}
+- {w: "黑色", py: "hēisè", fr: "noir (couleur)", en: "black"}
+- {w: "决定", py: "juédìng", fr: "décider ; décision", en: "to decide; decision"}
+- {w: "信用卡", py: "xìnyòngkǎ", fr: "carte de crédit", en: "credit card"}
+- {w: "刷", py: "shuā", fr: "passer (une carte)", en: "to swipe"}
+- {w: "月底", py: "yuèdǐ", fr: "fin du mois", en: "end of the month"}
+- {w: "看不见", py: "kànbújiàn", fr: "ne pas voir", en: "can't see"}
+- {w: "或者", py: "huòzhě", fr: "ou bien", en: "or"}
+- {w: "现金", py: "xiànjīn", fr: "liquide", en: "cash"}
+exercise:
+  translate:
+  - {h: "星期天我哪儿都不想去。", py: "Xīngqītiān wǒ nǎr dōu bù xiǎng qù.", fr: "Dimanche, je n'ai envie d'aller nulle part.", en: "On Sunday I don't want to go anywhere."}
+  - {h: "谁都喜欢他。", py: "Shéi dōu xǐhuan tā.", fr: "Tout le monde l'aime.", en: "Everybody likes him."}
+  - {h: "这件衬衫有别的颜色吗？黑色的，或者绿色的？", py: "Zhè jiàn chènshān yǒu bié de yánsè ma? Hēisè de, huòzhě lǜsè de?", fr: "Cette chemise existe dans une autre couleur ? Noir ou vert ?", en: "Does this shirt come in other colours? Black, or green?"}
+  - {h: "您刷信用卡还是付现金？", py: "Nín shuā xìnyòngkǎ háishi fù xiànjīn?", fr: "Vous payez par carte ou en liquide ?", en: "Card or cash?"}
+  choose:
+  - {h: "我今天＿＿都没吃。", opts: ["什么", "怎么", "多少"], a: "什么", py: "Wǒ jīntiān shénmedōu méi chī.", fr: "Je n'ai rien mangé aujourd'hui.", en: "I haven't eaten anything today."}
+  - {h: "这双鞋打＿＿，只要一百块！", opts: ["五折", "五元", "五块"], a: "五折", py: "Zhè shuāng xié dǎ wǔ zhé, zhǐ yào yì bǎi kuài!", fr: "Ces chaussures sont à moitié prix, cent yuans seulement !", en: "These shoes are half price, only a hundred!"}
+  - {h: "你穿这件衣服很＿＿。", opts: ["适合", "决定", "合适"], a: "合适", py: "Nǐ chuān zhè jiàn yīfu hěn héshì.", fr: "Ce vêtement te va très bien.", en: "This suits you well."}
+  - {h: "什么时候都＿＿，我每天都在家。", opts: ["可以", "选", "知道"], a: "可以", py: "Shénme shíhou dōu kěyǐ, wǒ měitiān dōu zài jiā.", fr: "N'importe quand, je suis chez moi tous les jours.", en: "Any time, I'm home every day."}

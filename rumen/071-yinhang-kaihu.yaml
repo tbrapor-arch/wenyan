@@ -1,0 +1,140 @@
+id: 71
+slug: yinhang-kaihu
+title: "银行开户"
+title_py: "Yínháng kāihù"
+title_fr: "Ouvrir un compte"
+title_en: "Opening an account"
+status: draft
+setting:
+  fr: "À la banque. Marc doit ouvrir un compte pour recevoir son salaire. L'employée est très scrupuleuse."
+  en: "At the bank. Marc needs an account to be paid into. The clerk is very thorough."
+lines:
+- n: 1
+  who: "银行职员"
+  h: "您好，您要办理什么？"
+  py: "Nín hǎo, nín yào bànlǐ shénme?"
+  fr: "Bonjour, c'est pour quelle démarche ?"
+  en: "Hello, what can I do for you?"
+- n: 2
+  who: "马克"
+  h: "我想开户，以便公司给我发工资。"
+  py: "Wǒ xiǎng kāihù, yǐbiàn gōngsī gěi wǒ fā gōngzī."
+  fr: "Je voudrais ouvrir un compte, pour que ma société me verse mon salaire."
+  en: "I'd like to open an account so that my company can pay my salary."
+- n: 3
+  who: "银行职员"
+  h: "请填这张表。姓名、国籍、职业、地址……"
+  py: "Qǐng tián zhè zhāng biǎo. Xìngmíng, guójí, zhíyè, dìzhǐ…"
+  fr: "Remplissez ce formulaire. Nom, nationalité, profession, adresse…"
+  en: "Please fill in this form. Name, nationality, occupation, address…"
+- n: 4
+  who: "马克"
+  h: "填好了。"
+  py: "Tián hǎo le."
+  fr: "Voilà."
+  en: "Done."
+- n: 5
+  who: "银行职员"
+  h: "您的姓名跟护照上的不一样。"
+  py: "Nín de xìngmíng gēn hùzhào shàng de bù yí yàng."
+  fr: "Votre nom n'est pas le même que sur le passeport."
+  en: "Your name isn't the same as in your passport."
+- n: 6
+  who: "马克"
+  h: "“马克”是我的中文名字。"
+  py: "“Mǎkè” shì wǒ de Zhōngwén míngzi."
+  fr: "« Mǎkè », c'est mon nom chinois."
+  en: "\"Mǎkè\" is my Chinese name."
+- n: 7
+  who: "银行职员"
+  h: "为了您的安全，必须写护照上的名字。"
+  py: "Wèile nín de ānquán, bìxū xiě hùzhào shàng de míngzi."
+  fr: "Pour votre sécurité, il faut écrire celui du passeport."
+  en: "For your security you must write the name in your passport."
+- n: 8
+  who: "马克"
+  h: "好，写好了。"
+  py: "Hǎo, xiě hǎo le."
+  fr: "D'accord, c'est fait."
+  en: "OK, done."
+- n: 9
+  who: "银行职员"
+  h: "您少写了一个点。请重新填一张。"
+  py: "Nín shǎo xiěle yí ge diǎn. Qǐng chóngxīn tián yì zhāng."
+  fr: "Il manque un point. Remplissez-en un autre, je vous prie."
+  en: "You left out a dot. Please fill in another one."
+- n: 10
+  who: "马克"
+  h: "……这是第四张了！"
+  py: "… Zhè shì dì sì zhāng le!"
+  fr: "… C'est le quatrième !"
+  en: "…This is the fourth!"
+- n: 11
+  who: "银行职员"
+  h: "这次正确！现在请输入密码，六位数字。"
+  py: "Zhè cì zhèngquè! Xiànzài qǐng shūrù mìmǎ, liù wèi shùzì."
+  fr: "Cette fois, c'est bon ! Maintenant, tapez un code à six chiffres."
+  en: "Correct this time! Now enter a six-digit PIN."
+- n: 12
+  who: "马克"
+  h: "好。为了不忘记，我用我的生日。"
+  py: "Hǎo. Wèile bú wàngjì, wǒ yòng wǒ de shēngrì."
+  fr: "Bien. Pour ne pas l'oublier, je prends ma date de naissance."
+  en: "Right. So I don't forget it, I'll use my birthday."
+- n: 13
+  who: "银行职员"
+  h: "先生！密码不能告诉别人！请换一个！"
+  py: "Xiānsheng! Mìmǎ bù néng gàosu biéren! Qǐng huàn yí ge!"
+  fr: "Monsieur ! On ne dit son code à personne ! Changez-en !"
+  en: "Sir! You mustn't tell anyone your PIN! Please choose another!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "A，**以便** B « A, afin que B soit possible » : 以便 ouvre la seconde partie, dans un style soigné."
+  en: "A, **以便** B \"A, so that B is possible\": 以便 opens the second half, in formal style."
+- n: 2
+  line: 7
+  topic: grammar
+  fr: "**为了** + but, en tête : « pour, afin de ». 为了学汉语，他来了中国. Ne pas confondre avec 因为, la cause."
+  en: "**为了** + purpose, first: \"in order to\". 为了学汉语，他来了中国. Don't confuse it with 因为, the cause."
+- n: 3
+  line: 9
+  topic: grammar
+  fr: "**少**写了一个点 : 少 devant le verbe = « en moins, oublier de » ; 多写了 « écrit en trop » (L22 n.4)."
+  en: "**少**写了一个点: 少 before the verb = \"too few\"; 多写了 \"wrote too many\" (L22 n.4)."
+- n: 4
+  line: 11
+  topic: vocab
+  fr: "**位** compte aussi les chiffres : 六位数字 « six chiffres »."
+  en: "**位** also counts digits: 六位数字 \"six digits\"."
+words:
+- {w: "开户", py: "kāihù", fr: "ouvrir un compte", en: "to open an account"}
+- {w: "以便", py: "yǐbiàn", fr: "afin de (pouvoir)", en: "so as to"}
+- {w: "为了", py: "wèile", fr: "pour, afin de", en: "in order to"}
+- {w: "填", py: "tián", fr: "remplir", en: "to fill in"}
+- {w: "表", py: "biǎo", fr: "formulaire ; montre", en: "form; watch"}
+- {w: "取", py: "qǔ", fr: "retirer", en: "to withdraw, to collect"}
+- {w: "职业", py: "zhíyè", fr: "profession", en: "occupation"}
+- {w: "国籍", py: "guójí", fr: "nationalité", en: "nationality"}
+- {w: "办理", py: "bànlǐ", fr: "faire (une démarche)", en: "to handle (formalities)"}
+- {w: "窗口", py: "chuāngkǒu", fr: "guichet", en: "counter"}
+- {w: "数字", py: "shùzì", fr: "chiffre", en: "number, digit"}
+- {w: "安全", py: "ānquán", fr: "sûr", en: "safe"}
+- {w: "输入", py: "shūrù", fr: "saisir", en: "to type in"}
+- {w: "姓名", py: "xìngmíng", fr: "nom et prénom", en: "full name"}
+- {w: "正确", py: "zhèngquè", fr: "correct", en: "correct"}
+- {w: "忘记", py: "wàngjì", fr: "oublier", en: "to forget"}
+- {w: "联系", py: "liánxì", fr: "contacter", en: "to contact"}
+- {w: "房子", py: "fángzi", fr: "maison, logement", en: "house, flat"}
+exercise:
+  translate:
+  - {h: "为了健康，我每天走路上班。", py: "Wèile jiànkāng, wǒ měitiān zǒulù shàngbān.", fr: "Pour ma santé, je vais travailler à pied.", en: "For my health I walk to work."}
+  - {h: "请留下您的电话，以便我们通知您。", py: "Qǐng liúxià nín de diànhuà, yǐbiàn wǒmen tōngzhī nín.", fr: "Laissez votre numéro afin que nous puissions vous prévenir.", en: "Please leave your number so we can let you know."}
+  - {h: "我想取一千块钱。", py: "Wǒ xiǎng qǔ yì qiān kuài qián.", fr: "Je voudrais retirer mille yuans.", en: "I'd like to withdraw a thousand yuan."}
+  - {h: "你少给了我五块钱。", py: "Nǐ shǎo gěile wǒ wǔ kuài qián.", fr: "Tu m'as donné cinq yuans de moins.", en: "You've given me five yuan too little."}
+  choose:
+  - {h: "＿＿买房子，他每天加班。", opts: ["为了", "因为", "由于"], a: "为了", py: "Wèile mǎi fángzi, tā měitiān jiābān.", fr: "Pour acheter un logement, il fait des heures sup tous les jours.", en: "To buy a flat, he works overtime every day."}
+  - {h: "请写清楚，＿＿我们联系您。", opts: ["以便", "以前", "以为"], a: "以便", py: "Qǐng xiě qīngchu, yǐbiàn wǒmen liánxì nín.", fr: "Écrivez lisiblement, afin que nous puissions vous contacter.", en: "Write clearly so that we can contact you."}
+  - {h: "请在三号＿＿办理。", opts: ["窗口", "密码", "账户"], a: "窗口", py: "Qǐng zài sān hào chuāngkǒu bànlǐ.", fr: "Adressez-vous au guichet trois.", en: "Please go to counter three."}
+  - {h: "请＿＿一下这张表。", opts: ["取", "存", "填"], a: "填", py: "Qǐng tián yíxià zhè zhāng biǎo.", fr: "Remplissez ce formulaire.", en: "Please fill in this form."}

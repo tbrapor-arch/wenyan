@@ -1,0 +1,159 @@
+id: 27
+slug: gen-pengyou-yiqi-chi-fan
+title: "跟朋友一起吃饭"
+title_py: "Gēn péngyou yìqǐ chī fàn"
+title_fr: "Dîner entre amis"
+title_en: "Dinner with friends"
+status: draft
+setting:
+  fr: "Samedi soir suivant. Xiaoyu réunit quelques amis dans un restaurant. Marc arrive avec elle."
+  en: "The following Saturday evening. Xiaoyu gets some friends together at a restaurant. Marc arrives with her."
+names:
+- {w: "陈明", py: "Chén Míng", fr: "Chen Ming", en: "Chen Ming"}
+- {w: "四川", py: "Sìchuān", fr: "le Sichuan", en: "Sichuan"}
+lines:
+- n: 1
+  who: "小雨"
+  h: "我介绍一下儿。这是陈明，这是……"
+  py: "Wǒ jièshào yíxiàr. Zhè shì Chén Míng, zhè shì…"
+  fr: "Je fais les présentations. Voici Chen Ming, et voici…"
+  en: "Let me introduce everyone. This is Chen Ming, and this is…"
+- n: 2
+  who: "马克"
+  h: "林月！"
+  py: "Lín Yuè!"
+  fr: "Lin Yue !"
+  en: "Lin Yue!"
+- n: 3
+  who: "林月"
+  h: "马克！你后来到天津了吗？"
+  py: "Mǎkè! Nǐ hòulái dào Tiānjīnle ma?"
+  fr: "Marc ! Tu es arrivé à Tianjin, finalement ?"
+  en: "Marc! Did you get to Tianjin in the end?"
+- n: 4
+  who: "小雨"
+  h: "你们早就认识了？"
+  py: "Nǐmen zǎojiù rènshi le?"
+  fr: "Vous vous connaissez déjà ?"
+  en: "You two already know each other?"
+- n: 5
+  who: "马克"
+  h: "我们在火车上见过一次。她帮了我！"
+  py: "Wǒmen zài huǒchē shàng jiànguo yí cì. Tā bāngle wǒ!"
+  fr: "On s'est vus une fois dans un train. Elle m'a aidé !"
+  en: "We met once on a train. She helped me!"
+- n: 6
+  who: "林月"
+  h: "他跟我一起坐了三分钟的火车。"
+  py: "Tā gēn wǒ yìqǐ zuòle sān fēnzhōng de huǒchē."
+  fr: "Il a pris le train avec moi pendant trois minutes."
+  en: "He took the train with me for three minutes."
+- n: 7
+  who: "陈明"
+  h: "真有意思！来，点菜吧。我是四川人，你们能吃辣的吗？"
+  py: "Zhēn yǒuyìsi! Lái, diǎncài ba. Wǒ shì Sìchuān rén, nǐmen néng chī là de ma?"
+  fr: "C'est drôle ! Allez, commandons. Je suis du Sichuan, vous mangez épicé ?"
+  en: "That's funny! Come on, let's order. I'm from Sichuan. Can you eat spicy food?"
+- n: 8
+  who: "马克"
+  h: "能！我特别喜欢辣的。"
+  py: "Néng! Wǒ tèbié xǐhuan là de."
+  fr: "Oui ! J'adore ça."
+  en: "Yes! I love it."
+- n: 9
+  who: "陈明"
+  h: "好！那要一个豆腐、一个牛肉，还要一个鱼。都是辣的！"
+  py: "Hǎo! Nà yào yí ge dòufu, yí ge niúròu, hái yào yí ge yú. Dōu shì là de!"
+  fr: "Parfait ! Alors un tofu, un bœuf, et puis un poisson. Tous épicés !"
+  en: "Great! Then a tofu, a beef, and a fish too. All spicy!"
+- n: 10
+  who: "小雨"
+  h: "还要一个汤和四瓶啤酒。"
+  py: "Hái yào yí ge tāng hé sì píng píjiǔ."
+  fr: "Et puis une soupe et quatre bouteilles de bière."
+  en: "And a soup and four bottles of beer."
+- n: 11
+  who: "林月"
+  h: "马克，你怎么哭了？"
+  py: "Mǎkè, nǐ zěnme kū le?"
+  fr: "Marc, pourquoi tu pleures ?"
+  en: "Marc, why are you crying?"
+- n: 12
+  who: "马克"
+  h: "我没哭……好吃……水！"
+  py: "Wǒ méi kū… hǎochī… shuǐ!"
+  fr: "Je ne pleure pas… C'est bon… De l'eau !"
+  en: "I'm not crying… It's good… Water!"
+- n: 13
+  who: "陈明"
+  h: "别喝水，吃米饭！"
+  py: "Bié hē shuǐ, chī mǐfàn!"
+  fr: "Ne bois pas d'eau, mange du riz !"
+  en: "Don't drink water, eat rice!"
+- n: 14
+  who: "小雨"
+  h: "来，干杯！"
+  py: "Lái, gānbēi!"
+  fr: "Allez, santé !"
+  en: "Come on, cheers!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Verbe + **一下(儿)** : l'action est brève, le ton léger. 介绍一下儿 « je fais les présentations ». Leçon 31."
+  en: "Verb + **一下(儿)**: the action is brief, the tone light. 介绍一下儿 \"let me introduce you\". See lesson 31."
+- n: 2
+  line: 6
+  topic: grammar
+  fr: "A **跟** B **一起** + verbe : « A fait… avec B ». 我跟朋友一起吃饭."
+  en: "A **跟** B **一起** + verb: \"A does… with B\". 我跟朋友一起吃饭."
+- n: 3
+  line: 6
+  topic: grammar
+  fr: "三分钟的火车 « trois minutes de train » : durée + 的 + nom."
+  en: "三分钟的火车 \"three minutes of train\": duration + 的 + noun."
+- n: 4
+  line: 10
+  topic: grammar
+  fr: "**和** hé relie des noms (un nom et un nom), jamais des phrases. Entre deux actions : **还** « et en plus » (L9 n.6) ou simplement une virgule."
+  en: "**和** hé joins nouns only, never clauses. Between actions use **还** \"and also\" (L9 n.6), or just a comma."
+- n: 5
+  line: 14
+  topic: vocab
+  fr: "**干杯** gānbēi, litt. « sec verre » : en principe, on vide son verre. 随意 suíyì « comme vous voulez » permet d'y échapper."
+  en: "**干杯** gānbēi, lit. \"dry glass\": in principle you empty it. 随意 suíyì \"as you like\" gets you out of it."
+- n: 6
+  line: 7
+  topic: culture
+  fr: "On commande pour la table, et tout le monde partage. Compter à peu près un plat par personne, plus une soupe."
+  en: "You order for the table and everyone shares: roughly one dish per person, plus a soup."
+words:
+- {w: "介绍", py: "jièshào", fr: "présenter", en: "to introduce"}
+- {w: "厨师", py: "chúshī", fr: "cuisinier", en: "cook, chef"}
+- {w: "菜单", py: "càidān", fr: "carte, menu", en: "menu"}
+- {w: "点菜", py: "diǎncài", fr: "commander (des plats)", en: "to order (food)"}
+- {w: "豆腐", py: "dòufu", fr: "tofu", en: "tofu"}
+- {w: "牛肉", py: "niúròu", fr: "bœuf", en: "beef"}
+- {w: "汤", py: "tāng", fr: "soupe", en: "soup"}
+- {w: "啤酒", py: "píjiǔ", fr: "bière", en: "beer"}
+- {w: "干杯", py: "gānbēi", fr: "santé !", en: "cheers!"}
+- {w: "早就", py: "zǎojiù", fr: "depuis longtemps", en: "long ago"}
+- {w: "特别", py: "tèbié", fr: "particulièrement", en: "especially"}
+- {w: "渴", py: "kě", fr: "avoir soif", en: "thirsty"}
+- {w: "哭", py: "kū", fr: "pleurer", en: "to cry"}
+- {w: "后来", py: "hòulái", fr: "ensuite", en: "afterwards"}
+- {w: "女朋友", py: "nǚpéngyou", fr: "petite amie", en: "girlfriend"}
+- {w: "瓶", py: "píng", fr: "bouteille (classificateur)", en: "bottle (measure word)"}
+- {w: "一下儿", py: "yíxiàr", fr: "un peu, un instant", en: "a bit, briefly"}
+- {w: "服务员", py: "fúwùyuán", fr: "serveur", en: "waiter"}
+exercise:
+  translate:
+  - {h: "我想跟你一起去。", py: "Wǒ xiǎng gēn nǐ yìqǐ qù.", fr: "Je voudrais y aller avec toi.", en: "I'd like to go with you."}
+  - {h: "我们点四个菜和一个汤。", py: "Wǒmen diǎn sì ge cài hé yí ge tāng.", fr: "On prend quatre plats et une soupe.", en: "We'll order four dishes and a soup."}
+  - {h: "我渴了，想喝水。", py: "Wǒ kě le, xiǎng hē shuǐ.", fr: "J'ai soif, je voudrais de l'eau.", en: "I'm thirsty, I'd like some water."}
+  - {h: "这是我女朋友，她是厨师。", py: "Zhè shì wǒ nǚpéngyou, tā shì chúshī.", fr: "Voici ma petite amie, elle est cuisinière.", en: "This is my girlfriend, she's a cook."}
+  choose:
+  - {h: "我＿＿张伟一起住。", opts: ["跟", "给", "和"], a: "跟", py: "Wǒ gēn Zhāng Wěi yìqǐ zhù.", fr: "J'habite avec Zhang Wei.", en: "I live with Zhang Wei."}
+  - {h: "我介绍＿＿，这是我妹妹。", opts: ["一下儿", "一起", "一点儿"], a: "一下儿", py: "Wǒ jièshào yíxiàr, zhè shì wǒ mèimei.", fr: "Je vous présente ma petite sœur.", en: "Let me introduce my little sister."}
+  - {h: "服务员，请给我＿＿，我想点菜。", opts: ["米饭", "座位", "菜单"], a: "菜单", py: "Fúwùyuán, qǐng gěi wǒ càidān, wǒ xiǎng diǎncài.", fr: "S'il vous plaît, la carte, je voudrais commander.", en: "Waiter, the menu please, I'd like to order."}
+  - {h: "他喝了两＿＿啤酒。", opts: ["件", "本", "瓶"], a: "瓶", py: "Tā hēle liǎng píng píjiǔ.", fr: "Il a bu deux bouteilles de bière.", en: "He drank two bottles of beer."}

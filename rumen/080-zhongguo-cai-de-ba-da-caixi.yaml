@@ -1,0 +1,140 @@
+id: 80
+slug: zhongguo-cai-de-ba-da-caixi
+title: "中国菜的八大菜系"
+title_py: "Zhōngguó cài de bā dà càixì"
+title_fr: "Les huit cuisines chinoises"
+title_en: "China's eight cuisines"
+status: draft
+setting:
+  fr: "Chen Ming veut ouvrir son restaurant. Avant cela, il fait passer un examen de goût à ses amis."
+  en: "Chen Ming wants to open his own restaurant. First, he puts his friends through a tasting exam."
+names:
+- {w: "四川菜", py: "Sìchuān cài", fr: "la cuisine du Sichuan", en: "Sichuan cuisine"}
+- {w: "广东", py: "Guǎngdōng", fr: "le Guangdong", en: "Guangdong"}
+- {w: "山东", py: "Shāndōng", fr: "le Shandong", en: "Shandong"}
+- {w: "江苏", py: "Jiāngsū", fr: "le Jiangsu", en: "Jiangsu"}
+lines:
+- n: 1
+  who: "陈明"
+  h: "中国有八大菜系，每个菜系都有自己的特点。闭上眼睛，尝一尝！"
+  py: "Zhōngguó yǒu bā dà càixì, měi ge càixì dōu yǒu zìjǐ de tèdiǎn. Bì shàng yǎnjing, cháng yì cháng!"
+  fr: "La Chine compte huit grandes cuisines, chacune a son caractère. Fermez les yeux et goûtez !"
+  en: "China has eight great cuisines, each with its own character. Close your eyes and taste!"
+- n: 2
+  who: "小雨"
+  h: "又麻又辣……四川菜！"
+  py: "Yòu má yòu là… Sìchuān cài!"
+  fr: "Ça engourdit et ça pique… Sichuan !"
+  en: "Numbing and spicy… Sichuan!"
+- n: 3
+  who: "陈明"
+  h: "对！四川菜以麻辣为主，其中花椒最重要。马克，你来。"
+  py: "Duì! Sìchuān cài yǐ málà wèi zhǔ, qízhōng huājiāo zuì zhòngyào. Mǎkè, nǐ lái."
+  fr: "Oui ! La cuisine du Sichuan est surtout piquante et engourdissante, le poivre y est essentiel. À toi, Marc."
+  en: "Yes! Sichuan food is mainly numbing and spicy, and the pepper matters most. Your turn, Marc."
+- n: 4
+  who: "马克"
+  h: "这个很清淡，是蒸的鱼……广东菜？"
+  py: "Zhège hěn qīngdàn, shì zhēng de yú… Guǎngdōng cài?"
+  fr: "C'est léger, du poisson à la vapeur… Guangdong ?"
+  en: "This is mild, steamed fish… Guangdong?"
+- n: 5
+  who: "陈明"
+  h: "厉害！广东菜以海鲜为主，不放很多盐。"
+  py: "Lìhai! Guǎngdōng cài yǐ hǎixiān wèi zhǔ, bú fàng hěn duō yán."
+  fr: "Bravo ! Au Guangdong, on cuisine surtout les fruits de mer, avec peu de sel."
+  en: "Impressive! Guangdong food is mostly seafood, without much salt."
+- n: 6
+  who: "林月"
+  h: "我这个有点儿甜。江苏菜！"
+  py: "Wǒ zhège yǒudiǎnr tián. Jiāngsū cài!"
+  fr: "Le mien est un peu sucré. Jiangsu !"
+  en: "Mine's a bit sweet. Jiangsu!"
+- n: 7
+  who: "陈明"
+  h: "都对了！最后一个，马克。"
+  py: "Dōu duì le! Zuìhòu yí ge, Mǎkè."
+  fr: "Tout juste ! Une dernière, Marc."
+  en: "All correct! One last one, Marc."
+- n: 8
+  who: "马克"
+  h: "嘿……这个味道……像肥皂！是什么菜系？"
+  py: "Hēi… zhège wèidao… xiàng féizào! Shì shénme càixì?"
+  fr: "Hé… ce goût… on dirait du savon ! C'est quelle cuisine ?"
+  en: "Hey… this taste… it's like soap! Which cuisine is it?"
+- n: 9
+  who: "陈明"
+  h: "那是香菜。"
+  py: "Nà shì xiāngcài."
+  fr: "C'est de la coriandre."
+  en: "That's coriander."
+- n: 10
+  who: "马克"
+  h: "我最讨厌香菜！"
+  py: "Wǒ zuì tǎoyàn xiāngcài!"
+  fr: "Je déteste la coriandre !"
+  en: "I hate coriander!"
+- n: 11
+  who: "小雨"
+  h: "陈明，你的饭馆以什么为主？"
+  py: "Chén Míng, nǐ de fànguǎn yǐ shénme wèi zhǔ?"
+  fr: "Chen Ming, ton restaurant, il servira surtout quoi ?"
+  en: "Chen Ming, what will your restaurant mainly serve?"
+- n: 12
+  who: "陈明"
+  h: "当然是四川菜。不过，为了马克，不放香菜！"
+  py: "Dāngrán shì Sìchuān cài. Búguò, wèile Mǎkè, bú fàng xiāngcài!"
+  fr: "Du Sichuan, évidemment. Mais, pour Marc, sans coriandre !"
+  en: "Sichuan, of course. But for Marc's sake, no coriander!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**以** A **为** B « prendre A comme B » : 以海鲜为**主** « à base de fruits de mer », 以他为师 « le prendre pour maître ». Tour de la langue classique, bien vivant à l'écrit. 为 se lit ici wéi."
+  en: "**以** A **为** B \"take A as B\": 以海鲜为**主** \"based on seafood\", 以他为师 \"take him as teacher\". A classical pattern still alive in writing. 为 is read wéi here."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**其中** qízhōng « parmi ceux-ci » : reprend un ensemble déjà nommé. 我有五个朋友，其中两个是法国人."
+  en: "**其中** qízhōng \"among them\": picks from a group already named. 我有五个朋友，其中两个是法国人."
+- n: 3
+  line: 2
+  topic: vocab
+  fr: "**麻** má : l'engourdissement des lèvres que donne le poivre du Sichuan, inséparable de 辣 dans la cuisine de Chengdu."
+  en: "**麻** má: the numb lips you get from Sichuan pepper, inseparable from 辣 in Chengdu cooking."
+- n: 4
+  line: 1
+  topic: culture
+  fr: "Les huit : Shandong, Sichuan, Guangdong, Jiangsu, Zhejiang, Fujian, Hunan, Anhui. La liste ne date que du siècle dernier."
+  en: "The eight: Shandong, Sichuan, Guangdong, Jiangsu, Zhejiang, Fujian, Hunan, Anhui. The list only dates from the last century."
+words:
+- {w: "以", py: "yǐ", fr: "par, avec", en: "with, by"}
+- {w: "主", py: "zhǔ", fr: "principal", en: "main"}
+- {w: "其中", py: "qízhōng", fr: "parmi eux", en: "among them"}
+- {w: "菜系", py: "càixì", fr: "grande cuisine régionale", en: "regional cuisine"}
+- {w: "清淡", py: "qīngdàn", fr: "léger, peu épicé", en: "light, mild"}
+- {w: "海鲜", py: "hǎixiān", fr: "fruits de mer", en: "seafood"}
+- {w: "特点", py: "tèdiǎn", fr: "particularité", en: "characteristic"}
+- {w: "口味", py: "kǒuwèi", fr: "goût", en: "taste"}
+- {w: "眼睛", py: "yǎnjing", fr: "yeux", en: "eyes"}
+- {w: "闭", py: "bì", fr: "fermer (yeux, bouche)", en: "to close"}
+- {w: "蒸", py: "zhēng", fr: "cuire à la vapeur", en: "to steam"}
+- {w: "香菜", py: "xiāngcài", fr: "coriandre", en: "coriander"}
+- {w: "肥皂", py: "féizào", fr: "savon", en: "soap"}
+- {w: "花椒", py: "huājiāo", fr: "poivre du Sichuan", en: "Sichuan pepper"}
+- {w: "麻", py: "má", fr: "qui engourdit", en: "numbing"}
+- {w: "麻辣", py: "málà", fr: "engourdissant et piquant", en: "numbing and spicy"}
+- {w: "讨厌", py: "tǎoyàn", fr: "détester", en: "to hate"}
+- {w: "嘿", py: "hēi", fr: "hé", en: "hey"}
+- {w: "女生", py: "nǚshēng", fr: "fille, étudiante", en: "girl (student)"}
+exercise:
+  translate:
+  - {h: "我们班有二十个学生，其中八个是女生。", py: "Wǒmen bān yǒu èr shí ge xuésheng, qízhōng bā ge shì nǚshēng.", fr: "Notre classe a vingt élèves, dont huit filles.", en: "Our class has twenty students, eight of them girls."}
+  - {h: "北方人以面条为主，南方人以米饭为主。", py: "Běifāng rén yǐ miàntiáo wèi zhǔ, nánfāng rén yǐ mǐfàn wèi zhǔ.", fr: "Dans le Nord on mange surtout des nouilles, dans le Sud, surtout du riz.", en: "Northerners mainly eat noodles, southerners rice."}
+  - {h: "你讨厌什么菜？", py: "Nǐ tǎoyàn shénme cài?", fr: "Quel plat détestes-tu ?", en: "What food do you hate?"}
+  - {h: "这个省的口味比较甜。", py: "Zhège shěng de kǒuwèi bǐjiào tián.", fr: "Le goût de cette province est plutôt sucré.", en: "Food in this province is rather sweet."}
+  choose:
+  - {h: "这家饭馆＿＿海鲜为主。", opts: ["把", "对", "以"], a: "以", py: "Zhè jiā fànguǎn yǐ hǎixiān wèi zhǔ.", fr: "Ce restaurant sert surtout des fruits de mer.", en: "This restaurant mainly serves seafood."}
+  - {h: "他写过十本书，＿＿三本很有名。", opts: ["其他", "其中", "中间"], a: "其中", py: "Tā xiěguo shí běn shū, qízhōng sān běn hěn yǒumíng.", fr: "Il a écrit dix livres, dont trois sont célèbres.", en: "He's written ten books, three of them famous."}
+  - {h: "闭上＿＿，别看！", opts: ["耳朵", "手", "眼睛"], a: "眼睛", py: "Bì shàng yǎnjing, bié kàn!", fr: "Ferme les yeux, ne regarde pas !", en: "Close your eyes, don't look!"}
+  - {h: "四川菜的＿＿是又麻又辣。", opts: ["特点", "省", "菜单"], a: "特点", py: "Sìchuān cài de tèdiǎn shì yòu má yòu là.", fr: "La particularité de la cuisine du Sichuan est d'être engourdissante et piquante.", en: "What marks Sichuan food is that it's numbing and spicy."}

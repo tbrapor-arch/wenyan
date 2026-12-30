@@ -1,0 +1,100 @@
+id: 63
+kind: review
+slug: fuxi-jiu
+title: "复习（九）"
+title_py: "Fùxí (jiǔ)"
+title_fr: "Révision 9"
+title_en: "Review 9"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Premier soir dans le nouvel appartement. Marc a oublié un détail."
+  en: "No new words. First evening in the new flat. Marc has forgotten one detail."
+recap:
+- fr: "**Quoi qu'il arrive.** 不管…都… (L57 n.1), 即使…也… (L59 n.1)."
+  en: "**Come what may.** 不管…都… (L57 n.1), 即使…也… (L59 n.1)."
+- fr: "**En même temps.** 一边…一边… (L58 n.1), 又…又… (L58 n.3) ; et l'un après l'autre : 先…再…然后 (L58 n.2)."
+  en: "**At the same time.** 一边…一边… (L58 n.1), 又…又… (L58 n.3); and one after another: 先…再…然后 (L58 n.2)."
+- fr: "**Faire faire, subir.** 让, 叫, 使 (L60 n.1) ; 被, et 叫 à l'oral (L61 n.1)."
+  en: "**Making and undergoing.** 让, 叫, 使 (L60 n.1); 被, and 叫 in speech (L61 n.1)."
+- fr: "**Où va la chose.** 把 + direction (L62 n.1). Les trois « de » : 的, 得, 地 (L62 n.2)."
+  en: "**Where things go.** 把 + direction (L62 n.1). The three \"de\"s: 的, 得, 地 (L62 n.2)."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克！祝贺你搬家！新房子又大又漂亮！"
+  py: "Mǎkè! Zhùhè nǐ bānjiā! Xīn fáng zi yòu dà yòu piàoliang!"
+  fr: "Marc ! Félicitations pour le déménagement ! C'est grand et beau !"
+  en: "Marc! Congratulations on the move! The new place is big and lovely!"
+- n: 2
+  who: "马克"
+  h: "谢谢！快进来，不用换拖鞋，我找不到拖鞋了。"
+  py: "Xièxie! Kuài jìnlái, bú yòng huàn tuōxié, wǒ zhǎo bú dào tuōxié le."
+  fr: "Merci ! Entre, pas besoin de chaussons, je ne les trouve plus."
+  en: "Thanks! Come in, never mind slippers, I can't find them."
+- n: 3
+  who: "小雨"
+  h: "我带来了一瓶酒，我们一边喝一边聊吧。杯子呢？"
+  py: "Wǒ dài láile yì píng jiǔ, wǒmen yìbiān hē yìbiān liáo ba. Bēizi ne?"
+  fr: "J'ai apporté une bouteille, on va bavarder en buvant un verre. Et les verres ?"
+  en: "I've brought a bottle, let's drink and chat. Where are the glasses?"
+- n: 4
+  who: "马克"
+  h: "在箱子里。二十个箱子，我不知道在哪个里面……"
+  py: "Zài xiāngzi lǐ. Èr shí ge xiāngzi, wǒ bù zhīdào zài nǎge lǐmiàn…"
+  fr: "Dans un carton. Il y en a vingt, je ne sais pas lequel…"
+  en: "In a box. There are twenty boxes and I don't know which…"
+- n: 5
+  who: "小雨"
+  h: "你没在箱子上写字吗？"
+  py: "Nǐ méi zài xiāngzi shàng xiě zì ma?"
+  fr: "Tu n'as rien écrit dessus ?"
+  en: "Didn't you write on them?"
+- n: 6
+  who: "马克"
+  h: "写了！每个都写了“东西”。"
+  py: "Xiě le! Měi ge dōu xiě le “dōngxi”."
+  fr: "Si ! Sur chacun, j'ai écrit « choses »."
+  en: "I did! On every one I wrote \"things\"."
+- n: 7
+  who: "小雨"
+  h: "哈哈！那我们用碗喝吧！"
+  py: "Hāhā! Nà wǒmen yòng wǎn hē ba!"
+  fr: "Ha ha ! Alors buvons dans des bols !"
+  en: "Ha ha! Then let's drink from bowls!"
+- n: 8
+  who: "马克"
+  h: "碗……也在箱子里。"
+  py: "Wǎn… yě zài xiāngzi lǐ."
+  fr: "Les bols… sont aussi dans les cartons."
+  en: "The bowls… are in the boxes too."
+- n: 9
+  who: "小雨"
+  h: "不管怎么样，今天都要庆祝！你有什么？"
+  py: "Bùguǎn zěnmeyàng, jīntiān dōu yào qìng zhù! Nǐ yǒu shénme?"
+  fr: "Quoi qu'il en soit, on fête ça ! Tu as quoi ?"
+  en: "No matter what, we're celebrating! What do you have?"
+- n: 10
+  who: "马克"
+  h: "有豆豆的盘子。它的盘子我第一个就拿出来了！"
+  py: "Yǒu Dòudou de pánzi. Tā de pánzi wǒ dìyī ge jiù ná chūlái le!"
+  fr: "J'ai l'assiette de Doudou. C'est la première chose que j'ai sortie !"
+  en: "I've got Doudou's plate. It's the first thing I took out!"
+- n: 11
+  who: "小雨"
+  h: "即使没有杯子，我也不用猫的盘子！"
+  py: "Jíshǐ méiyǒu bēizi, wǒ yě bú yòng māo de pánzi!"
+  fr: "Même sans verre, je n'utiliserai pas l'assiette du chat !"
+  en: "Even without a glass, I'm not using the cat's plate!"
+exercise:
+  translate:
+  - {h: "不管你去不去，我都要去。", py: "Bùguǎn nǐ qù bú qù, wǒ dōu yào qù.", fr: "Que tu y ailles ou non, moi, j'y vais.", en: "Whether you go or not, I'm going."}
+  - {h: "她一边走一边唱歌。", py: "Tā yìbiān zǒu yìbiān chàng gē.", fr: "Elle marche en chantant.", en: "She sings as she walks."}
+  - {h: "经理让我把文件放在桌子上。", py: "Jīnglǐ ràng wǒ bǎ wénjiàn fàng zài zhuōzi shàng.", fr: "Le directeur m'a demandé de poser le dossier sur la table.", en: "The manager had me put the file on the desk."}
+  - {h: "即使你不说，我也知道。", py: "Jíshǐ nǐ bù shuō, wǒ yě zhīdào.", fr: "Même si tu ne dis rien, je le sais.", en: "Even if you don't say it, I know."}
+  - {h: "请慢慢地说，我听不懂。", py: "Qǐng màn màn de shuō, wǒ tīngbudǒng.", fr: "Parlez lentement, s'il vous plaît, je ne comprends pas.", en: "Please speak slowly, I don't understand."}
+  choose:
+  - {h: "＿＿明天下雨，我也要去。", opts: ["即使", "既然", "因为"], a: "即使", py: "Jíshǐ míngtiān xiàyǔ, wǒ yě yào qù.", fr: "Même s'il pleut demain, j'irai.", en: "Even if it rains tomorrow, I'll go."}
+  - {h: "他唱＿＿很好，大家都喜欢。", opts: ["地", "得", "的"], a: "得", py: "Tā chàng de hěn hǎo, dàjiā dōu xǐhuan.", fr: "Il chante bien, tout le monde aime.", en: "He sings well, everyone likes it."}
+  - {h: "把箱子搬进＿＿，快下雨了！", opts: ["着", "在", "来"], a: "来", py: "Bǎ xiāngzi bān jìnlái, kuài xiàyǔ le!", fr: "Rentre les cartons, il va pleuvoir !", en: "Bring the boxes in, it's about to rain!"}
+  - {h: "这个消息＿＿大家很高兴。", opts: ["被", "把", "使"], a: "使", py: "Zhège xiāoxi shǐ dàjiā hěn gāoxìng.", fr: "Cette nouvelle a réjoui tout le monde.", en: "The news made everybody happy."}
+  - {h: "火锅又辣＿＿香。", opts: ["又", "还", "也"], a: "又", py: "Huǒguō yòu là yòu xiāng.", fr: "La fondue est épicée et parfumée.", en: "The hotpot's spicy and smells great."}

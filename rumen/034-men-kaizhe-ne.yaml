@@ -1,0 +1,148 @@
+id: 34
+slug: men-kaizhe-ne
+title: "门开着呢"
+title_py: "Mén kāizhe ne"
+title_fr: "La porte est ouverte"
+title_en: "The door is open"
+status: draft
+setting:
+  fr: "Minuit. Marc rentre. La porte de l'appartement est ouverte, la lumière est allumée. Il appelle Xiaoyu en chuchotant."
+  en: "Midnight. Marc comes home. The flat door is open and the light is on. He whispers to Xiaoyu on the phone."
+lines:
+- n: 1
+  who: "马克"
+  h: "小雨！我家的门开着呢！"
+  py: "Xiǎoyǔ! Wǒ jiā de mén kāizhe ne!"
+  fr: "Xiaoyu ! La porte de chez moi est ouverte !"
+  en: "Xiaoyu! My front door's open!"
+- n: 2
+  who: "小雨"
+  h: "什么？张伟呢？"
+  py: "Shénme? Zhāng Wěi ne?"
+  fr: "Quoi ? Et Zhang Wei ?"
+  en: "What? Where's Zhang Wei?"
+- n: 3
+  who: "马克"
+  h: "他在上海。灯也开着，我很害怕！"
+  py: "Tā zài Shànghǎi. Dēng yě kāizhe, wǒ hěn hàipà!"
+  fr: "À Shanghai. Et la lumière est allumée, j'ai peur !"
+  en: "In Shanghai. And the light's on. I'm scared!"
+- n: 4
+  who: "小雨"
+  h: "你站在哪儿？别进去！"
+  py: "Nǐ zhàn zài nǎr? Bié jìnqù!"
+  fr: "Tu es où ? N'entre pas !"
+  en: "Where are you standing? Don't go in!"
+- n: 5
+  who: "马克"
+  h: "我在门口站着。沙发上躺着一个人！"
+  py: "Wǒ zài ménkǒu zhànzhe. Shāfā shàng tǎngzhe yí ge rén!"
+  fr: "Je suis debout devant la porte. Il y a quelqu'un allongé sur le canapé !"
+  en: "I'm standing at the door. There's someone lying on the sofa!"
+- n: 6
+  who: "小雨"
+  h: "小偷？！"
+  py: "Xiǎotōu?!"
+  fr: "Un voleur ?!"
+  en: "A thief?!"
+- n: 7
+  who: "马克"
+  h: "一个男人，有点儿胖，戴着眼镜。地上放着一个大包。"
+  py: "Yí ge nánrén, yǒudiǎnr pàng, dàizhe yǎnjìng. Dìshàng fàngzhe yí ge dà bāo."
+  fr: "Un homme, un peu gros, avec des lunettes. Il y a un gros sac posé par terre."
+  en: "A man, a bit fat, wearing glasses. There's a big bag on the floor."
+- n: 8
+  who: "小雨"
+  h: "他在做什么？"
+  py: "Tā zài zuò shénme?"
+  fr: "Qu'est-ce qu'il fait ?"
+  en: "What's he doing?"
+- n: 9
+  who: "马克"
+  h: "他睡着了……小偷也睡觉吗？"
+  py: "Tā shuìzháo le… xiǎotōu yě shuìjiào ma?"
+  fr: "Il dort… Ça dort, les voleurs ?"
+  en: "He's asleep… Do thieves sleep?"
+- n: 10
+  who: "小雨"
+  h: "我给警察打电话！"
+  py: "Wǒ gěi jǐngchá dǎ diànhuà!"
+  fr: "J'appelle la police !"
+  en: "I'm calling the police!"
+- n: 11
+  who: "马克"
+  h: "等一下！墙上挂着张伟家的照片……这个人也在照片里！"
+  py: "Děng yíxià! Qiáng shàng guàzhe Zhāng Wěi jiā de zhàopiàn… zhège rén yě zài zhàopiàn lǐ!"
+  fr: "Attends ! Au mur, il y a la photo de la famille de Zhang Wei… Cet homme est dessus !"
+  en: "Wait! There's a photo of Zhang Wei's family on the wall… This man's in it!"
+- n: 12
+  who: "张伟爸爸"
+  h: "谁在门口站着？你是马克吧？我是张伟的爸爸！"
+  py: "Shéi zài ménkǒu zhànzhe? Nǐ shì Mǎkè ba? Wǒ shì Zhāng Wěi de bàba!"
+  fr: "Qui est debout devant la porte ? Tu es Marc, non ? Je suis le père de Zhang Wei !"
+  en: "Who's that standing at the door? You're Marc, aren't you? I'm Zhang Wei's dad!"
+- n: 13
+  who: "马克"
+  h: "叔叔好……我以为您是小偷！"
+  py: "Shūshu hǎo… wǒ yǐwéi nín shì xiǎotōu!"
+  fr: "Bonjour monsieur… Je vous avais pris pour un voleur !"
+  en: "Hello, sir… I thought you were a thief!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Verbe + **着** zhe : un état qui dure. 门开着 « la porte est (restée) ouverte », 站着 « (être) debout », 戴着眼镜 « portant des lunettes ». À comparer avec 在 + verbe, l'action en cours : 他在开门 « il est en train d'ouvrir »."
+  en: "Verb + **着** zhe: a state that lasts. 门开着 \"the door is (standing) open\", 站着 \"standing\", 戴着眼镜 \"wearing glasses\". Compare 在 + verb, an action in progress: 他在开门 \"he is opening the door\"."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "Lieu + verbe + **着** + chose : « il y a… (posé, accroché, couché) quelque part ». 沙发上躺着一个人. C'est une variante imagée de 有 (L8 n.2)."
+  en: "Place + verb + **着** + thing: \"there is… (lying, hanging) somewhere\". 沙发上躺着一个人. A more vivid version of 有 (L8 n.2)."
+- n: 3
+  line: 4
+  topic: grammar
+  fr: "站**在**哪儿, 放**在**桌子上, 住**在**北京 : après un verbe de position, 在 + lieu suit le verbe."
+  en: "站**在**哪儿, 放**在**桌子上, 住**在**北京: with verbs of position, 在 + place follows the verb."
+- n: 4
+  line: 7
+  topic: vocab
+  fr: "« Porter » : **戴** dài pour les lunettes, le chapeau, les gants ; **穿** chuān pour les vêtements et les chaussures."
+  en: "\"To wear\": **戴** dài for glasses, hats and gloves; **穿** chuān for clothes and shoes."
+- n: 5
+  line: 13
+  topic: vocab
+  fr: "**以为** yǐwéi « croire (à tort) ». Pour une opinion : 觉得 ou 认为."
+  en: "**以为** yǐwéi \"to think (wrongly)\". For an opinion use 觉得 or 认为."
+words:
+- {w: "着", py: "zhe", fr: "(état qui dure)", en: "(ongoing state)"}
+- {w: "灯", py: "dēng", fr: "lumière, lampe", en: "light, lamp"}
+- {w: "开着", py: "kāizhe", fr: "ouvert, allumé", en: "open, on"}
+- {w: "沙发", py: "shāfā", fr: "canapé", en: "sofa"}
+- {w: "躺", py: "tǎng", fr: "être allongé", en: "to lie"}
+- {w: "墙", py: "qiáng", fr: "mur", en: "wall"}
+- {w: "挂", py: "guà", fr: "accrocher", en: "to hang"}
+- {w: "放", py: "fàng", fr: "poser", en: "to put"}
+- {w: "小偷", py: "xiǎotōu", fr: "voleur", en: "thief"}
+- {w: "警察", py: "jǐngchá", fr: "police", en: "police"}
+- {w: "进去", py: "jìnqù", fr: "entrer", en: "to go in"}
+- {w: "鞋", py: "xié", fr: "chaussures", en: "shoes"}
+- {w: "胖", py: "pàng", fr: "gros", en: "fat"}
+- {w: "眼镜", py: "yǎnjìng", fr: "lunettes", en: "glasses"}
+- {w: "戴", py: "dài", fr: "porter (accessoire)", en: "to wear (accessory)"}
+- {w: "地上", py: "dìshàng", fr: "par terre", en: "on the floor"}
+- {w: "害怕", py: "hàipà", fr: "avoir peur", en: "to be scared"}
+- {w: "男人", py: "nánrén", fr: "homme", en: "man"}
+- {w: "叔叔", py: "shūshu", fr: "oncle ; monsieur", en: "uncle; sir"}
+- {w: "以为", py: "yǐwéi", fr: "croire (à tort)", en: "to think (wrongly)"}
+- {w: "红色", py: "hóngsè", fr: "rouge", en: "red"}
+exercise:
+  translate:
+  - {h: "她穿着一件红色的大衣。", py: "Tā chuānzhe yí jiàn hóngsè de dàyī.", fr: "Elle porte un manteau rouge.", en: "She's wearing a red coat."}
+  - {h: "门口放着很多鞋。", py: "Ménkǒu fàngzhe hěn duō xié.", fr: "Il y a plein de chaussures devant la porte.", en: "There are lots of shoes at the door."}
+  - {h: "我以为今天是星期五！", py: "Wǒ yǐwéi jīntiān shì xīngqī wǔ!", fr: "Je croyais qu'on était vendredi !", en: "I thought today was Friday!"}
+  - {h: "别站着，请坐！", py: "Bié zhànzhe, qǐng zuò!", fr: "Ne restez pas debout, asseyez-vous !", en: "Don't stand there, have a seat!"}
+  choose:
+  - {h: "灯还开＿＿呢。", opts: ["着", "了", "过"], a: "着", py: "Dēng hái kāizhe ne.", fr: "La lumière est encore allumée.", en: "The light's still on."}
+  - {h: "他戴着＿＿。", opts: ["鞋", "大衣", "眼镜"], a: "眼镜", py: "Tā dàizhe yǎnjìng.", fr: "Il porte des lunettes.", en: "He's wearing glasses."}
+  - {h: "墙上＿＿着一张照片。", opts: ["躺", "站", "挂"], a: "挂", py: "Qiáng shàng guàzhe yì zhāng zhàopiàn.", fr: "Une photo est accrochée au mur.", en: "A photo hangs on the wall."}
+  - {h: "书放＿＿桌子上吧。", opts: ["在", "到了", "着"], a: "在", py: "Shū fàng zài zhuōzi shàng ba.", fr: "Pose le livre sur la table.", en: "Put the book on the table."}

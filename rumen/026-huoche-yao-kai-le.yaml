@@ -1,0 +1,159 @@
+id: 26
+slug: huoche-yao-kai-le
+title: "火车要开了"
+title_py: "Huǒchē yào kāi le"
+title_fr: "Le train va partir"
+title_en: "The train is about to leave"
+status: draft
+setting:
+  fr: "Gare de Pékin, vendredi soir. Marc va passer le week-end à Tianjin. Il court, il saute dans le train, il s'assoit."
+  en: "Beijing station, Friday evening. Marc is off to Tianjin for the weekend. He runs, jumps on the train and sits down."
+names:
+- {w: "天津", py: "Tiānjīn", fr: "Tianjin", en: "Tianjin"}
+- {w: "林月", py: "Lín Yuè", fr: "Lin Yue", en: "Lin Yue"}
+lines:
+- n: 1
+  who: "林月"
+  h: "你好，这是我的座位。"
+  py: "Nǐ hǎo, zhè shì wǒ de zuòwèi."
+  fr: "Bonjour, c'est ma place."
+  en: "Hello, that's my seat."
+- n: 2
+  who: "马克"
+  h: "对不起……我跑了半天，太累了。这不是五号车厢吗？"
+  py: "Duìbuqǐ… wǒ pǎole bàntiān, tài lèi le. Zhè bú shì wǔ hào chēxiāng ma?"
+  fr: "Pardon… J'ai couru un bon moment, je n'en peux plus. Ce n'est pas le wagon cinq ?"
+  en: "Sorry… I've been running for ages, I'm so tired. Isn't this carriage five?"
+- n: 3
+  who: "林月"
+  h: "是五号。你的票呢？"
+  py: "Shì wǔ hào. Nǐ de piào ne?"
+  fr: "Si, c'est le cinq. Et ton billet ?"
+  en: "It is. Where's your ticket?"
+- n: 4
+  who: "马克"
+  h: "在这儿。你看，五号车厢，十二号。"
+  py: "Zài zhèr. Nǐ kàn, wǔ hào chēxiāng, shí èr hào."
+  fr: "Le voilà. Regarde : wagon cinq, place douze."
+  en: "Here. Look: carriage five, seat twelve."
+- n: 5
+  who: "林月"
+  h: "你去哪儿？"
+  py: "Nǐ qù nǎr?"
+  fr: "Tu vas où ?"
+  en: "Where are you going?"
+- n: 6
+  who: "马克"
+  h: "天津。"
+  py: "Tiānjīn."
+  fr: "À Tianjin."
+  en: "Tianjin."
+- n: 7
+  who: "林月"
+  h: "这个火车去上海！"
+  py: "Zhège huǒchē qù Shànghǎi!"
+  fr: "Ce train va à Shanghai !"
+  en: "This train goes to Shanghai!"
+- n: 8
+  who: "马克"
+  h: "什么？！"
+  py: "Shénme?!"
+  fr: "Quoi ?!"
+  en: "What?!"
+- n: 9
+  who: "林月"
+  h: "快下车！火车要开了！"
+  py: "Kuài xiàchē! Huǒchē yào kāi le!"
+  fr: "Descends vite ! Le train va partir !"
+  en: "Get off, quick! The train's about to leave!"
+- n: 10
+  who: "马克"
+  h: "谢谢你！哦，你在看法语小说？"
+  py: "Xièxie nǐ! Ò, nǐ zài kàn fǎyǔ xiǎoshuō?"
+  fr: "Merci ! Oh, tu lis un roman en français ?"
+  en: "Thank you! Oh, you're reading a French novel?"
+- n: 11
+  who: "林月"
+  h: "对，我在学法语。快走吧！"
+  py: "Duì, wǒ zài xué fǎyǔ. Kuài zǒu ba!"
+  fr: "Oui, j'apprends le français. Mais file !"
+  en: "Yes, I'm learning French. Go!"
+- n: 12
+  who: "马克"
+  h: "你叫什么名字？"
+  py: "Nǐ jiào shénme míngzi?"
+  fr: "Comment tu t'appelles ?"
+  en: "What's your name?"
+- n: 13
+  who: "林月"
+  h: "我叫林月。快！门马上就要关了！"
+  py: "Wǒ jiào Lín Yuè. Kuài! Mén mǎshàng jiù yào guān le!"
+  fr: "Je m'appelle Lin Yue. Vite ! Les portes vont se fermer !"
+  en: "I'm Lin Yue. Quick! The doors are about to close!"
+- n: 14
+  who: "马克"
+  h: "我叫马克！再见！"
+  py: "Wǒ jiào Mǎkè! Zàijiàn!"
+  fr: "Moi, c'est Marc ! Au revoir !"
+  en: "I'm Marc! Bye!"
+notes:
+- n: 1
+  line: 9
+  topic: grammar
+  fr: "**要…了** ou **快要…了** « être sur le point de » : 火车要开了 « le train va partir ». Le 了 final annonce le changement (L25 n.1)."
+  en: "**要…了** or **快要…了** \"about to\": 火车要开了 \"the train is about to leave\". The final 了 announces the change (L25 n.1)."
+- n: 2
+  line: 13
+  topic: grammar
+  fr: "**就要…了** est encore plus pressant, et s'accommode d'une heure précise : 八点就要开了 « il part à huit heures (et c'est bientôt) »."
+  en: "**就要…了** is even more urgent, and works with a set time: 八点就要开了 \"it leaves at eight (and that's soon)\"."
+- n: 3
+  line: 2
+  topic: grammar
+  fr: "跑了半天 « avoir couru un bon moment » : la durée suit le verbe. 半天, litt. « une demi-journée », exagère volontiers."
+  en: "跑了半天 \"ran for ages\": the duration follows the verb. 半天, literally \"half a day\", is a cheerful exaggeration."
+- n: 4
+  line: 9
+  topic: grammar
+  fr: "下车 « descendre du véhicule », 上车 « monter dedans » : 上 et 下 servent de verbes."
+  en: "下车 \"get off\", 上车 \"get on\": 上 and 下 work as verbs."
+- n: 5
+  line: 2
+  topic: culture
+  fr: "Le billet indique wagon (车厢), place, et le numéro du train ; c'est ce dernier que Marc n'a pas lu."
+  en: "The ticket gives the carriage (车厢), the seat and the train number; the last one is what Marc didn't read."
+words:
+- {w: "门", py: "mén", fr: "porte", en: "door"}
+- {w: "火车", py: "huǒchē", fr: "train", en: "train"}
+- {w: "开", py: "kāi", fr: "partir ; démarrer", en: "to leave, to start"}
+- {w: "票", py: "piào", fr: "billet", en: "ticket"}
+- {w: "座位", py: "zuòwèi", fr: "place, siège", en: "seat"}
+- {w: "车厢", py: "chēxiāng", fr: "wagon", en: "carriage"}
+- {w: "上车", py: "shàngchē", fr: "monter (en voiture)", en: "to get on"}
+- {w: "下车", py: "xiàchē", fr: "descendre (de voiture)", en: "to get off"}
+- {w: "马上", py: "mǎshàng", fr: "tout de suite", en: "right away"}
+- {w: "小说", py: "xiǎoshuō", fr: "roman", en: "novel"}
+- {w: "看见", py: "kànjiàn", fr: "voir, apercevoir", en: "to see"}
+- {w: "帮", py: "bāng", fr: "aider", en: "to help"}
+- {w: "五号", py: "wǔ hào", fr: "numéro cinq", en: "number five"}
+- {w: "跑", py: "pǎo", fr: "courir", en: "to run"}
+- {w: "半天", py: "bàntiān", fr: "un bon moment", en: "for ages"}
+- {w: "意思", py: "yìsi", fr: "sens", en: "meaning"}
+- {w: "快要", py: "kuàiyào", fr: "être sur le point de", en: "about to"}
+- {w: "关", py: "guān", fr: "fermer", en: "to close"}
+- {w: "再见", py: "zàijiàn", fr: "au revoir", en: "goodbye"}
+- {w: "学", py: "xué", fr: "apprendre", en: "to learn"}
+- {w: "起飞", py: "qǐfēi", fr: "décoller", en: "to take off"}
+- {w: "快点儿", py: "kuàidiǎn'ér", fr: "dépêche-toi", en: "hurry up"}
+- {w: "字", py: "zì", fr: "caractère", en: "character"}
+exercise:
+  translate:
+  - {h: "快点儿，电影要开始了！", py: "Kuàidiǎn'ér, diànyǐng yào kāishǐ le!", fr: "Dépêche-toi, le film va commencer !", en: "Hurry up, the film's about to start!"}
+  - {h: "我的生日快要到了。", py: "Wǒ de shēngrì kuàiyào dào le.", fr: "C'est bientôt mon anniversaire.", en: "It's nearly my birthday."}
+  - {h: "我们在哪儿下车？", py: "Wǒmen zài nǎr xiàchē?", fr: "Où est-ce qu'on descend ?", en: "Where do we get off?"}
+  - {h: "这个字是什么意思？", py: "Zhège zì shì shénme yìsi?", fr: "Que veut dire ce caractère ?", en: "What does this character mean?"}
+  choose:
+  - {h: "飞机快要起飞＿＿。", opts: ["过", "了", "的"], a: "了", py: "Fēijī kuàiyào qǐfēi le.", fr: "L'avion va bientôt décoller.", en: "The plane's about to take off."}
+  - {h: "我看＿＿小雨了，她在门口。", opts: ["见", "书", "过"], a: "见", py: "Wǒ kànjiàn Xiǎoyǔ le, tā zài ménkǒu.", fr: "J'ai vu Xiaoyu, elle est devant la porte.", en: "I've spotted Xiaoyu, she's at the door."}
+  - {h: "你能＿＿我买票吗？", opts: ["帮", "让", "给"], a: "帮", py: "Nǐ néng bāng wǒ mǎi piào ma?", fr: "Tu peux m'aider à acheter un billet ?", en: "Can you help me buy a ticket?"}
+  - {h: "门要＿＿了，快上车！", opts: ["关", "开始", "走"], a: "关", py: "Mén yào guān le, kuài shàngchē!", fr: "Les portes vont se fermer, monte vite !", en: "The doors are closing, get on!"}

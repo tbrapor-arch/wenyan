@@ -48,6 +48,8 @@ def split_syllables(word):
     def go(i):
         if i == len(word):
             return []
+        if i and flat[i] in "aeo":      # inside a word, a syllable in a-, e-, o- needs an apostrophe: kěnéng = kě + néng
+            return None
         for j in range(min(len(word), i + 6), i, -1):
             if "".join(flat[i:j]) in SYL:
                 rest = go(j)
@@ -229,9 +231,10 @@ class Rumen:
             e["h_t"] = s2t.convert(e["h"])
             e["opts_t"] = [s2t.convert(o) for o in e["opts"]]
         used = {t.get("k") for l in L["lines"] for t in l["toks"]}
+        used |= {t.get("k") for k in ("translate", "choose") for e in ex.get(k, []) for t in e.get("toks", [])}
         for w, x in intro.items():
             if w not in used:
-                self.fail(f, f"new word {w} is not used in the dialogue as a word of its own")
+                self.fail(f, f"new word {w} is not used in the dialogue or an exercise as a word of its own")
             for k in ("fr", "en"):
                 if k not in x:
                     self.fail(f, f"new word {w}: missing {k}")

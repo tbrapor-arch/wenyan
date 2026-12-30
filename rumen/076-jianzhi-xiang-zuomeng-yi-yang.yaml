@@ -1,0 +1,149 @@
+id: 76
+slug: jianzhi-xiang-zuomeng-yi-yang
+title: "简直像做梦一样"
+title_py: "Jiǎnzhí xiàng zuòmèng yí yàng"
+title_fr: "Comme dans un rêve"
+title_en: "Just like a dream"
+status: draft
+setting:
+  fr: "Huangshan, cinq heures du matin. Marc et Lin Yue ont grimpé dans le noir pour voir le soleil se lever."
+  en: "Huangshan, five a.m. Marc and Lin Yue have climbed in the dark to see the sun rise."
+names:
+- {w: "黄山", py: "Huángshān", fr: "les monts Huangshan", en: "the Yellow Mountains"}
+lines:
+- n: 1
+  who: "林月"
+  h: "你看，云在我们脚下，像大海一样！"
+  py: "Nǐ kàn, yún zài wǒmen jiǎo xià, xiàng dà hǎi yí yàng!"
+  fr: "Regarde, les nuages sont à nos pieds, on dirait la mer !"
+  en: "Look, the clouds are below our feet, like an ocean!"
+- n: 2
+  who: "马克"
+  h: "太阳升起来了！天空都是红色和紫色的！"
+  py: "Tàiyang shēng qǐlai le! Tiānkōng dōu shì hóngsè hé zǐsè de!"
+  fr: "Le soleil se lève ! Tout le ciel est rouge et violet !"
+  en: "The sun's coming up! The whole sky's red and purple!"
+- n: 3
+  who: "林月"
+  h: "太美了！简直像做梦一样！"
+  py: "Tài měi le! Jiǎnzhí xiàng zuòmèng yí yàng!"
+  fr: "Que c'est beau ! On croirait rêver !"
+  en: "So beautiful! It's just like a dream!"
+- n: 4
+  who: "马克"
+  h: "林月……我有话想跟你说。"
+  py: "Lín Yuè… wǒ yǒu huà xiǎng gēn nǐ shuō."
+  fr: "Lin Yue… j'ai quelque chose à te dire."
+  en: "Lin Yue… I've got something to tell you."
+- n: 5
+  who: "林月"
+  h: "什么话？你怎么发抖？冷吗？"
+  py: "Shénme huà? Nǐ zěnme fādǒu? Lěng ma?"
+  fr: "Quoi ? Pourquoi tu trembles ? Tu as froid ?"
+  en: "What? Why are you shaking? Are you cold?"
+- n: 6
+  who: "马克"
+  h: "不冷。我口袋里有一个小盒子……咦？盒子呢？"
+  py: "Bù lěng. Wǒ kǒudài lǐ yǒu yí ge xiǎo hézi… yí? Hézi ne?"
+  fr: "Non. J'ai une petite boîte dans ma poche… Tiens ? Elle est où ?"
+  en: "No. There's a little box in my pocket… Huh? Where's the box?"
+- n: 7
+  who: "林月"
+  h: "马克，你后面有一只猴子。"
+  py: "Mǎkè, nǐ hòumian yǒu yì zhǐ hóuzi."
+  fr: "Marc, il y a un singe derrière toi."
+  en: "Marc, there's a monkey behind you."
+- n: 8
+  who: "马克"
+  h: "我的盒子！它把我的盒子抢走了！"
+  py: "Wǒ de hézi! Tā bǎ wǒ de hézi qiǎng zǒu le!"
+  fr: "Ma boîte ! Il a volé ma boîte !"
+  en: "My box! It's stolen my box!"
+- n: 9
+  who: "林月"
+  h: "别追！它像人似的，正在把盒子打开呢！里面是什么？"
+  py: "Bié zhuī! Tā xiàng rén shìde, zhèngzài bǎ hézi dǎkāi ne! Lǐmiàn shì shénme?"
+  fr: "Ne le poursuis pas ! On dirait un homme : il l'ouvre ! Il y a quoi dedans ?"
+  en: "Don't chase it! It's just like a person, it's opening the box! What's in it?"
+- n: 10
+  who: "马克"
+  h: "是……是……"
+  py: "Shì… shì…"
+  fr: "C'est… c'est…"
+  en: "It's… it's…"
+- n: 11
+  who: "林月"
+  h: "戒指？！"
+  py: "Jièzhi?!"
+  fr: "Une bague ?!"
+  en: "A ring?!"
+- n: 12
+  who: "马克"
+  h: "林月，你愿意跟我结婚吗？"
+  py: "Lín Yuè, nǐ yuànyì gēn wǒ jiéhūn ma?"
+  fr: "Lin Yue, veux-tu m'épouser ?"
+  en: "Lin Yue, will you marry me?"
+- n: 13
+  who: "林月"
+  h: "我愿意！……可是，我们先用香蕉把戒指换回来吧！"
+  py: "Wǒ yuànyì!… Kěshì, wǒmen xiān yòng xiāngjiāo bǎ jièzhi huàn huílai ba!"
+  fr: "Oui ! … Mais d'abord, échangeons la bague contre une banane !"
+  en: "I will! …But first let's swap a banana for the ring!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**像**… **一样** « comme… » : 像大海一样 « comme la mer ». Avec un adjectif : 像雪一样白 « blanc comme neige ». **似的** shìde dit la même chose, à l'oral."
+  en: "**像**… **一样** \"like…\": 像大海一样 \"like the ocean\". With an adjective: 像雪一样白 \"white as snow\". **似的** shìde means the same in speech."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**简直** jiǎnzhí « carrément, à la lettre » : on exagère et on l'assume."
+  en: "**简直** jiǎnzhí \"simply, literally\": an exaggeration, and proud of it."
+- n: 3
+  line: 8
+  topic: grammar
+  fr: "抢**走**, 拿走, 带走 : 走 comme résultat = « loin, disparu »."
+  en: "抢**走**, 拿走, 带走: 走 as a result = \"away, gone\"."
+- n: 4
+  line: 13
+  topic: grammar
+  fr: "把戒指换**回来** : 换 « échanger » + 回来 « de retour »."
+  en: "把戒指换**回来**: 换 \"exchange\" + 回来 \"back\"."
+- n: 5
+  line: 1
+  topic: culture
+  fr: "Le lever du soleil sur la mer de nuages (云海) du mont Huangshan est l'un des paysages les plus peints de Chine. Les singes sont plus bas ; celui-ci était matinal."
+  en: "Sunrise over Huangshan's sea of clouds (云海) is one of the most painted views in China. The monkeys live lower down; this one was an early riser."
+words:
+- {w: "简直", py: "jiǎnzhí", fr: "carrément, littéralement", en: "simply"}
+- {w: "似的", py: "shìde", fr: "comme, on dirait", en: "as if"}
+- {w: "做梦", py: "zuòmèng", fr: "rêver", en: "to dream"}
+- {w: "梦", py: "mèng", fr: "rêve", en: "dream"}
+- {w: "云", py: "yún", fr: "nuage", en: "cloud"}
+- {w: "海", py: "hǎi", fr: "mer", en: "sea"}
+- {w: "画", py: "huà", fr: "tableau, peindre", en: "painting; to paint"}
+- {w: "太阳", py: "tàiyang", fr: "soleil", en: "sun"}
+- {w: "升", py: "shēng", fr: "se lever, monter", en: "to rise"}
+- {w: "天空", py: "tiānkōng", fr: "ciel", en: "sky"}
+- {w: "紫色", py: "zǐsè", fr: "violet", en: "purple"}
+- {w: "发抖", py: "fādǒu", fr: "trembler", en: "to shiver"}
+- {w: "戒指", py: "jièzhi", fr: "bague", en: "ring"}
+- {w: "口袋", py: "kǒudài", fr: "poche", en: "pocket"}
+- {w: "猴子", py: "hóuzi", fr: "singe", en: "monkey"}
+- {w: "美", py: "měi", fr: "beau", en: "beautiful"}
+- {w: "慢慢", py: "mànmàn", fr: "lentement", en: "slowly"}
+- {w: "受不了", py: "shòubuliǎo", fr: "ne pas supporter", en: "can't stand"}
+- {w: "幅", py: "fú", fr: "(classificateur des tableaux)", en: "(measure word for paintings)"}
+- {w: "刮", py: "guā", fr: "souffler (vent)", en: "to blow"}
+exercise:
+  translate:
+  - {h: "他说汉语说得像中国人一样。", py: "Tā shuō Hànyǔ shuō de xiàng Zhōngguó rén yí yàng.", fr: "Il parle chinois comme un Chinois.", en: "He speaks Chinese like a native."}
+  - {h: "今天太热了，简直受不了！", py: "Jīntiān tài rè le, jiǎnzhí shòubuliǎo!", fr: "Il fait une chaleur insupportable aujourd'hui !", en: "It's so hot today, simply unbearable!"}
+  - {h: "昨天晚上我做了一个奇怪的梦。", py: "Zuótiān wǎnshang wǒ zuòle yí ge qíguài de mèng.", fr: "J'ai fait un rêve bizarre la nuit dernière.", en: "I had a strange dream last night."}
+  - {h: "这幅画画得真美。", py: "Zhè fú huà huà de zhēn měi.", fr: "Ce tableau est vraiment beau.", en: "This painting is really beautiful."}
+  choose:
+  - {h: "她高兴得像孩子＿＿。", opts: ["一起", "一边", "一样"], a: "一样", py: "Tā gāoxìng de xiàng háizi yí yàng.", fr: "Elle est heureuse comme une enfant.", en: "She's as happy as a child."}
+  - {h: "这里的风景＿＿像画一样！", opts: ["简直", "甚至", "反而"], a: "简直", py: "Zhèlǐ de fēngjǐng jiǎnzhí xiàng huà yí yàng!", fr: "Le paysage ici est un vrai tableau !", en: "The scenery here is just like a painting!"}
+  - {h: "我的伞被风刮＿＿了。", opts: ["下", "走", "完"], a: "走", py: "Wǒ de sǎn bèi fēng guā zǒu le.", fr: "Le vent a emporté mon parapluie.", en: "The wind blew my umbrella away."}
+  - {h: "太阳慢慢地升＿＿了。", opts: ["下去", "起来", "进去"], a: "起来", py: "Tàiyang mànmàn de shēng qǐlai le.", fr: "Le soleil s'est levé lentement.", en: "The sun slowly rose."}

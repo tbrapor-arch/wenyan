@@ -1,0 +1,96 @@
+id: 35
+kind: review
+slug: fuxi-wu
+title: "复习（五）"
+title_py: "Fùxí (wǔ)"
+title_fr: "Révision 5"
+title_en: "Review 5"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Le lendemain matin, le père de Zhang Wei et Marc prennent le petit déjeuner. Lin Yue téléphone."
+  en: "No new words. The next morning Marc has breakfast with Zhang Wei's father. Lin Yue phones."
+recap:
+- fr: "**Le résultat.** Verbe + 完, 懂, 见, 到 (L30 n.1), nié par 没 (L30 n.2)."
+  en: "**Results.** Verb + 完, 懂, 见, 到 (L30 n.1), negated with 没 (L30 n.2)."
+- fr: "**La manière.** Verbe + 得 + adjectif : 唱得很好 (L32 n.1), 唱得不好 (L32 n.2)."
+  en: "**Manner.** Verb + 得 + adjective: 唱得很好 (L32 n.1), 唱得不好 (L32 n.2)."
+- fr: "**La durée.** 学了三个月 et 学了三个月了 (L29 n.1)."
+  en: "**Duration.** 学了三个月 and 学了三个月了 (L29 n.1)."
+- fr: "**L'état.** Verbe + 着 (L34 n.1) ; lieu + verbe + 着 + chose (L34 n.2) ; verbe + 在 + lieu (L34 n.3)."
+  en: "**States.** Verb + 着 (L34 n.1); place + verb + 着 + thing (L34 n.2); verb + 在 + place (L34 n.3)."
+- fr: "**Alléger une demande.** 一下 (L31 n.1), 看看 (L31 n.2). Et pour opposer : 虽然…但是… (L33 n.1)."
+  en: "**Softening a request.** 一下 (L31 n.1), 看看 (L31 n.2). And for contrast: 虽然…但是… (L33 n.1)."
+lines:
+- n: 1
+  who: "林月"
+  h: "喂，马克，你昨天睡得好吗？"
+  py: "Wéi, Mǎkè, nǐ zuótiān shuì de hǎo ma?"
+  fr: "Allô, Marc, tu as bien dormi hier ?"
+  en: "Hello, Marc, did you sleep well last night?"
+- n: 2
+  who: "马克"
+  h: "睡得不好。张伟的爸爸来了，我以为他是小偷！"
+  py: "Shuì de bù hǎo. Zhāng Wěi de bàba lái le, wǒ yǐwéi tā shì xiǎotōu!"
+  fr: "Mal. Le père de Zhang Wei est venu, je l'ai pris pour un voleur !"
+  en: "Badly. Zhang Wei's dad came, I thought he was a thief!"
+- n: 3
+  who: "林月"
+  h: "哈哈！他在你家住多长时间？"
+  py: "Hāhā! Tā zài nǐ jiā zhù duōzhǎngshíjiān?"
+  fr: "Ha ha ! Il reste combien de temps chez vous ?"
+  en: "Ha ha! How long is he staying with you?"
+- n: 4
+  who: "马克"
+  h: "三天。他每天六点起床，做很多菜，让我都吃完！"
+  py: "Sān tiān. Tā měitiān liù diǎn qǐchuáng, zuò hěn duō cài, ràng wǒ dōu chī wán!"
+  fr: "Trois jours. Il se lève à six heures, prépare plein de plats et me fait tout finir !"
+  en: "Three days. He gets up at six, cooks a lot of dishes and makes me finish them all!"
+- n: 5
+  who: "林月"
+  h: "做得好吃吗？"
+  py: "Zuò de hǎochī ma?"
+  fr: "C'est bon ?"
+  en: "Is it good?"
+- n: 6
+  who: "马克"
+  h: "虽然很好吃，但是太多了！我饱了，他还说：“你尝尝这个！”"
+  py: "Suīrán hěn hǎochī, dànshì tài duō le! Wǒ bǎo le, tā hái shuō: “nǐ cháng cháng zhège!”"
+  fr: "C'est très bon, mais il y en a trop ! Je n'en peux plus, et il dit encore : « Goûte donc ça ! »"
+  en: "It's very good, but there's too much! I'm full, and he still says: \"Just try this!\""
+- n: 7
+  who: "林月"
+  h: "他现在在做什么？"
+  py: "Tā xiànzài zài zuò shénme?"
+  fr: "Et là, qu'est-ce qu'il fait ?"
+  en: "What's he doing now?"
+- n: 8
+  who: "马克"
+  h: "他在门口站着呢，戴着帽子，穿着大衣。他想让我教他跳舞！"
+  py: "Tā zài ménkǒu zhànzhe ne, dàizhe màozi, chuānzhe dàyī. Tā xiǎng ràng wǒ jiāo tā tiàowǔ!"
+  fr: "Il est debout devant la porte, avec son bonnet et son manteau. Il veut que je lui apprenne à danser !"
+  en: "He's standing at the door in his hat and coat. He wants me to teach him to dance!"
+- n: 9
+  who: "林月"
+  h: "跳舞？！"
+  py: "Tiàowǔ?!"
+  fr: "Danser ?!"
+  en: "Dance?!"
+- n: 10
+  who: "马克"
+  h: "对，我告诉他公园里有很多奶奶！"
+  py: "Duì, wǒ gàosu tā gōngyuán lǐ yǒu hěn duō nǎinai!"
+  fr: "Oui, je lui ai dit qu'il y avait plein de mamies au parc !"
+  en: "Yes, I told him there are lots of grannies in the park!"
+exercise:
+  translate:
+  - {h: "作业我写完了，可以看电视吗？", py: "Zuòyè wǒ xiě wán le, kěyǐ kàn diànshì ma?", fr: "J'ai fini mes devoirs, je peux regarder la télé ?", en: "I've finished my homework, may I watch TV?"}
+  - {h: "你说得太快了，我没听懂。", py: "Nǐ shuō de tài kuài le, wǒ méi tīng dǒng.", fr: "Tu parles trop vite, je n'ai pas compris.", en: "You spoke too fast, I didn't understand."}
+  - {h: "我们认识三年了。", py: "Wǒmen rènshi sān nián le.", fr: "Nous nous connaissons depuis trois ans.", en: "We've known each other for three years."}
+  - {h: "门关着，家里没有人。", py: "Mén guānzhe, jiā lǐ méiyǒu rén.", fr: "La porte est fermée, il n'y a personne à la maison.", en: "The door's closed, there's nobody home."}
+  - {h: "你想一想，手机放在哪儿了？", py: "Nǐ xiǎng yì xiǎng, shǒujī fàng zài nǎr le?", fr: "Réfléchis un peu, où as-tu mis ton téléphone ?", en: "Think: where did you put your phone?"}
+  choose:
+  - {h: "他汉语说＿＿很流利。", opts: ["得", "的", "着"], a: "得", py: "Tā Hànyǔ shuō de hěn liúlì.", fr: "Il parle couramment chinois.", en: "He speaks fluent Chinese."}
+  - {h: "我找＿＿你的眼镜了！", opts: ["懂", "到", "完"], a: "到", py: "Wǒ zhǎodào nǐ de yǎnjìng le!", fr: "J'ai trouvé tes lunettes !", en: "I've found your glasses!"}
+  - {h: "她穿＿＿新鞋。", opts: ["过", "到", "着"], a: "着", py: "Tā chuānzhe xīn xié.", fr: "Elle porte des chaussures neuves.", en: "She's wearing new shoes."}
+  - {h: "虽然我很累，＿＿很高兴。", opts: ["所以", "因为", "但是"], a: "但是", py: "Suīrán wǒ hěn lèi, dànshì hěn gāoxìng.", fr: "Je suis fatigué, mais très content.", en: "I'm tired but very happy."}
+  - {h: "我等＿＿你一个小时！", opts: ["着", "得", "了"], a: "了", py: "Wǒ děngle nǐ yí ge xiǎoshí!", fr: "Je t'ai attendu une heure !", en: "I waited an hour for you!"}

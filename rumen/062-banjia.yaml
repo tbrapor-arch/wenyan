@@ -1,0 +1,139 @@
+id: 62
+slug: banjia
+title: "搬家"
+title_py: "Bānjiā"
+title_fr: "Le déménagement"
+title_en: "Moving house"
+status: draft
+setting:
+  fr: "Le propriétaire récupère l'appartement. Marc et Zhang Wei déménagent ; Lin Yue dirige les opérations."
+  en: "The landlord wants the flat back. Marc and Zhang Wei are moving; Lin Yue directs operations."
+lines:
+- n: 1
+  who: "林月"
+  h: "卡车十点到！你们把东西都装好了吗？"
+  py: "Kǎchē shí diǎn dào! Nǐmen bǎ dōngxi dōu zhuāng hǎole ma?"
+  fr: "Le camion arrive à dix heures ! Vous avez tout emballé ?"
+  en: "The lorry's coming at ten! Have you packed everything?"
+- n: 2
+  who: "马克"
+  h: "差不多了。我把书放进箱子里了，把垃圾扔出去了。"
+  py: "Chàbùduō le. Wǒ bǎ shū fàng jìn xiāngzi lǐ le, bǎ lājī rēng chūqù le."
+  fr: "Presque. J'ai mis les livres dans les cartons et jeté les ordures."
+  en: "Nearly. I've put the books in boxes and thrown the rubbish out."
+- n: 3
+  who: "林月"
+  h: "张伟，把盘子轻轻地放进去，别打破了！"
+  py: "Zhāng Wěi, bǎ pánzi qīng qīng de fàng jìnqù, bié dǎpò le!"
+  fr: "Zhang Wei, pose doucement les assiettes, ne les casse pas !"
+  en: "Zhang Wei, put the plates in gently, don't break them!"
+- n: 4
+  who: "张伟"
+  h: "放心吧……哎呀！"
+  py: "Fàngxīn ba… āiyā!"
+  fr: "Ne t'inquiète pas… Aïe !"
+  en: "Don't worry… Oops!"
+- n: 5
+  who: "林月"
+  h: "几个？"
+  py: "Jǐ ge?"
+  fr: "Combien ?"
+  en: "How many?"
+- n: 6
+  who: "张伟"
+  h: "才三个。"
+  py: "Cái sān ge."
+  fr: "Seulement trois."
+  en: "Only three."
+- n: 7
+  who: "林月"
+  h: "我来装盘子，你去把沙发搬下楼吧！"
+  py: "Wǒ lái zhuāng pánzi, nǐ qù bǎ shāfā bān xià lóu ba!"
+  fr: "Je m'occupe des assiettes, toi, descends le canapé !"
+  en: "I'll do the plates, you take the sofa downstairs!"
+- n: 8
+  who: "马克"
+  h: "等一下！豆豆呢？谁看见豆豆了？"
+  py: "Děng yíxià! Dòudou ne? Shéi kànjiàn Dòudou le?"
+  fr: "Attendez ! Et Doudou ? Quelqu'un l'a vu ?"
+  en: "Wait! Where's Doudou? Has anyone seen Doudou?"
+- n: 9
+  who: "张伟"
+  h: "刚才它还在箱子旁边……"
+  py: "Gāngcái tā hái zài xiāngzi pángbiān…"
+  fr: "Il était encore à côté des cartons tout à l'heure…"
+  en: "He was next to the boxes just now…"
+- n: 10
+  who: "马克"
+  h: "糟糕！我把它也装进去了吗？"
+  py: "Zāogāo! Wǒ bǎ tā yě zhuāng jìnqùle ma?"
+  fr: "Catastrophe ! Je l'aurais emballé avec ?"
+  en: "Oh no! Did I pack him too?"
+- n: 11
+  who: "林月"
+  h: "快把箱子都打开！"
+  py: "Kuài bǎ xiāngzi dōu dǎkāi!"
+  fr: "Vite, ouvrez tous les cartons !"
+  en: "Quick, open all the boxes!"
+- n: 12
+  who: "马克"
+  h: "二十个箱子，刚装好……"
+  py: "Èr shí ge xiāngzi, gāng zhuāng hǎo…"
+  fr: "Vingt cartons, tout juste fermés…"
+  en: "Twenty boxes, only just packed…"
+- n: 13
+  who: "林月"
+  h: "你们看！它在卡车上呢！它是第一个搬家的！"
+  py: "Nǐmen kàn! Tā zài kǎchē shàng ne! Tā shì dìyī ge bānjiā de!"
+  fr: "Regardez ! Il est dans le camion ! Le premier à avoir déménagé !"
+  en: "Look! He's in the lorry! He's the first to move!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**把** + direction : 把书放**进**箱子里, 把垃圾扔**出去**. Le lieu ou la direction complète le verbe (L39 n.1)."
+  en: "**把** + direction: 把书放**进**箱子里, 把垃圾扔**出去**. The place or direction completes the verb (L39 n.1)."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "Adjectif redoublé + **地** de + verbe : la manière. 轻轻地放 « poser doucement », 慢慢地走. Trois « de » : 的 (nom), 得 (après le verbe), 地 (avant le verbe)."
+  en: "Doubled adjective + **地** de + verb: manner. 轻轻地放 \"put down gently\", 慢慢地走. Three \"de\"s: 的 (noun), 得 (after the verb), 地 (before the verb)."
+- n: 3
+  line: 9
+  topic: vocab
+  fr: "**刚才** « tout à l'heure » est un moment (un nom) ; **刚** « venir de » est un adverbe, juste devant le verbe : 刚装好."
+  en: "**刚才** \"a moment ago\" is a time word; **刚** \"just\" is an adverb, right before the verb: 刚装好."
+- n: 4
+  line: 13
+  topic: grammar
+  fr: "第一个搬家**的** « le premier à déménager » : 的 sans nom derrière (L6 n.4)."
+  en: "第一个搬家**的** \"the first to move\": 的 with no noun after it (L6 n.4)."
+words:
+- {w: "搬家", py: "bānjiā", fr: "déménager", en: "to move house"}
+- {w: "房租", py: "fángzū", fr: "loyer", en: "rent"}
+- {w: "客厅", py: "kètīng", fr: "salon", en: "living room"}
+- {w: "卡车", py: "kǎchē", fr: "camion", en: "lorry"}
+- {w: "装", py: "zhuāng", fr: "charger, mettre dans", en: "to pack, to load"}
+- {w: "扔", py: "rēng", fr: "jeter", en: "to throw away"}
+- {w: "垃圾", py: "lājī", fr: "déchets", en: "rubbish"}
+- {w: "破", py: "pò", fr: "cassé, abîmé", en: "broken, torn"}
+- {w: "盘子", py: "pánzi", fr: "assiette", en: "plate"}
+- {w: "小区", py: "xiǎoqū", fr: "résidence", en: "housing estate"}
+- {w: "乱", py: "luàn", fr: "en désordre", en: "messy"}
+- {w: "差点儿", py: "chàdiǎn'ér", fr: "faillir", en: "nearly"}
+- {w: "差不多", py: "chàbùduō", fr: "à peu près, presque", en: "almost"}
+- {w: "地", py: "de", fr: "(adverbe : -ment)", en: "(adverb: -ly)"}
+- {w: "刚才", py: "gāngcái", fr: "tout à l'heure", en: "just now"}
+- {w: "放心", py: "fàngxīn", fr: "ne pas s'inquiéter", en: "to rest assured"}
+- {w: "打破", py: "dǎpò", fr: "casser", en: "to break"}
+exercise:
+  translate:
+  - {h: "请把垃圾带走。", py: "Qǐng bǎ lājī dài zǒu.", fr: "Emportez vos déchets, s'il vous plaît.", en: "Please take your rubbish with you."}
+  - {h: "他慢慢地把门打开了。", py: "Tā màn màn de bǎ mén dǎkāi le.", fr: "Il a ouvert lentement la porte.", en: "He slowly opened the door."}
+  - {h: "这个小区很安静，房租也不贵。", py: "Zhège xiǎoqū hěn ānjìng, fángzū yě bú guì.", fr: "Cette résidence est calme, et le loyer n'est pas cher.", en: "This estate's quiet and the rent isn't high."}
+  - {h: "我差点儿忘了你的生日！", py: "Wǒ chàdiǎn'ér wàngle nǐ de shēngrì!", fr: "J'ai failli oublier ton anniversaire !", en: "I nearly forgot your birthday!"}
+  choose:
+  - {h: "把桌子搬＿＿客厅去吧。", opts: ["到", "完", "着"], a: "到", py: "Bǎ zhuōzi bān dào kètīng qù ba.", fr: "Porte la table dans le salon.", en: "Move the table to the living room."}
+  - {h: "她高兴＿＿笑了。", opts: ["得", "地", "的"], a: "地", py: "Tā gāoxìng de xiào le.", fr: "Elle a ri joyeusement.", en: "She laughed happily."}
+  - {h: "我＿＿搬家，东西很乱。", opts: ["才能", "刚才了", "刚"], a: "刚", py: "Wǒ gāng bānjiā, dōngxi hěn luàn.", fr: "Je viens de déménager, tout est en désordre.", en: "I've just moved, everything's a mess."}
+  - {h: "把破的盘子＿＿了吧。", opts: ["擦", "装", "扔"], a: "扔", py: "Bǎ pò de pánzi rēngle ba.", fr: "Jette l'assiette cassée.", en: "Throw away the broken plate."}
