@@ -1,0 +1,108 @@
+id: 98
+kind: review
+slug: fuxi-shisi
+title: "复习（十四）"
+title_py: "Fùxí (shísì)"
+title_fr: "Révision 14"
+title_en: "Review 14"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Dernière révision. Mme Li appelle pour savoir où en est le tome deux."
+  en: "No new words. The last review. Ms Li calls to ask about volume two."
+recap:
+- fr: "**Exposer.** 首先…其次…最后 (L94 n.1), 总之 (L94 n.2), 一般来说 (L93 n.2), 每当 (L93 n.1)."
+  en: "**Setting things out.** 首先…其次…最后 (L94 n.1), 总之 (L94 n.2), 一般来说 (L93 n.2), 每当 (L93 n.1)."
+- fr: "**Comparer.** 不如 (L92 n.1), 跟…相比 (L92 n.2), et 比 (L20 n.2)."
+  en: "**Comparing.** 不如 (L92 n.1), 跟…相比 (L92 n.2), and 比 (L20 n.2)."
+- fr: "**Nuancer.** 恐怕 (L96 n.2), 不见得 (L96 n.3), 舍不得 (L96 n.1)."
+  en: "**Shades of feeling.** 恐怕 (L96 n.2), 不见得 (L96 n.3), 舍不得 (L96 n.1)."
+- fr: "**Avant et maintenant.** 本来, 原来 (L97 n.1), 当初 (L97 n.2)."
+  en: "**Then and now.** 本来, 原来 (L97 n.1), 当初 (L97 n.2)."
+- fr: "**Souhaiter.** 祝 (L95 n.1) ; 从…起 (L95 n.3)."
+  en: "**Wishing.** 祝 (L95 n.1); 从…起 (L95 n.3)."
+lines:
+- n: 1
+  who: "李老师"
+  h: "马克，第二册你看完了吗？"
+  py: "Mǎkè, dì èr cè nǐ kàn wánle ma?"
+  fr: "Marc, tu as fini le tome deux ?"
+  en: "Marc, have you finished volume two?"
+- n: 2
+  who: "马克"
+  h: "恐怕……还没有。"
+  py: "Kǒngpà… háiméi yǒu."
+  fr: "Je crains que… pas encore."
+  en: "I'm afraid… not yet."
+- n: 3
+  who: "李老师"
+  h: "看到哪儿了？"
+  py: "Kàn dào nǎr le?"
+  fr: "Tu en es où ?"
+  en: "Where have you got to?"
+- n: 4
+  who: "马克"
+  h: "第一页。"
+  py: "Dìyī yè."
+  fr: "À la première page."
+  en: "Page one."
+- n: 5
+  who: "李老师"
+  h: "马克！当初你每天背三十个词！"
+  py: "Mǎkè! Dāngchū nǐ měitiān bèi sān shí ge cí!"
+  fr: "Marc ! À l'époque, tu apprenais trente mots par jour !"
+  en: "Marc! Back then you learned thirty words a day!"
+- n: 6
+  who: "马克"
+  h: "每当我打开书，豆豆就坐在上面！"
+  py: "Měidāng wǒ dǎkāi shū, Dòudou jiù zuò zài shàngmiàn!"
+  fr: "Chaque fois que j'ouvre le livre, Doudou s'assoit dessus !"
+  en: "Whenever I open the book, Doudou sits on it!"
+- n: 7
+  who: "李老师"
+  h: "不要怪猫。首先，每天看一页；其次，每天写五个句子；最后，每个星期给我打一次电话。"
+  py: "Búyào guài māo. Shǒuxiān, měitiān kàn yí yè; qícì, měitiān xiě wǔ ge jùzi; zuìhòu, měi ge xīngqī gěi wǒ dǎ yí cì diànhuà."
+  fr: "N'accuse pas le chat. D'abord, une page par jour ; ensuite, cinq phrases par jour ; enfin, un appel par semaine."
+  en: "Don't blame the cat. First, a page a day; second, five sentences a day; and lastly, a call to me every week."
+- n: 8
+  who: "马克"
+  h: "好，从今天起！老师，跟以前相比，我的汉语怎么样？"
+  py: "Hǎo, cóng jīntiān qǐ! Lǎoshī, gēn yǐqián xiāngbǐ, wǒ de Hànyǔ zěnmeyàng?"
+  fr: "D'accord, dès aujourd'hui ! Dites, par rapport à avant, comment est mon chinois ?"
+  en: "OK, starting today! Ms Li, compared with before, how's my Chinese?"
+- n: 9
+  who: "李老师"
+  h: "不如以前流利，不过，你现在不说“吻”了。"
+  py: "Bùrú yǐqián liúlì, búguò, nǐ xiànzài bù shuō “wěn” le."
+  fr: "Moins fluide, mais tu ne confonds plus « demander » et « embrasser »."
+  en: "Less fluent, but you've stopped saying \"kiss\"."
+- n: 10
+  who: "马克"
+  h: "哈哈！老师，我想……问您一个问题。"
+  py: "Hāhā! Lǎoshī, wǒ xiǎng… wèn nín yí ge wèntí."
+  fr: "Ha ha ! Madame, je voudrais… vous poser une question."
+  en: "Ha ha! Ms Li, I'd like to… ask you a question."
+- n: 11
+  who: "李老师"
+  h: "四声，对了！问吧。"
+  py: "Sì shēng, duì le! Wèn ba."
+  fr: "Quatrième ton, parfait ! Vas-y."
+  en: "Fourth tone, correct! Go ahead."
+- n: 12
+  who: "马克"
+  h: "有第三册吗？"
+  py: "Yǒu dì sān cè ma?"
+  fr: "Il y a un tome trois ?"
+  en: "Is there a volume three?"
+exercise:
+  translate:
+  - {h: "每当过节的时候，她就想家。", py: "Měidāng guòjié de shíhou, tā jiù xiǎngjiā.", fr: "À chaque fête, elle a le mal du pays.", en: "Whenever there's a festival she gets homesick."}
+  - {h: "原来你也会说汉语！", py: "Yuánlái nǐ yě huì shuō Hànyǔ!", fr: "Mais tu parles chinois, toi aussi !", en: "So you speak Chinese too!"}
+  - {h: "我舍不得离开这个城市。", py: "Wǒ shěbùde líkāi zhège chéngshì.", fr: "J'ai du mal à quitter cette ville.", en: "I hate to leave this city."}
+  - {h: "总之，方法不如坚持重要。", py: "Zǒngzhī, fāng fǎ bùrú jiānchí zhòngyào.", fr: "Bref, la méthode compte moins que la persévérance.", en: "In short, method matters less than perseverance."}
+  - {h: "祝大家身体健康，工作顺利！", py: "Zhù dàjiā shēntǐ jiànkāng, gōngzuò shùn lì!", fr: "Je vous souhaite à tous santé et réussite dans le travail !", en: "I wish you all good health and success at work!"}
+  choose:
+  - {h: "走路＿＿骑车快。", opts: ["不见得", "不然", "不如"], a: "不如", py: "Zǒulù bùrú qíchē kuài.", fr: "La marche est moins rapide que le vélo.", en: "Walking isn't as fast as cycling."}
+  - {h: "考试很难，＿＿他通不过。", opts: ["祝福", "恐怕", "舍得"], a: "恐怕", py: "Kǎoshì hěn nán, kǒngpà tā tōng búguò.", fr: "L'examen est difficile, je crains qu'il ne le réussisse pas.", en: "The exam's hard, I'm afraid he won't pass."}
+  - {h: "她＿＿是医生，后来当了作家。", opts: ["本来", "原来吗", "当"], a: "本来", py: "Tā běnlái shì yīshēng, hòulái dāngle zuòjiā.", fr: "Elle était médecin à l'origine, puis est devenue écrivain.", en: "She was originally a doctor, then became a writer."}
+  - {h: "从下个月＿＿，票要贵一点儿。", opts: ["来", "起", "过"], a: "起", py: "Cóng xiàgèyuè qǐ, piào yào guì yìdiǎnr.", fr: "À partir du mois prochain, les billets seront un peu plus chers.", en: "From next month tickets will cost a bit more."}
+  - {h: "便宜的＿＿不好。", opts: ["舍不得", "不见得", "恐怕"], a: "不见得", py: "Piányi de bújiànde bù hǎo.", fr: "Ce qui est bon marché n'est pas forcément mauvais.", en: "Cheap isn't necessarily bad."}

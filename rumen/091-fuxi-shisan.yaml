@@ -1,0 +1,100 @@
+id: 91
+kind: review
+slug: fuxi-shisan
+title: "复习（十三）"
+title_py: "Fùxí (shísān)"
+title_fr: "Révision 13"
+title_en: "Review 13"
+status: draft
+setting:
+  fr: "Pas de mot nouveau. Marc et Lin Yue font la liste de ce qu'ils emporteront."
+  en: "No new words. Marc and Lin Yue list what to take with them."
+recap:
+- fr: "**Soit… soit.** 不是…就是 (L87 n.1), 要么…要么 (L87 n.2)."
+  en: "**Either… or.** 不是…就是 (L87 n.1), 要么…要么 (L87 n.2)."
+- fr: "**Avoir beau.** 再…也 (L90 n.1). Enfin : 总算, 终于 (L90 n.2). Surtout : 千万 (L90 n.3)."
+  en: "**However.** 再…也 (L90 n.1). At last: 总算, 终于 (L90 n.2). Whatever you do: 千万 (L90 n.3)."
+- fr: "**Reprocher, excuser, se réjouir.** 动不动 (L88 n.1), 难免 (L88 n.2), 好在 (L88 n.3)."
+  en: "**Blaming, excusing, being glad.** 动不动 (L88 n.1), 难免 (L88 n.2), 好在 (L88 n.3)."
+- fr: "**Mots de l'écrit.** 之一 (L85 n.1), 所 (L85 n.2), 以及 (L85 n.3), 而 (L89 n.1), 此, 其 (L89 n.2)."
+  en: "**Written words.** 之一 (L85 n.1), 所 (L85 n.2), 以及 (L85 n.3), 而 (L89 n.1), 此, 其 (L89 n.2)."
+lines:
+- n: 1
+  who: "林月"
+  h: "飞机上每人只能带二十三公斤。你的箱子里是什么？"
+  py: "Fēijī shàng měi rén zhǐ néng dài èr shí sān gōngjīn. Nǐ de xiāngzi lǐ shì shénme?"
+  fr: "Dans l'avion, c'est vingt-trois kilos par personne. Il y a quoi dans ta valise ?"
+  en: "It's twenty-three kilos each on the plane. What's in your suitcase?"
+- n: 2
+  who: "马克"
+  h: "不是书，就是茶叶。"
+  py: "Bú shì shū, jiùshì cháyè."
+  fr: "Des livres ou du thé, rien d'autre."
+  en: "Books or tea, nothing else."
+- n: 3
+  who: "林月"
+  h: "太重了！要么带书，要么带茶叶。"
+  py: "Tài zhòng le! Yàome dài shū, yàome dài cháyè."
+  fr: "Trop lourd ! Soit les livres, soit le thé."
+  en: "Too heavy! Either the books or the tea."
+- n: 4
+  who: "马克"
+  h: "再重也要带！这是李老师送我的词典。"
+  py: "Zài zhòng yě yào dài! Zhè shì Lǐ lǎoshī sòng wǒ de cídiǎn."
+  fr: "Si lourd que ce soit, je l'emporte ! C'est le dictionnaire que Mme Li m'a offert."
+  en: "However heavy, I'm taking it! It's the dictionary Ms Li gave me."
+- n: 5
+  who: "林月"
+  h: "好吧。这个呢？一个碗？"
+  py: "Hǎo ba. Zhège ne? Yí ge wǎn?"
+  fr: "Bon. Et ça ? Un bol ?"
+  en: "All right. And this? A bowl?"
+- n: 6
+  who: "马克"
+  h: "这是我在西安用过的碗，是我最难忘的东西之一。"
+  py: "Zhè shì wǒ zài Xī'ān yòngguo de wǎn, shì wǒ zuì nánwàng de dōngxi zhīyī."
+  fr: "C'est mon bol de Xi'an, un de mes souvenirs les plus chers."
+  en: "It's the bowl I used in Xi'an, one of my most unforgettable things."
+- n: 7
+  who: "林月"
+  h: "马克，你动不动就说“难忘”。我们什么都带不了了！"
+  py: "Mǎkè, nǐ dòngbúdòng jiù shuō “nánwàng”. Wǒmen shénmedōu dài bùle le!"
+  fr: "Marc, tu dis « inoubliable » à tout propos. On ne pourra plus rien emporter !"
+  en: "Marc, you say \"unforgettable\" at every turn. We won't be able to take anything!"
+- n: 8
+  who: "马克"
+  h: "好在我们有两个箱子。"
+  py: "Hǎozài wǒmen yǒu liǎng ge xiāngzi."
+  fr: "Heureusement qu'on a deux valises."
+  en: "Luckily we've got two suitcases."
+- n: 9
+  who: "林月"
+  h: "第二个箱子是豆豆的！它的东西比我们的还多！"
+  py: "Dì èr ge xiāngzi shì Dòudou de! Tā de dōngxi bǐ wǒmen de hái duō!"
+  fr: "La deuxième, c'est celle de Doudou ! Il a plus d'affaires que nous !"
+  en: "The second one's Doudou's! He's got more stuff than we have!"
+- n: 10
+  who: "马克"
+  h: "总算明白了！它的玩具沙发也在里面吧？"
+  py: "Zǒngsuàn míngbai le! Tā de wánjù shāfā yě zài lǐmiàn ba?"
+  fr: "Je comprends enfin ! Son canapé y est aussi, non ?"
+  en: "Now I get it! His toy sofa's in there too, isn't it?"
+- n: 11
+  who: "林月"
+  h: "当然！千万别忘了那个！"
+  py: "Dāngrán! Qiānwàn bié wàngle nàge!"
+  fr: "Évidemment ! Surtout, ne l'oublions pas !"
+  en: "Of course! Whatever we do, we mustn't forget that!"
+exercise:
+  translate:
+  - {h: "他不是在书店，就是在茶馆。", py: "Tā bú shì zài shūdiàn, jiùshì zài chá guǎn.", fr: "Il est soit à la librairie, soit à la maison de thé.", en: "He's either at the bookshop or at the teahouse."}
+  - {h: "第一次搬家，难免会忘东西。", py: "Dìyī cì bānjiā, nánmiǎn huì wàng dōngxi.", fr: "Au premier déménagement, on oublie forcément des choses.", en: "The first time you move, you're bound to forget something."}
+  - {h: "这是北京最有名的茶馆之一。", py: "Zhè shì Běijīng zuì yǒumíng de chá guǎn zhīyī.", fr: "C'est l'une des plus célèbres maisons de thé de Pékin.", en: "It's one of Beijing's most famous teahouses."}
+  - {h: "你再生气也没用。", py: "Nǐ zài shēngqì yě méiyòng.", fr: "Tu auras beau te fâcher, ça ne servira à rien.", en: "However angry you get, it won't help."}
+  - {h: "作业总算写完了！", py: "Zuòyè zǒngsuàn xiě wán le!", fr: "Les devoirs sont enfin finis !", en: "The homework's done at last!"}
+  choose:
+  - {h: "要么你做饭，＿＿我们叫外卖。", opts: ["要么", "而是", "就是"], a: "要么", py: "Yàome nǐ zuòfàn, yàome wǒmen jiào wàimài.", fr: "Soit tu cuisines, soit on commande.", en: "Either you cook or we order in."}
+  - {h: "＿＿别把护照丢了！", opts: ["千万", "总算", "难免"], a: "千万", py: "Qiānwàn bié bǎ hùzhào diū le!", fr: "Surtout, ne perds pas ton passeport !", en: "Whatever you do, don't lose your passport!"}
+  - {h: "他的字大＿＿清楚。", opts: ["之", "其", "而"], a: "而", py: "Tā de zì dà ér qīngchu.", fr: "Son écriture est grande et claire.", en: "His writing is large and clear."}
+  - {h: "妹妹＿＿就哭。", opts: ["好在", "终于", "动不动"], a: "动不动", py: "Mèimei dòngbúdòng jiù kū.", fr: "Ma petite sœur pleure pour un rien.", en: "My little sister cries at the drop of a hat."}
+  - {h: "我要介绍一下我＿＿认识的人。", opts: ["此", "其", "所"], a: "所", py: "Wǒ yào jièshào yíxià wǒ suǒ rènshi de rén.", fr: "Je vais présenter les gens que je connais.", en: "I'll introduce the people I know."}

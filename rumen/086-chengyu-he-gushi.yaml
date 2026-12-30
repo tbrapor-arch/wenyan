@@ -1,0 +1,138 @@
+id: 86
+slug: chengyu-he-gushi
+title: "成语和故事"
+title_py: "Chéngyǔ hé gùshi"
+title_fr: "Les chengyu et leurs histoires"
+title_en: "Chengyu and their stories"
+status: draft
+setting:
+  fr: "Mme Li a donné dix 成语 à apprendre. Marc en a fait une rédaction. Elle la lit à voix haute."
+  en: "Ms Li set ten 成语 to learn. Marc wrote a composition with them. She reads it aloud."
+lines:
+- n: 1
+  who: "李老师"
+  h: "“我的老师像老虎一样马马虎虎。”"
+  py: "“Wǒ de lǎoshī xiàng lǎohǔ yí yàng mǎmǎhǔhǔ.”"
+  fr: "« Mon professeur est négligent comme un tigre. »"
+  en: "\"My teacher is as careless as a tiger.\""
+- n: 2
+  who: "马克"
+  h: "因为“马马虎虎”里有老虎！"
+  py: "Yīnwèi “mǎmǎhǔhǔ” lǐ yǒu lǎohǔ!"
+  fr: "Parce qu'il y a un tigre dans 马马虎虎 !"
+  en: "Because there's a tiger in 马马虎虎!"
+- n: 3
+  who: "李老师"
+  h: "“马马虎虎”的意思是不认真！我不认真吗？"
+  py: "“Mǎmǎhǔhǔ” de yìsi shì bú rèn zhēn! Wǒ bú rèn zhēn ma?"
+  fr: "Ça veut dire « pas sérieux » ! Je ne suis pas sérieuse ?"
+  en: "It means \"not careful\"! Am I not careful?"
+- n: 4
+  who: "马克"
+  h: "哦！我想说您很厉害……"
+  py: "Ò! Wǒ xiǎng shuō nín hěn lìhai…"
+  fr: "Oh ! Je voulais dire que vous êtes redoutable…"
+  en: "Oh! I meant that you're formidable…"
+- n: 5
+  who: "李老师"
+  h: "下面：“每天早上，我在公交车站守株待兔。”"
+  py: "Xiàmiàn: “měitiān zǎoshang, wǒ zài gōngjiāochē zhàn shǒuzhūdàitù.”"
+  fr: "Ensuite : « Chaque matin, à l'arrêt de bus, j'attends le lapin près de la souche. »"
+  en: "Next: \"Every morning at the bus stop I guard the stump and wait for a rabbit.\""
+- n: 6
+  who: "马克"
+  h: "这个没错！我等车，车不来！"
+  py: "Zhège méicuò! Wǒ děng chē, chē bù lái!"
+  fr: "Celui-là est juste ! J'attends le bus, il ne vient pas !"
+  en: "That one's right! I wait for the bus and it doesn't come!"
+- n: 7
+  who: "李老师"
+  h: "其实……有一点儿道理。“守株待兔”来自一个古代的故事：一个农民看见兔子撞在树上死了，就天天坐在那儿等兔子。"
+  py: "Qíshí… yǒu yìdiǎnr dàoli. “Shǒuzhūdàitù” láizì yí ge gǔdài de gùshi: yí ge nóngmín kànjiàn tùzi zhuàng zài shù shàng sǐ le, jiù tiāntiān zuò zài nàr děng tùzi."
+  fr: "En fait… ce n'est pas faux. Cela vient d'une histoire ancienne : un paysan vit un lapin mourir en heurtant un arbre, et chaque jour il s'assit là pour en attendre d'autres."
+  en: "Actually… you have a point. It comes from an ancient story: a farmer saw a rabbit run into a tree and die, so he sat there every day waiting for more."
+- n: 8
+  who: "马克"
+  h: "他等到了吗？"
+  py: "Tā děng dàole ma?"
+  fr: "Il en a eu d'autres ?"
+  en: "Did he get any?"
+- n: 9
+  who: "李老师"
+  h: "当然没有！"
+  py: "Dāngrán méiyǒu!"
+  fr: "Bien sûr que non !"
+  en: "Of course not!"
+- n: 10
+  who: "马克"
+  h: "公交车也没有！"
+  py: "Gōngjiāochē yě méiyǒu!"
+  fr: "Mon bus non plus !"
+  en: "Neither did I get a bus!"
+- n: 11
+  who: "李老师"
+  h: "最后一句：“老师给我讲语法，就是对牛弹琴。”"
+  py: "Zuìhòu yí jù: “lǎoshī gěi wǒ jiǎng yǔfǎ, jiù shì duìniútánqín.”"
+  fr: "Dernière phrase : « Le professeur m'explique la grammaire : elle joue de la cithare devant un bœuf. »"
+  en: "Last sentence: \"When my teacher explains grammar to me, she's playing the zither to an ox.\""
+- n: 12
+  who: "马克"
+  h: "错了吗？"
+  py: "Cuòle ma?"
+  fr: "C'est faux ?"
+  en: "Is it wrong?"
+- n: 13
+  who: "李老师"
+  h: "没错。你就是那头牛！一百分！"
+  py: "Méicuò. Nǐ jiù shì nà tóu niú! Yì bǎi fēn!"
+  fr: "Non, c'est juste. Le bœuf, c'est toi ! Cent sur cent !"
+  en: "No, it's right. You're the ox! Full marks!"
+notes:
+- n: 1
+  line: 2
+  topic: vocab
+  fr: "**成语** chéngyǔ : expression figée, presque toujours de quatre caractères, souvent tirée d'une histoire ancienne. L'onglet 成語 de l'application en présente deux cents."
+  en: "**成语** chéngyǔ: a set phrase, almost always of four characters, often from an ancient story. The 成語 tab of this app has two hundred."
+- n: 2
+  line: 1
+  topic: vocab
+  fr: "马马虎虎 : seul sens courant, « couci-couça » ou « négligent ». Ni cheval ni tigre en réalité : ce sont des sons."
+  en: "马马虎虎: it only means \"so-so\" or \"careless\". No real horse or tiger: they are just sounds."
+- n: 3
+  line: 7
+  topic: culture
+  fr: "守株待兔 vient du 韩非子, IIIe siècle avant notre ère. Vous pouvez lire le texte d'origine : 文言 leçon 1."
+  en: "守株待兔 comes from the 韩非子, 3rd century BC. You can read the original text: 文言 lesson 1."
+- n: 4
+  line: 7
+  topic: grammar
+  fr: "…死了，**就**天天坐在那儿 : dans un récit, 就 enchaîne la suite (L18 n.6)."
+  en: "…死了，**就**天天坐在那儿: in a story 就 brings on what happened next (L18 n.6)."
+words:
+- {w: "成语", py: "chéngyǔ", fr: "expression en quatre caractères", en: "four-character idiom"}
+- {w: "马马虎虎", py: "mǎmǎhǔhǔ", fr: "couci-couça, négligemment", en: "so-so, careless"}
+- {w: "自相矛盾", py: "zìxiāngmáodùn", fr: "se contredire", en: "to contradict oneself"}
+- {w: "画蛇添足", py: "huàshétiānzú", fr: "en faire trop", en: "to overdo it"}
+- {w: "守株待兔", py: "shǒuzhūdàitù", fr: "attendre sans rien faire", en: "to wait idly for luck"}
+- {w: "对牛弹琴", py: "duìniútánqín", fr: "parler à un sourd", en: "to talk over someone's head"}
+- {w: "作文", py: "zuòwén", fr: "rédaction", en: "composition"}
+- {w: "农民", py: "nóngmín", fr: "paysan", en: "farmer"}
+- {w: "兔子", py: "tùzi", fr: "lapin", en: "rabbit"}
+- {w: "撞", py: "zhuàng", fr: "heurter", en: "to bump into"}
+- {w: "来自", py: "láizì", fr: "venir de", en: "to come from"}
+- {w: "其实", py: "qíshí", fr: "en fait", en: "actually"}
+- {w: "道理", py: "dàoli", fr: "raison, logique", en: "sense, reason"}
+- {w: "老虎", py: "lǎohǔ", fr: "tigre", en: "tiger"}
+- {w: "天天", py: "tiāntiān", fr: "tous les jours", en: "every day"}
+- {w: "篇", py: "piān", fr: "(classificateur des textes)", en: "(measure word for texts)"}
+exercise:
+  translate:
+  - {h: "你的汉语怎么样？ — 马马虎虎。", py: "Nǐ de Hànyǔ zěnmeyàng? — Mǎmǎhǔhǔ.", fr: "Comment est ton chinois ? — Couci-couça.", en: "How's your Chinese? — So-so."}
+  - {h: "别画蛇添足了，这样就很好。", py: "Bié huàshétiānzú le, zhèyàng jiù hěn hǎo.", fr: "N'en rajoute pas, c'est très bien comme ça.", en: "Don't overdo it, it's fine as it is."}
+  - {h: "他昨天说喜欢，今天说讨厌，真是自相矛盾！", py: "Tā zuótiān shuō xǐhuan, jīntiān shuō tǎoyàn, zhēn shì zìxiāngmáodùn!", fr: "Hier il disait aimer, aujourd'hui détester : il se contredit !", en: "Yesterday he liked it, today he hates it. What a contradiction!"}
+  - {h: "请帮我改一下这篇作文。", py: "Qǐng bāng wǒ gǎi yíxià zhè piān zuòwén.", fr: "Corrige-moi cette rédaction, s'il te plaît.", en: "Please correct this composition for me."}
+  choose:
+  - {h: "他做什么都＿＿，经理很生气。", opts: ["马马虎虎", "画蛇添足", "一路平安"], a: "马马虎虎", py: "Tā zuò shénmedōu mǎmǎhǔhǔ, jīnglǐ hěn shēngqì.", fr: "Il bâcle tout, le directeur est furieux.", en: "He's careless in everything, and the manager's furious."}
+  - {h: "给他讲音乐是＿＿。", opts: ["守株待兔", "对牛弹琴", "一路平安"], a: "对牛弹琴", py: "Gěi tā jiǎng yīnyuè shì duìniútánqín.", fr: "Lui parler de musique, c'est parler à un mur.", en: "Talking to him about music is a waste of breath."}
+  - {h: "找工作不能＿＿，要自己努力！", opts: ["守株待兔", "马马虎虎地", "自相矛盾"], a: "守株待兔", py: "Zhǎo gōngzuò bù néng shǒuzhūdàitù, yào zìjǐ nǔlì!", fr: "On ne trouve pas de travail en attendant que ça tombe, il faut se bouger !", en: "You can't just wait for a job to fall in your lap!"}
+  - {h: "这个成语＿＿一个古代故事。", opts: ["来自", "以来", "来到"], a: "来自", py: "Zhège chéngyǔ láizì yí ge gǔdài gùshi.", fr: "Cette expression vient d'une histoire ancienne.", en: "This idiom comes from an ancient story."}

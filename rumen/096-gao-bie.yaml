@@ -1,0 +1,133 @@
+id: 96
+slug: gao-bie
+title: "告别"
+title_py: "Gào bié"
+title_fr: "Les adieux"
+title_en: "Saying goodbye"
+status: draft
+setting:
+  fr: "Aéroport de Pékin, hall des départs. Tout le monde est là, comme au premier jour."
+  en: "Beijing airport, departures. Everyone's here, just like the first day."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克，东西都带了吗？护照呢？"
+  py: "Mǎkè, dōngxi dōu dàile ma? Hùzhào ne?"
+  fr: "Marc, tu as tout ? Ton passeport ?"
+  en: "Marc, have you got everything? Your passport?"
+- n: 2
+  who: "马克"
+  h: "带了！这次没忘在桌子上。"
+  py: "Dài le! Zhè cì méi wàng zài zhuōzi shàng."
+  fr: "Oui ! Cette fois, je ne l'ai pas oublié sur la table."
+  en: "Yes! I didn't leave it on the table this time."
+- n: 3
+  who: "小雨"
+  h: "我真舍不得你们走。"
+  py: "Wǒ zhēn shěbùde nǐmen zǒu."
+  fr: "Ça me fait mal au cœur de vous voir partir."
+  en: "I really hate to see you go."
+- n: 4
+  who: "马克"
+  h: "我也舍不得。恐怕我一上飞机就会哭。"
+  py: "Wǒ yě shěbùde. Kǒngpà wǒ yí shàng fēijī jiù huì kū."
+  fr: "Moi aussi, j'ai du mal. J'ai peur de pleurer dès que je serai dans l'avion."
+  en: "I hate to leave too. I'm afraid I'll cry as soon as I'm on the plane."
+- n: 5
+  who: "李老师"
+  h: "不见得！你会一上飞机就睡着。"
+  py: "Bújiànde! Nǐ huì yí shàng fēijī jiù shuìzháo."
+  fr: "Pas sûr ! Tu t'endormiras à peine assis."
+  en: "Not necessarily! You'll fall asleep as soon as you sit down."
+- n: 6
+  who: "马克"
+  h: "哈哈！李老师，您太了解我了！谢谢您教我汉语。"
+  py: "Hāhā! Lǐ lǎoshī, nín tài liǎojiě wǒ le! Xièxie nín jiāo wǒ Hànyǔ."
+  fr: "Ha ha ! Vous me connaissez trop bien, Madame Li ! Merci de m'avoir appris le chinois."
+  en: "Ha ha! You know me too well, Ms Li! Thank you for teaching me Chinese."
+- n: 7
+  who: "李老师"
+  h: "你是我最……有意思的学生。这是给你的礼物。"
+  py: "Nǐ shì wǒ zuì… yǒuyìsi de xuésheng. Zhè shì gěi nǐ de lǐwù."
+  fr: "Tu es mon élève le plus… amusant. Voici un cadeau pour toi."
+  en: "You're my most… interesting student. Here's a present for you."
+- n: 8
+  who: "马克"
+  h: "一本语法书！"
+  py: "Yì běn yǔfǎ shū!"
+  fr: "Un livre de grammaire !"
+  en: "A grammar book!"
+- n: 9
+  who: "李老师"
+  h: "对，第二册！"
+  py: "Duì, dì èr cè!"
+  fr: "Oui, le tome deux !"
+  en: "Yes, volume two!"
+- n: 10
+  who: "林月"
+  h: "登机时间到了。我们得走了。"
+  py: "Dēngjī shíjiān dào le. Wǒmen děi zǒu le."
+  fr: "C'est l'heure d'embarquer. Il faut y aller."
+  en: "It's time to board. We have to go."
+- n: 11
+  who: "小雨"
+  h: "小雨不哭……是沙子进了眼睛！"
+  py: "Xiǎoyǔ bù kū… shì shāzi jìnle yǎnjing!"
+  fr: "Xiaoyu ne pleure pas… c'est du sable dans l'œil !"
+  en: "Xiaoyu isn't crying… it's sand in my eye!"
+- n: 12
+  who: "马克"
+  h: "机场里没有沙子！"
+  py: "Jīchǎng lǐ méiyǒu shāzi!"
+  fr: "Il n'y a pas de sable dans un aéroport !"
+  en: "There's no sand in an airport!"
+- n: 13
+  who: "小雨"
+  h: "你别管！保重！到了给我们打电话！"
+  py: "Nǐ biéguǎn! Bǎozhòng! Dàole gěi wǒmen dǎ diànhuà!"
+  fr: "Ne t'occupe pas de ça ! Prenez soin de vous ! Appelez en arrivant !"
+  en: "Never you mind! Take care! Call us when you get there!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**舍不得** shěbude « ne pas se résoudre à quitter, à dépenser, à jeter » : + personne, + verbe. Contraire : 舍得."
+  en: "**舍不得** shěbude \"can't bear to part with, spend, throw away\": + person or + verb. Opposite: 舍得."
+- n: 2
+  line: 4
+  topic: grammar
+  fr: "**恐怕** kǒngpà « je crains que » : on prévoit quelque chose de désagréable. Sujet : toujours « moi », sous-entendu."
+  en: "**恐怕** kǒngpà \"I'm afraid that\": you expect something unwelcome. The one who fears is always \"I\", unspoken."
+- n: 3
+  line: 5
+  topic: grammar
+  fr: "**不见得** « ce n'est pas dit, pas forcément » : pour contredire en douceur."
+  en: "**不见得** \"not necessarily\": a gentle contradiction."
+- n: 4
+  line: 10
+  topic: pron
+  fr: "**得** se lit **děi** quand il veut dire « devoir » : 我得走了. Troisième lecture, après de (唱得好) et dé (得到)."
+  en: "**得** is read **děi** when it means \"must\": 我得走了. A third reading, after de (唱得好) and dé (得到)."
+words:
+- {w: "舍不得", py: "shěbùde", fr: "avoir du mal à quitter", en: "to hate to leave"}
+- {w: "恐怕", py: "kǒngpà", fr: "je crains que", en: "I'm afraid that"}
+- {w: "不见得", py: "bújiànde", fr: "pas forcément", en: "not necessarily"}
+- {w: "登机", py: "dēngjī", fr: "embarquer", en: "to board"}
+- {w: "超重", py: "chāozhòng", fr: "en excès de poids", en: "overweight"}
+- {w: "沙子", py: "shāzi", fr: "sable", en: "sand"}
+- {w: "保重", py: "bǎozhòng", fr: "prends soin de toi", en: "take care"}
+- {w: "随时", py: "suíshí", fr: "à tout moment", en: "any time"}
+- {w: "册", py: "cè", fr: "tome", en: "volume"}
+- {w: "别管", py: "biéguǎn", fr: "ne t'occupe pas de ça", en: "never mind"}
+- {w: "进", py: "jìn", fr: "entrer", en: "to enter"}
+exercise:
+  translate:
+  - {h: "这些书我舍不得扔。", py: "Zhèxiē shū wǒ shěbùde rēng.", fr: "Je n'arrive pas à me résoudre à jeter ces livres.", en: "I can't bear to throw these books away."}
+  - {h: "恐怕今天要下雨，带把伞吧。", py: "Kǒngpà jīntiān yào xiàyǔ, dài bǎ sǎn ba.", fr: "J'ai peur qu'il pleuve, prends un parapluie.", en: "I'm afraid it'll rain today, take an umbrella."}
+  - {h: "贵的不见得好。", py: "Guì de bújiànde hǎo.", fr: "Ce qui est cher n'est pas forcément bon.", en: "Expensive isn't necessarily good."}
+  - {h: "你可以随时跟我联系。", py: "Nǐ kěyǐ suíshí gēn wǒ liánxì.", fr: "Tu peux me joindre à tout moment.", en: "You can contact me any time."}
+  choose:
+  - {h: "太晚了，＿＿没有地铁了。", opts: ["舍不得", "恐怕", "不见得"], a: "恐怕", py: "Tài wǎn le, kǒngpà méiyǒu dìtiě le.", fr: "Il est tard, je crains qu'il n'y ait plus de métro.", en: "It's late, I'm afraid the metro's stopped."}
+  - {h: "他有钱，可是＿＿快乐。", opts: ["不见得", "难道", "恐怕是"], a: "不见得", py: "Tā yǒu qián, kěshì bújiànde kuàilè.", fr: "Il a de l'argent, mais il n'est pas forcément heureux.", en: "He's rich, but not necessarily happy."}
+  - {h: "孩子要上大学了，妈妈很＿＿。", opts: ["舍不得", "不见得", "恐怕"], a: "舍不得", py: "Háizi yào shàng dàxué le, māma hěn shěbùde.", fr: "L'enfant part à l'université, sa mère a le cœur gros.", en: "The child's off to university, and mum finds it hard to let go."}
+  - {h: "你的箱子＿＿了，三十公斤！", opts: ["超重", "登机", "保重"], a: "超重", py: "Nǐ de xiāngzi chāozhòng le, sān shí gōngjīn!", fr: "Ta valise est trop lourde, trente kilos !", en: "Your suitcase is overweight, thirty kilos!"}

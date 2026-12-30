@@ -1,0 +1,157 @@
+id: 89
+slug: xie-yi-feng-xin
+title: "写一封信"
+title_py: "Xiě yì fēng xìn"
+title_fr: "Écrire une lettre"
+title_en: "Writing a letter"
+status: draft
+setting:
+  fr: "Marc écrit à Mme Li pour la remercier. Lin Yue relit sa lettre, stylo rouge en main."
+  en: "Marc writes to thank Ms Li. Lin Yue goes over his letter, red pen in hand."
+lines:
+- n: 1
+  who: "林月"
+  h: "我看看你给李老师写的信。“嘿，李老师！” ……不行！"
+  py: "Wǒ kàn kàn nǐ gěi Lǐ lǎoshī xiě de xìn. “Hēi, Lǐ lǎoshī!” … Bùxíng!"
+  fr: "Voyons ta lettre à Mme Li. « Salut, Madame Li ! »… Impossible !"
+  en: "Let me see your letter to Ms Li. \"Hey, Ms Li!\" …No way!"
+- n: 2
+  who: "马克"
+  h: "为什么？"
+  py: "Wèishénme?"
+  fr: "Pourquoi ?"
+  en: "Why?"
+- n: 3
+  who: "林月"
+  h: "写信跟说话不一样。开头应该写：“尊敬的李老师：您好！”"
+  py: "Xiěxìn gēn shuōhuà bùyíyàng. Kāitóu yīnggāi xiě: “zūnjìng de Lǐ lǎoshī: nín hǎo!”"
+  fr: "On n'écrit pas comme on parle. Il faut commencer par : « Respectée Madame Li, bonjour ! »"
+  en: "Writing isn't like speaking. You should begin: \"Respected Ms Li, hello!\""
+- n: 4
+  who: "马克"
+  h: "好。然后：“这一年，我学了好多东西。”"
+  py: "Hǎo. Ránhòu: “zhè yì nián, wǒ xuéle hǎo duō dōngxi.”"
+  fr: "Bien. Ensuite : « Cette année, j'ai appris plein de trucs. »"
+  en: "OK. Then: \"This year I've learned loads of stuff.\""
+- n: 5
+  who: "林月"
+  h: "改成：“一年来，我收获很大。”"
+  py: "Gǎichéng: “yìniánlái, wǒ shōuhuò hěn dà.”"
+  fr: "Remplace par : « Depuis un an, j'ai beaucoup acquis. »"
+  en: "Change it to: \"Over the past year I have gained much.\""
+- n: 6
+  who: "马克"
+  h: "“您很严格，可是很可爱。”"
+  py: "“Nín hěn yángé, kěshì hěn kě'ài.”"
+  fr: "« Vous êtes sévère, mais adorable. »"
+  en: "\"You're strict, but cute.\""
+- n: 7
+  who: "林月"
+  h: "“严格而耐心。”"
+  py: "“Yángé ér nàixīn.”"
+  fr: "« Exigeante et patiente. »"
+  en: "\"Strict yet patient.\""
+- n: 8
+  who: "马克"
+  h: "“而”？这是文言吧！"
+  py: "“Ér”? Zhè shì wényán ba!"
+  fr: "而 ? Mais c'est du chinois classique !"
+  en: "而? That's Classical Chinese!"
+- n: 9
+  who: "林月"
+  h: "对，写正式的信，常用“此”、“其”、“而”。"
+  py: "Duì, xiě zhèngshì de xìn, cháng yòng “cǐ”, “qí”, “ér”."
+  fr: "Oui, dans une lettre soignée on emploie souvent 此, 其, 而."
+  en: "Yes, formal letters often use 此, 其 and 而."
+- n: 10
+  who: "马克"
+  h: "那结尾写什么？“再见”？"
+  py: "Nà jiéwěi xiě shénme? “Zàijiàn”?"
+  fr: "Et à la fin ? « Au revoir » ?"
+  en: "And at the end? \"Bye\"?"
+- n: 11
+  who: "林月"
+  h: "写“此致，敬礼”。"
+  py: "Xiě “cǐzhì, jìnglǐ”."
+  fr: "Écris « avec mes salutations respectueuses »."
+  en: "Write \"yours respectfully\"."
+- n: 12
+  who: "马克"
+  h: "敬礼？像警察一样？"
+  py: "Jìnglǐ? Xiàng jǐngchá yí yàng?"
+  fr: "Un salut ? Comme les policiers ?"
+  en: "A salute? Like a policeman?"
+- n: 13
+  who: "林月"
+  h: "哈哈！最后写：“您的学生马克”。"
+  py: "Hāhā! Zuìhòu xiě: “nín de xuésheng Mǎkè”."
+  fr: "Ha ha ! Et pour finir : « Votre élève, Marc »."
+  en: "Ha ha! And at the very end: \"Your student, Marc\"."
+- n: 14
+  who: "马克"
+  h: "我可以画一匹马吗？"
+  py: "Wǒ kěyǐ huà yì pǐ mǎ ma?"
+  fr: "Je peux dessiner un cheval ?"
+  en: "Can I draw a horse?"
+notes:
+- n: 1
+  line: 7
+  topic: grammar
+  fr: "**而** ér relie deux adjectifs à l'écrit : 严格而耐心 « sévère et (pourtant) patient ». Il peut unir ou opposer. À voir à l'œuvre dès la leçon 1 de l'onglet 文言."
+  en: "**而** ér joins two adjectives in writing: 严格而耐心 \"strict yet patient\". It can add or contrast. See it at work from lesson 1 of the 文言 tab."
+- n: 2
+  line: 9
+  topic: vocab
+  fr: "L'écrit garde des mots classiques : **此** cǐ = 这 (此事, 因此), **其** qí = 他的 / 它的 (其中, 其他), **之** (L85 n.1), **以** (L80 n.1)."
+  en: "Writing keeps classical words: **此** cǐ = 这 (此事, 因此), **其** qí = 他的 / 它的 (其中, 其他), **之** (L85 n.1), **以** (L80 n.1)."
+- n: 3
+  line: 11
+  topic: culture
+  fr: "此致敬礼 : formule fixe, sur deux lignes, avec 敬礼 au début de la seconde. Au téléphone ou sur WeChat, personne ne l'emploie."
+  en: "此致敬礼: a fixed formula, on two lines, with 敬礼 starting the second. Nobody uses it on WeChat."
+- n: 4
+  line: 5
+  topic: grammar
+  fr: "改**成** : verbe + 成 « (transformer) en » : 翻译成法语, 写成, 变成."
+  en: "改**成**: verb + 成 \"into\": 翻译成法语, 写成, 变成."
+- n: 5
+  line: 5
+  topic: grammar
+  fr: "一年**来** « depuis un an, au cours de l'année » : durée + 来, style écrit."
+  en: "一年**来** \"over the past year\": duration + 来, written style."
+words:
+- {w: "此", py: "cǐ", fr: "ceci (écrit)", en: "this (written)"}
+- {w: "其", py: "qí", fr: "son, leur (écrit)", en: "its, their (written)"}
+- {w: "而", py: "ér", fr: "et, mais (écrit)", en: "and, but (written)"}
+- {w: "尊敬", py: "zūnjìng", fr: "respecté", en: "respected"}
+- {w: "一年来", py: "yìniánlái", fr: "depuis un an", en: "over the past year"}
+- {w: "耐心", py: "nàixīn", fr: "patience", en: "patience"}
+- {w: "严格", py: "yángé", fr: "sévère", en: "strict"}
+- {w: "收获", py: "shōuhuò", fr: "récolte, acquis", en: "gain"}
+- {w: "敬礼", py: "jìnglǐ", fr: "salutations respectueuses", en: "yours respectfully"}
+- {w: "此致", py: "cǐzhì", fr: "(formule finale)", en: "(closing formula)"}
+- {w: "邮局", py: "yóujú", fr: "bureau de poste", en: "post office"}
+- {w: "写信", py: "xiěxìn", fr: "écrire une lettre", en: "to write a letter"}
+- {w: "正式", py: "zhèngshì", fr: "officiel", en: "formal"}
+- {w: "口语", py: "kǒuyǔ", fr: "langue parlée", en: "spoken language"}
+- {w: "难忘", py: "nánwàng", fr: "inoubliable", en: "unforgettable"}
+- {w: "开头", py: "kāitóu", fr: "début", en: "beginning"}
+- {w: "结尾", py: "jiéwěi", fr: "fin", en: "ending"}
+- {w: "文言", py: "wényán", fr: "chinois classique", en: "Classical Chinese"}
+- {w: "常", py: "cháng", fr: "souvent", en: "often"}
+- {w: "改成", py: "gǎichéng", fr: "changer en", en: "to change into"}
+- {w: "不一样", py: "bùyíyàng", fr: "différent", en: "different"}
+- {w: "书面语", py: "shūmiànyǔ", fr: "langue écrite", en: "written language"}
+- {w: "美丽", py: "měilì", fr: "beau", en: "beautiful"}
+- {w: "日记", py: "rìjì", fr: "journal intime", en: "diary"}
+exercise:
+  translate:
+  - {h: "非常感谢您的帮助。", py: "Fēicháng gǎnxiè nín de bāngzhù.", fr: "Je vous remercie infiniment de votre aide.", en: "Thank you very much for your help."}
+  - {h: "这次旅行真难忘。", py: "Zhè cì lǚxíng zhēn nánwàng.", fr: "Ce voyage est inoubliable.", en: "This trip is unforgettable."}
+  - {h: "请把这封信寄到法国。", py: "Qǐng bǎ zhè fēng xìn jì dào Fǎguó.", fr: "Envoyez cette lettre en France, s'il vous plaît.", en: "Please post this letter to France."}
+  - {h: "口语跟书面语很不一样。", py: "Kǒuyǔ gēn shūmiànyǔ hěn bùyíyàng.", fr: "La langue parlée est très différente de la langue écrite.", en: "Spoken and written language are very different."}
+  choose:
+  - {h: "他把这本小说翻译＿＿了法语。", opts: ["成", "而", "来"], a: "成", py: "Tā bǎ zhè běn xiǎoshuō fānyì chéngle fǎyǔ.", fr: "Il a traduit ce roman en français.", en: "He translated this novel into French."}
+  - {h: "这条街安静＿＿美丽。", opts: ["其", "之", "而"], a: "而", py: "Zhè tiáo jiē ānjìng ér měilì.", fr: "Cette rue est calme et belle.", en: "The street is quiet and beautiful."}
+  - {h: "三年＿＿，他每天写日记。", opts: ["来", "前了", "去"], a: "来", py: "Sān nián lái, tā měitiān xiě rìjì.", fr: "Depuis trois ans, il tient un journal.", en: "For three years he has kept a diary."}
+  - {h: "去邮局＿＿信。", opts: ["寄", "念", "发生"], a: "寄", py: "Qù yóujú jì xìn.", fr: "Va à la poste envoyer la lettre.", en: "Go and post the letter."}

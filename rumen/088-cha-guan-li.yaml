@@ -1,0 +1,143 @@
+id: 88
+slug: cha-guan-li
+title: "茶馆里"
+title_py: "Chá guǎn lǐ"
+title_fr: "Au salon de thé"
+title_en: "In the teahouse"
+status: draft
+setting:
+  fr: "Maison de thé à Hangzhou. Marc et Lin Yue ont commandé « un petit thé rapide » il y a trois heures."
+  en: "A teahouse in Hangzhou. Marc and Lin Yue ordered \"a quick tea\" three hours ago."
+names:
+- {w: "龙井", py: "Lóngjǐng", fr: "(thé) Longjing, « Puits du dragon »", en: "Longjing, \"Dragon Well\" (tea)"}
+- {w: "杭州", py: "Hángzhōu", fr: "Hangzhou", en: "Hangzhou"}
+lines:
+- n: 1
+  who: "老板娘"
+  h: "这是今年的龙井。第一泡别喝，先闻一闻。"
+  py: "Zhè shì jīnnián de Lóngjǐng. Dìyī pào bié hē, xiān wén yì wén."
+  fr: "Voici le Longjing de cette année. La première infusion ne se boit pas : sentez d'abord."
+  en: "This is this year's Longjing. Don't drink the first steeping, smell it first."
+- n: 2
+  who: "马克"
+  h: "好香！可以喝了吗？……啊！烫！"
+  py: "Hǎo xiāng! Kěyǐ hēle ma?… A! Tàng!"
+  fr: "Quel parfum ! Je peux boire ? … Aïe ! C'est brûlant !"
+  en: "So fragrant! Can I drink it now? …Ow! Hot!"
+- n: 3
+  who: "老板娘"
+  h: "小伙子，性子太急了。喝茶要慢。"
+  py: "Xiǎohuǒzi, xìngzi tài jí le. Hē chá yào màn."
+  fr: "Jeune homme, vous êtes trop pressé. Le thé se boit lentement."
+  en: "Young man, you're too impatient. Tea should be drunk slowly."
+- n: 4
+  who: "林月"
+  h: "他动不动就看手机。"
+  py: "Tā dòngbúdòng jiù kàn shǒujī."
+  fr: "Il regarde son téléphone à tout bout de champ."
+  en: "He checks his phone at every turn."
+- n: 5
+  who: "马克"
+  h: "工作忙，难免的……"
+  py: "Gōngzuò máng, nánmiǎn de…"
+  fr: "J'ai beaucoup de travail, c'est inévitable…"
+  en: "I'm busy at work, it can't be helped…"
+- n: 6
+  who: "林月"
+  h: "好在这儿没有网。"
+  py: "Hǎozài zhèr méiyǒu wǎng."
+  fr: "Heureusement, il n'y a pas de réseau ici."
+  en: "Luckily there's no internet here."
+- n: 7
+  who: "马克"
+  h: "没有网？！……那我放松一下吧。林月，你为什么用手指敲桌子？"
+  py: "Méiyǒu wǎng?!… Nà wǒ fàngsōng yíxià ba. Lín Yuè, nǐ wèishénme yòng shǒuzhǐ qiāo zhuōzi?"
+  fr: "Pas de réseau ?! … Bon, je me détends. Lin Yue, pourquoi tu tapes sur la table avec tes doigts ?"
+  en: "No internet?! …I'll relax, then. Lin Yue, why are you tapping the table with your fingers?"
+- n: 8
+  who: "林月"
+  h: "这是“谢谢”的意思。别人给你倒茶，你就敲两下。"
+  py: "Zhè shì “xièxie” de yìsi. Biéren gěi nǐ dào chá, nǐ jiù qiāo liǎng xià."
+  fr: "Ça veut dire « merci ». Quand on te sert du thé, tu tapes deux fois."
+  en: "It means \"thank you\". When someone pours you tea, you tap twice."
+- n: 9
+  who: "马克"
+  h: "真的？那我敲十下！"
+  py: "Zhēnde? Nà wǒ qiāo shí xià!"
+  fr: "Vraiment ? Alors je tape dix fois !"
+  en: "Really? Then I'll tap ten times!"
+- n: 10
+  who: "老板娘"
+  h: "哈哈！你们坐了三个小时了，还要水吗？"
+  py: "Hāhā! Nǐmen zuòle sān ge xiǎoshí le, hái yào shuǐ ma?"
+  fr: "Ha ha ! Vous êtes là depuis trois heures, encore de l'eau ?"
+  en: "Ha ha! You've been here three hours. More water?"
+- n: 11
+  who: "马克"
+  h: "三个小时？！我以为才二十分钟！"
+  py: "Sān ge xiǎoshí?! Wǒ yǐwéi cái èr shí fēnzhōng!"
+  fr: "Trois heures ?! Je croyais que ça faisait vingt minutes !"
+  en: "Three hours?! I thought it was only twenty minutes!"
+- n: 12
+  who: "林月"
+  h: "你看，你也会慢下来了。"
+  py: "Nǐ kàn, nǐ yě huì mànxiàlái le."
+  fr: "Tu vois, toi aussi tu sais ralentir."
+  en: "See, you've learned to slow down too."
+- n: 13
+  who: "马克"
+  h: "好在我们不急。……糟糕！我们的火车！"
+  py: "Hǎozài wǒmen bù jí.… Zāogāo! Wǒmen de huǒchē!"
+  fr: "Heureusement qu'on n'est pas pressés. … Zut ! Notre train !"
+  en: "Luckily we're in no hurry. …Oh no! Our train!"
+notes:
+- n: 1
+  line: 4
+  topic: grammar
+  fr: "**动不动**就 + verbe « pour un oui, pour un non » : un reproche. 动不动就生气, 动不动就哭."
+  en: "**动不动**就 + verb \"at the drop of a hat\": a complaint. 动不动就生气, 动不动就哭."
+- n: 2
+  line: 5
+  topic: grammar
+  fr: "**难免** nánmiǎn « difficile à éviter », donc excusable : 第一次难免紧张."
+  en: "**难免** nánmiǎn \"hard to avoid\", so forgivable: 第一次难免紧张."
+- n: 3
+  line: 6
+  topic: grammar
+  fr: "**好在** « heureusement que, par bonheur » : une circonstance favorable déjà là ; **幸亏** (L68 n.1) évite un malheur."
+  en: "**好在** \"luckily\": a favourable circumstance already there; **幸亏** (L68 n.1) avoids a disaster."
+- n: 4
+  line: 12
+  topic: grammar
+  fr: "慢**下来** « ralentir », 安静**下来** « se calmer » : 下来 marque le retour au calme. 起来 fait l'inverse : 热闹起来 « s'animer »."
+  en: "慢**下来** \"slow down\", 安静**下来** \"quieten down\": 下来 marks settling. 起来 does the reverse: 热闹起来 \"liven up\"."
+- n: 5
+  line: 8
+  topic: culture
+  fr: "On raconte que l'empereur Qianlong, voyageant incognito, servit le thé à ses gens ; ne pouvant se prosterner, ils plièrent deux doigts sur la table."
+  en: "They say the Qianlong emperor, travelling incognito, poured tea for his men; unable to kowtow, they bent two fingers on the table."
+words:
+- {w: "动不动", py: "dòngbúdòng", fr: "pour un oui pour un non", en: "at the drop of a hat"}
+- {w: "好在", py: "hǎozài", fr: "heureusement", en: "luckily"}
+- {w: "难免", py: "nánmiǎn", fr: "inévitable", en: "hard to avoid"}
+- {w: "泡", py: "pào", fr: "infuser", en: "to steep"}
+- {w: "烫", py: "tàng", fr: "brûlant", en: "scalding"}
+- {w: "性子", py: "xìngzi", fr: "caractère", en: "temper"}
+- {w: "放松", py: "fàngsōng", fr: "se détendre", en: "to relax"}
+- {w: "绿茶", py: "lǜchá", fr: "thé vert", en: "green tea"}
+- {w: "敲", py: "qiāo", fr: "frapper, taper", en: "to knock, to tap"}
+- {w: "手指", py: "shǒuzhǐ", fr: "doigt", en: "finger"}
+- {w: "网", py: "wǎng", fr: "réseau, filet", en: "internet, net"}
+- {w: "慢下来", py: "mànxiàlái", fr: "ralentir", en: "to slow down"}
+- {w: "外语", py: "wàiyǔ", fr: "langue étrangère", en: "foreign language"}
+exercise:
+  translate:
+  - {h: "你别动不动就生气！", py: "Nǐ bié dòngbúdòng jiù shēngqì!", fr: "Ne te fâche donc pas pour un rien !", en: "Don't lose your temper over nothing!"}
+  - {h: "学外语，难免说错。", py: "Xué wàiyǔ, nánmiǎn shuō cuò.", fr: "Quand on apprend une langue, on fait forcément des fautes.", en: "When you learn a language, mistakes are inevitable."}
+  - {h: "绿茶别用太热的水泡。", py: "Lǜchá bié yòng tài rè de shuǐ pào.", fr: "N'infusez pas le thé vert dans une eau trop chaude.", en: "Don't steep green tea in water that's too hot."}
+  - {h: "大家安静下来，要开会了。", py: "Dàjiā ānjìng xiàlai, yào kāihuì le.", fr: "Du calme, la réunion commence.", en: "Quiet, everyone, the meeting's starting."}
+  choose:
+  - {h: "他＿＿就迟到，太不认真了。", opts: ["动不动", "好在", "难免"], a: "动不动", py: "Tā dòngbúdòng jiù chídào, tài bú rèn zhēn le.", fr: "Il est en retard pour un oui pour un non, il n'est pas sérieux.", en: "He's late at the drop of a hat. So careless."}
+  - {h: "我忘了带钱，＿＿可以用手机。", opts: ["动不动", "难免", "好在"], a: "好在", py: "Wǒ wàngle dài qián, hǎozài kěyǐ yòng shǒujī.", fr: "J'ai oublié mon argent, heureusement on peut payer par téléphone.", en: "I forgot my money. Luckily I can use my phone."}
+  - {h: "第一次做饭，＿＿会糊。", opts: ["好在", "难免", "幸亏"], a: "难免", py: "Dìyī cì zuòfàn, nánmiǎn huì hú.", fr: "La première fois qu'on cuisine, ça brûle forcément.", en: "The first time you cook, something's bound to burn."}
+  - {h: "天冷＿＿了，要穿大衣了。", opts: ["起来吗", "下来", "上去"], a: "下来", py: "Tiān lěng xiàlai le, yào chuān dàyī le.", fr: "Le temps se refroidit, il faut un manteau.", en: "It's getting colder, time for a coat."}

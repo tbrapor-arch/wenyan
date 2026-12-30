@@ -1,0 +1,135 @@
+id: 100
+slug: xiayibu
+title: "下一步"
+title_py: "Xiàyíbù"
+title_fr: "Et maintenant ?"
+title_en: "What next?"
+status: draft
+setting:
+  fr: "Le lendemain, tous les quatre au sommet de la tour Eiffel. Et vous avec eux."
+  en: "The next day, all four at the top of the Eiffel Tower. And you with them."
+lines:
+- n: 1
+  who: "小雨"
+  h: "真高啊！马克，你终于上来了！"
+  py: "Zhēn gāo a! Mǎkè, nǐ zhōngyú shàng lái le!"
+  fr: "Que c'est haut ! Marc, tu y es enfin monté !"
+  en: "It's so high! Marc, you finally made it up here!"
+- n: 2
+  who: "马克"
+  h: "对，走了六百多个台阶，电梯又坏了！"
+  py: "Duì, zǒule liù bǎi duō ge táijiē, diàntī yòu huài le!"
+  fr: "Oui, plus de six cents marches, l'ascenseur était encore en panne !"
+  en: "Yes, over six hundred steps. The lift was broken again!"
+- n: 3
+  who: "林月"
+  h: "你们看，风景多美！那边是我们家。"
+  py: "Nǐmen kàn, fēngjǐng duō měi! Nàbian shì wǒmen jiā."
+  fr: "Regardez cette vue ! Chez nous, c'est là-bas."
+  en: "Look at the view! Our home's over there."
+- n: 4
+  who: "陈明"
+  h: "马克，你的汉语书学完了吗？"
+  py: "Mǎkè, nǐ de Hànyǔ shū xué wánle ma?"
+  fr: "Marc, tu as fini ton livre de chinois ?"
+  en: "Marc, have you finished your Chinese book?"
+- n: 5
+  who: "马克"
+  h: "学完了，今天是第一百课！"
+  py: "Xué wán le, jīntiān shì dìyī bǎi kè!"
+  fr: "Oui, aujourd'hui c'est la leçon cent !"
+  en: "Yes, today is lesson one hundred!"
+- n: 6
+  who: "小雨"
+  h: "恭喜你！那下一步呢？"
+  py: "Gōngxǐ nǐ! Nà xiàyíbù ne?"
+  fr: "Félicitations ! Et maintenant ?"
+  en: "Congratulations! So what next?"
+- n: 7
+  who: "马克"
+  h: "结束就是开始。首先，我要读一本短篇小说，不查词典！"
+  py: "Jiéshù jiùshì kāishǐ. Shǒuxiān, wǒ yào dú yì běn duǎnpiānxiǎoshuō, bù chácídiǎn!"
+  fr: "La fin est un début. D'abord, je veux lire un recueil de nouvelles, sans dictionnaire !"
+  en: "The end is a beginning. First I'm going to read a book of short stories, without a dictionary!"
+- n: 8
+  who: "林月"
+  h: "不查词典？恐怕你要读三年。"
+  py: "Bù chácídiǎn? Kǒngpà nǐ yào dú sān nián."
+  fr: "Sans dictionnaire ? Je crains qu'il te faille trois ans."
+  en: "Without a dictionary? I'm afraid that'll take you three years."
+- n: 9
+  who: "马克"
+  h: "没关系，慢慢来。其次，学成语；最后，学古文！"
+  py: "Méi guānxi, mànmànlái. Qícì, xué chéngyǔ; zuìhòu, xué gǔwén!"
+  fr: "Ce n'est rien, j'ai le temps. Ensuite, les chengyu ; et enfin, les textes anciens !"
+  en: "No matter, there's no rush. Then the chengyu; and lastly, classical texts!"
+- n: 10
+  who: "陈明"
+  h: "古文？连我都看不懂！"
+  py: "Gǔwén? Lián wǒ dōu kàn bù dǒng!"
+  fr: "Les textes anciens ? Même moi, je ne les comprends pas !"
+  en: "Classical texts? Even I can't read those!"
+- n: 11
+  who: "马克"
+  h: "古人说：“千里之行，始于足下。”"
+  py: "Gǔrén shuō: “qiānlǐzhīxíng, shǐyúzúxià.”"
+  fr: "Les Anciens disaient : « Un voyage de mille lieues commence sous vos pieds. »"
+  en: "As the ancients said: \"A journey of a thousand li begins beneath your feet.\""
+- n: 12
+  who: "小雨"
+  h: "说得真好！那……我们怎么下去？"
+  py: "Shuō de zhēn hǎo! Nà… wǒmen zěnme xià qù?"
+  fr: "Bien dit ! Et… comment on redescend ?"
+  en: "Well said! So… how do we get down?"
+- n: 13
+  who: "马克"
+  h: "走吧！六百个台阶，也始于足下！"
+  py: "Zǒu ba! Liù bǎi ge táijiē, yě shǐyúzúxià!"
+  fr: "Allons-y ! Six cents marches, ça commence aussi sous les pieds !"
+  en: "Let's go! Six hundred steps begin beneath our feet too!"
+notes:
+- n: 1
+  line: 11
+  topic: grammar
+  fr: "千里**之**行，始**于**足下 (老子, chapitre 64) : 之 = 的 (L85 n.1), 于 = 从 / 在, 足 = 脚. Vous venez de lire du chinois classique ; l'onglet 文言 vous attend."
+  en: "千里**之**行，始**于**足下 (老子, chapter 64): 之 = 的 (L85 n.1), 于 = 从 / 在, 足 = 脚. You have just read Classical Chinese; the 文言 tab is waiting for you."
+- n: 2
+  line: 7
+  topic: grammar
+  fr: "Par où continuer : la **deuxième vague** jusqu'à la leçon 51 à l'envers, puis des lectures graduées, l'onglet 成語, et 白話 pour la prose moderne."
+  en: "Where to go next: finish the **second wave**, then graded readers, the 成語 tab, and 白話 for modern prose."
+- n: 3
+  line: 9
+  topic: vocab
+  fr: "**慢慢来** « doucement, rien ne presse » : à dire à un débutant, et à soi-même."
+  en: "**慢慢来** \"take your time\": say it to beginners, and to yourself."
+- n: 4
+  line: 7
+  topic: vocab
+  fr: "学无止境 xué wú zhǐ jìng « l'étude n'a pas de borne ». Marc le savait déjà : il a demandé le tome trois."
+  en: "学无止境 xué wú zhǐ jìng \"learning has no limit\". Marc knew it already: he asked for volume three."
+words:
+- {w: "下一步", py: "xiàyíbù", fr: "étape suivante", en: "next step"}
+- {w: "步", py: "bù", fr: "pas", en: "step"}
+- {w: "读", py: "dú", fr: "lire", en: "to read"}
+- {w: "短篇小说", py: "duǎnpiānxiǎoshuō", fr: "nouvelle", en: "short story"}
+- {w: "查词典", py: "chácídiǎn", fr: "consulter le dictionnaire", en: "to look up in a dictionary"}
+- {w: "千里之行", py: "qiānlǐzhīxíng", fr: "un voyage de mille lieues", en: "a journey of a thousand li"}
+- {w: "始于足下", py: "shǐyúzúxià", fr: "commence sous les pieds", en: "begins beneath your feet"}
+- {w: "学无止境", py: "xuéwúzhǐjìng", fr: "on n'a jamais fini d'apprendre", en: "there's no end to learning"}
+- {w: "继续", py: "jìxù", fr: "continuer", en: "to continue"}
+- {w: "古文", py: "gǔwén", fr: "textes anciens", en: "classical texts"}
+- {w: "台阶", py: "táijiē", fr: "marche", en: "step (stair)"}
+- {w: "古人", py: "gǔrén", fr: "les Anciens", en: "the ancients"}
+- {w: "慢慢来", py: "mànmànlái", fr: "prendre son temps", en: "to take one's time"}
+exercise:
+  translate:
+  - {h: "你下一步有什么计划？", py: "Nǐ xiàyíbù yǒu shénme jìhuà?", fr: "Quels sont tes projets pour la suite ?", en: "What are your plans now?"}
+  - {h: "学无止境，我们继续吧！", py: "Xuéwúzhǐjìng, wǒmen jìxù ba!", fr: "On n'a jamais fini d'apprendre, continuons !", en: "There's no end to learning, let's go on!"}
+  - {h: "我读完了第一本中文小说！", py: "Wǒ dú wánle dìyī běn Zhōngwén xiǎoshuō!", fr: "J'ai fini mon premier roman en chinois !", en: "I've finished my first Chinese novel!"}
+  - {h: "别急，慢慢来。", py: "Bié jí, mànmànlái.", fr: "Rien ne presse, prends ton temps.", en: "No rush, take your time."}
+  choose:
+  - {h: "今天是最后一课，不过学习还没＿＿。", opts: ["开始", "继续", "结束"], a: "结束", py: "Jīntiān shì zuìhòu yí kè, búguò xuéxí háiméi jiéshù.", fr: "C'est la dernière leçon, mais l'étude n'est pas finie.", en: "It's the last lesson, but the learning isn't over."}
+  - {h: "千里之行，始于足下，＿＿！", opts: ["慢慢来", "一转眼", "动不动"], a: "慢慢来", py: "Qiānlǐzhīxíng, shǐyúzúxià, mànmànlái!", fr: "Un voyage de mille lieues commence sous vos pieds : prenez votre temps !", en: "A thousand-li journey begins beneath your feet: take your time!"}
+  - {h: "请＿＿说，我在听。", opts: ["继续", "恭喜", "结束"], a: "继续", py: "Qǐng jìxù shuō, wǒ zài tīng.", fr: "Continue, je t'écoute.", en: "Go on, I'm listening."}
+  - {h: "我们一＿＿一步地走到了一百课！", opts: ["顶", "步", "课"], a: "步", py: "Wǒmen yí bù yí bù de zǒu dàole yì bǎi kè!", fr: "Pas à pas, nous voici arrivés à la leçon cent !", en: "Step by step we've reached lesson one hundred!"}

@@ -1,0 +1,141 @@
+id: 93
+slug: zhongguo-ren-zenme-guojie
+title: "中国人怎么过节"
+title_py: "Zhōngguó rén zěnme guòjié"
+title_fr: "Les fêtes chinoises"
+title_en: "How China celebrates"
+status: draft
+setting:
+  fr: "Marc prépare une présentation pour l'école de Lele : « Les fêtes chinoises, vues par un Français ». Répétition générale."
+  en: "Marc is preparing a talk for Lele's school: \"Chinese festivals through French eyes\". Dress rehearsal."
+names:
+- {w: "端午节", py: "Duānwǔ Jié", fr: "la fête des Bateaux-dragons", en: "the Dragon Boat Festival"}
+- {w: "中秋节", py: "Zhōngqiū Jié", fr: "la fête de la Mi-Automne", en: "the Mid-Autumn Festival"}
+- {w: "清明节", py: "Qīngmíng Jié", fr: "la fête des Morts, Qingming", en: "Qingming, Tomb-Sweeping Day"}
+- {w: "屈原", py: "Qū Yuán", fr: "Qu Yuan", en: "Qu Yuan"}
+- {w: "乐乐", py: "Lèle", fr: "Lele", en: "Lele"}
+lines:
+- n: 1
+  who: "马克"
+  h: "小朋友们好！今天我给大家介绍中国人怎么过节。"
+  py: "Xiǎopéngyǒu men hǎo! Jīntiān wǒ gěi dàjiā jièshào Zhōngguó rén zěnme guòjié."
+  fr: "Bonjour les enfants ! Aujourd'hui, je vais vous présenter comment les Chinois font la fête."
+  en: "Hello, children! Today I'll tell you how Chinese people celebrate."
+- n: 2
+  who: "乐乐"
+  h: "我们是中国人，我们知道！"
+  py: "Wǒmen shì Zhōngguó rén, wǒmen zhīdào!"
+  fr: "On est chinois, on sait !"
+  en: "We're Chinese, we know!"
+- n: 3
+  who: "马克"
+  h: "……一般来说，每个节日都有吃的。每当我听到“过节”，我就饿了。"
+  py: "… Yìbānláishuō, měi ge jiérì dōu yǒu chī de. Měidāng wǒ tīng dào “guòjié”, wǒ jiù è le."
+  fr: "… En général, à chaque fête sa nourriture. Chaque fois que j'entends « faire la fête », j'ai faim."
+  en: "…Generally speaking, every festival has its food. Whenever I hear \"festival\" I get hungry."
+- n: 4
+  who: "乐乐"
+  h: "哈哈！端午节吃什么？"
+  py: "Hāhā! Duānwǔ Jié chī shénme?"
+  fr: "Ha ha ! On mange quoi à la fête des Bateaux-dragons ?"
+  en: "Ha ha! What do you eat at the Dragon Boat Festival?"
+- n: 5
+  who: "马克"
+  h: "吃粽子，看龙舟比赛，纪念诗人屈原。"
+  py: "Chī zòngzi, kàn lóngzhōu bǐsài, jìniàn shīrén Qū Yuán."
+  fr: "Des zongzi, en regardant les courses de bateaux-dragons, en mémoire du poète Qu Yuan."
+  en: "Zongzi, while watching the dragon boat races, in memory of the poet Qu Yuan."
+- n: 6
+  who: "乐乐"
+  h: "对！中秋节呢？"
+  py: "Duì! Zhōngqiū Jié ne?"
+  fr: "Oui ! Et à la Mi-Automne ?"
+  en: "Right! And at Mid-Autumn?"
+- n: 7
+  who: "马克"
+  h: "中秋节，月亮最圆。一家人在一起赏月、吃月饼。每当这个时候，我就想我的家人。"
+  py: "Zhōngqiū Jié, yuèliang zuì yuán. Yì jiārén zàiyìqǐ shǎngyuè, chī yuèbǐng. Měidāng zhège shíhou, wǒ jiù xiǎng wǒ de jiārén."
+  fr: "À la Mi-Automne, la lune est la plus ronde. On l'admire en famille en mangeant des gâteaux de lune. À ce moment-là, ma famille me manque."
+  en: "At Mid-Autumn the moon's at its roundest. Families admire it together and eat mooncakes. Whenever it comes round I miss my family."
+- n: 8
+  who: "乐乐"
+  h: "你喜欢吃月饼吗？"
+  py: "Nǐ xǐhuan chī yuèbǐng ma?"
+  fr: "Tu aimes les gâteaux de lune ?"
+  en: "Do you like mooncakes?"
+- n: 9
+  who: "马克"
+  h: "说真的……有的太甜了。去年我收到了十盒！"
+  py: "Shuōzhēnde… yǒude tài tián le. Qùnián wǒ shōudàole shí hé!"
+  fr: "Franchement… certains sont trop sucrés. L'an dernier, j'en ai reçu dix boîtes !"
+  en: "To be honest… some are too sweet. Last year I got ten boxes!"
+- n: 10
+  who: "乐乐"
+  h: "你都吃了吗？"
+  py: "Nǐ dōu chīle ma?"
+  fr: "Tu as tout mangé ?"
+  en: "Did you eat them all?"
+- n: 11
+  who: "马克"
+  h: "没有，我送给了小雨。小雨送给了张伟，张伟又送给了我。"
+  py: "Méiyǒu, wǒ sòng gěile Xiǎoyǔ. Xiǎoyǔ sòng gěile Zhāng Wěi, Zhāng Wěi yòu sòng gěile wǒ."
+  fr: "Non, je les ai offertes à Xiaoyu. Xiaoyu les a offertes à Zhang Wei, et Zhang Wei me les a offertes."
+  en: "No, I gave them to Xiaoyu. Xiaoyu gave them to Zhang Wei, and Zhang Wei gave them back to me."
+- n: 12
+  who: "乐乐"
+  h: "叔叔，这就是中国人过节！"
+  py: "Shūshu, zhè jiùshì Zhōngguó rén guòjié!"
+  fr: "Monsieur, c'est exactement ça, une fête chinoise !"
+  en: "Mister, that's exactly how Chinese people celebrate!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**每当**…(的时候)，(就)… « chaque fois que » : style un peu soigné, souvent pour un sentiment."
+  en: "**每当**…(的时候)，(就)… \"whenever\": slightly literary, often with feelings."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**一般来说** « en général » ; même moule que 对…来说 (L55 n.1). Aussi 总的来说 « dans l'ensemble »."
+  en: "**一般来说** \"generally speaking\", from the same mould as 对…来说 (L55 n.1). Also 总的来说 \"on the whole\"."
+- n: 3
+  line: 5
+  topic: culture
+  fr: "屈原, poète et ministre du IIIe siècle av. J.-C., se jeta dans la rivière Miluo. Les barques seraient parties à sa recherche, et le riz jeté aux poissons pour qu'ils l'épargnent."
+  en: "屈原, poet and minister of the 3rd century BC, drowned himself in the Miluo river. Boats are said to have searched for him, and rice was thrown so the fish would spare him."
+- n: 4
+  line: 7
+  topic: culture
+  fr: "La lune ronde (圆) évoque la famille réunie (团圆, L57)."
+  en: "The round moon (圆) suggests the family reunited (团圆, L57)."
+words:
+- {w: "过节", py: "guòjié", fr: "célébrer une fête", en: "to celebrate a festival"}
+- {w: "每当", py: "měidāng", fr: "chaque fois que", en: "whenever"}
+- {w: "一般来说", py: "yìbānláishuō", fr: "en général", en: "generally speaking"}
+- {w: "节日", py: "jiérì", fr: "fête", en: "festival"}
+- {w: "粽子", py: "zòngzi", fr: "zongzi, gâteau de riz en feuilles", en: "zongzi, rice dumpling"}
+- {w: "龙舟", py: "lóngzhōu", fr: "bateau-dragon", en: "dragon boat"}
+- {w: "月饼", py: "yuèbǐng", fr: "gâteau de lune", en: "mooncake"}
+- {w: "月亮", py: "yuèliang", fr: "lune", en: "moon"}
+- {w: "圆", py: "yuán", fr: "rond", en: "round"}
+- {w: "赏月", py: "shǎngyuè", fr: "admirer la lune", en: "to admire the moon"}
+- {w: "纪念", py: "jìniàn", fr: "commémorer", en: "to commemorate"}
+- {w: "诗人", py: "shīrén", fr: "poète", en: "poet"}
+- {w: "小朋友", py: "xiǎopéngyǒu", fr: "(petits) enfants", en: "children"}
+- {w: "举行", py: "jǔxíng", fr: "organiser, avoir lieu", en: "to hold"}
+- {w: "说真的", py: "shuōzhēnde", fr: "franchement", en: "to be honest"}
+- {w: "有的", py: "yǒude", fr: "certains", en: "some"}
+- {w: "想起", py: "xiǎngqǐ", fr: "se souvenir de", en: "to think of, to recall"}
+- {w: "运动会", py: "yùndònghuì", fr: "rencontre sportive", en: "sports day"}
+- {w: "想家", py: "xiǎngjiā", fr: "avoir le mal du pays", en: "to be homesick"}
+exercise:
+  translate:
+  - {h: "每当下雨的时候，我就想起苏州。", py: "Měidāng xiàyǔ de shíhou, wǒ jiù xiǎngqǐ Sūzhōu.", fr: "Chaque fois qu'il pleut, je repense à Suzhou.", en: "Whenever it rains I think of Suzhou."}
+  - {h: "一般来说，北方的冬天比较干。", py: "Yìbānláishuō, běifāng de dōngtiān bǐjiào gàn.", fr: "En général, l'hiver du Nord est plutôt sec.", en: "Generally speaking, winters in the north are dry."}
+  - {h: "今晚的月亮又大又圆。", py: "Jīnwǎn de yuèliang yòu dà yòu yuán.", fr: "La lune est grande et ronde ce soir.", en: "The moon's big and round tonight."}
+  - {h: "学校星期五举行运动会。", py: "Xuéxiào xīngqī wǔ jǔxíng yùndònghuì.", fr: "L'école organise une fête du sport vendredi.", en: "The school's holding a sports day on Friday."}
+  choose:
+  - {h: "＿＿听到这首歌，我就想家。", opts: ["每当", "关于", "即使"], a: "每当", py: "Měidāng tīng dào zhè shǒu gē, wǒ jiù xiǎngjiā.", fr: "Chaque fois que j'entends cette chanson, j'ai le mal du pays.", en: "Whenever I hear this song I feel homesick."}
+  - {h: "＿＿，超市十点关门。", opts: ["总算", "一般来说", "千万"], a: "一般来说", py: "Yìbānláishuō, chāoshì shí diǎn guānmén.", fr: "En général, le supermarché ferme à dix heures.", en: "Generally speaking, the supermarket closes at ten."}
+  - {h: "中秋节大家一起吃＿＿。", opts: ["粽子", "月饼", "饺子"], a: "月饼", py: "Zhōngqiū Jié dàjiā yìqǐ chī yuèbǐng.", fr: "À la Mi-Automne, on mange des gâteaux de lune.", en: "At Mid-Autumn everyone eats mooncakes."}
+  - {h: "我想＿＿来了，他姓李！", opts: ["下", "起", "上"], a: "起", py: "Wǒ xiǎngqǐ lái le, tā xìng Lǐ!", fr: "Ça me revient, il s'appelle Li !", en: "Now I remember, his name's Li!"}

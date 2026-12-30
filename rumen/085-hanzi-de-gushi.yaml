@@ -1,0 +1,166 @@
+id: 85
+slug: hanzi-de-gushi
+title: "汉字的故事"
+title_py: "Hànzì de gùshi"
+title_fr: "L'histoire des caractères"
+title_en: "The story of characters"
+status: draft
+setting:
+  fr: "Dernière leçon avant l'été avec Mme Li. Plus de manuel : une histoire de caractères. Lele, sa fille, est là."
+  en: "The last class with Ms Li before summer. No textbook: the story of characters. Her daughter Lele is there."
+names:
+- {w: "乐乐", py: "Lèle", fr: "Lele", en: "Lele"}
+lines:
+- n: 1
+  who: "李老师"
+  h: "汉字是世界上最古老的文字之一。今天我所讲的，书上都没有。"
+  py: "Hànzì shì shìjièshàng zuì gǔlǎo de wénzì zhīyī. Jīntiān wǒ suǒ jiǎng de, shū shàng dōu méiyǒu."
+  fr: "Les caractères chinois sont l'une des plus anciennes écritures du monde. Ce que je vais raconter aujourd'hui n'est pas dans le livre."
+  en: "Chinese characters are one of the oldest scripts in the world. What I'll tell you today isn't in the book."
+- n: 2
+  who: "马克"
+  h: "太好了！我不用背了！"
+  py: "Tài hǎo le! Wǒ bú yòng bèi le!"
+  fr: "Super ! Rien à apprendre par cœur !"
+  en: "Great! Nothing to memorise!"
+- n: 3
+  who: "李老师"
+  h: "你看，“木”像一棵树。两个“木”是“林”，三个呢？"
+  py: "Nǐ kàn, “mù” xiàng yì kē shù. Liǎng ge “mù” shì “lín”, sān ge ne?"
+  fr: "Regarde, 木 ressemble à un arbre. Deux 木 font 林. Et trois ?"
+  en: "Look, 木 is like a tree. Two 木 make 林. And three?"
+- n: 4
+  who: "乐乐"
+  h: "“森”！森林！"
+  py: "“Sēn”! Sēnlín!"
+  fr: "森 ! La forêt !"
+  en: "森! A forest!"
+- n: 5
+  who: "李老师"
+  h: "对。一个人靠着树呢？"
+  py: "Duì. Yígèrén kàozhe shù ne?"
+  fr: "Oui. Et une personne appuyée contre un arbre ?"
+  en: "Right. And a person leaning on a tree?"
+- n: 6
+  who: "马克"
+  h: "“休”！休息！我最喜欢这个字！"
+  py: "“Xiū”! Xiūxi! Wǒ zuì xǐhuan zhège zì!"
+  fr: "休 ! Se reposer ! Mon caractère préféré !"
+  en: "休! To rest! My favourite character!"
+- n: 7
+  who: "李老师"
+  h: "“日”以及“月”放在一起呢？"
+  py: "“Rì” yǐjí “yuè” fàng zàiyìqǐ ne?"
+  fr: "Et le soleil 日 avec la lune 月 ?"
+  en: "And the sun 日 together with the moon 月?"
+- n: 8
+  who: "马克"
+  h: "“明”！很亮！那“家”是什么？屋顶下面……一只猪？！"
+  py: "“Míng”! Hěn liàng! Nà “jiā” shì shénme? Wūdǐng xiàmiàn… yì zhǐ zhū?!"
+  fr: "明 ! Lumineux ! Et 家 ? Sous un toit… un cochon ?!"
+  en: "明! Bright! And 家? Under a roof… a pig?!"
+- n: 9
+  who: "李老师"
+  h: "对，在古代，家里有猪，才是真正的家。"
+  py: "Duì, zài gǔdài, jiā lǐ yǒu zhū, cái shì zhēnzhèng de jiā."
+  fr: "Oui, autrefois, une vraie maison, c'était une maison avec un cochon."
+  en: "Yes, in ancient times a home was only a real home if it had a pig."
+- n: 10
+  who: "马克"
+  h: "“安”呢？屋顶下面有一个女人……"
+  py: "“Ān” ne? Wūdǐng xiàmiàn yǒu yí ge nǚrén…"
+  fr: "Et 安 ? Une femme sous un toit…"
+  en: "What about 安? A woman under a roof…"
+- n: 11
+  who: "乐乐"
+  h: "就是“平安”的“安”！妈妈在家，就平安了！"
+  py: "Jiù shì “píng'ān” de “ān”! Māma zài jiā, jiù píng'ān le!"
+  fr: "C'est le 安 de « paix » ! Quand maman est là, tout va bien !"
+  en: "It's the 安 in \"peace\"! When mum's home, all is well!"
+- n: 12
+  who: "李老师"
+  h: "哈哈！可是妈妈要上班。所以，爸爸在家也可以！"
+  py: "Hāhā! Kěshì māma yào shàngbān. Suǒyǐ, bàba zài jiā yě kěyǐ!"
+  fr: "Ha ha ! Mais maman travaille. Alors papa à la maison, ça marche aussi !"
+  en: "Ha ha! But mum has to work. So dad at home will do too!"
+- n: 13
+  who: "马克"
+  h: "老师，我的名字“马克”呢？“马”像一匹马吗？"
+  py: "Lǎoshī, wǒ de míngzi “Mǎkè” ne? “Mǎ” xiàng yì pǐ mǎ ma?"
+  fr: "Et mon nom, 马克 ? Est-ce que 马 ressemble à un cheval ?"
+  en: "And my name, 马克? Does 马 look like a horse?"
+- n: 14
+  who: "乐乐"
+  h: "像！一匹跑得很慢的马！"
+  py: "Xiàng! Yì pǐ pǎo de hěn màn de mǎ!"
+  fr: "Oui ! Un cheval très lent !"
+  en: "Yes! A very slow horse!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "…**之一** « l'un des… » : 最古老的文字之一. **之** zhī est le 的 du chinois classique ; il survit dans 之一, 之前, 之后, 三分之一 « un tiers »."
+  en: "…**之一** \"one of the…\": 最古老的文字之一. **之** zhī is the 的 of Classical Chinese; it survives in 之一, 之前, 之后, 三分之一 \"a third\"."
+- n: 2
+  line: 1
+  topic: grammar
+  fr: "**所** + verbe + 的 « ce que l'on… » : 我所讲的 « ce que je raconte ». Écrit ; à l'oral, 我讲的 suffit."
+  en: "**所** + verb + 的 \"that which\": 我所讲的 \"what I tell\". Written style; in speech 我讲的 is enough."
+- n: 3
+  line: 7
+  topic: grammar
+  fr: "**以及** yǐjí « ainsi que » relie des noms, dans un texte soigné."
+  en: "**以及** yǐjí \"as well as\" joins nouns in formal writing."
+- n: 4
+  line: 3
+  topic: writing
+  fr: "Trois familles : les dessins (日, 月, 木), les assemblages de sens (休, 明, 林), et surtout les composés son + sens : 妈 = 女 « femme » + 马 mǎ pour le son. Ces derniers forment plus de huit caractères sur dix."
+  en: "Three families: pictures (日, 月, 木), combined meanings (休, 明, 林), and above all sound + meaning: 妈 = 女 \"woman\" + 马 mǎ for the sound. The last make up over eight characters in ten."
+- n: 5
+  line: 9
+  topic: writing
+  fr: "家 : 宀 « toit » sur 豕 shǐ « cochon ». Vérifiez dans l'onglet 文言, où les cochons sont encore des 豕."
+  en: "家: 宀 \"roof\" over 豕 shǐ \"pig\". Look in the 文言 tab, where pigs are still 豕."
+words:
+- {w: "之一", py: "zhīyī", fr: "l'un des", en: "one of"}
+- {w: "所", py: "suǒ", fr: "(ce que + verbe)", en: "(that which + verb)"}
+- {w: "以及", py: "yǐjí", fr: "ainsi que", en: "as well as"}
+- {w: "古老", py: "gǔlǎo", fr: "ancien", en: "ancient"}
+- {w: "文字", py: "wénzì", fr: "écriture", en: "writing"}
+- {w: "组成", py: "zǔchéng", fr: "composer", en: "to make up"}
+- {w: "森林", py: "sēnlín", fr: "forêt", en: "forest"}
+- {w: "休", py: "xiū", fr: "se reposer", en: "to rest"}
+- {w: "靠", py: "kào", fr: "s'appuyer", en: "to lean"}
+- {w: "屋顶", py: "wūdǐng", fr: "toit", en: "roof"}
+- {w: "女人", py: "nǚrén", fr: "femme", en: "woman"}
+- {w: "平安", py: "píng'ān", fr: "paix, sécurité", en: "peace, safety"}
+- {w: "世界上", py: "shìjièshàng", fr: "au monde", en: "in the world"}
+- {w: "日", py: "rì", fr: "soleil, jour", en: "sun, day"}
+- {w: "亮", py: "liàng", fr: "lumineux, brillant", en: "bright"}
+- {w: "棵", py: "kē", fr: "(classificateur des arbres)", en: "(measure word for trees)"}
+- {w: "匹", py: "pǐ", fr: "(classificateur des chevaux)", en: "(measure word for horses)"}
+- {w: "马", py: "mǎ", fr: "cheval", en: "horse"}
+- {w: "木", py: "mù", fr: "bois, arbre", en: "wood, tree"}
+- {w: "林", py: "lín", fr: "bois (petit)", en: "woods"}
+- {w: "森", py: "sēn", fr: "forêt", en: "forest"}
+- {w: "明", py: "míng", fr: "clair", en: "bright"}
+- {w: "安", py: "ān", fr: "paix", en: "peace"}
+- {w: "古代", py: "gǔdài", fr: "Antiquité", en: "ancient times"}
+- {w: "真正", py: "zhēnzhèng", fr: "véritable", en: "real"}
+- {w: "下面", py: "xiàmiàn", fr: "dessous", en: "under"}
+- {w: "正", py: "zhèng", fr: "justement", en: "exactly"}
+- {w: "由", py: "yóu", fr: "par, de", en: "by, from"}
+- {w: "一路", py: "yílù", fr: "en chemin", en: "all the way"}
+- {w: "一切", py: "yíqiè", fr: "tout", en: "everything"}
+- {w: "笔", py: "bǐ", fr: "stylo", en: "pen"}
+exercise:
+  translate:
+  - {h: "上海是中国最大的城市之一。", py: "Shànghǎi shì Zhōngguó zuì dà de chéngshì zhīyī.", fr: "Shanghai est l'une des plus grandes villes de Chine.", en: "Shanghai is one of China's largest cities."}
+  - {h: "这正是我所需要的。", py: "Zhè zhèng shì wǒ suǒ xūyào de.", fr: "C'est exactement ce dont j'ai besoin.", en: "This is exactly what I need."}
+  - {h: "祝你一路平安！", py: "Zhù nǐ yílù píng'ān!", fr: "Bon voyage !", en: "Have a safe journey!"}
+  - {h: "“森林”的“森”由三个“木”组成。", py: "“Sēnlín” de “sēn” yóu sān ge “mù” zǔchéng.", fr: "Le 森 de 森林 est composé de trois 木.", en: "The 森 of 森林 is made up of three 木."}
+  choose:
+  - {h: "他是我最好的朋友之＿＿。", opts: ["一", "间", "前"], a: "一", py: "Tā shì wǒ zuì hǎode péngyou zhīyī.", fr: "C'est l'un de mes meilleurs amis.", en: "He's one of my best friends."}
+  - {h: "这是我＿＿知道的一切。", opts: ["之", "所", "以"], a: "所", py: "Zhè shì wǒ suǒ zhīdào de yíqiè.", fr: "C'est tout ce que je sais.", en: "This is all I know."}
+  - {h: "桌子上有笔、纸＿＿词典。", opts: ["以及", "以后", "以便"], a: "以及", py: "Zhuōzi shàng yǒu bǐ, zhǐ yǐjí cídiǎn.", fr: "Sur la table, il y a des stylos, du papier et un dictionnaire.", en: "On the table are pens, paper and a dictionary."}
+  - {h: "门口有一＿＿大树。", opts: ["棵", "辆", "匹"], a: "棵", py: "Ménkǒu yǒu yì kē dà shù.", fr: "Il y a un grand arbre devant la porte.", en: "There's a big tree at the door."}

@@ -1,0 +1,135 @@
+id: 87
+slug: qu-nanfang-lvxing
+title: "去南方旅行"
+title_py: "Qù nánfāng lǚxíng"
+title_fr: "Voyage dans le Sud"
+title_en: "A trip south"
+status: draft
+setting:
+  fr: "Suzhou, au mois de juin. Dernier voyage avant le départ. Il pleut depuis quatre jours."
+  en: "Suzhou in June. A last trip before leaving. It has rained for four days."
+names:
+- {w: "苏州", py: "Sūzhōu", fr: "Suzhou", en: "Suzhou"}
+- {w: "杭州", py: "Hángzhōu", fr: "Hangzhou", en: "Hangzhou"}
+lines:
+- n: 1
+  who: "马克"
+  h: "苏州的天气，不是下雨，就是要下雨！"
+  py: "Sūzhōu de tiānqì, bú shì xiàyǔ, jiùshì yào xiàyǔ!"
+  fr: "Le temps à Suzhou : soit il pleut, soit il va pleuvoir !"
+  en: "Suzhou weather: it's either raining or about to rain!"
+- n: 2
+  who: "林月"
+  h: "现在是梅雨季节，江南都这样。衣服晾了三天，还是湿的。"
+  py: "Xiànzài shì méiyǔ jìjié, jiāngnán dōu zhèyàng. Yīfu liàngle sān tiān, háishi shī de."
+  fr: "C'est la saison des pluies, tout le Jiangnan est comme ça. Le linge sèche depuis trois jours, il est toujours mouillé."
+  en: "It's the plum rain season, all of Jiangnan's like this. The clothes have been drying for three days and they're still wet."
+- n: 3
+  who: "马克"
+  h: "我们要么去博物馆，要么在旅馆睡觉。"
+  py: "Wǒmen yàome qù bówùguǎn, yàome zài lǚguǎn shuìjiào."
+  fr: "Soit on va au musée, soit on dort à l'hôtel."
+  en: "We can either go to the museum or sleep at the hotel."
+- n: 4
+  who: "林月"
+  h: "要么坐船！雨里的小桥和河，多美啊！"
+  py: "Yàome zuò chuán! Yǔ lǐ de xiǎoqiáo hé hé, duō měi a!"
+  fr: "Ou on prend un bateau ! Les petits ponts et la rivière sous la pluie, que c'est beau !"
+  en: "Or take a boat! The little bridges and the river in the rain, how lovely!"
+- n: 5
+  who: "船夫"
+  h: "两位，坐船吗？我给你们唱民歌！"
+  py: "Liǎng wèi, zuò chuán ma? Wǒ gěi nǐmen chàng míngē!"
+  fr: "Une promenade en bateau ? Je vous chanterai des chansons d'ici !"
+  en: "A boat ride? I'll sing you folk songs!"
+- n: 6
+  who: "马克"
+  h: "好！……林月，他唱的是什么？我一句都听不懂。"
+  py: "Hǎo!… Lín Yuè, tā chàng de shì shénme? Wǒ yí jù dōu tīngbudǒng."
+  fr: "D'accord ! … Lin Yue, qu'est-ce qu'il chante ? Je n'en comprends pas une phrase."
+  en: "OK! …Lin Yue, what's he singing? I don't understand a word."
+- n: 7
+  who: "林月"
+  h: "我也听不懂。他唱的是苏州话。"
+  py: "Wǒ yě tīngbudǒng. Tā chàng de shì sūzhōuhuà."
+  fr: "Moi non plus. C'est du dialecte de Suzhou."
+  en: "Nor do I. It's in the Suzhou dialect."
+- n: 8
+  who: "马克"
+  h: "你是中国人，也听不懂？"
+  py: "Nǐ shì Zhōngguó rén, yě tīngbudǒng?"
+  fr: "Tu es chinoise et tu ne comprends pas ?"
+  en: "You're Chinese and you don't understand?"
+- n: 9
+  who: "林月"
+  h: "中国有很多方言。对我来说，苏州话跟法语一样难！"
+  py: "Zhōngguó yǒu hěn duō fāngyán. Duì wǒ láishuō, sūzhōuhuà gēn fǎyǔ yí yàng nán!"
+  fr: "La Chine a de nombreux dialectes. Pour moi, celui de Suzhou est aussi difficile que le français !"
+  en: "China has many dialects. To me Suzhou's is as hard as French!"
+- n: 10
+  who: "船夫"
+  h: "姑娘，这首歌是说：“雨下得越久，客人留得越久。”"
+  py: "Gūniang, zhè shǒu gē shì shuō: “yǔ xià de yuè jiǔ, kèrén liú de yuè jiǔ.”"
+  fr: "Mademoiselle, la chanson dit : « Plus la pluie dure, plus l'invité reste. »"
+  en: "Miss, the song says: \"The longer it rains, the longer the guest stays.\""
+- n: 11
+  who: "马克"
+  h: "真好听！那就让雨再下几天吧！"
+  py: "Zhēn hǎotīng! Nà jiù ràng yǔ zài xià jǐ tiān ba!"
+  fr: "Que c'est beau ! Alors qu'il pleuve encore quelques jours !"
+  en: "Lovely! Then let it rain a few more days!"
+- n: 12
+  who: "林月"
+  h: "马克，我们只有两条裤子了……"
+  py: "Mǎkè, wǒmen zhǐyǒu liǎng tiáo kùzi le…"
+  fr: "Marc, il ne nous reste que deux pantalons…"
+  en: "Marc, we've only two pairs of trousers left…"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "**不是** A，**就是** B « si ce n'est pas A, c'est B » : il n'y a que ces deux cas. À distinguer de 不是…而是 (L83 n.2)."
+  en: "**不是** A，**就是** B \"if not A, then B\": there are only these two cases. Compare 不是…而是 (L83 n.2)."
+- n: 2
+  line: 3
+  topic: grammar
+  fr: "**要么** A，**要么** B « soit A, soit B » : un choix à faire. 或者 pour une simple liste de possibilités."
+  en: "**要么** A，**要么** B \"either A or B\": a choice to be made. Use 或者 for a plain list of possibilities."
+- n: 3
+  line: 9
+  topic: culture
+  fr: "Les « dialectes » chinois sont aussi éloignés entre eux que les langues romanes. Celui de Suzhou appartient au groupe wu, comme le shanghaïen, et passe pour le plus doux."
+  en: "Chinese \"dialects\" are as far apart as the Romance languages. Suzhou's belongs to the Wu group, like Shanghainese, and is said to be the softest."
+- n: 4
+  line: 2
+  topic: culture
+  fr: "梅雨 « pluies des prunes » : elles tombent en juin quand mûrissent les prunes. Par jeu de sons, on écrit aussi 霉雨, « pluies de moisissure »."
+  en: "梅雨 \"plum rains\": they fall in June when the plums ripen. By a pun people also write 霉雨, \"mould rains\"."
+words:
+- {w: "就是", py: "jiùshì", fr: "c'est", en: "is precisely"}
+- {w: "要么", py: "yàome", fr: "soit", en: "either"}
+- {w: "小桥", py: "xiǎoqiáo", fr: "petit pont", en: "small bridge"}
+- {w: "河", py: "hé", fr: "rivière", en: "river"}
+- {w: "晾", py: "liàng", fr: "étendre (le linge)", en: "to hang out to dry"}
+- {w: "梅雨", py: "méiyǔ", fr: "pluies des prunes", en: "plum rains"}
+- {w: "季节", py: "jìjié", fr: "saison", en: "season"}
+- {w: "江南", py: "jiāngnán", fr: "Jiangnan, sud du Yangzi", en: "Jiangnan"}
+- {w: "博物馆", py: "bówùguǎn", fr: "musée", en: "museum"}
+- {w: "民歌", py: "míngē", fr: "chanson populaire", en: "folk song"}
+- {w: "方言", py: "fāngyán", fr: "dialecte", en: "dialect"}
+- {w: "值得", py: "zhíde", fr: "valoir la peine", en: "to be worth it"}
+- {w: "旅馆", py: "lǚguǎn", fr: "hôtel", en: "hotel"}
+- {w: "久", py: "jiǔ", fr: "longtemps", en: "long (time)"}
+- {w: "苏州话", py: "sūzhōuhuà", fr: "dialecte de Suzhou", en: "Suzhou dialect"}
+- {w: "船", py: "chuán", fr: "bateau", en: "boat"}
+exercise:
+  translate:
+  - {h: "他周末不是睡觉，就是玩儿手机。", py: "Tā zhōumò bú shì shuìjiào, jiùshì wán'ér shǒujī.", fr: "Le week-end, soit il dort, soit il joue sur son téléphone.", en: "At weekends he's either asleep or on his phone."}
+  - {h: "要么你来，要么我去。", py: "Yàome nǐ lái, yàome wǒ qù.", fr: "Soit tu viens, soit j'y vais.", en: "Either you come or I go."}
+  - {h: "这个博物馆很值得参观。", py: "Zhège bówùguǎn hěn zhíde cānguān.", fr: "Ce musée vaut vraiment la visite.", en: "This museum's well worth a visit."}
+  - {h: "你会说什么方言？", py: "Nǐ huì shuō shénme fāngyán?", fr: "Quel dialecte parles-tu ?", en: "What dialect do you speak?"}
+  choose:
+  - {h: "她每天不是吃面条，＿＿吃饺子。", opts: ["要么", "就是", "而是"], a: "就是", py: "Tā měitiān bú shì chī miàntiáo, jiùshì chī jiǎozi.", fr: "Chaque jour elle mange soit des nouilles, soit des raviolis.", en: "Every day it's either noodles or dumplings for her."}
+  - {h: "＿＿坐火车，要么坐飞机。", opts: ["要么", "不是", "就是"], a: "要么", py: "Yàome zuò huǒchē, yàome zuò fēijī.", fr: "Soit on prend le train, soit l'avion.", en: "Either by train or by plane."}
+  - {h: "我们很＿＿没见面了！", opts: ["远", "长的", "久"], a: "久", py: "Wǒmen hěn jiǔ méi jiànmiàn le!", fr: "Ça fait longtemps qu'on ne s'est pas vus !", en: "We haven't met for ages!"}
+  - {h: "你最喜欢哪个＿＿？", opts: ["天堂", "季节", "毛巾"], a: "季节", py: "Nǐ zuì xǐhuan nǎge jìjié?", fr: "Quelle est ta saison préférée ?", en: "Which season do you like best?"}

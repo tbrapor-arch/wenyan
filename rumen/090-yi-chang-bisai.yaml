@@ -1,0 +1,158 @@
+id: 90
+slug: yi-chang-bisai
+title: "一场比赛"
+title_py: "Yì chǎng bǐsài"
+title_fr: "Un match"
+title_en: "A match"
+status: draft
+setting:
+  fr: "Le grand soir : France - Chine, match amical. Chez Zhang Wei, dans un silence tendu."
+  en: "The big night: a France–China friendly. At Zhang Wei's place, in tense silence."
+lines:
+- n: 1
+  who: "张伟"
+  h: "马克，今天你支持哪个队？"
+  py: "Mǎkè, jīntiān nǐ zhīchí nǎge duì?"
+  fr: "Marc, tu soutiens quelle équipe aujourd'hui ?"
+  en: "Marc, which team are you supporting today?"
+- n: 2
+  who: "马克"
+  h: "上半场支持法国，下半场支持中国。"
+  py: "Shàngbànchǎng zhīchí Fǎguó, xiàbànchǎng zhīchí Zhōngguó."
+  fr: "La France en première mi-temps, la Chine en seconde."
+  en: "France in the first half, China in the second."
+- n: 3
+  who: "小雨"
+  h: "这不公平！你再聪明，也只能选一个！"
+  py: "Zhè bù gōngpíng! Nǐ zài cōngming, yě zhǐ néng xuǎn yí ge!"
+  fr: "Ce n'est pas du jeu ! Tu as beau être malin, il faut choisir !"
+  en: "That's not fair! However clever you are, you can only pick one!"
+- n: 4
+  who: "张伟"
+  h: "开始了！……法国队进球了。"
+  py: "Kāishǐ le!… Fǎguó duì jìnqiú le."
+  fr: "Ça commence ! … But pour la France."
+  en: "It's starting! …France have scored."
+- n: 5
+  who: "马克"
+  h: "对不起……"
+  py: "Duìbuqǐ…"
+  fr: "Pardon…"
+  en: "Sorry…"
+- n: 6
+  who: "小雨"
+  h: "才三分钟！中国队加油！"
+  py: "Cái sān fēnzhōng! Zhōngguó duì jiāyóu!"
+  fr: "Trois minutes seulement ! Allez la Chine !"
+  en: "Only three minutes! Come on, China!"
+- n: 7
+  who: "张伟"
+  h: "我看了三十年球，再紧张也没用。喝啤酒吧。"
+  py: "Wǒ kànle sān shí nián qiú, zài jǐnzhāng yě méiyòng. Hē píjiǔ ba."
+  fr: "Trente ans que je regarde le foot : s'énerver ne sert à rien. Buvons une bière."
+  en: "I've watched football for thirty years. No amount of worrying helps. Have a beer."
+- n: 8
+  who: "小雨"
+  h: "你们看！五号！踢啊！踢！"
+  py: "Nǐmen kàn! Wǔ hào! Tī a! Tī!"
+  fr: "Regardez ! Le cinq ! Tire ! Tire !"
+  en: "Look! Number five! Shoot! Shoot!"
+- n: 9
+  who: "张伟"
+  h: "进了！总算进了！！"
+  py: "Jìn le! Zǒngsuàn jìn le!!"
+  fr: "But ! Enfin un but !!"
+  en: "It's in! At long last!!"
+- n: 10
+  who: "马克"
+  h: "一比一！哎，豆豆呢？"
+  py: "Yì bǐ yī! Āi, Dòudou ne?"
+  fr: "Un partout ! Tiens, où est Doudou ?"
+  en: "One all! Hey, where's Doudou?"
+- n: 11
+  who: "张伟"
+  h: "它被我们吓跑了！还有一分钟，千万别再进球了！"
+  py: "Tā bèi wǒmen xiàpǎo le! Hái yǒu yì fēnzhōng, qiānwàn bié zài jìnqiú le!"
+  fr: "On l'a fait fuir ! Encore une minute, pourvu que plus personne ne marque !"
+  en: "We scared him off! One minute left. Nobody score, please!"
+- n: 12
+  who: "小雨"
+  h: "结束了！平局！"
+  py: "Jiéshù le! Píngjú!"
+  fr: "Terminé ! Match nul !"
+  en: "It's over! A draw!"
+- n: 13
+  who: "张伟"
+  h: "三十年了，我终于等到了！"
+  py: "Sān shí nián le, wǒ zhōngyú děng dào le!"
+  fr: "Trente ans ! J'ai enfin vu ça !"
+  en: "Thirty years! I've finally seen it!"
+- n: 14
+  who: "马克"
+  h: "你哭了？"
+  py: "Nǐ kū le?"
+  fr: "Tu pleures ?"
+  en: "Are you crying?"
+- n: 15
+  who: "张伟"
+  h: "没有！啤酒太辣了！"
+  py: "Méiyǒu! Píjiǔ tài là le!"
+  fr: "Non ! La bière est trop épicée !"
+  en: "No! The beer's too spicy!"
+notes:
+- n: 1
+  line: 3
+  topic: grammar
+  fr: "**再** + adjectif + **也** « avoir beau être…, si… soit-il » : 再聪明也…, 再贵也要买."
+  en: "**再** + adjective + **也** \"however…\": 再聪明也…, 再贵也要买."
+- n: 2
+  line: 9
+  topic: grammar
+  fr: "**总算** « enfin ! » : soulagement après l'effort ou l'attente. **终于** « finalement », plus neutre, pour tout aboutissement."
+  en: "**总算** \"at long last!\": relief after effort or waiting. **终于** \"finally\", more neutral, for any outcome."
+- n: 3
+  line: 11
+  topic: grammar
+  fr: "**千万**别… « surtout ne… pas ! », litt. « dix millions de fois ». 千万要小心 « fais bien attention »."
+  en: "**千万**别… \"whatever you do, don't…\", lit. \"ten million times\". 千万要小心 \"do be careful\"."
+- n: 4
+  line: 10
+  topic: vocab
+  fr: "Le score se lit avec **比** : 一比一 « un à un », 二比零 « deux à zéro »."
+  en: "Scores are read with **比**: 一比一 \"one all\", 二比零 \"two nil\"."
+- n: 5
+  line: 7
+  topic: culture
+  fr: "L'équipe de Chine de football masculin est, pour ses supporters, une longue école de patience et d'humour noir."
+  en: "For its fans, China's men's football team is a long lesson in patience and dark humour."
+words:
+- {w: "总算", py: "zǒngsuàn", fr: "enfin (ouf)", en: "at long last"}
+- {w: "终于", py: "zhōngyú", fr: "finalement", en: "finally"}
+- {w: "进球", py: "jìnqiú", fr: "marquer un but", en: "to score"}
+- {w: "踢", py: "tī", fr: "donner un coup de pied, jouer", en: "to kick, to play"}
+- {w: "球", py: "qiú", fr: "ballon", en: "ball"}
+- {w: "平局", py: "píngjú", fr: "match nul", en: "draw"}
+- {w: "支持", py: "zhīchí", fr: "soutenir", en: "to support"}
+- {w: "希望", py: "xīwàng", fr: "espérer ; espoir", en: "to hope; hope"}
+- {w: "公平", py: "gōngpíng", fr: "équitable", en: "fair"}
+- {w: "零", py: "líng", fr: "zéro", en: "zero"}
+- {w: "没用", py: "méiyòng", fr: "inutile", en: "useless"}
+- {w: "千万", py: "qiānwàn", fr: "surtout (pas)", en: "whatever you do"}
+- {w: "吓跑", py: "xiàpǎo", fr: "faire fuir", en: "to scare off"}
+- {w: "上半场", py: "shàngbànchǎng", fr: "première mi-temps", en: "first half"}
+- {w: "下半场", py: "xiàbànchǎng", fr: "seconde mi-temps", en: "second half"}
+- {w: "选", py: "xuǎn", fr: "choisir", en: "to choose"}
+- {w: "哎", py: "āi", fr: "hé, tiens", en: "hey"}
+- {w: "马路", py: "mǎlù", fr: "rue, chaussée", en: "road"}
+- {w: "游泳", py: "yóuyǒng", fr: "nager", en: "to swim"}
+exercise:
+  translate:
+  - {h: "再忙也要吃饭。", py: "Zài máng yě yào chī fàn.", fr: "Si occupé qu'on soit, il faut manger.", en: "However busy you are, you must eat."}
+  - {h: "他终于找到了工作。", py: "Tā zhōngyú zhǎodàole gōngzuò.", fr: "Il a enfin trouvé du travail.", en: "He finally found a job."}
+  - {h: "千万别告诉她！", py: "Qiānwàn bié gàosu tā!", fr: "Surtout, ne le lui dis pas !", en: "Whatever you do, don't tell her!"}
+  - {h: "我希望我们的队能赢。", py: "Wǒ xīwàng wǒmen de duì néng yíng.", fr: "J'espère que notre équipe gagnera.", en: "I hope our team wins."}
+  choose:
+  - {h: "天气再冷，他＿＿要游泳。", opts: ["也", "才", "就"], a: "也", py: "Tiānqì zài lěng, tā yě yào yóuyǒng.", fr: "Si froid qu'il fasse, il va nager.", en: "However cold it is, he goes swimming."}
+  - {h: "等了两个小时，车＿＿来了！", opts: ["总算", "毕竟", "千万"], a: "总算", py: "Děngle liǎng ge xiǎoshí, chē zǒngsuàn lái le!", fr: "Après deux heures d'attente, le bus arrive enfin !", en: "After two hours the bus came at last!"}
+  - {h: "过马路＿＿要小心！", opts: ["终于", "总算", "千万"], a: "千万", py: "Guo mǎlù qiānwàn yào xiǎoxīn!", fr: "Fais bien attention en traversant !", en: "Do be careful crossing the road!"}
+  - {h: "昨天的比赛，我们＿＿了，零比三。", opts: ["输", "支持", "希望"], a: "输", py: "Zuótiān de bǐsài, wǒmen shū le, líng bǐ sān.", fr: "Nous avons perdu le match hier, zéro à trois.", en: "We lost yesterday's match, three nil."}

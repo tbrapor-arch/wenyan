@@ -1,0 +1,149 @@
+id: 99
+slug: yi-nian-yihou
+title: "一年以后"
+title_py: "Yì nián yǐhòu"
+title_fr: "Un an plus tard"
+title_en: "A year later"
+status: draft
+setting:
+  fr: "Aéroport Charles-de-Gaulle, un an plus tard. Un jeune homme aux bras chargés de fleurs tient une pancarte : c'est Marc."
+  en: "Charles de Gaulle airport, a year later. A young man with an armful of flowers holds up a sign: it's Marc."
+names:
+- {w: "安娜", py: "Ānnà", fr: "Anna", en: "Anna"}
+lines:
+- n: 1
+  who: "马克"
+  h: "你好！你是小雨吗？"
+  py: "Nǐ hǎo! Nǐ shì Xiǎoyǔ ma?"
+  fr: "Bonjour ! Tu es Xiaoyu ?"
+  en: "Hello! Are you Xiaoyu?"
+- n: 2
+  who: "小雨"
+  h: "是，我是小雨。你是……？"
+  py: "Shì, wǒ shì Xiǎoyǔ. Nǐ shì…?"
+  fr: "Oui, je suis Xiaoyu. Et tu es… ?"
+  en: "Yes, I'm Xiaoyu. And you are…?"
+- n: 3
+  who: "马克"
+  h: "我是马克，你的导游！"
+  py: "Wǒ shì Mǎkè, nǐ de dǎoyóu!"
+  fr: "Je suis Marc, ton guide !"
+  en: "I'm Marc, your guide!"
+- n: 4
+  who: "小雨"
+  h: "哈哈！你还记得！这是我们在北京机场说的第一句话！"
+  py: "Hāhā! Nǐ hái jìde! Zhè shì wǒmen zài Běijīng jīchǎng shuō de dìyī jù huà!"
+  fr: "Ha ha ! Tu t'en souviens ! Ce sont nos premiers mots à l'aéroport de Pékin !"
+  en: "Ha ha! You remember! Those were our first words at Beijing airport!"
+- n: 5
+  who: "马克"
+  h: "你累吗？"
+  py: "Nǐ lèi ma?"
+  fr: "Tu es fatiguée ?"
+  en: "Are you tired?"
+- n: 6
+  who: "小雨"
+  h: "累！十一个小时，宝宝哭了十个小时！"
+  py: "Lèi! Shí yī ge xiǎoshí, bǎobǎo kūle shí ge xiǎoshí!"
+  fr: "Oui ! Onze heures de vol, et le bébé a pleuré dix heures !"
+  en: "Yes! Eleven hours, and the baby cried for ten!"
+- n: 7
+  who: "马克"
+  h: "这个小家伙就是我的干儿子？他真可爱！叫什么名字？"
+  py: "Zhège xiǎojiāhuo jiùshì wǒ de gān'érzi? Tā zhēn kě'ài! Jiào shénme míngzi?"
+  fr: "Ce petit bonhomme, c'est mon filleul ? Qu'il est mignon ! Comment il s'appelle ?"
+  en: "Is this little fellow my godson? He's so cute! What's his name?"
+- n: 8
+  who: "陈明"
+  h: "他叫陈一路。一路平安的“一路”！"
+  py: "Tā jiào chén yílù. Yílù píng'ān de “yílù”!"
+  fr: "Il s'appelle Chen Yilu. 一路, comme dans « bon voyage » !"
+  en: "His name's Chen Yilu. 一路, as in \"safe journey\"!"
+- n: 9
+  who: "马克"
+  h: "是因为我的讲话？！我太感动了……"
+  py: "Shì yīnwèi wǒ de jiǎnghuà?! Wǒ tài gǎndòng le…"
+  fr: "À cause de mon discours ?! Je suis si ému…"
+  en: "Because of my speech?! I'm so touched…"
+- n: 10
+  who: "林月"
+  h: "马克，别哭了！快走吧，我做了一桌菜。"
+  py: "Mǎkè, bié kū le! Kuài zǒu ba, wǒ zuòle yì zhuō cài."
+  fr: "Marc, ne pleure pas ! Allons-y, j'ai préparé un festin."
+  en: "Marc, don't cry! Let's go, I've cooked a feast."
+- n: 11
+  who: "陈明"
+  h: "有辣的吗？"
+  py: "Yǒu là de ma?"
+  fr: "Épicé ?"
+  en: "Is it spicy?"
+- n: 12
+  who: "林月"
+  h: "有奶酪，非常臭！"
+  py: "Yǒu nǎilào, fēicháng chòu!"
+  fr: "Il y a du fromage, il sent très fort !"
+  en: "There's cheese, really stinky!"
+- n: 13
+  who: "陈明"
+  h: "没问题，我喜欢臭豆腐！"
+  py: "Méi wèntí, wǒ xǐhuan chòudòufǔ!"
+  fr: "Aucun problème, j'adore le tofu puant !"
+  en: "No problem, I love stinky tofu!"
+- n: 14
+  who: "小雨"
+  h: "明天我们去参观铁塔吧！马克，你去过了吗？"
+  py: "Míngtiān wǒmen qù cānguān tiětǎ ba! Mǎkè, nǐ qùguole ma?"
+  fr: "Demain, allons visiter la tour Eiffel ! Marc, tu y es allé, maintenant ?"
+  en: "Let's visit the Eiffel Tower tomorrow! Marc, have you been now?"
+- n: 15
+  who: "马克"
+  h: "哦……我是里昂人！"
+  py: "Ò… wǒ shì Lǐ'áng rén!"
+  fr: "Euh… Je suis lyonnais, moi !"
+  en: "Um… I'm from Lyon!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "Les trois premières répliques sont celles de la **leçon 1**. Relisez-la : il a fallu cent leçons pour en rire."
+  en: "The first three lines are those of **lesson 1**. Go back and read it: it took a hundred lessons to be able to laugh at it."
+- n: 2
+  line: 8
+  topic: vocab
+  fr: "一路平安的“一路” : on explique un caractère en citant un mot connu où il figure. Pour votre propre nom : 马克的“马”，骑马的“马”."
+  en: "一路平安的“一路”: you identify a character by a familiar word containing it. For a name: 马克的“马”，骑马的“马”."
+- n: 3
+  line: 7
+  topic: vocab
+  fr: "**干** gān (premier ton) devant un terme de parenté : parenté choisie. 干妈 « marraine », 干儿子 « filleul »."
+  en: "**干** gān (first tone) before a kinship term: chosen kin. 干妈 \"godmother\", 干儿子 \"godson\"."
+- n: 4
+  line: 13
+  topic: culture
+  fr: "臭豆腐 : l'odeur d'un fromage bien fait, le goût d'une croquette. La rencontre du tofu puant et du munster reste un grand moment des échanges franco-chinois."
+  en: "臭豆腐: the smell of ripe cheese, the taste of a croquette. Stinky tofu meeting Munster is one of the great moments of Franco-Chinese exchange."
+words:
+- {w: "导游", py: "dǎoyóu", fr: "guide", en: "guide"}
+- {w: "时差", py: "shíchā", fr: "décalage horaire", en: "jet lag"}
+- {w: "宝宝", py: "bǎobǎo", fr: "bébé (tendre)", en: "baby (dear)"}
+- {w: "分店", py: "fēndiàn", fr: "succursale", en: "branch (shop)"}
+- {w: "奶酪", py: "nǎilào", fr: "fromage", en: "cheese"}
+- {w: "臭", py: "chòu", fr: "qui pue", en: "stinky"}
+- {w: "臭豆腐", py: "chòudòufǔ", fr: "tofu puant", en: "stinky tofu"}
+- {w: "一转眼", py: "yìzhuǎnyǎn", fr: "en un clin d'œil", en: "in the blink of an eye"}
+- {w: "小家伙", py: "xiǎojiāhuo", fr: "petit bonhomme", en: "little fellow"}
+- {w: "铁塔", py: "tiětǎ", fr: "tour (Eiffel)", en: "(Eiffel) Tower"}
+- {w: "干儿子", py: "gān'érzi", fr: "filleul", en: "godson"}
+- {w: "倒过来", py: "dǎoguòlái", fr: "se remettre (du décalage)", en: "to adjust (to jet lag)"}
+- {w: "感到", py: "gǎndào", fr: "ressentir", en: "to feel"}
+exercise:
+  translate:
+  - {h: "时间过得真快，一转眼就一年了。", py: "Shíjiānguo de zhēn kuài, yìzhuǎnyǎn jiù yì nián le.", fr: "Le temps passe vite, un an a filé en un clin d'œil.", en: "Time flies, a year has gone in the blink of an eye."}
+  - {h: "我还没倒过来时差。", py: "Wǒ háiméi dǎoguòlái shíchā.", fr: "Je ne suis pas encore remis du décalage horaire.", en: "I haven't got over the jet lag yet."}
+  - {h: "小雨的宝宝是春天出生的。", py: "Xiǎoyǔ de bǎobǎo shì chūntiān chūshēng de.", fr: "Le bébé de Xiaoyu est né au printemps.", en: "Xiaoyu's baby was born in spring."}
+  - {h: "陈明想在巴黎开一家分店。", py: "Chén Míng xiǎng zài Bālí kāi yì jiā fēndiàn.", fr: "Chen Ming veut ouvrir une succursale à Paris.", en: "Chen Ming wants to open a branch in Paris."}
+  choose:
+  - {h: "时间＿＿得真快！", opts: ["去", "走", "过"], a: "过", py: "Shíjiānguo de zhēn kuài!", fr: "Comme le temps passe vite !", en: "How time flies!"}
+  - {h: "我叫安娜，平安的“＿＿”。", opts: ["一", "平", "安"], a: "安", py: "Wǒ jiào Ānnà, píng'ān de “ān”.", fr: "Je m'appelle Anna, avec le 安 de 平安.", en: "My name's Anna, with the 安 of 平安."}
+  - {h: "我刚从中国回来，有＿＿，睡不着。", opts: ["奶酪", "宝宝", "时差"], a: "时差", py: "Wǒ gāng cóng Zhōngguó huílai, yǒu shíchā, shuìbuzháo.", fr: "Je rentre de Chine, avec le décalage horaire je n'arrive pas à dormir.", en: "I'm just back from China. I've got jet lag and can't sleep."}
+  - {h: "我为你感到＿＿！", opts: ["遗憾", "尴尬", "骄傲"], a: "骄傲", py: "Wǒ wèi nǐ gǎndào jiāo'ào!", fr: "Je suis fier de toi !", en: "I'm proud of you!"}

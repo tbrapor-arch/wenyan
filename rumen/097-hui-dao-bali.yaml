@@ -1,0 +1,133 @@
+id: 97
+slug: hui-dao-bali
+title: "回到巴黎"
+title_py: "Huí dào Bālí"
+title_fr: "De retour à Paris"
+title_en: "Back in Paris"
+status: draft
+setting:
+  fr: "Paris, un mois plus tard. Marc est chez lui, et tout lui paraît bizarre."
+  en: "Paris, a month later. Marc is home, and everything seems odd."
+lines:
+- n: 1
+  who: "小雨"
+  h: "马克！巴黎怎么样？"
+  py: "Mǎkè! Bālí zěnmeyàng?"
+  fr: "Marc ! C'est comment, Paris ?"
+  en: "Marc! How's Paris?"
+- n: 2
+  who: "马克"
+  h: "很奇怪！我本来以为回家很容易，原来我已经不习惯了！"
+  py: "Hěn qíguài! Wǒ běnlái yǐwéi huíjiā hěn róngyì, yuánlái wǒ yǐjīng bù xíguàn le!"
+  fr: "Bizarre ! Je pensais que ce serait facile de rentrer, en fait je n'y suis plus habitué !"
+  en: "Strange! I thought coming home would be easy. It turns out I'm not used to it any more!"
+- n: 3
+  who: "小雨"
+  h: "不习惯什么？"
+  py: "Bù xíguàn shénme?"
+  fr: "À quoi ?"
+  en: "Not used to what?"
+- n: 4
+  who: "马克"
+  h: "商店星期天不开门，付钱要用现金，地铁又罢工了！"
+  py: "Shāngdiàn Xīngqītiān bù kāimén, fù qián yào yòng xiànjīn, dìtiě yòu bàgōng le!"
+  fr: "Les magasins sont fermés le dimanche, il faut payer en liquide, et le métro est encore en grève !"
+  en: "The shops are closed on Sundays, you pay in cash, and the metro's on strike again!"
+- n: 5
+  who: "小雨"
+  h: "哈哈！林月呢？"
+  py: "Hāhā! Lín Yuè ne?"
+  fr: "Ha ha ! Et Lin Yue ?"
+  en: "Ha ha! What about Lin Yue?"
+- n: 6
+  who: "马克"
+  h: "她很喜欢！她每天去塞纳河边看书。当初我在北京什么都不懂，现在她在巴黎也一样。"
+  py: "Tā hěn xǐhuan! Tā měitiān qù sāinàhé biān kàn shū. Dāngchū wǒ zài Běijīng shénmedōu bù dǒng, xiànzài tā zài Bālí yě yí yàng."
+  fr: "Elle adore ! Tous les jours, elle va lire au bord de la Seine. Au début, à Pékin, je ne comprenais rien, et c'est maintenant son tour à Paris."
+  en: "She loves it! She reads by the Seine every day. Back then I understood nothing in Beijing, and now it's the same for her in Paris."
+- n: 7
+  who: "林月"
+  h: "谁说我不懂？昨天我在面包店讲价了！"
+  py: "Shéi shuō wǒ bù dǒng? Zuótiān wǒ zài miànbāodiàn jiǎngjià le!"
+  fr: "Qui dit que je ne comprends rien ? Hier, j'ai marchandé à la boulangerie !"
+  en: "Who says I don't understand? I bargained at the bakery yesterday!"
+- n: 8
+  who: "小雨"
+  h: "成功了吗？"
+  py: "Chénggōngle ma?"
+  fr: "Et ça a marché ?"
+  en: "Did it work?"
+- n: 9
+  who: "林月"
+  h: "没有。可是阿姨觉得我很有意思，送了我一个面包！"
+  py: "Méiyǒu. Kěshì āyí juéde wǒ hěn yǒuyìsi, sòngle wǒ yí ge miànbāo!"
+  fr: "Non. Mais la dame m'a trouvée amusante et m'a offert un pain !"
+  en: "No. But the lady thought I was funny and gave me a loaf!"
+- n: 10
+  who: "马克"
+  h: "昨天在餐厅，我跟服务员说：“请给我一杯热水。”"
+  py: "Zuótiān zài cāntīng, wǒ gēn fúwùyuán shuō: “qǐng gěi wǒ yì bēi rèshuǐ.”"
+  fr: "Hier, au restaurant, j'ai demandé au serveur : « Un verre d'eau chaude, s'il vous plaît. »"
+  en: "At a restaurant yesterday I asked the waiter: \"A cup of hot water, please.\""
+- n: 11
+  who: "小雨"
+  h: "他说什么？"
+  py: "Tā shuō shénme?"
+  fr: "Et qu'est-ce qu'il a dit ?"
+  en: "What did he say?"
+- n: 12
+  who: "马克"
+  h: "他问：“先生，您感冒了吗？”"
+  py: "Tā wèn: “xiānsheng, nín gǎnmàole ma?”"
+  fr: "Il m'a demandé : « Vous êtes enrhumé, monsieur ? »"
+  en: "He asked: \"Have you got a cold, sir?\""
+- n: 13
+  who: "小雨"
+  h: "马克，你真的变成中国人了！"
+  py: "Mǎkè, nǐ zhēnde biànchéng Zhōngguó rén le!"
+  fr: "Marc, tu es vraiment devenu chinois !"
+  en: "Marc, you've really turned Chinese!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**本来** « à l'origine, je pensais que… » : l'état d'avant, souvent démenti. **原来** « en fait ! » : la découverte de la vérité. Les deux se suivent volontiers : 本来以为…，原来…."
+  en: "**本来** \"originally\": the earlier state, often proved wrong. **原来** \"so in fact!\": discovering the truth. They often come together: 本来以为…，原来…."
+- n: 2
+  line: 6
+  topic: grammar
+  fr: "**当初** « à l'époque, au commencement » : on compare avec aujourd'hui."
+  en: "**当初** \"back then, at the start\": compared with today."
+- n: 3
+  line: 13
+  topic: grammar
+  fr: "变**成** + nom « devenir » (L89 n.4) ; 变 + adjectif : 变红, 变老."
+  en: "变**成** + noun \"turn into\" (L89 n.4); 变 + adjective: 变红, 变老."
+- n: 4
+  line: 10
+  topic: culture
+  fr: "La carafe d'eau glacée surprend les visiteurs chinois autant que le verre d'eau bouillante surprend les Français."
+  en: "The jug of iced water surprises Chinese visitors as much as a glass of boiling water surprises the French."
+words:
+- {w: "当初", py: "dāngchū", fr: "à l'époque, au début", en: "back then"}
+- {w: "原来", py: "yuánlái", fr: "en fait ; à l'origine", en: "as it turns out; originally"}
+- {w: "塞纳河", py: "sāinàhé", fr: "la Seine", en: "the Seine"}
+- {w: "面包店", py: "miànbāodiàn", fr: "boulangerie", en: "bakery"}
+- {w: "罢工", py: "bàgōng", fr: "grève", en: "strike"}
+- {w: "变", py: "biàn", fr: "changer, devenir", en: "to change, to become"}
+- {w: "变成", py: "biànchéng", fr: "devenir", en: "to become"}
+- {w: "边", py: "biān", fr: "bord, côté", en: "edge, side"}
+- {w: "秋天", py: "qiūtiān", fr: "automne", en: "autumn"}
+- {w: "黄", py: "huáng", fr: "jaune", en: "yellow"}
+- {w: "早起", py: "zǎoqǐ", fr: "se lever tôt", en: "to get up early"}
+exercise:
+  translate:
+  - {h: "原来是你！我以为是小偷呢！", py: "Yuánlái shì nǐ! Wǒ yǐwéi shì xiǎotōu ne!", fr: "Ah, c'est toi ! Je croyais que c'était un voleur !", en: "Oh, it's you! I thought it was a thief!"}
+  - {h: "他本来不会做饭，现在是厨师了。", py: "Tā běnlái bú huì zuòfàn, xiànzài shì chúshī le.", fr: "Au départ, il ne savait pas cuisiner ; il est maintenant chef.", en: "He couldn't cook at first; now he's a chef."}
+  - {h: "当初我不应该卖那个房子。", py: "Dāngchū wǒ bù yīnggāi mài nàge fángzi.", fr: "À l'époque, je n'aurais pas dû vendre cette maison.", en: "I shouldn't have sold that house back then."}
+  - {h: "秋天到了，叶子变黄了。", py: "Qiūtiān dào le, yè zi biàn huáng le.", fr: "C'est l'automne, les feuilles jaunissent.", en: "Autumn's here, the leaves have turned yellow."}
+  choose:
+  - {h: "我找了半天，＿＿手机在口袋里！", opts: ["当初", "原来", "本来"], a: "原来", py: "Wǒ zhǎole bàntiān, yuánlái shǒujī zài kǒudài lǐ!", fr: "J'ai cherché longtemps, en fait mon téléphone était dans ma poche !", en: "I looked for ages, and my phone was in my pocket all along!"}
+  - {h: "我＿＿想去，可是病了。", opts: ["原来是", "本来", "其实在"], a: "本来", py: "Wǒ běnlái xiǎng qù, kěshì bìng le.", fr: "Au départ je voulais y aller, mais je suis tombé malade.", en: "I was going to go, but I fell ill."}
+  - {h: "小猫变＿＿大猫了。", opts: ["得", "着", "成"], a: "成", py: "Xiǎo māo biànchéng dà māo le.", fr: "Le petit chat est devenu un grand chat.", en: "The kitten has become a cat."}
+  - {h: "我还没＿＿早起。", opts: ["罢工", "习惯", "发现了"], a: "习惯", py: "Wǒ háiméi xíguàn zǎoqǐ.", fr: "Je ne suis pas encore habitué à me lever tôt.", en: "I'm not used to getting up early yet."}

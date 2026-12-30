@@ -1,0 +1,130 @@
+id: 94
+slug: xue-hanyu-de-fang-fa
+title: "学汉语的方法"
+title_py: "Xué Hànyǔ de fāng fǎ"
+title_fr: "Comment apprendre le chinois"
+title_en: "How to learn Chinese"
+status: draft
+setting:
+  fr: "Une chaîne de télévision interroge « le Français qui parle chinois ». Marc dévoile sa méthode."
+  en: "A TV channel interviews \"the Frenchman who speaks Chinese\". Marc reveals his method."
+lines:
+- n: 1
+  who: "主持人"
+  h: "马克先生，您来中国两年了，汉语这么流利，有什么秘诀？"
+  py: "Mǎkè xiānsheng, nín lái Zhōngguó liǎng nián le, Hànyǔ zhème liúlì, yǒu shénme mìjué?"
+  fr: "Monsieur Marc, vous êtes en Chine depuis deux ans et votre chinois est si fluide : quel est votre secret ?"
+  en: "Mr Marc, you've been in China two years and your Chinese is so fluent. What's your secret?"
+- n: 2
+  who: "马克"
+  h: "首先，不要怕犯错。我跟老师说过“我想吻您”。"
+  py: "Shǒuxiān, búyào pà fàncuò. Wǒ gēn lǎoshī shuōguo “wǒ xiǎng wěn nín”."
+  fr: "D'abord, ne pas avoir peur de se tromper. J'ai dit un jour à mon professeur : « Je voudrais vous embrasser »."
+  en: "First, don't be afraid of mistakes. I once told my teacher \"I want to kiss you\"."
+- n: 3
+  who: "主持人"
+  h: "哈哈！其次呢？"
+  py: "Hāhā! Qícì ne?"
+  fr: "Ha ha ! Et ensuite ?"
+  en: "Ha ha! And second?"
+- n: 4
+  who: "马克"
+  h: "其次，每天都要练习。洗澡的时候唱中文歌，买菜的时候讲价。"
+  py: "Qícì, měitiān dōu yào liànxí. Xǐzǎo de shíhou chàng Zhōngwén gē, mǎi cài de shíhou jiǎngjià."
+  fr: "Ensuite, s'exercer tous les jours. Chanter en chinois sous la douche, marchander au marché."
+  en: "Second, practise every day. Sing Chinese songs in the shower, bargain when you shop."
+- n: 5
+  who: "主持人"
+  h: "最后呢？"
+  py: "Zuìhòu ne?"
+  fr: "Et enfin ?"
+  en: "And lastly?"
+- n: 6
+  who: "马克"
+  h: "最后，要有一个好老师。我有很多：李老师、六岁的乐乐，还有公园里的奶奶。"
+  py: "Zuìhòu, yào yǒu yí ge hǎo lǎoshī. Wǒ yǒu hěn duō: Lǐ lǎoshī, liù suì de Lèle, hái yǒu gōngyuán lǐ de nǎinai."
+  fr: "Enfin, avoir un bon professeur. J'en ai beaucoup : Mme Li, Lele, six ans, et la mamie du parc."
+  en: "Lastly, have a good teacher. I've many: Ms Li, six-year-old Lele, and the granny in the park."
+- n: 7
+  who: "主持人"
+  h: "对您来说，最难的是什么？声调？"
+  py: "Duì nín láishuō, zuì nán de shì shénme? Shēngdiào?"
+  fr: "Et le plus difficile, pour vous ? Les tons ?"
+  en: "What was hardest for you? The tones?"
+- n: 8
+  who: "马克"
+  h: "是给我丈母娘打电话。她说湖南话！"
+  py: "Shì gěi wǒ zhàngmǔniáng dǎ diànhuà. Tā shuō Húnán huà!"
+  fr: "Téléphoner à ma belle-mère. Elle parle hunanais !"
+  en: "Phoning my mother-in-law. She speaks Hunanese!"
+- n: 9
+  who: "主持人"
+  h: "总之，学外语需要什么？"
+  py: "Zǒngzhī, xué wàiyǔ xūyào shénme?"
+  fr: "Bref, que faut-il pour apprendre une langue ?"
+  en: "In short, what does it take to learn a language?"
+- n: 10
+  who: "马克"
+  h: "总之，要有兴趣，要坚持，还要脸皮厚！"
+  py: "Zǒngzhī, yào yǒu xìngqù, yào jiānchí, hái yào liǎnpíhòu!"
+  fr: "Bref : de l'intérêt, de la persévérance, et du culot !"
+  en: "In short: interest, perseverance and a thick skin!"
+- n: 11
+  who: "主持人"
+  h: "说得真好！观众朋友们，这就是马克！"
+  py: "Shuō de zhēn hǎo! Guānzhòng péngyou men, zhè jiùshì Mǎkè!"
+  fr: "Magnifique ! Chers téléspectateurs, c'était Marc !"
+  en: "Well said! Viewers, that was Marc!"
+- n: 12
+  who: "马克"
+  h: "我可以跟我妈妈说一句话吗？妈，我上电视了！"
+  py: "Wǒ kěyǐ gēn wǒ māma shuō yí jù huà ma? Mā, wǒ shàngdiànshì le!"
+  fr: "Je peux dire un mot à ma mère ? Maman, je passe à la télé !"
+  en: "Can I say something to my mum? Mum, I'm on TV!"
+notes:
+- n: 1
+  line: 2
+  topic: grammar
+  fr: "**首先**… **其次**… **最后**… : le plan de tout exposé. À l'oral, 第一…第二…第三… fait aussi l'affaire."
+  en: "**首先**… **其次**… **最后**…: the outline of any talk. In speech 第一…第二…第三… will do too."
+- n: 2
+  line: 10
+  topic: grammar
+  fr: "**总之** zǒngzhī « bref, en un mot » : pour conclure. On y retrouve 之 (L85 n.1)."
+  en: "**总之** zǒngzhī \"in short\": for concluding. 之 again (L85 n.1)."
+- n: 3
+  line: 10
+  topic: vocab
+  fr: "脸皮**厚** « peau du visage épaisse » : le contraire de 丢脸 (L47 n.3). D'ordinaire un reproche, ici une qualité."
+  en: "脸皮**厚** \"thick-faced\": the opposite of 丢脸 (L47 n.3). Usually a reproach, here a virtue."
+- n: 4
+  line: 2
+  topic: vocab
+  fr: "**要** « il faut », **不要** « il ne faut pas », plus posé que 别 (L19 n.6)."
+  en: "**要** \"you should\", **不要** \"you shouldn't\", calmer than 别 (L19 n.6)."
+words:
+- {w: "总之", py: "zǒngzhī", fr: "bref", en: "in short"}
+- {w: "首先", py: "shǒuxiān", fr: "premièrement", en: "first of all"}
+- {w: "其次", py: "qícì", fr: "ensuite", en: "secondly"}
+- {w: "观众", py: "guānzhòng", fr: "téléspectateurs, public", en: "audience, viewers"}
+- {w: "秘诀", py: "mìjué", fr: "secret (de réussite)", en: "secret (of success)"}
+- {w: "积累", py: "jīlěi", fr: "accumuler", en: "to build up"}
+- {w: "犯错", py: "fàncuò", fr: "faire des erreurs", en: "to make mistakes"}
+- {w: "害羞", py: "hàixiū", fr: "timide", en: "shy"}
+- {w: "声调", py: "shēngdiào", fr: "ton", en: "tone"}
+- {w: "兴趣", py: "xìngqù", fr: "intérêt", en: "interest"}
+- {w: "脸皮厚", py: "liǎnpíhòu", fr: "avoir du culot, « la peau du visage épaisse »", en: "thick-skinned"}
+- {w: "丈母娘", py: "zhàngmǔniáng", fr: "belle-mère", en: "mother-in-law"}
+- {w: "上电视", py: "shàngdiànshì", fr: "passer à la télé", en: "to be on TV"}
+- {w: "不要", py: "búyào", fr: "ne… pas ; il ne faut pas", en: "don't"}
+exercise:
+  translate:
+  - {h: "首先要洗菜，其次切菜，最后炒菜。", py: "Shǒuxiān yào xǐ cài, qícì qiē cài, zuìhòu chǎo cài.", fr: "On lave d'abord les légumes, ensuite on les coupe, enfin on les fait sauter.", en: "First wash the vegetables, then cut them, and finally stir-fry them."}
+  - {h: "总之，我不同意。", py: "Zǒngzhī, wǒ bù tóngyì.", fr: "Bref, je ne suis pas d'accord.", en: "In short, I don't agree."}
+  - {h: "学外语要慢慢积累。", py: "Xué wàiyǔ yào mànmàn jīlěi.", fr: "Une langue s'apprend en accumulant peu à peu.", en: "You learn a language by building it up little by little."}
+  - {h: "他很害羞，不敢跟她说话。", py: "Tā hěn hàixiū, bù gǎn gēn tā shuōhuà.", fr: "Il est timide, il n'ose pas lui parler.", en: "He's shy and doesn't dare talk to her."}
+  choose:
+  - {h: "＿＿，我想感谢大家。其次……", opts: ["首先", "最后", "其次"], a: "首先", py: "Shǒuxiān, wǒ xiǎng gǎnxiè dàjiā. Qícì…", fr: "Premièrement, je voudrais remercier tout le monde. Ensuite…", en: "First, I'd like to thank everyone. Second…"}
+  - {h: "又便宜又好吃，＿＿，我很满意！", opts: ["不然", "总之", "其中"], a: "总之", py: "Yòu piányi yòu hǎochī, zǒngzhī, wǒ hěn mǎnyì!", fr: "Bon et pas cher : bref, je suis très content !", en: "Cheap and tasty: in short, I'm very satisfied!"}
+  - {h: "不要怕＿＿。", opts: ["分享", "犯错", "采访"], a: "犯错", py: "Búyào pà fàncuò.", fr: "N'aie pas peur de te tromper.", en: "Don't be afraid of making mistakes."}
+  - {h: "我对音乐没有＿＿。", opts: ["勇气", "方法", "兴趣"], a: "兴趣", py: "Wǒ duì yīnyuè méiyǒu xìngqù.", fr: "La musique ne m'intéresse pas.", en: "I've no interest in music."}

@@ -1,0 +1,136 @@
+id: 95
+slug: xiaoyu-de-hunli
+title: "小雨的婚礼"
+title_py: "Xiǎoyǔ de hūnlǐ"
+title_fr: "Le mariage de Xiaoyu"
+title_en: "Xiaoyu's wedding"
+status: draft
+setting:
+  fr: "Deux octobre. Xiaoyu et Chen Ming se marient. Marc, témoin, doit faire un discours et porter des toasts."
+  en: "The second of October. Xiaoyu and Chen Ming are getting married. Marc, the best man, has a speech to give and toasts to drink."
+lines:
+- n: 1
+  who: "主持人"
+  h: "现在，请伴郎马克讲话！"
+  py: "Xiànzài, qǐng bànláng Mǎkè jiǎnghuà!"
+  fr: "Et maintenant, la parole est au témoin, Marc !"
+  en: "And now, a speech from the best man, Marc!"
+- n: 2
+  who: "马克"
+  h: "各位来宾，大家好！祝新郎新娘……祝新郎新娘……我的纸条呢？"
+  py: "Gèwèi láibīn, dàjiā hǎo! Zhù xīnláng xīnniáng… zhù xīnláng xīnniáng… wǒ de zhǐtiáo ne?"
+  fr: "Chers invités, bonjour ! Je souhaite aux mariés… je souhaite aux mariés… Où est mon papier ?"
+  en: "Dear guests, hello! I wish the bride and groom… I wish the bride and groom… Where's my slip of paper?"
+- n: 3
+  who: "林月"
+  h: "在你的手里！"
+  py: "Zài nǐ de shǒu lǐ!"
+  fr: "Dans ta main !"
+  en: "In your hand!"
+- n: 4
+  who: "马克"
+  h: "哦！祝新郎新娘百年好合，白头偕老，一路平安！"
+  py: "Ò! Zhù xīnláng xīnniáng bǎiniánhǎohé, báitóuxiélǎo, yílù píng'ān!"
+  fr: "Ah ! Je souhaite aux mariés cent ans d'harmonie, de vieillir ensemble, et bon voyage !"
+  en: "Oh! I wish the bride and groom a hundred years of harmony, a long life together, and a safe trip!"
+- n: 5
+  who: "小雨"
+  h: "一路平安？！我们要去哪儿？"
+  py: "Yílù píng'ān?! Wǒmen yào qù nǎr?"
+  fr: "Bon voyage ?! Mais on va où ?"
+  en: "A safe trip?! Where are we going?"
+- n: 6
+  who: "马克"
+  h: "结婚就像一次长长的旅行！"
+  py: "Jiéhūn jiùxiàng yí cì cháng cháng de lǚxíng!"
+  fr: "Le mariage est comme un long voyage !"
+  en: "Marriage is like one long journey!"
+- n: 7
+  who: "陈明"
+  h: "说得好！来，敬马克一杯！"
+  py: "Shuō de hǎo! Lái, jìng Mǎkè yì bēi!"
+  fr: "Bien dit ! Allez, un verre pour Marc !"
+  en: "Well said! Come on, a toast to Marc!"
+- n: 8
+  who: "马克"
+  h: "我第一天到北京，小雨在机场等我。她问我：“你累吗？”从那天起，我就有了一个朋友。"
+  py: "Wǒ dìyī tiān dào Běijīng, Xiǎoyǔ zài jīchǎng děng wǒ. Tā wèn wǒ: “nǐ lèi ma?” Cóng nàtiān qǐ, wǒ jiù yǒule yí ge péngyou."
+  fr: "Mon premier jour à Pékin, Xiaoyu m'attendait à l'aéroport. Elle m'a demandé : « Tu es fatigué ? » Depuis ce jour, j'ai une amie."
+  en: "On my first day in Beijing Xiaoyu was waiting at the airport. She asked me: \"Are you tired?\" From that day on I had a friend."
+- n: 9
+  who: "小雨"
+  h: "马克……别说了，我要哭了！"
+  py: "Mǎkè… bié shuō le, wǒ yào kū le!"
+  fr: "Marc… arrête, je vais pleurer !"
+  en: "Marc… stop, I'm going to cry!"
+- n: 10
+  who: "小雨妈妈"
+  h: "我也要哭了！马克，我以前以为你会当我的女婿！"
+  py: "Wǒ yě yào kū le! Mǎkè, wǒ yǐqián yǐwéi nǐ huì dāng wǒ de nǚxu!"
+  fr: "Moi aussi ! Marc, j'ai longtemps cru que tu serais mon gendre !"
+  en: "Me too! Marc, I once thought you'd be my son-in-law!"
+- n: 11
+  who: "小雨"
+  h: "妈！"
+  py: "Mā!"
+  fr: "Maman !"
+  en: "Mum!"
+- n: 12
+  who: "小雨妈妈"
+  h: "不过，陈明做的鱼真好吃！祝你们幸福！"
+  py: "Búguò, Chén Míng zuò de yú zhēn hǎochī! Zhù nǐmen xìngfú!"
+  fr: "Mais Chen Ming fait un poisson délicieux ! Soyez heureux !"
+  en: "But Chen Ming cooks a wonderful fish! Be happy!"
+notes:
+- n: 1
+  line: 4
+  topic: grammar
+  fr: "**祝** + personne + vœu : 祝你生日快乐, 祝你们幸福. Pas de « que », pas de verbe « être »."
+  en: "**祝** + person + wish: 祝你生日快乐, 祝你们幸福. No \"that\", no \"to be\"."
+- n: 2
+  line: 4
+  topic: vocab
+  fr: "Chaque occasion a sa formule. Mariage : 百年好合, 白头偕老. Départ : 一路平安. Nouvel An : 恭喜发财. Marc les a mélangées, et s'en est tiré."
+  en: "Each occasion has its phrase. Weddings: 百年好合, 白头偕老. Departures: 一路平安. New Year: 恭喜发财. Marc mixed them up, and got away with it."
+- n: 3
+  line: 8
+  topic: grammar
+  fr: "**从**那天**起** « à partir de ce jour » = 从…开始."
+  en: "**从**那天**起** \"from that day on\" = 从…开始."
+- n: 4
+  line: 7
+  topic: grammar
+  fr: "敬马克**一杯** : 敬 + personne + 一杯 « lever un verre en l'honneur de »."
+  en: "敬马克**一杯**: 敬 + person + 一杯 \"raise a glass to\"."
+- n: 5
+  line: 1
+  topic: writing
+  fr: "囍, le « double bonheur », est fait de deux 喜 côte à côte. On le colle en rouge sur les portes des mariés, et il ne se lit pas dans une phrase."
+  en: "囍, \"double happiness\", is two 喜 side by side. It's pasted in red on newlyweds' doors and isn't used in sentences."
+words:
+- {w: "新郎", py: "xīnláng", fr: "marié", en: "groom"}
+- {w: "新娘", py: "xīnniáng", fr: "mariée", en: "bride"}
+- {w: "白头偕老", py: "báitóuxiélǎo", fr: "vieillir ensemble", en: "to grow old together"}
+- {w: "百年好合", py: "bǎiniánhǎohé", fr: "cent ans d'harmonie", en: "a hundred years of harmony"}
+- {w: "敬", py: "jìng", fr: "porter un toast à", en: "to toast"}
+- {w: "旗袍", py: "qípáo", fr: "robe qipao", en: "qipao dress"}
+- {w: "幸福", py: "xìngfú", fr: "bonheur", en: "happiness"}
+- {w: "讲话", py: "jiǎnghuà", fr: "discours", en: "speech"}
+- {w: "纸条", py: "zhǐtiáo", fr: "bout de papier", en: "slip of paper"}
+- {w: "合影", py: "héyǐng", fr: "photo de groupe", en: "group photo"}
+- {w: "各位", py: "gèwèi", fr: "(vous) tous", en: "everyone (polite)"}
+- {w: "来宾", py: "láibīn", fr: "invités", en: "guests"}
+- {w: "女婿", py: "nǚxu", fr: "gendre", en: "son-in-law"}
+- {w: "就像", py: "jiùxiàng", fr: "c'est comme", en: "just like"}
+- {w: "成功", py: "chénggōng", fr: "réussir", en: "to succeed"}
+exercise:
+  translate:
+  - {h: "祝你们永远幸福！", py: "Zhù nǐmen yǒngyuǎn xìngfú!", fr: "Soyez heureux pour toujours !", en: "May you always be happy!"}
+  - {h: "新娘穿着红色的旗袍。", py: "Xīnniáng chuānzhe hóngsè de qípáo.", fr: "La mariée porte une qipao rouge.", en: "The bride's wearing a red qipao."}
+  - {h: "从今天起，我不喝酒了。", py: "Cóng jīntiān qǐ, wǒ bù hē jiǔ le.", fr: "À partir d'aujourd'hui, je ne bois plus.", en: "From today I'm not drinking any more."}
+  - {h: "我们跟新郎新娘合影吧。", py: "Wǒmen gēn xīnláng xīnniáng héyǐng ba.", fr: "Faisons une photo avec les mariés.", en: "Let's have a photo with the bride and groom."}
+  choose:
+  - {h: "＿＿你考试成功！", opts: ["让", "请", "祝"], a: "祝", py: "Zhù nǐ kǎoshì chénggōng!", fr: "Bonne réussite à ton examen !", en: "Good luck in your exam!"}
+  - {h: "从明天＿＿，我每天跑步。", opts: ["来", "到", "起"], a: "起", py: "Cóng míngtiān qǐ, wǒ měitiān pǎobù.", fr: "À partir de demain, je cours tous les jours.", en: "From tomorrow I'll run every day."}
+  - {h: "您明天坐飞机吗？祝您＿＿！", opts: ["百年好合", "马马虎虎", "一路平安"], a: "一路平安", py: "Nín míngtiān zuò fēijī ma? Zhù nín yílù píng'ān!", fr: "Vous prenez l'avion demain ? Bon voyage !", en: "You're flying tomorrow? Have a safe trip!"}
+  - {h: "来，我＿＿您一杯！", opts: ["祝", "倒", "敬"], a: "敬", py: "Lái, wǒ jìng nín yì bēi!", fr: "Allez, je lève mon verre à votre santé !", en: "Come, let me drink to you!"}

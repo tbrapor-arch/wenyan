@@ -1,0 +1,154 @@
+id: 92
+slug: chengshi-he-nongcun
+title: "城市和农村"
+title_py: "Chéngshì hé nóngcūn"
+title_fr: "Ville et campagne"
+title_en: "City and countryside"
+status: draft
+setting:
+  fr: "Au village natal de Chen Ming, dans le Sichuan. Ses parents élèvent des poulets et doutent des citadins."
+  en: "Chen Ming's home village in Sichuan. His parents keep chickens and have doubts about city folk."
+lines:
+- n: 1
+  who: "陈明妈妈"
+  h: "这儿的条件不如城里，小雨，你别介意。"
+  py: "Zhèr de tiáojiàn bùrú chénglǐ, Xiǎoyǔ, nǐ bié jièyì."
+  fr: "Les conditions ici ne valent pas la ville, Xiaoyu, ne nous en veux pas."
+  en: "It's not as comfortable as the city here, Xiaoyu. I hope you don't mind."
+- n: 2
+  who: "小雨"
+  h: "阿姨，这儿真好！跟北京相比，空气好得多！"
+  py: "Āyí, zhèr zhēn hǎo! Gēn Běijīng xiāngbǐ, kōngqì hǎo de duō!"
+  fr: "C'est merveilleux ici ! Comparé à Pékin, l'air est bien meilleur !"
+  en: "It's lovely here! Compared with Beijing the air's so much better!"
+- n: 3
+  who: "陈明妈妈"
+  h: "蔬菜都是自己种的，鸡也是自己养的。你会干活儿吗？"
+  py: "Shūcài dōu shì zìjǐ zhǒng de, jī yě shì zìjǐ yǎng de. Nǐ huì gànhuór ma?"
+  fr: "Les légumes, c'est nous qui les cultivons, les poules aussi sont à nous. Tu sais travailler la terre ?"
+  en: "We grow the vegetables and raise the chickens ourselves. Can you do farm work?"
+- n: 4
+  who: "小雨"
+  h: "会……会一点儿！"
+  py: "Huì… huì yìdiǎnr!"
+  fr: "Oui… un peu !"
+  en: "Yes… a little!"
+- n: 5
+  who: "陈明"
+  h: "妈，她从小在城市长大，连葱和草都分不清！"
+  py: "Mā, tā cóngxiǎo zài chéngshì zhǎngdà, lián cōng hé cǎo dōu fēnbùqīng!"
+  fr: "Maman, elle a grandi en ville, elle confond la ciboule et l'herbe !"
+  en: "Mum, she grew up in the city. She can't tell spring onions from grass!"
+- n: 6
+  who: "小雨"
+  h: "陈明！"
+  py: "Chén Míng!"
+  fr: "Chen Ming !"
+  en: "Chen Ming!"
+- n: 7
+  who: "陈明妈妈"
+  h: "没关系，明天早上跟我去田里。公鸡一叫，就起床。"
+  py: "Méi guānxi, míngtiān zǎoshang gēn wǒ qù tián lǐ. Gōngjī yí jiào, jiù qǐchuáng."
+  fr: "Ce n'est rien, demain matin tu viens aux champs avec moi. Debout dès que le coq chante."
+  en: "Never mind. Come to the fields with me tomorrow. We get up when the rooster crows."
+- n: 8
+  who: "小雨"
+  h: "公鸡几点叫？"
+  py: "Gōngjī jǐ diǎn jiào?"
+  fr: "Il chante à quelle heure ?"
+  en: "What time does it crow?"
+- n: 9
+  who: "陈明"
+  h: "四点。"
+  py: "Sì diǎn."
+  fr: "Quatre heures."
+  en: "Four."
+- n: 10
+  who: "小雨"
+  h: "四点？！这是我听过的最早的闹钟！"
+  py: "Sì diǎn?! Zhè shì wǒ tīngguo de zuì zǎo de nàozhōng!"
+  fr: "Quatre heures ?! C'est le réveil le plus matinal que je connaisse !"
+  en: "Four?! That's the earliest alarm clock I've ever heard of!"
+- n: 11
+  who: "陈明妈妈"
+  h: "小雨，你昨天干得不错！今天在家休息吧。"
+  py: "Xiǎoyǔ, nǐ zuótiān gàn de búcuò! Jīntiān zài jiā xiūxi ba."
+  fr: "Xiaoyu, tu as bien travaillé hier ! Repose-toi à la maison aujourd'hui."
+  en: "Xiaoyu, you did well yesterday! Rest at home today."
+- n: 12
+  who: "小雨"
+  h: "谢谢阿姨！……陈明，我真的干得不错吗？"
+  py: "Xièxie āyí!… Chén Míng, wǒ zhēnde gàn de búcuò ma?"
+  fr: "Merci ! … Chen Ming, j'ai vraiment bien travaillé ?"
+  en: "Thank you! …Chen Ming, did I really do well?"
+- n: 13
+  who: "陈明"
+  h: "你把草留下了，把葱都拔了。"
+  py: "Nǐ bǎ cǎo liúxià le, bǎ cōng dōu bá le."
+  fr: "Tu as laissé l'herbe et arraché toutes les ciboules."
+  en: "You left the grass and pulled up all the spring onions."
+- n: 14
+  who: "小雨"
+  h: "糟糕！那你妈妈为什么夸我？"
+  py: "Zāogāo! Nà nǐ māma wèishénme kuā wǒ?"
+  fr: "Catastrophe ! Alors pourquoi ta mère me félicite ?"
+  en: "Oh no! Then why did your mum praise me?"
+- n: 15
+  who: "陈明"
+  h: "因为，跟葱相比，儿媳妇更重要！"
+  py: "Yīnwèi, gēn cōng xiāngbǐ, érxífù gèng zhòngyào!"
+  fr: "Parce que, comparée aux ciboules, une belle-fille compte davantage !"
+  en: "Because, compared with spring onions, a daughter-in-law matters more!"
+notes:
+- n: 1
+  line: 1
+  topic: grammar
+  fr: "A **不如** B (+ adjectif) « A ne vaut pas B » : 这儿不如城里方便. À comparer avec 没有…那么 (L20 n.4)."
+  en: "A **不如** B (+ adjective) \"A isn't as good as B\": 这儿不如城里方便. Compare 没有…那么 (L20 n.4)."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "**跟** A **相比**，… « comparé à A » : écrit et oral soigné."
+  en: "**跟** A **相比**，… \"compared with A\": writing and careful speech."
+- n: 3
+  line: 5
+  topic: pron
+  fr: "**干** : gàn « faire, travailler » (干活儿, 干什么) ; gān « sec » (干净, 干杯)."
+  en: "**干**: gàn \"to do, to work\" (干活儿, 干什么); gān \"dry\" (干净, 干杯)."
+- n: 4
+  line: 5
+  topic: grammar
+  fr: "分不清 « ne pas distinguer » : verbe + 不 + 清 (L38 n.1)."
+  en: "分不清 \"can't tell apart\": verb + 不 + 清 (L38 n.1)."
+words:
+- {w: "农村", py: "nóngcūn", fr: "campagne", en: "countryside"}
+- {w: "相比", py: "xiāngbǐ", fr: "comparé à", en: "compared with"}
+- {w: "田", py: "tián", fr: "champ", en: "field"}
+- {w: "养", py: "yǎng", fr: "élever", en: "to raise"}
+- {w: "鸡", py: "jī", fr: "poule, poulet", en: "chicken"}
+- {w: "公鸡", py: "gōngjī", fr: "coq", en: "rooster"}
+- {w: "蔬菜", py: "shūcài", fr: "légumes", en: "vegetables"}
+- {w: "收入", py: "shōurù", fr: "revenus", en: "income"}
+- {w: "儿媳妇", py: "érxífù", fr: "belle-fille", en: "daughter-in-law"}
+- {w: "天亮", py: "tiānliàng", fr: "le jour se lève", en: "dawn"}
+- {w: "干活儿", py: "gànhuór", fr: "travailler (de ses mains)", en: "to work (physically)"}
+- {w: "介意", py: "jièyì", fr: "se formaliser", en: "to mind"}
+- {w: "长大", py: "zhǎngdà", fr: "grandir", en: "to grow up"}
+- {w: "分不清", py: "fēnbùqīng", fr: "confondre", en: "can't tell apart"}
+- {w: "草", py: "cǎo", fr: "herbe", en: "grass"}
+- {w: "拔", py: "bá", fr: "arracher", en: "to pull up"}
+- {w: "城里", py: "chénglǐ", fr: "en ville", en: "in town"}
+- {w: "条件", py: "tiáojiàn", fr: "conditions", en: "conditions"}
+- {w: "夸", py: "kuā", fr: "complimenter", en: "to praise"}
+- {w: "俩", py: "liǎ", fr: "tous les deux", en: "both, two"}
+exercise:
+  translate:
+  - {h: "坐公交车不如骑车快。", py: "Zuò gōngjiāochē bùrú qíchē kuài.", fr: "Le bus est moins rapide que le vélo.", en: "The bus isn't as fast as cycling."}
+  - {h: "跟去年相比，今年的收入高多了。", py: "Gēn qùnián xiāngbǐ, jīnnián de shōurù gāo duō le.", fr: "Par rapport à l'an dernier, les revenus sont bien plus élevés.", en: "Compared with last year, income's much higher."}
+  - {h: "我是在农村长大的。", py: "Wǒ shì zài nóngcūn zhǎngdà de.", fr: "J'ai grandi à la campagne.", en: "I grew up in the countryside."}
+  - {h: "天亮了，公鸡在叫。", py: "Tiānliàng le, gōngjī zài jiào.", fr: "Le jour se lève, le coq chante.", en: "Dawn's breaking, the rooster's crowing."}
+  choose:
+  - {h: "我的汉语＿＿你的好。", opts: ["不如", "不然", "不仅"], a: "不如", py: "Wǒ de Hànyǔ bùrú nǐ de hǎo.", fr: "Mon chinois ne vaut pas le tien.", en: "My Chinese isn't as good as yours."}
+  - {h: "跟北京＿＿，里昂很小。", opts: ["相反", "一样了", "相比"], a: "相比", py: "Gēn Běijīng xiāngbǐ, Lǐ'áng hěn xiǎo.", fr: "Comparé à Pékin, Lyon est petit.", en: "Compared with Beijing, Lyon is small."}
+  - {h: "爷爷家＿＿了十只鸡。", opts: ["长", "养", "种"], a: "养", py: "Yéye jiā yǎngle shí zhǐ jī.", fr: "Grand-père élève dix poules.", en: "Grandpa keeps ten chickens."}
+  - {h: "他俩太像了，我分不＿＿谁是哥哥。", opts: ["清", "见", "完"], a: "清", py: "Tā liǎ tài xiàng le, wǒ fēnbùqīng shéi shì gēge.", fr: "Ils se ressemblent tant que je ne sais pas qui est l'aîné.", en: "They're so alike I can't tell which is the elder brother."}
