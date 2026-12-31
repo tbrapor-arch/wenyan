@@ -28,7 +28,7 @@ lines:
 - n: 2
   who: "马克"
   h: "他刚才出去了，说要去买水。"
-  py: "Tā gāng cái chūqù le, shuō yào qù mǎi shuǐ."
+  py: "Tā gāngcái chūqù le, shuō yào qù mǎi shuǐ."
   fr: "Il est sorti tout à l'heure, il a dit qu'il allait acheter de l'eau."
   en: "He went out just now, he said he was going to buy water."
 - n: 3
@@ -69,10 +69,10 @@ lines:
   en: "Look! Here he comes!"
 - n: 9
   who: "小雨"
-  h: "你去哪儿了？！我们以为你被火车留在天津了！"
-  py: "Nǐ qù nǎr le?! Wǒmen yǐwéi nǐ bèi huǒchē liú zài Tiānjīn le!"
-  fr: "Tu étais où ?! On a cru que le train t'avait laissé à Tianjin !"
-  en: "Where were you?! We thought the train had left you in Tianjin!"
+  h: "你去哪儿了？！我们以为你下车了，回不来了！"
+  py: "Nǐ qù nǎr le?! Wǒmen yǐwéi nǐ xiàchē le, huí bù lái le!"
+  fr: "Tu étais où ?! On a cru que tu étais descendu et que tu ne pourrais plus revenir !"
+  en: "Where were you?! We thought you'd got off and couldn't get back!"
 - n: 10
   who: "陈明"
   h: "我找不到水，就跑到厨房去了。那儿的厨师也是四川人，我们一起做菜了！"
@@ -82,7 +82,7 @@ lines:
 - n: 11
   who: "马克"
   h: "你把水买回来了吗？"
-  py: "Nǐ bǎ shuǐ mǎi huílaile ma?"
+  py: "Nǐ bǎ shuǐ mǎi huílai le ma?"
   fr: "Tu as rapporté l'eau ?"
   en: "Did you bring the water back?"
 - n: 12
@@ -102,5 +102,5 @@ exercise:
   - {h: "你把词典借＿＿谁了？", opts: ["给", "在", "到"], a: "给", py: "Nǐ bǎ cídiǎn jiè gěi shéi le?", fr: "À qui as-tu prêté le dictionnaire ?", en: "Who did you lend the dictionary to?"}
   - {h: "我听＿＿懂，你说吧。", opts: ["得", "没", "不"], a: "得", py: "Wǒ tīng de dǒng, nǐ shuō ba.", fr: "Je comprends, vas-y, parle.", en: "I can understand, go on."}
   - {h: "他是坐飞机来＿＿。", opts: ["过", "的", "了"], a: "的", py: "Tā shì zuò fēijī lái de.", fr: "C'est en avion qu'il est venu.", en: "He came by plane."}
-  - {h: "猫＿＿狗弄疼了吗？", opts: ["被", "把", "跟"], a: "被", py: "Māo bèi gǒu nòng téngle ma?", fr: "Le chien a fait mal au chat ?", en: "Was the cat hurt by the dog?"}
+  - {h: "猫＿＿狗弄疼了吗？", opts: ["被", "把", "跟"], a: "被", py: "Māo bèi gǒu nòng téng le ma?", fr: "Le chien a fait mal au chat ?", en: "Was the cat hurt by the dog?"}
   - {h: "快把箱子搬＿＿，外面下雨了！", opts: ["回", "进来", "起来"], a: "进来", py: "Kuài bǎ xiāngzi bān jìnlái, wàimiàn xiàyǔ le!", fr: "Rentre vite la valise, il pleut !", en: "Bring the suitcase in, quick, it's raining!"}

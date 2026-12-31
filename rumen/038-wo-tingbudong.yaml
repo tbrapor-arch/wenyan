@@ -57,13 +57,13 @@ lines:
 - n: 8
   who: "马克"
   h: "听得懂。他们也都听不懂老师！"
-  py: "Tīng de dǒng. Tā men yě dōu tīngbudǒng lǎoshī!"
+  py: "Tīng de dǒng. Tāmen yě dōu tīngbudǒng lǎoshī!"
   fr: "Oui. Eux non plus ne comprennent pas le professeur !"
   en: "Yes. They can't understand the teacher either!"
 - n: 9
   who: "林月"
   h: "哈哈！有办法。你记笔记了吗？我看看。"
-  py: "Hāhā! Yǒu bànfǎ. Nǐ jì bǐjìle ma? Wǒ kàn kàn."
+  py: "Hāhā! Yǒu bànfǎ. Nǐ jì bǐjì le ma? Wǒ kàn kàn."
   fr: "Ha ha ! Il y a une solution. Tu as pris des notes ? Montre."
   en: "Ha ha! There's a way. Did you take notes? Let me see."
 - n: 10
@@ -75,7 +75,7 @@ lines:
 - n: 11
   who: "林月"
   h: "他说的是：“湖南人不吃辣？不可能！”"
-  py: "Tā shuō de shì: “Húnán rén bù chī là? Bùkěnéng!”"
+  py: "Tā shuō de shì: “Húnán rén bù chī là? Bù kěnéng!”"
   fr: "Il a dit : « Les gens du Hunan, ne pas manger épicé ? Impossible ! »"
   en: "He said: \"People from Hunan not eating spicy food? Impossible!\""
 - n: 12
@@ -113,6 +113,7 @@ notes:
   en: "In several southern accents n and l merge, as do h and f, and 吃 chī becomes \"cī\". Hence Marc's notes."
 words:
 - {w: "完全", py: "wánquán", fr: "complètement", en: "completely"}
+- {w: "普通话", py: "pǔtōnghuà", fr: "mandarin standard", en: "Mandarin"}
 - {w: "南方", py: "nánfāng", fr: "le Sud", en: "the south"}
 - {w: "口音", py: "kǒuyin", fr: "accent", en: "accent"}
 - {w: "黑板", py: "hēibǎn", fr: "tableau noir", en: "blackboard"}
@@ -124,18 +125,30 @@ words:
 - {w: "记", py: "jì", fr: "noter ; retenir", en: "to note; to remember"}
 - {w: "借", py: "jiè", fr: "prêter, emprunter", en: "to lend, to borrow"}
 - {w: "词典", py: "cídiǎn", fr: "dictionnaire", en: "dictionary"}
-- {w: "买得到", py: "mǎidédào", fr: "pouvoir trouver (à acheter)", en: "can be bought"}
+- {w: "查", py: "chá", fr: "chercher, consulter", en: "to look up"}
+- {w: "买得到", py: "mǎi de dào", fr: "pouvoir trouver (à acheter)", en: "can be bought"}
 - {w: "办法", py: "bànfǎ", fr: "moyen, solution", en: "way, solution"}
 - {w: "睡不着", py: "shuìbuzháo", fr: "ne pas arriver à dormir", en: "can't get to sleep"}
 - {w: "病", py: "bìng", fr: "être malade ; maladie", en: "ill; illness"}
 - {w: "重", py: "zhòng", fr: "lourd, fort", en: "heavy, strong"}
-- {w: "不可能", py: "bùkěnéng", fr: "impossible", en: "impossible"}
+- {w: "不可能", py: "bù kěnéng", fr: "impossible", en: "impossible"}
+- {w: "字典", py: "zìdiǎn", fr: "dictionnaire (de caractères)", en: "dictionary (of characters)"}
+- {w: "校园", py: "xiàoyuán", fr: "campus", en: "campus"}
+- {w: "校长", py: "xiàozhǎng", fr: "directeur d'école", en: "headteacher"}
+- {w: "图书馆", py: "túshūguǎn", fr: "bibliothèque", en: "library"}
+- {w: "耳机", py: "ěrjī", fr: "écouteurs", en: "earphones"}
+- {w: "电子书", py: "diànzǐshū", fr: "livre numérique", en: "e-book"}
+- {w: "东边", py: "dōngbiān", fr: "est", en: "east side"}
 exercise:
   translate:
   - {h: "你的词典可以借给我吗？", py: "Nǐ de cídiǎn kěyǐ jiè gěi wǒ ma?", fr: "Tu peux me prêter ton dictionnaire ?", en: "Can you lend me your dictionary?"}
   - {h: "黑板上的字我看不清楚。", py: "Hēibǎn shàng de zì wǒ kàn bù qīngchu.", fr: "Je n'arrive pas à lire ce qui est au tableau.", en: "I can't read what's on the board."}
   - {h: "喝了咖啡，我晚上睡不着。", py: "Hēle kāfēi, wǒ wǎnshang shuìbuzháo.", fr: "Quand je bois du café, je n'arrive pas à dormir le soir.", en: "If I drink coffee I can't sleep at night."}
-  - {h: "这本书在北京买得到吗？", py: "Zhè běn shū zài Běijīng mǎidédào ma?", fr: "On trouve ce livre à Pékin ?", en: "Can you get this book in Beijing?"}
+  - {h: "这本书在北京买得到吗？", py: "Zhè běn shū zài Běijīng mǎi de dào ma?", fr: "On trouve ce livre à Pékin ?", en: "Can you get this book in Beijing?"}
+  - {h: "你查一下字典，这两个字意思不一样。", py: "Nǐ chá yíxià zìdiǎn, zhè liǎng ge zì yìsi bù yíyàng.", fr: "Vérifie dans le dictionnaire, ces deux caractères ont un sens différent.", en: "Look in the dictionary, these two characters have different meanings."}
+  - {h: "校长的普通话说得很好。", py: "Xiàozhǎng de pǔtōnghuà shuō de hěn hǎo.", fr: "Le directeur parle un très bon mandarin.", en: "The headteacher speaks good Mandarin."}
+  - {h: "图书馆在校园的东边。", py: "Túshūguǎn zài xiàoyuán de dōngbiān.", fr: "La bibliothèque est à l'est du campus.", en: "The library's on the east side of the campus."}
+  - {h: "我戴着耳机听电子书。", py: "Wǒ dàizhe ěrjī tīng diànzǐshū.", fr: "J'écoute un livre numérique avec mes écouteurs.", en: "I listen to e-books with earphones."}
   choose:
   - {h: "你说得太快，我听＿＿懂！", opts: ["不", "别", "没"], a: "不", py: "Nǐ shuō de tài kuài, wǒ tīngbudǒng!", fr: "Tu parles trop vite, je n'arrive pas à comprendre !", en: "You talk too fast, I can't understand!"}
   - {h: "我坐在＿＿，看不见。", opts: ["附近", "左", "后面"], a: "后面", py: "Wǒ zuò zài hòumian, kàn bújiàn.", fr: "Je suis assis au fond, je ne vois pas.", en: "I'm sitting at the back, I can't see."}

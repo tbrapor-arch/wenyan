@@ -63,7 +63,7 @@ lines:
 - n: 9
   who: "林月"
   h: "马克，你怎么站起来了？"
-  py: "Mǎkè, nǐ zěnme zhànqǐlái le?"
+  py: "Mǎkè, nǐ zěnme zhàn qǐlai le?"
   fr: "Marc, pourquoi tu te lèves ?"
   en: "Marc, why are you standing up?"
 - n: 10
@@ -87,7 +87,7 @@ lines:
 - n: 13
   who: "老板"
   h: "往北走，到了第二个路口往东拐，就到了。"
-  py: "Wǎng běi zǒu, dàole dì èr ge lùkǒu wǎng dōng guǎi, jiù dào le."
+  py: "Wǎng běi zǒu, dàole dì'èr ge lùkǒu wǎng dōng guǎi, jiù dào le."
   fr: "Vers le nord, et au deuxième carrefour, tournez vers l'est, vous y êtes."
   en: "Head north, turn east at the second crossing, and you're there."
 - n: 14
@@ -124,11 +124,11 @@ notes:
   en: "In northern China people give directions by compass points, even at table: \"move a bit to the east\"."
 words:
 - {w: "长", py: "cháng", fr: "long", en: "long"}
+- {w: "旅馆", py: "lǚguǎn", fr: "hôtel", en: "hotel"}
 - {w: "宾馆", py: "bīnguǎn", fr: "hôtel", en: "hotel"}
 - {w: "面", py: "miàn", fr: "nouilles", en: "noodles"}
 - {w: "闻", py: "wén", fr: "sentir", en: "to smell"}
 - {w: "香", py: "xiāng", fr: "qui sent bon", en: "fragrant"}
-- {w: "路口", py: "lùkǒu", fr: "carrefour", en: "crossroads"}
 - {w: "拐", py: "guǎi", fr: "tourner", en: "to turn"}
 - {w: "往", py: "wǎng", fr: "vers", en: "towards"}
 - {w: "东", py: "dōng", fr: "est", en: "east"}
@@ -142,18 +142,29 @@ words:
 - {w: "醋", py: "cù", fr: "vinaigre", en: "vinegar"}
 - {w: "米", py: "mǐ", fr: "mètre", en: "metre"}
 - {w: "老板", py: "lǎobǎn", fr: "patron", en: "owner, boss"}
+- {w: "放心", py: "fàngxīn", fr: "être tranquille", en: "to rest assured"}
 - {w: "迷路", py: "mílù", fr: "se perdre", en: "to get lost"}
 - {w: "然后", py: "ránhòu", fr: "ensuite", en: "then"}
-- {w: "大家", py: "dàjiā", fr: "tout le monde", en: "everybody"}
 - {w: "吃不了", py: "chībuliǎo", fr: "ne pas pouvoir manger", en: "can't eat"}
 - {w: "那边", py: "nàbian", fr: "là-bas", en: "over there"}
 - {w: "酒", py: "jiǔ", fr: "alcool", en: "alcohol"}
+- {w: "路", py: "lù", fr: "route, chemin", en: "road"}
+- {w: "边", py: "biān", fr: "côté", en: "side"}
+- {w: "那样", py: "nàyàng", fr: "comme ça", en: "like that"}
+- {w: "大概", py: "dàgài", fr: "environ, sans doute", en: "about, probably"}
+- {w: "东北", py: "dōngběi", fr: "nord-est", en: "north-east"}
+- {w: "段", py: "duàn", fr: "tronçon, passage", en: "section"}
+- {w: "十字路口", py: "shízì lùkǒu", fr: "carrefour", en: "crossroads"}
+- {w: "公里", py: "gōnglǐ", fr: "kilomètre", en: "kilometre"}
 exercise:
   translate:
   - {h: "我一到家就吃饭。", py: "Wǒ yí dào jiā jiù chī fàn.", fr: "Je mange dès que j'arrive chez moi.", en: "I eat as soon as I get home."}
   - {h: "先往南走，再往西走。", py: "Xiān wǎng nán zǒu, zài wǎng xī zǒu.", fr: "D'abord vers le sud, puis vers l'ouest.", en: "First go south, then west."}
   - {h: "我看不懂这张地图，我们迷路了。", py: "Wǒ kàn bù dǒng zhè zhāng dìtú, wǒmen mílù le.", fr: "Je ne comprends pas ce plan, nous sommes perdus.", en: "I can't read this map, we're lost."}
   - {h: "她不会用筷子。", py: "Tā bú huì yòng kuàizi.", fr: "Elle ne sait pas se servir de baguettes.", en: "She can't use chopsticks."}
+  - {h: "从这儿到旅馆大概两公里，放心吧。", py: "Cóng zhèr dào lǚguǎn dàgài liǎng gōnglǐ, fàngxīn ba.", fr: "D'ici à l'hôtel, il y a environ deux kilomètres, ne t'inquiète pas.", en: "It's about two kilometres from here to the hotel, don't worry."}
+  - {h: "这段路不好走，别那样跑！", py: "Zhè duàn lù bù hǎo zǒu, bié nàyàng pǎo!", fr: "Ce bout de chemin est mauvais, ne cours pas comme ça !", en: "This stretch is bad, don't run like that!"}
+  - {h: "我家在十字路口的东北边。", py: "Wǒ jiā zài shízì lùkǒu de dōngběi biān.", fr: "J'habite au nord-est du carrefour.", en: "I live north-east of the crossroads."}
   choose:
   - {h: "他一喝酒脸＿＿红。", opts: ["再", "就", "才"], a: "就", py: "Tā yì hē jiǔ liǎn jiù hóng.", fr: "Dès qu'il boit, il a le visage rouge.", en: "As soon as he drinks, his face goes red."}
   - {h: "到了路口＿＿左拐。", opts: ["往", "在", "从"], a: "往", py: "Dàole lùkǒu wǎng zuǒ guǎi.", fr: "Au carrefour, tournez à gauche.", en: "Turn left at the crossing."}

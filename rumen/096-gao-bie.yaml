@@ -12,7 +12,7 @@ lines:
 - n: 1
   who: "小雨"
   h: "马克，东西都带了吗？护照呢？"
-  py: "Mǎkè, dōngxi dōu dàile ma? Hùzhào ne?"
+  py: "Mǎkè, dōngxi dōu dài le ma? Hùzhào ne?"
   fr: "Marc, tu as tout ? Ton passeport ?"
   en: "Marc, have you got everything? Your passport?"
 - n: 2
@@ -24,13 +24,13 @@ lines:
 - n: 3
   who: "小雨"
   h: "我真舍不得你们走。"
-  py: "Wǒ zhēn shěbùde nǐmen zǒu."
+  py: "Wǒ zhēn shěbude nǐmen zǒu."
   fr: "Ça me fait mal au cœur de vous voir partir."
   en: "I really hate to see you go."
 - n: 4
   who: "马克"
   h: "我也舍不得。恐怕我一上飞机就会哭。"
-  py: "Wǒ yě shěbùde. Kǒngpà wǒ yí shàng fēijī jiù huì kū."
+  py: "Wǒ yě shěbude. Kǒngpà wǒ yí shàng fēijī jiù huì kū."
   fr: "Moi aussi, j'ai du mal. J'ai peur de pleurer dès que je serai dans l'avion."
   en: "I hate to leave too. I'm afraid I'll cry as soon as I'm on the plane."
 - n: 5
@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "李老师"
   h: "你是我最……有意思的学生。这是给你的礼物。"
-  py: "Nǐ shì wǒ zuì… yǒuyìsi de xuésheng. Zhè shì gěi nǐ de lǐwù."
+  py: "Nǐ shì wǒ zuì… yǒu yìsi de xuésheng. Zhè shì gěi nǐ de lǐwù."
   fr: "Tu es mon élève le plus… amusant. Voici un cadeau pour toi."
   en: "You're my most… interesting student. Here's a present for you."
 - n: 8
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "李老师"
   h: "对，第二册！"
-  py: "Duì, dì èr cè!"
+  py: "Duì, dì'èr cè!"
   fr: "Oui, le tome deux !"
   en: "Yes, volume two!"
 - n: 10
@@ -109,25 +109,34 @@ notes:
   fr: "**得** se lit **děi** quand il veut dire « devoir » : 我得走了. Troisième lecture, après de (唱得好) et dé (得到)."
   en: "**得** is read **děi** when it means \"must\": 我得走了. A third reading, after de (唱得好) and dé (得到)."
 words:
-- {w: "舍不得", py: "shěbùde", fr: "avoir du mal à quitter", en: "to hate to leave"}
+- {w: "舍不得", py: "shěbude", fr: "avoir du mal à quitter", en: "to hate to leave"}
 - {w: "恐怕", py: "kǒngpà", fr: "je crains que", en: "I'm afraid that"}
 - {w: "不见得", py: "bújiànde", fr: "pas forcément", en: "not necessarily"}
+- {w: "登机口", py: "dēngjīkǒu", fr: "porte d'embarquement", en: "boarding gate"}
 - {w: "登机", py: "dēngjī", fr: "embarquer", en: "to board"}
 - {w: "超重", py: "chāozhòng", fr: "en excès de poids", en: "overweight"}
+- {w: "想念", py: "xiǎngniàn", fr: "penser à, regretter", en: "to miss"}
 - {w: "沙子", py: "shāzi", fr: "sable", en: "sand"}
 - {w: "保重", py: "bǎozhòng", fr: "prends soin de toi", en: "take care"}
 - {w: "随时", py: "suíshí", fr: "à tout moment", en: "any time"}
+- {w: "分别", py: "fēnbié", fr: "se séparer", en: "to part"}
 - {w: "册", py: "cè", fr: "tome", en: "volume"}
 - {w: "别管", py: "biéguǎn", fr: "ne t'occupe pas de ça", en: "never mind"}
-- {w: "进", py: "jìn", fr: "entrer", en: "to enter"}
+- {w: "安检", py: "ānjiǎn", fr: "contrôle de sécurité", en: "security check"}
+- {w: "乘客", py: "chéngkè", fr: "passager", en: "passenger"}
+- {w: "之前", py: "zhīqián", fr: "avant", en: "before"}
+- {w: "之后", py: "zhīhòu", fr: "après", en: "after"}
 exercise:
   translate:
-  - {h: "这些书我舍不得扔。", py: "Zhèxiē shū wǒ shěbùde rēng.", fr: "Je n'arrive pas à me résoudre à jeter ces livres.", en: "I can't bear to throw these books away."}
+  - {h: "这些书我舍不得扔。", py: "Zhèxiē shū wǒ shěbude rēng.", fr: "Je n'arrive pas à me résoudre à jeter ces livres.", en: "I can't bear to throw these books away."}
   - {h: "恐怕今天要下雨，带把伞吧。", py: "Kǒngpà jīntiān yào xiàyǔ, dài bǎ sǎn ba.", fr: "J'ai peur qu'il pleuve, prends un parapluie.", en: "I'm afraid it'll rain today, take an umbrella."}
   - {h: "贵的不见得好。", py: "Guì de bújiànde hǎo.", fr: "Ce qui est cher n'est pas forcément bon.", en: "Expensive isn't necessarily good."}
   - {h: "你可以随时跟我联系。", py: "Nǐ kěyǐ suíshí gēn wǒ liánxì.", fr: "Tu peux me joindre à tout moment.", en: "You can contact me any time."}
+  - {h: "登机之前要过安检。", py: "Dēngjī zhīqián yào guò ānjiǎn.", fr: "Avant d'embarquer, il faut passer le contrôle de sécurité.", en: "You go through security before boarding."}
+  - {h: "乘客请注意，登机口换了。", py: "Chéngkè qǐng zhùyì, dēngjīkǒu huàn le.", fr: "Attention, la porte d'embarquement a changé.", en: "Passengers please note, the gate has changed."}
+  - {h: "分别之后，我常常想念他们。", py: "Fēnbié zhīhòu, wǒ chángcháng xiǎngniàn tāmen.", fr: "Depuis notre séparation, ils me manquent souvent.", en: "Since we parted I've often missed them."}
   choose:
   - {h: "太晚了，＿＿没有地铁了。", opts: ["舍不得", "恐怕", "不见得"], a: "恐怕", py: "Tài wǎn le, kǒngpà méiyǒu dìtiě le.", fr: "Il est tard, je crains qu'il n'y ait plus de métro.", en: "It's late, I'm afraid the metro's stopped."}
   - {h: "他有钱，可是＿＿快乐。", opts: ["不见得", "难道", "恐怕是"], a: "不见得", py: "Tā yǒu qián, kěshì bújiànde kuàilè.", fr: "Il a de l'argent, mais il n'est pas forcément heureux.", en: "He's rich, but not necessarily happy."}
-  - {h: "孩子要上大学了，妈妈很＿＿。", opts: ["舍不得", "不见得", "恐怕"], a: "舍不得", py: "Háizi yào shàng dàxué le, māma hěn shěbùde.", fr: "L'enfant part à l'université, sa mère a le cœur gros.", en: "The child's off to university, and mum finds it hard to let go."}
-  - {h: "你的箱子＿＿了，三十公斤！", opts: ["超重", "登机", "保重"], a: "超重", py: "Nǐ de xiāngzi chāozhòng le, sān shí gōngjīn!", fr: "Ta valise est trop lourde, trente kilos !", en: "Your suitcase is overweight, thirty kilos!"}
+  - {h: "孩子要上大学了，妈妈很＿＿。", opts: ["舍不得", "不见得", "恐怕"], a: "舍不得", py: "Háizi yào shàng dàxué le, māma hěn shěbude.", fr: "L'enfant part à l'université, sa mère a le cœur gros.", en: "The child's off to university, and mum finds it hard to let go."}
+  - {h: "你的箱子＿＿了，三十公斤！", opts: ["超重", "登机", "保重"], a: "超重", py: "Nǐ de xiāngzi chāozhòng le, sānshí gōngjīn!", fr: "Ta valise est trop lourde, trente kilos !", en: "Your suitcase is overweight, thirty kilos!"}

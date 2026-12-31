@@ -54,7 +54,7 @@ lines:
 - n: 6
   who: "马克"
   h: "他很有意思。为什么问我？"
-  py: "Tā hěn yǒuyìsi. Wèishénme wèn wǒ?"
+  py: "Tā hěn yǒu yìsi. Wèishénme wèn wǒ?"
   fr: "Il est amusant. Pourquoi tu me demandes ça ?"
   en: "He's fun. Why do you ask?"
 - n: 7
@@ -66,13 +66,14 @@ lines:
 - n: 8
   who: "马克"
   h: "真的？！你告诉你妈妈了吗？"
-  py: "Zhēn de?! Nǐ gàosu nǐ māmale ma?"
+  py: "Zhēn de?! Nǐ gàosu nǐ māma le ma?"
   fr: "C'est vrai ?! Tu l'as dit à ta mère ?"
   en: "Really?! Have you told your mum?"
 - n: 9
   who: "小雨"
   h: "还没有。你别跟我妈妈说！"
-  py: "Háiméi yǒu. Nǐ bié gēn wǒ māma shuō!"
+  py: "Hái méiyǒu. Nǐ bié gēn wǒ māma shuō!"
+  cut: "还 没有 。 你 别 跟 我 妈妈 说 ！"
   fr: "Pas encore. Ne lui dis rien !"
   en: "Not yet. Don't say anything to her!"
 - n: 10
@@ -101,9 +102,9 @@ lines:
   en: "I've got to go, bye! Oh, Lin Yue asked me for your number."
 exercise:
   translate:
-  - {h: "吃药以后，你好好休息。", py: "Chī yào yǐhòu, nǐ hǎo hǎo xiūxi.", fr: "Repose-toi bien après avoir pris ton médicament.", en: "Have a good rest after taking your medicine."}
+  - {h: "吃药以后，你好好休息。", py: "Chī yào yǐhòu, nǐ hǎohǎo xiūxi.", cut: "吃 药 以后 ， 你 好好 休息 。", fr: "Repose-toi bien après avoir pris ton médicament.", en: "Have a good rest after taking your medicine."}
   - {h: "天气太冷了，我不想去外面了。", py: "Tiānqì tài lěng le, wǒ bù xiǎng qù wàimiàn le.", fr: "Il fait trop froid, je n'ai plus envie de sortir.", en: "It's too cold, I don't want to go out any more."}
-  - {h: "因为他会说法语，所以我让他帮我。", py: "Yīnwèi tā huì shuō fǎyǔ, suǒyǐ wǒ ràng tā bāng wǒ.", fr: "Comme il parle français, je lui ai demandé de m'aider.", en: "Because he speaks French, I had him help me."}
+  - {h: "因为他会说法语，所以我让他帮我。", py: "Yīnwèi tā huì shuō Fǎyǔ, suǒyǐ wǒ ràng tā bāng wǒ.", fr: "Comme il parle français, je lui ai demandé de m'aider.", en: "Because he speaks French, I had him help me."}
   - {h: "我跟小雨一起去看电影。", py: "Wǒ gēn Xiǎoyǔ yìqǐ qù kàn diànyǐng.", fr: "Je vais au cinéma avec Xiaoyu.", en: "I'm going to see a film with Xiaoyu."}
   - {h: "火车几点开？", py: "Huǒchē jǐ diǎn kāi?", fr: "À quelle heure part le train ?", en: "What time does the train leave?"}
   choose:

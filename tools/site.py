@@ -79,6 +79,8 @@ for f in sorted(PWA.iterdir()):
         (OUT / f.name).write_text(f.read_text(encoding="utf-8").replace("__BUILD__", build), encoding="utf-8")
     else:
         shutil.copy(f, OUT / f.name)
+if (ROOT / "audio").exists():      # 入門 audio (tools/tts.py): fetched one clip at a time, kept by the service worker
+    shutil.copytree(ROOT / "audio", OUT / "audio", ignore=shutil.ignore_patterns("index.json"))
 (OUT / ".nojekyll").touch()
-size = sum(p.stat().st_size for p in OUT.iterdir())
+size = sum(p.stat().st_size for p in OUT.iterdir() if p.is_file())
 print(f"{OUT.relative_to(ROOT) if OUT.is_relative_to(ROOT) else OUT}: installable site, build {build}, {size // 1024} KB")

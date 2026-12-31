@@ -127,12 +127,21 @@ words:
 - {w: "讨厌", py: "tǎoyàn", fr: "détester", en: "to hate"}
 - {w: "嘿", py: "hēi", fr: "hé", en: "hey"}
 - {w: "女生", py: "nǚshēng", fr: "fille, étudiante", en: "girl (student)"}
+- {w: "各地", py: "gèdì", fr: "partout, chaque région", en: "various places"}
+- {w: "南部", py: "nánbù", fr: "le Sud", en: "the south"}
+- {w: "中餐", py: "zhōngcān", fr: "cuisine chinoise", en: "Chinese food"}
+- {w: "区别", py: "qūbié", fr: "différence", en: "difference"}
+- {w: "尤其", py: "yóuqí", fr: "surtout", en: "especially"}
+- {w: "流行", py: "liúxíng", fr: "à la mode, courant", en: "popular"}
 exercise:
   translate:
-  - {h: "我们班有二十个学生，其中八个是女生。", py: "Wǒmen bān yǒu èr shí ge xuésheng, qízhōng bā ge shì nǚshēng.", fr: "Notre classe a vingt élèves, dont huit filles.", en: "Our class has twenty students, eight of them girls."}
+  - {h: "我们班有二十个学生，其中八个是女生。", py: "Wǒmen bān yǒu èrshí ge xuésheng, qízhōng bā ge shì nǚshēng.", fr: "Notre classe a vingt élèves, dont huit filles.", en: "Our class has twenty students, eight of them girls."}
   - {h: "北方人以面条为主，南方人以米饭为主。", py: "Běifāng rén yǐ miàntiáo wèi zhǔ, nánfāng rén yǐ mǐfàn wèi zhǔ.", fr: "Dans le Nord on mange surtout des nouilles, dans le Sud, surtout du riz.", en: "Northerners mainly eat noodles, southerners rice."}
   - {h: "你讨厌什么菜？", py: "Nǐ tǎoyàn shénme cài?", fr: "Quel plat détestes-tu ?", en: "What food do you hate?"}
   - {h: "这个省的口味比较甜。", py: "Zhège shěng de kǒuwèi bǐjiào tián.", fr: "Le goût de cette province est plutôt sucré.", en: "Food in this province is rather sweet."}
+  - {h: "各地的中餐有很大的区别。", py: "Gèdì de zhōngcān yǒu hěn dà de qūbié.", fr: "La cuisine chinoise diffère beaucoup d'une région à l'autre.", en: "Chinese food differs greatly from place to place."}
+  - {h: "南部的菜清淡，尤其是广东菜。", py: "Nánbù de cài qīngdàn, yóuqí shì Guǎngdōng cài.", fr: "La cuisine du Sud est légère, surtout celle du Guangdong.", en: "Southern food is mild, especially Guangdong food."}
+  - {h: "四川火锅在各地都很流行。", py: "Sìchuān huǒguō zài gèdì dōu hěn liúxíng.", fr: "La fondue du Sichuan est à la mode partout.", en: "Sichuan hotpot is popular everywhere."}
   choose:
   - {h: "这家饭馆＿＿海鲜为主。", opts: ["把", "对", "以"], a: "以", py: "Zhè jiā fànguǎn yǐ hǎixiān wèi zhǔ.", fr: "Ce restaurant sert surtout des fruits de mer.", en: "This restaurant mainly serves seafood."}
   - {h: "他写过十本书，＿＿三本很有名。", opts: ["其他", "其中", "中间"], a: "其中", py: "Tā xiěguo shí běn shū, qízhōng sān běn hěn yǒumíng.", fr: "Il a écrit dix livres, dont trois sont célèbres.", en: "He's written ten books, three of them famous."}

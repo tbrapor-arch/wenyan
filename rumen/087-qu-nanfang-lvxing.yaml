@@ -21,7 +21,7 @@ lines:
 - n: 2
   who: "林月"
   h: "现在是梅雨季节，江南都这样。衣服晾了三天，还是湿的。"
-  py: "Xiànzài shì méiyǔ jìjié, jiāngnán dōu zhèyàng. Yīfu liàngle sān tiān, háishi shī de."
+  py: "Xiànzài shì méiyǔ jìjié, Jiāngnán dōu zhèyàng. Yīfu liàngle sān tiān, háishi shī de."
   fr: "C'est la saison des pluies, tout le Jiangnan est comme ça. Le linge sèche depuis trois jours, il est toujours mouillé."
   en: "It's the plum rain season, all of Jiangnan's like this. The clothes have been drying for three days and they're still wet."
 - n: 3
@@ -51,7 +51,7 @@ lines:
 - n: 7
   who: "林月"
   h: "我也听不懂。他唱的是苏州话。"
-  py: "Wǒ yě tīngbudǒng. Tā chàng de shì sūzhōuhuà."
+  py: "Wǒ yě tīngbudǒng. Tā chàng de shì Sūzhōuhuà."
   fr: "Moi non plus. C'est du dialecte de Suzhou."
   en: "Nor do I. It's in the Suzhou dialect."
 - n: 8
@@ -63,7 +63,7 @@ lines:
 - n: 9
   who: "林月"
   h: "中国有很多方言。对我来说，苏州话跟法语一样难！"
-  py: "Zhōngguó yǒu hěn duō fāngyán. Duì wǒ láishuō, sūzhōuhuà gēn fǎyǔ yí yàng nán!"
+  py: "Zhōngguó yǒu hěn duō fāngyán. Duì wǒ láishuō, Sūzhōuhuà gēn Fǎyǔ yíyàng nán!"
   fr: "La Chine a de nombreux dialectes. Pour moi, celui de Suzhou est aussi difficile que le français !"
   en: "China has many dialects. To me Suzhou's is as hard as French!"
 - n: 10
@@ -108,26 +108,33 @@ notes:
 words:
 - {w: "就是", py: "jiùshì", fr: "c'est", en: "is precisely"}
 - {w: "要么", py: "yàome", fr: "soit", en: "either"}
+- {w: "园林", py: "yuánlín", fr: "jardin classique", en: "classical garden"}
 - {w: "小桥", py: "xiǎoqiáo", fr: "petit pont", en: "small bridge"}
 - {w: "河", py: "hé", fr: "rivière", en: "river"}
 - {w: "晾", py: "liàng", fr: "étendre (le linge)", en: "to hang out to dry"}
 - {w: "梅雨", py: "méiyǔ", fr: "pluies des prunes", en: "plum rains"}
 - {w: "季节", py: "jìjié", fr: "saison", en: "season"}
-- {w: "江南", py: "jiāngnán", fr: "Jiangnan, sud du Yangzi", en: "Jiangnan"}
+- {w: "江南", py: "Jiāngnán", fr: "Jiangnan, sud du Yangzi", en: "Jiangnan"}
+- {w: "丝绸", py: "sīchóu", fr: "soie", en: "silk"}
 - {w: "博物馆", py: "bówùguǎn", fr: "musée", en: "museum"}
 - {w: "民歌", py: "míngē", fr: "chanson populaire", en: "folk song"}
 - {w: "方言", py: "fāngyán", fr: "dialecte", en: "dialect"}
+- {w: "遗憾", py: "yíhàn", fr: "regret", en: "regret"}
 - {w: "值得", py: "zhíde", fr: "valoir la peine", en: "to be worth it"}
-- {w: "旅馆", py: "lǚguǎn", fr: "hôtel", en: "hotel"}
+- {w: "软", py: "ruǎn", fr: "doux, mou", en: "soft"}
 - {w: "久", py: "jiǔ", fr: "longtemps", en: "long (time)"}
-- {w: "苏州话", py: "sūzhōuhuà", fr: "dialecte de Suzhou", en: "Suzhou dialect"}
+- {w: "苏州话", py: "Sūzhōuhuà", fr: "dialecte de Suzhou", en: "Suzhou dialect"}
 - {w: "船", py: "chuán", fr: "bateau", en: "boat"}
+- {w: "气候", py: "qìhòu", fr: "climat", en: "climate"}
 exercise:
   translate:
-  - {h: "他周末不是睡觉，就是玩儿手机。", py: "Tā zhōumò bú shì shuìjiào, jiùshì wán'ér shǒujī.", fr: "Le week-end, soit il dort, soit il joue sur son téléphone.", en: "At weekends he's either asleep or on his phone."}
+  - {h: "他周末不是睡觉，就是玩儿手机。", py: "Tā zhōumò bú shì shuìjiào, jiùshì wánr shǒujī.", fr: "Le week-end, soit il dort, soit il joue sur son téléphone.", en: "At weekends he's either asleep or on his phone."}
   - {h: "要么你来，要么我去。", py: "Yàome nǐ lái, yàome wǒ qù.", fr: "Soit tu viens, soit j'y vais.", en: "Either you come or I go."}
   - {h: "这个博物馆很值得参观。", py: "Zhège bówùguǎn hěn zhíde cānguān.", fr: "Ce musée vaut vraiment la visite.", en: "This museum's well worth a visit."}
   - {h: "你会说什么方言？", py: "Nǐ huì shuō shénme fāngyán?", fr: "Quel dialecte parles-tu ?", en: "What dialect do you speak?"}
+  - {h: "江南的气候很湿，风景很美。", py: "Jiāngnán de qìhòu hěn shī, fēngjǐng hěn měi.", fr: "Le climat du Jiangnan est humide, ses paysages sont beaux.", en: "Jiangnan's climate is damp and its scenery beautiful."}
+  - {h: "没参观园林，真遗憾。", py: "Méi cānguān yuánlín, zhēn yíhàn.", fr: "Quel dommage de ne pas avoir visité les jardins !", en: "What a pity we didn't visit the gardens."}
+  - {h: "丝绸又轻又软。", py: "Sīchóu yòu qīng yòu ruǎn.", fr: "La soie est légère et douce.", en: "Silk's light and soft."}
   choose:
   - {h: "她每天不是吃面条，＿＿吃饺子。", opts: ["要么", "就是", "而是"], a: "就是", py: "Tā měitiān bú shì chī miàntiáo, jiùshì chī jiǎozi.", fr: "Chaque jour elle mange soit des nouilles, soit des raviolis.", en: "Every day it's either noodles or dumplings for her."}
   - {h: "＿＿坐火车，要么坐飞机。", opts: ["要么", "不是", "就是"], a: "要么", py: "Yàome zuò huǒchē, yàome zuò fēijī.", fr: "Soit on prend le train, soit l'avion.", en: "Either by train or by plane."}

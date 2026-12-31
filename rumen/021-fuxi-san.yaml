@@ -7,7 +7,7 @@ title_fr: "Révision 3"
 title_en: "Review 3"
 status: draft
 setting:
-  fr: "Pas de mot nouveau. Relisez ces points, puis le dialogue : le lundi, Zhang Wei et Xiaoyu interrogent Marc, qui marche bizarrement."
+  fr: "Pas de mot nouveau. Relisez ces points, puis le dialogue : le lundi, Xiaoyu trouve que Marc marche bizarrement."
   en: "No new words. Go over these points, then the dialogue: on Monday Xiaoyu finds Marc walking strangely."
 recap:
 - fr: "**Pouvoir.** 会 ce qu'on a appris (L15 n.1), 能 ce que la situation permet (L15 n.5), 可以 la permission (L15 n.6)."
@@ -105,4 +105,4 @@ exercise:
   - {h: "你＿＿开车吗？", opts: ["过", "会", "在"], a: "会", py: "Nǐ huì kāichē ma?", fr: "Tu sais conduire ?", en: "Can you drive?"}
   - {h: "今天太冷＿＿！", opts: ["呢", "过", "了"], a: "了", py: "Jīntiān tài lěng le!", fr: "Il fait trop froid aujourd'hui !", en: "It's too cold today!"}
   - {h: "机场＿＿我家很远。", opts: ["离", "比", "在"], a: "离", py: "Jīchǎng lí wǒ jiā hěn yuǎn.", fr: "L'aéroport est loin de chez moi.", en: "The airport is far from my home."}
-  - {h: "她＿＿你打电话了吗？", opts: ["在", "对", "给"], a: "给", py: "Tā gěi nǐ dǎ diànhuàle ma?", fr: "Elle t'a téléphoné ?", en: "Did she call you?"}
+  - {h: "她＿＿你打电话了吗？", opts: ["在", "对", "给"], a: "给", py: "Tā gěi nǐ dǎ diànhuà le ma?", fr: "Elle t'a téléphoné ?", en: "Did she call you?"}

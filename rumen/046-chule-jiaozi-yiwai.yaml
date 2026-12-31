@@ -54,7 +54,7 @@ lines:
 - n: 8
   who: "马克"
   h: "我除了面条，什么都没吃。我也要！"
-  py: "Wǒ chúle miàntiáo, shénmedōu méi chī. Wǒ yě yào!"
+  py: "Wǒ chúle miàntiáo, shénme dōu méi chī. Wǒ yě yào!"
   fr: "Moi, à part des nouilles, je n'ai rien mangé. J'en veux aussi !"
   en: "Apart from noodles I've eaten nothing. I want some too!"
 - n: 9
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "林月"
   h: "陈明，你怎么什么都吃过？"
-  py: "Chén Míng, nǐ zěnme shénmedōu chīguo?"
+  py: "Chén Míng, nǐ zěnme shénme dōu chīguo?"
   fr: "Chen Ming, comment se fait-il que tu aies déjà tout goûté ?"
   en: "Chen Ming, how come you've tried everything?"
 - n: 13
@@ -124,6 +124,7 @@ words:
 - {w: "味道", py: "wèidao", fr: "goût, odeur", en: "taste"}
 - {w: "种", py: "zhǒng", fr: "sorte", en: "kind"}
 - {w: "烤", py: "kǎo", fr: "griller, rôtir", en: "to grill"}
+- {w: "其他", py: "qítā", fr: "les autres", en: "other"}
 - {w: "蛋糕", py: "dàngāo", fr: "gâteau", en: "cake"}
 - {w: "酸奶", py: "suānnǎi", fr: "yaourt", en: "yogurt"}
 - {w: "核桃", py: "hétao", fr: "noix", en: "walnut"}
@@ -132,19 +133,26 @@ words:
 - {w: "随便", py: "suíbiàn", fr: "comme on veut, n'importe", en: "as you like"}
 - {w: "逛", py: "guàng", fr: "flâner", en: "to stroll around"}
 - {w: "热闹", py: "rènao", fr: "animé", en: "lively"}
-- {w: "什么都", py: "shénmedōu", fr: "n'importe quoi, tout", en: "anything"}
+- {w: "肚子", py: "dùzi", fr: "ventre", en: "belly"}
 - {w: "盐", py: "yán", fr: "sel", en: "salt"}
+- {w: "只有", py: "zhǐyǒu", fr: "il n'y a que", en: "there is only"}
 - {w: "街", py: "jiē", fr: "rue", en: "street"}
 - {w: "鸡肉", py: "jīròu", fr: "poulet (viande)", en: "chicken (meat)"}
-- {w: "羊肉", py: "yángròu", fr: "mouton", en: "mutton"}
-- {w: "正好", py: "zhènghǎo", fr: "juste comme il faut", en: "just right"}
 - {w: "水果", py: "shuǐguǒ", fr: "fruit", en: "fruit"}
+- {w: "饼干", py: "bǐnggān", fr: "biscuit", en: "biscuit"}
+- {w: "葡萄酒", py: "pútaojiǔ", fr: "vin", en: "wine"}
+- {w: "馒头", py: "mántou", fr: "petit pain vapeur", en: "steamed bun"}
+- {w: "食品", py: "shípǐn", fr: "aliments", en: "food"}
+- {w: "常见", py: "chángjiàn", fr: "courant", en: "common"}
 exercise:
   translate:
-  - {h: "除了星期天，我每天都上班。", py: "Chúle Xīngqītiān, wǒ měitiān dōu shàngbān.", fr: "Je travaille tous les jours sauf le dimanche.", en: "I work every day except Sunday."}
-  - {h: "除了汉语以外，他还会说英语。", py: "Chúle Hànyǔ yǐwài, tā hái huì shuō yīngyǔ.", fr: "En plus du chinois, il parle anglais.", en: "Besides Chinese, he speaks English too."}
+  - {h: "除了星期天，我每天都上班。", py: "Chúle xīngqītiān, wǒ měitiān dōu shàngbān.", fr: "Je travaille tous les jours sauf le dimanche.", en: "I work every day except Sunday."}
+  - {h: "除了汉语以外，他还会说英语。", py: "Chúle Hànyǔ yǐwài, tā hái huì shuō Yīngyǔ.", fr: "En plus du chinois, il parle anglais.", en: "Besides Chinese, he speaks English too."}
   - {h: "这种药很苦。", py: "Zhè zhǒng yào hěn kǔ.", fr: "Ce médicament est très amer.", en: "This medicine is very bitter."}
-  - {h: "你想吃什么？ — 随便，什么都可以。", py: "Nǐ xiǎng chī shénme? — Suíbiàn, shénmedōu kěyǐ.", fr: "Qu'est-ce que tu veux manger ? — Ce que tu veux, tout me va.", en: "What do you want to eat? — Whatever, anything's fine."}
+  - {h: "你想吃什么？ — 随便，什么都可以。", py: "Nǐ xiǎng chī shénme? — Suíbiàn, shénme dōu kěyǐ.", fr: "Qu'est-ce que tu veux manger ? — Ce que tu veux, tout me va.", en: "What do you want to eat? — Whatever, anything's fine."}
+  - {h: "我肚子饿了，家里只有饼干。", py: "Wǒ dùzi è le, jiā lǐ zhǐyǒu bǐnggān.", fr: "J'ai faim, et il n'y a que des biscuits à la maison.", en: "I'm hungry and there are only biscuits at home."}
+  - {h: "馒头是北方常见的食品。", py: "Mántou shì běifāng chángjiàn de shípǐn.", fr: "Le petit pain vapeur est un aliment courant dans le Nord.", en: "Steamed buns are a common food in the north."}
+  - {h: "法国的葡萄酒很有名，其他国家的也不错。", py: "Fǎguó de pútaojiǔ hěn yǒumíng, qítā guójiā de yě búcuò.", fr: "Le vin français est réputé, celui des autres pays n'est pas mauvais non plus.", en: "French wine's famous; other countries' isn't bad either."}
   choose:
   - {h: "＿＿小雨，大家都来了。", opts: ["除了", "因为", "把"], a: "除了", py: "Chúle Xiǎoyǔ, dàjiā dōu lái le.", fr: "Tout le monde est venu, sauf Xiaoyu.", en: "Everyone came except Xiaoyu."}
   - {h: "除了茶以外，我＿＿喝咖啡。", opts: ["都", "还", "就"], a: "还", py: "Chúle chá yǐwài, wǒ hái hē kāfēi.", fr: "En plus du thé, je bois aussi du café.", en: "Besides tea, I also drink coffee."}

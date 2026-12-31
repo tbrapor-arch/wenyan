@@ -18,7 +18,7 @@ lines:
 - n: 2
   who: "林月"
   h: "又加班？这个星期已经第三次了！"
-  py: "Yòu jiābān? Zhège xīngqī yǐjīng dì sān cì le!"
+  py: "Yòu jiābān? Zhège xīngqī yǐjīng dìsān cì le!"
   fr: "Encore ? C'est déjà la troisième fois cette semaine !"
   en: "Again? That's the third time this week!"
 - n: 3
@@ -36,13 +36,13 @@ lines:
 - n: 5
   who: "马克"
   h: "二十五页。你……生气了吗？"
-  py: "Èr shí wǔ yè. Nǐ… shēngqìle ma?"
+  py: "Èrshíwǔ yè. Nǐ… shēngqì le ma?"
   fr: "Vingt-cinq. Tu… es fâchée ?"
   en: "Twenty-five. Are you… angry?"
 - n: 6
   who: "林月"
   h: "没有。我理解。你吃饭了吗？"
-  py: "Méiyǒu. Wǒ lǐjiě. Nǐ chī fànle ma?"
+  py: "Méiyǒu. Wǒ lǐjiě. Nǐ chī fàn le ma?"
   fr: "Non. Je comprends. Tu as mangé ?"
   en: "No. I understand. Have you eaten?"
 - n: 7
@@ -72,7 +72,7 @@ lines:
 - n: 11
   who: "马克"
   h: "你的法语越来越好了！这样十点就能完成！"
-  py: "Nǐ de fǎyǔ yuèláiyuè hǎo le! Zhèyàng shí diǎn jiù néng wánchéng!"
+  py: "Nǐ de Fǎyǔ yuèláiyuè hǎo le! Zhèyàng shí diǎn jiù néng wánchéng!"
   fr: "Ton français est de mieux en mieux ! Comme ça, on aura fini à dix heures !"
   en: "Your French is getting better and better! We'll be done by ten!"
 - n: 12
@@ -118,25 +118,32 @@ words:
 - {w: "邮件", py: "yóujiàn", fr: "courriel", en: "email"}
 - {w: "今晚", py: "jīnwǎn", fr: "ce soir", en: "tonight"}
 - {w: "约会", py: "yuēhuì", fr: "rendez-vous", en: "date"}
+- {w: "解释", py: "jiěshì", fr: "expliquer", en: "to explain"}
 - {w: "理解", py: "lǐjiě", fr: "comprendre", en: "to understand"}
 - {w: "盒饭", py: "héfàn", fr: "repas en boîte", en: "boxed meal"}
-- {w: "帮助", py: "bāngzhù", fr: "aider", en: "to help"}
 - {w: "分工", py: "fēngōng", fr: "se répartir le travail", en: "to split the work"}
 - {w: "完成", py: "wánchéng", fr: "achever", en: "to complete"}
 - {w: "不然", py: "bùrán", fr: "sinon", en: "otherwise"}
 - {w: "凉", py: "liáng", fr: "froid, frais", en: "cool, cold"}
 - {w: "抬头", py: "táitóu", fr: "lever la tête", en: "to look up"}
 - {w: "这样", py: "zhèyàng", fr: "ainsi", en: "this way"}
-- {w: "收到", py: "shōudào", fr: "recevoir", en: "to receive"}
 - {w: "成", py: "chéng", fr: "devenir, en", en: "into, to become"}
+- {w: "律师", py: "lǜshī", fr: "avocat", en: "lawyer"}
+- {w: "赶紧", py: "gǎnjǐn", fr: "vite", en: "at once"}
+- {w: "继续", py: "jìxù", fr: "continuer", en: "to continue"}
+- {w: "及时", py: "jíshí", fr: "à temps", en: "in time"}
+- {w: "暂时", py: "zànshí", fr: "temporairement", en: "for the time being"}
 exercise:
   translate:
   - {h: "太晚了，我不得不打车回家。", py: "Tài wǎn le, wǒ bùdébù dǎchē huíjiā.", fr: "Il est trop tard, je suis obligé de rentrer en taxi.", en: "It's too late, I have to take a taxi home."}
   - {h: "你帮助了我很多，谢谢！", py: "Nǐ bāngzhùle wǒ hěn duō, xièxie!", fr: "Tu m'as beaucoup aidé, merci !", en: "You've helped me a lot, thank you!"}
   - {h: "快走，不然要迟到了！", py: "Kuài zǒu, bùrán yào chídào le!", fr: "Dépêche-toi, sinon on va être en retard !", en: "Hurry, or we'll be late!"}
-  - {h: "我把邮件发给你了，你收到了吗？", py: "Wǒ bǎ yóujiàn fā gěi nǐ le, nǐ shōudàole ma?", fr: "Je t'ai envoyé le courriel, tu l'as reçu ?", en: "I've sent you the email, did you get it?"}
+  - {h: "我把邮件发给你了，你收到了吗？", py: "Wǒ bǎ yóujiàn fā gěi nǐ le, nǐ shōudào le ma?", fr: "Je t'ai envoyé le courriel, tu l'as reçu ?", en: "I've sent you the email, did you get it?"}
+  - {h: "请你解释一下，为什么没有及时完成？", py: "Qǐng nǐ jiěshì yíxià, wèishénme méiyǒu jíshí wánchéng?", fr: "Explique-moi pourquoi ce n'est pas fini à temps.", en: "Please explain why it wasn't finished in time."}
+  - {h: "我们暂时休息一下，然后继续工作。", py: "Wǒmen zànshí xiūxi yíxià, ránhòu jìxù gōngzuò.", fr: "Faisons une pause, puis reprenons le travail.", en: "Let's stop for now, then carry on working."}
+  - {h: "合同要让律师看，赶紧发给他！", py: "Hétong yào ràng lǜshī kàn, gǎnjǐn fā gěi tā!", fr: "Le contrat doit être vu par l'avocat, envoie-le-lui vite !", en: "A lawyer must see the contract. Send it to him at once!"}
   choose:
   - {h: "电梯坏了，我＿＿走楼梯。", opts: ["得不到", "不得", "不得不"], a: "不得不", py: "Diàntī huài le, wǒ bùdébù zǒu lóutī.", fr: "L'ascenseur est en panne, je suis obligé de monter à pied.", en: "The lift's broken, so I have to take the stairs."}
   - {h: "他生病了，非去医院＿＿。", opts: ["不行了吧", "不可", "可以"], a: "不可", py: "Tā shēngbìng le, fēi qù yīyuàn bùkě.", fr: "Il est malade, il faut absolument aller à l'hôpital.", en: "He's ill, he must go to the hospital."}
-  - {h: "多穿点儿，＿＿会感冒的。", opts: ["虽然", "不然", "既然"], a: "不然", py: "Duō chuān diǎn'ér, bùrán huì gǎnmào de.", fr: "Couvre-toi, sinon tu vas t'enrhumer.", en: "Wrap up, or you'll catch a cold."}
-  - {h: "这个词怎么＿＿成法语？", opts: ["翻译", "完成", "加班"], a: "翻译", py: "Zhège cí zěnme fānyì chéng fǎyǔ?", fr: "Comment traduit-on ce mot en français ?", en: "How do you translate this word into French?"}
+  - {h: "多穿点儿，＿＿会感冒的。", opts: ["虽然", "不然", "既然"], a: "不然", py: "Duō chuān diǎnr, bùrán huì gǎnmào de.", fr: "Couvre-toi, sinon tu vas t'enrhumer.", en: "Wrap up, or you'll catch a cold."}
+  - {h: "这个词怎么＿＿成法语？", opts: ["翻译", "完成", "加班"], a: "翻译", py: "Zhège cí zěnme fānyì chéng Fǎyǔ?", fr: "Comment traduit-on ce mot en français ?", en: "How do you translate this word into French?"}

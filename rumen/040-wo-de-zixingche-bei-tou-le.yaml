@@ -134,7 +134,6 @@ words:
 - {w: "弄", py: "nòng", fr: "faire, arranger", en: "to do, to make"}
 - {w: "坏", py: "huài", fr: "cassé, abîmé", en: "broken"}
 - {w: "搬", py: "bān", fr: "déplacer", en: "to move"}
-- {w: "牌子", py: "páizi", fr: "panneau ; marque", en: "sign; brand"}
 - {w: "丢", py: "diū", fr: "perdre", en: "to lose"}
 - {w: "保安", py: "bǎo'ān", fr: "gardien", en: "security guard"}
 - {w: "什么样", py: "shénmeyàng", fr: "quel genre", en: "what kind"}
@@ -142,12 +141,25 @@ words:
 - {w: "禁", py: "jìn", fr: "interdire", en: "to forbid"}
 - {w: "钥匙", py: "yàoshi", fr: "clé", en: "key"}
 - {w: "杯子", py: "bēizi", fr: "verre, tasse", en: "cup, glass"}
+- {w: "街道", py: "jiēdào", fr: "rue", en: "street"}
+- {w: "注意", py: "zhùyì", fr: "faire attention", en: "to pay attention"}
+- {w: "经过", py: "jīngguò", fr: "passer par", en: "to pass by"}
+- {w: "路口", py: "lùkǒu", fr: "carrefour", en: "crossroads"}
+- {w: "停车场", py: "tíngchēchǎng", fr: "parking", en: "car park"}
+- {w: "方向", py: "fāngxiàng", fr: "direction", en: "direction"}
+- {w: "西北", py: "xīběi", fr: "nord-ouest", en: "north-west"}
+- {w: "东南", py: "dōngnán", fr: "sud-est", en: "south-east"}
+- {w: "过去", py: "guòqù", fr: "autrefois ; passer", en: "the past; to go over"}
+- {w: "安静", py: "ānjìng", fr: "calme", en: "quiet"}
 exercise:
   translate:
   - {h: "我的伞被人拿走了。", py: "Wǒ de sǎn bèi rén ná zǒu le.", fr: "Quelqu'un a pris mon parapluie.", en: "Someone took my umbrella."}
   - {h: "我把钥匙弄丢了。", py: "Wǒ bǎ yàoshi nòng diū le.", fr: "J'ai perdu mes clés.", en: "I've lost my keys."}
   - {h: "鱼被猫吃了！", py: "Yú bèi māo chī le!", fr: "Le chat a mangé le poisson !", en: "The fish was eaten by the cat!"}
   - {h: "你应该骑自行车去，比开车快。", py: "Nǐ yīnggāi qí zìxíngchē qù, bǐ kāichē kuài.", fr: "Tu devrais y aller à vélo, c'est plus rapide qu'en voiture.", en: "You should cycle, it's faster than driving."}
+  - {h: "经过路口的时候要注意汽车。", py: "Jīngguò lùkǒu de shíhou yào zhùyì qìchē.", fr: "En traversant le carrefour, fais attention aux voitures.", en: "Watch out for cars when you go through the crossing."}
+  - {h: "停车场在西北方向，不在东南。", py: "Tíngchēchǎng zài xīběi fāngxiàng, bú zài dōngnán.", fr: "Le parking est au nord-ouest, pas au sud-est.", en: "The car park's to the north-west, not the south-east."}
+  - {h: "过去这条街道很安静。", py: "Guòqù zhè tiáo jiēdào hěn ānjìng.", fr: "Autrefois, cette rue était calme.", en: "This street used to be quiet."}
   choose:
   - {h: "手机＿＿弟弟弄坏了。", opts: ["让给", "被", "把"], a: "被", py: "Shǒujī bèi dìdi nòng huài le.", fr: "Mon petit frère a cassé le téléphone.", en: "The phone was broken by my little brother."}
   - {h: "我＿＿你的杯子弄坏了，对不起。", opts: ["对", "把", "被"], a: "把", py: "Wǒ bǎ nǐ de bēizi nòng huài le, duìbuqǐ.", fr: "J'ai cassé ton verre, pardon.", en: "I broke your glass, sorry."}

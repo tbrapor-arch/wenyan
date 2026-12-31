@@ -27,7 +27,7 @@ lines:
 - n: 3
   who: "林月"
   h: "马克！你后来到天津了吗？"
-  py: "Mǎkè! Nǐ hòulái dào Tiānjīnle ma?"
+  py: "Mǎkè! Nǐ hòulái dào Tiānjīn le ma?"
   fr: "Marc ! Tu es arrivé à Tianjin, finalement ?"
   en: "Marc! Did you get to Tianjin in the end?"
 - n: 4
@@ -51,7 +51,7 @@ lines:
 - n: 7
   who: "陈明"
   h: "真有意思！来，点菜吧。我是四川人，你们能吃辣的吗？"
-  py: "Zhēn yǒuyìsi! Lái, diǎncài ba. Wǒ shì Sìchuān rén, nǐmen néng chī là de ma?"
+  py: "Zhēn yǒu yìsi! Lái, diǎncài ba. Wǒ shì Sìchuān rén, nǐmen néng chī là de ma?"
   fr: "C'est drôle ! Allez, commandons. Je suis du Sichuan, vous mangez épicé ?"
   en: "That's funny! Come on, let's order. I'm from Sichuan. Can you eat spicy food?"
 - n: 8
@@ -134,9 +134,11 @@ words:
 - {w: "点菜", py: "diǎncài", fr: "commander (des plats)", en: "to order (food)"}
 - {w: "豆腐", py: "dòufu", fr: "tofu", en: "tofu"}
 - {w: "牛肉", py: "niúròu", fr: "bœuf", en: "beef"}
+- {w: "羊肉", py: "yángròu", fr: "mouton", en: "mutton"}
 - {w: "汤", py: "tāng", fr: "soupe", en: "soup"}
 - {w: "啤酒", py: "píjiǔ", fr: "bière", en: "beer"}
 - {w: "干杯", py: "gānbēi", fr: "santé !", en: "cheers!"}
+- {w: "上次", py: "shàngcì", fr: "la dernière fois", en: "last time"}
 - {w: "早就", py: "zǎojiù", fr: "depuis longtemps", en: "long ago"}
 - {w: "特别", py: "tèbié", fr: "particulièrement", en: "especially"}
 - {w: "渴", py: "kě", fr: "avoir soif", en: "thirsty"}
@@ -146,12 +148,24 @@ words:
 - {w: "瓶", py: "píng", fr: "bouteille (classificateur)", en: "bottle (measure word)"}
 - {w: "一下儿", py: "yíxiàr", fr: "un peu, un instant", en: "a bit, briefly"}
 - {w: "服务员", py: "fúwùyuán", fr: "serveur", en: "waiter"}
+- {w: "饮料", py: "yǐnliào", fr: "boisson", en: "drink"}
+- {w: "果汁", py: "guǒzhī", fr: "jus de fruit", en: "fruit juice"}
+- {w: "红茶", py: "hóngchá", fr: "thé noir", en: "black tea"}
+- {w: "姐妹", py: "jiěmèi", fr: "sœurs", en: "sisters"}
+- {w: "面条儿", py: "miàntiáor", fr: "nouilles", en: "noodles"}
+- {w: "冰激凌", py: "bīngjīlíng", fr: "glace", en: "ice cream"}
+- {w: "挺", py: "tǐng", fr: "assez, plutôt", en: "quite, rather"}
+- {w: "极", py: "jí", fr: "extrêmement", en: "extremely"}
 exercise:
   translate:
   - {h: "我想跟你一起去。", py: "Wǒ xiǎng gēn nǐ yìqǐ qù.", fr: "Je voudrais y aller avec toi.", en: "I'd like to go with you."}
   - {h: "我们点四个菜和一个汤。", py: "Wǒmen diǎn sì ge cài hé yí ge tāng.", fr: "On prend quatre plats et une soupe.", en: "We'll order four dishes and a soup."}
   - {h: "我渴了，想喝水。", py: "Wǒ kě le, xiǎng hē shuǐ.", fr: "J'ai soif, je voudrais de l'eau.", en: "I'm thirsty, I'd like some water."}
   - {h: "这是我女朋友，她是厨师。", py: "Zhè shì wǒ nǚpéngyou, tā shì chúshī.", fr: "Voici ma petite amie, elle est cuisinière.", en: "This is my girlfriend, she's a cook."}
+  - {h: "上次的羊肉好吃极了！", py: "Shàngcì de yángròu hǎochī jí le!", fr: "Le mouton de la dernière fois était excellent !", en: "Last time's mutton was extremely good!"}
+  - {h: "你们喝什么饮料？红茶还是果汁？", py: "Nǐmen hē shénme yǐnliào? Hóngchá háishi guǒzhī?", fr: "Que buvez-vous ? Thé noir ou jus de fruit ?", en: "What would you like to drink? Black tea or fruit juice?"}
+  - {h: "她们姐妹都爱吃冰激凌。", py: "Tāmen jiěmèi dōu ài chī bīngjīlíng.", fr: "Les deux sœurs adorent la glace.", en: "The sisters both love ice cream."}
+  - {h: "这个面条儿挺辣的。", py: "Zhège miàntiáor tǐng là de.", fr: "Ces nouilles sont plutôt épicées.", en: "These noodles are quite spicy."}
   choose:
   - {h: "我＿＿张伟一起住。", opts: ["跟", "给", "和"], a: "跟", py: "Wǒ gēn Zhāng Wěi yìqǐ zhù.", fr: "J'habite avec Zhang Wei.", en: "I live with Zhang Wei."}
   - {h: "我介绍＿＿，这是我妹妹。", opts: ["一下儿", "一起", "一点儿"], a: "一下儿", py: "Wǒ jièshào yíxiàr, zhè shì wǒ mèimei.", fr: "Je vous présente ma petite sœur.", en: "Let me introduce my little sister."}

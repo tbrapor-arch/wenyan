@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "李老师"
   h: "下个月你要参加汉语考试。"
-  py: "Xiàgèyuè nǐ yào cānjiā Hànyǔ kǎoshì."
+  py: "Xià ge yuè nǐ yào cānjiā Hànyǔ kǎoshì."
   fr: "Le mois prochain, tu passes l'examen de chinois."
   en: "Next month you're taking the Chinese exam."
 - n: 4
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "李老师"
   h: "只要每天背三十个就行！"
-  py: "Zhǐyào měitiān bèi sān shí ge jiùxíng!"
+  py: "Zhǐyào měitiān bèi sānshí ge jiùxíng!"
   fr: "Trente par jour suffisent !"
   en: "Thirty a day will do it!"
 - n: 10
@@ -90,7 +90,7 @@ lines:
 - n: 14
   who: "马克"
   h: "真的？！我现在就开始背！"
-  py: "Zhēnde?! Wǒ xiànzài jiù kāishǐ bèi!"
+  py: "Zhēn de?! Wǒ xiànzài jiù kāishǐ bèi!"
   fr: "Vraiment ?! Je m'y mets tout de suite !"
   en: "Really?! I'll start learning right now!"
 notes:
@@ -129,6 +129,7 @@ words:
 - {w: "复习", py: "fùxí", fr: "réviser", en: "to revise"}
 - {w: "听力", py: "tīnglì", fr: "compréhension orale", en: "listening"}
 - {w: "阅读", py: "yuèdú", fr: "lecture", en: "reading"}
+- {w: "成绩", py: "chéngjì", fr: "résultat, note", en: "result, mark"}
 - {w: "通过", py: "tōngguò", fr: "réussir, passer", en: "to pass"}
 - {w: "准备", py: "zhǔnbèi", fr: "préparer", en: "to prepare"}
 - {w: "单词", py: "dāncí", fr: "mot (vocabulaire)", en: "word"}
@@ -136,21 +137,28 @@ words:
 - {w: "及格", py: "jígé", fr: "avoir la moyenne", en: "to pass (mark)"}
 - {w: "报名", py: "bàomíng", fr: "s'inscrire", en: "to sign up"}
 - {w: "教室", py: "jiàoshì", fr: "salle de classe", en: "classroom"}
-- {w: "安静", py: "ānjìng", fr: "calme, silencieux", en: "quiet"}
 - {w: "铅笔", py: "qiānbǐ", fr: "crayon", en: "pencil"}
+- {w: "鼓励", py: "gǔlì", fr: "encourager", en: "to encourage"}
 - {w: "保证", py: "bǎozhèng", fr: "garantir, promettre", en: "to guarantee"}
 - {w: "笨", py: "bèn", fr: "bête", en: "stupid"}
-- {w: "下个月", py: "xiàgèyuè", fr: "le mois prochain", en: "next month"}
+- {w: "下个月", py: "xià ge yuè", fr: "le mois prochain", en: "next month"}
 - {w: "烤鸭", py: "kǎoyā", fr: "canard laqué", en: "roast duck"}
 - {w: "迟到", py: "chídào", fr: "être en retard", en: "to be late"}
+- {w: "答案", py: "dá'àn", fr: "réponse", en: "answer"}
+- {w: "笔试", py: "bǐshì", fr: "écrit (épreuve)", en: "written exam"}
+- {w: "粗心", py: "cūxīn", fr: "étourdi", en: "careless"}
+- {w: "口语", py: "kǒuyǔ", fr: "oral", en: "spoken language"}
 exercise:
   translate:
   - {h: "只要你喜欢，我就高兴。", py: "Zhǐyào nǐ xǐhuan, wǒ jiù gāoxìng.", fr: "Il suffit que ça te plaise pour que je sois content.", en: "As long as you like it, I'm happy."}
   - {h: "教室里很安静，大家在复习。", py: "Jiàoshì lǐ hěn ānjìng, dàjiā zài fùxí.", fr: "La salle de classe est silencieuse, tout le monde révise.", en: "The classroom's quiet, everyone's revising."}
   - {h: "我保证明天早上不迟到。", py: "Wǒ bǎozhèng míngtiān zǎoshang bù chídào.", fr: "Je promets de ne pas être en retard demain matin.", en: "I promise I won't be late tomorrow morning."}
   - {h: "考试的时候要用铅笔写。", py: "Kǎoshì de shíhou yào yòng qiānbǐ xiě.", fr: "À l'examen, il faut écrire au crayon.", en: "In the exam you must write in pencil."}
+  - {h: "他考试太粗心，写错了答案。", py: "Tā kǎoshì tài cūxīn, xiě cuòle dá'àn.", fr: "Il a été trop étourdi à l'examen, il s'est trompé de réponse.", en: "He was careless in the exam and wrote the wrong answer."}
+  - {h: "老师鼓励我，我的成绩越来越好。", py: "Lǎoshī gǔlì wǒ, wǒ de chéngjì yuèláiyuè hǎo.", fr: "Le professeur m'encourage, mes notes s'améliorent.", en: "The teacher encourages me and my marks are getting better."}
+  - {h: "笔试不难，口语比较难。", py: "Bǐshì bù nán, kǒuyǔ bǐjiào nán.", fr: "L'écrit n'est pas difficile, l'oral l'est davantage.", en: "The written exam isn't hard, the oral is harder."}
   choose:
   - {h: "只要有时间，我＿＿去看你。", opts: ["都", "才", "就"], a: "就", py: "Zhǐyào yǒu shíjiān, wǒ jiù qù kàn nǐ.", fr: "Dès que j'ai le temps, je vais te voir.", en: "As long as I have time, I'll come and see you."}
-  - {h: "你准备＿＿了吗？要开始考试了！", opts: ["到", "见", "好"], a: "好", py: "Nǐ zhǔnbèi hǎole ma? Yào kāishǐ kǎoshì le!", fr: "Tu es prêt ? L'examen commence !", en: "Are you ready? The exam's about to start!"}
+  - {h: "你准备＿＿了吗？要开始考试了！", opts: ["到", "见", "好"], a: "好", py: "Nǐ zhǔnbèi hǎo le ma? Yào kāishǐ kǎoshì le!", fr: "Tu es prêt ? L'examen commence !", en: "Are you ready? The exam's about to start!"}
   - {h: "他＿＿了考试，非常高兴。", opts: ["参加了吗", "复习", "通过"], a: "通过", py: "Tā tōngguòle kǎoshì, fēicháng gāoxìng.", fr: "Il a réussi l'examen, il est très content.", en: "He passed the exam and is very happy."}
-  - {h: "＿＿个月我要去上海。", opts: ["明", "下", "后"], a: "下", py: "Xiàgèyuè wǒ yào qù Shànghǎi.", fr: "Je vais à Shanghai le mois prochain.", en: "I'm going to Shanghai next month."}
+  - {h: "＿＿个月我要去上海。", opts: ["明", "下", "后"], a: "下", py: "Xià ge yuè wǒ yào qù Shànghǎi.", fr: "Je vais à Shanghai le mois prochain.", en: "I'm going to Shanghai next month."}

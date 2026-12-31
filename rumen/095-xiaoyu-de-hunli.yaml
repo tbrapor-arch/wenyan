@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "马克"
   h: "哦！祝新郎新娘百年好合，白头偕老，一路平安！"
-  py: "Ò! Zhù xīnláng xīnniáng bǎiniánhǎohé, báitóuxiélǎo, yílù píng'ān!"
+  py: "Ò! Zhù xīnláng xīnniáng bǎinián hǎohé, báitóuxiélǎo, yílù píng'ān!"
   fr: "Ah ! Je souhaite aux mariés cent ans d'harmonie, de vieillir ensemble, et bon voyage !"
   en: "Oh! I wish the bride and groom a hundred years of harmony, a long life together, and a safe trip!"
 - n: 5
@@ -42,7 +42,7 @@ lines:
 - n: 6
   who: "马克"
   h: "结婚就像一次长长的旅行！"
-  py: "Jiéhūn jiùxiàng yí cì cháng cháng de lǚxíng!"
+  py: "Jiéhūn jiù xiàng yí cì cháng cháng de lǚxíng!"
   fr: "Le mariage est comme un long voyage !"
   en: "Marriage is like one long journey!"
 - n: 7
@@ -110,25 +110,32 @@ notes:
 words:
 - {w: "新郎", py: "xīnláng", fr: "marié", en: "groom"}
 - {w: "新娘", py: "xīnniáng", fr: "mariée", en: "bride"}
+- {w: "祝福", py: "zhùfú", fr: "vœux", en: "good wishes"}
 - {w: "白头偕老", py: "báitóuxiélǎo", fr: "vieillir ensemble", en: "to grow old together"}
-- {w: "百年好合", py: "bǎiniánhǎohé", fr: "cent ans d'harmonie", en: "a hundred years of harmony"}
+- {w: "百年好合", py: "bǎinián hǎohé", fr: "cent ans d'harmonie", en: "a hundred years of harmony"}
 - {w: "敬", py: "jìng", fr: "porter un toast à", en: "to toast"}
 - {w: "旗袍", py: "qípáo", fr: "robe qipao", en: "qipao dress"}
-- {w: "幸福", py: "xìngfú", fr: "bonheur", en: "happiness"}
 - {w: "讲话", py: "jiǎnghuà", fr: "discours", en: "speech"}
 - {w: "纸条", py: "zhǐtiáo", fr: "bout de papier", en: "slip of paper"}
+- {w: "一生", py: "yìshēng", fr: "toute la vie", en: "all one's life"}
 - {w: "合影", py: "héyǐng", fr: "photo de groupe", en: "group photo"}
 - {w: "各位", py: "gèwèi", fr: "(vous) tous", en: "everyone (polite)"}
 - {w: "来宾", py: "láibīn", fr: "invités", en: "guests"}
 - {w: "女婿", py: "nǚxu", fr: "gendre", en: "son-in-law"}
-- {w: "就像", py: "jiùxiàng", fr: "c'est comme", en: "just like"}
-- {w: "成功", py: "chénggōng", fr: "réussir", en: "to succeed"}
+- {w: "就像", py: "jiù xiàng", fr: "c'est comme", en: "just like"}
+- {w: "起", py: "qǐ", fr: "à partir de", en: "from, starting"}
+- {w: "鲜花", py: "xiānhuā", fr: "fleurs fraîches", en: "fresh flowers"}
+- {w: "友谊", py: "yǒuyì", fr: "amitié", en: "friendship"}
+- {w: "抱", py: "bào", fr: "serrer dans ses bras", en: "to hug"}
 exercise:
   translate:
   - {h: "祝你们永远幸福！", py: "Zhù nǐmen yǒngyuǎn xìngfú!", fr: "Soyez heureux pour toujours !", en: "May you always be happy!"}
   - {h: "新娘穿着红色的旗袍。", py: "Xīnniáng chuānzhe hóngsè de qípáo.", fr: "La mariée porte une qipao rouge.", en: "The bride's wearing a red qipao."}
   - {h: "从今天起，我不喝酒了。", py: "Cóng jīntiān qǐ, wǒ bù hē jiǔ le.", fr: "À partir d'aujourd'hui, je ne bois plus.", en: "From today I'm not drinking any more."}
   - {h: "我们跟新郎新娘合影吧。", py: "Wǒmen gēn xīnláng xīnniáng héyǐng ba.", fr: "Faisons une photo avec les mariés.", en: "Let's have a photo with the bride and groom."}
+  - {h: "真正的友谊是一生的礼物。", py: "Zhēnzhèng de yǒuyì shì yìshēng de lǐwù.", fr: "L'amitié véritable est un cadeau pour la vie.", en: "True friendship is a gift for life."}
+  - {h: "谢谢大家的祝福和鲜花！", py: "Xièxie dàjiā de zhùfú hé xiānhuā!", fr: "Merci à tous pour vos vœux et vos fleurs !", en: "Thank you all for the good wishes and flowers!"}
+  - {h: "新娘抱着妈妈哭了。", py: "Xīnniáng bàozhe māma kū le.", fr: "La mariée a pleuré en serrant sa mère dans ses bras.", en: "The bride hugged her mother and cried."}
   choose:
   - {h: "＿＿你考试成功！", opts: ["让", "请", "祝"], a: "祝", py: "Zhù nǐ kǎoshì chénggōng!", fr: "Bonne réussite à ton examen !", en: "Good luck in your exam!"}
   - {h: "从明天＿＿，我每天跑步。", opts: ["来", "到", "起"], a: "起", py: "Cóng míngtiān qǐ, wǒ měitiān pǎobù.", fr: "À partir de demain, je cours tous les jours.", en: "From tomorrow I'll run every day."}

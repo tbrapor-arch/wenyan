@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "林月"
   h: "马克，你看价格了吗？"
-  py: "Mǎkè, nǐ kàn jiàgéle ma?"
+  py: "Mǎkè, nǐ kàn jiàgé le ma?"
   fr: "Marc, tu as regardé le prix ?"
   en: "Marc, did you look at the price?"
 - n: 4
@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "林月"
   h: "小声一点儿……六百八十块。"
-  py: "Xiǎoshēng yìdiǎnr… liù bǎi bā shí kuài."
+  py: "Xiǎoshēng yìdiǎnr… liù bǎi bāshí kuài."
   fr: "Parle plus bas… Six cent quatre-vingts yuans."
   en: "Keep your voice down… Six hundred and eighty."
 - n: 6
@@ -72,7 +72,7 @@ lines:
 - n: 11
   who: "服务员"
   h: "先生，您好。一共八百二十元。您扫这儿。"
-  py: "Xiānsheng, nín hǎo. Yígòng bā bǎi èr shí yuán. Nín sǎo zhèr."
+  py: "Xiānsheng, nín hǎo. Yígòng bā bǎi èrshí yuán. Nín sǎo zhèr."
   fr: "Monsieur, bonsoir. Huit cent vingt yuans en tout. Scannez ici."
   en: "Good evening, sir. Eight hundred and twenty altogether. Scan here, please."
 - n: 12
@@ -123,25 +123,35 @@ words:
 - {w: "价格", py: "jiàgé", fr: "prix", en: "price"}
 - {w: "饱", py: "bǎo", fr: "rassasié", en: "full"}
 - {w: "饿", py: "è", fr: "avoir faim", en: "hungry"}
-- {w: "花", py: "huā", fr: "dépenser", en: "to spend"}
+- {w: "蔬菜", py: "shūcài", fr: "légumes", en: "vegetables"}
+- {w: "盘", py: "pán", fr: "assiette, plat", en: "plate"}
 - {w: "小声", py: "xiǎoshēng", fr: "à voix basse", en: "quietly"}
 - {w: "元", py: "yuán", fr: "yuan", en: "yuan"}
 - {w: "电", py: "diàn", fr: "électricité, batterie", en: "electricity, battery"}
 - {w: "扫", py: "sǎo", fr: "scanner", en: "to scan"}
 - {w: "付", py: "fù", fr: "payer", en: "to pay"}
+- {w: "够", py: "gòu", fr: "suffire", en: "enough"}
 - {w: "下次", py: "xiàcì", fr: "la prochaine fois", en: "next time"}
 - {w: "面条", py: "miàntiáo", fr: "nouilles", en: "noodles"}
 - {w: "先生", py: "xiānsheng", fr: "monsieur", en: "sir, Mr"}
 - {w: "值", py: "zhí", fr: "valoir la peine", en: "to be worth it"}
 - {w: "猫", py: "māo", fr: "chat", en: "cat"}
+- {w: "矿泉水", py: "kuàngquánshuǐ", fr: "eau minérale", en: "mineral water"}
+- {w: "差", py: "chà", fr: "manquer", en: "to be short of"}
+- {w: "选", py: "xuǎn", fr: "choisir", en: "to choose"}
+- {w: "卡", py: "kǎ", fr: "carte", en: "card"}
+- {w: "刷", py: "shuā", fr: "passer (une carte)", en: "to swipe"}
 exercise:
   translate:
   - {h: "虽然下雨，但是我们还要去公园。", py: "Suīrán xiàyǔ, dànshì wǒmen hái yào qù gōngyuán.", fr: "Il pleut, mais nous irons quand même au parc.", en: "Although it's raining, we're still going to the park."}
   - {h: "今天我请客！", py: "Jīntiān wǒ qǐngkè!", fr: "Aujourd'hui, c'est moi qui invite !", en: "It's on me today!"}
   - {h: "我吃饱了，谢谢。", py: "Wǒ chī bǎo le, xièxie.", fr: "Je n'ai plus faim, merci.", en: "I'm full, thank you."}
   - {h: "我的手机快没电了。", py: "Wǒ de shǒujī kuài méi diàn le.", fr: "Mon téléphone n'a presque plus de batterie.", en: "My phone's nearly out of battery."}
+  - {h: "我们再要一盘蔬菜和两瓶矿泉水。", py: "Wǒmen zài yào yì pán shūcài hé liǎng píng kuàngquánshuǐ.", fr: "Encore un plat de légumes et deux bouteilles d'eau minérale.", en: "Another plate of vegetables and two bottles of mineral water."}
+  - {h: "我的钱不够，还差五块。", py: "Wǒ de qián bú gòu, hái chà wǔ kuài.", fr: "Je n'ai pas assez, il me manque cinq yuans.", en: "I haven't enough, I'm five yuan short."}
+  - {h: "你选一下，刷卡还是用手机？", py: "Nǐ xuǎn yíxià, shuā kǎ háishi yòng shǒujī?", fr: "Choisis : par carte ou avec le téléphone ?", en: "Choose: card or phone?"}
   choose:
-  - {h: "＿＿汉语很难，但是很有意思。", opts: ["虽然", "因为", "所以"], a: "虽然", py: "Suīrán Hànyǔ hěn nán, dànshì hěn yǒuyìsi.", fr: "Le chinois est difficile, mais passionnant.", en: "Chinese is hard but very interesting."}
+  - {h: "＿＿汉语很难，但是很有意思。", opts: ["虽然", "因为", "所以"], a: "虽然", py: "Suīrán Hànyǔ hěn nán, dànshì hěn yǒu yìsi.", fr: "Le chinois est difficile, mais passionnant.", en: "Chinese is hard but very interesting."}
   - {h: "我饿了，我们吃＿＿吧。", opts: ["价格", "啤酒", "面条"], a: "面条", py: "Wǒ è le, wǒmen chī miàntiáo ba.", fr: "J'ai faim, mangeons des nouilles.", en: "I'm hungry, let's have noodles."}
   - {h: "他家有两＿＿猫。", opts: ["只", "张", "首"], a: "只", py: "Tā jiā yǒu liǎng zhǐ māo.", fr: "Il a deux chats chez lui.", en: "He has two cats at home."}
   - {h: "你别付钱，我＿＿付！", opts: ["在", "去", "来"], a: "来", py: "Nǐ bié fù qián, wǒ lái fù!", fr: "Ne paie pas, je m'en charge !", en: "Don't pay, let me!"}

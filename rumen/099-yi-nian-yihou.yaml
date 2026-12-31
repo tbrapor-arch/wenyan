@@ -9,6 +9,7 @@ setting:
   fr: "Aéroport Charles-de-Gaulle, un an plus tard. Un jeune homme aux bras chargés de fleurs tient une pancarte : c'est Marc."
   en: "Charles de Gaulle airport, a year later. A young man with an armful of flowers holds up a sign: it's Marc."
 names:
+- {w: "陈一路", py: "Chén Yīlù", fr: "Chen Yilu", en: "Chen Yilu"}
 - {w: "安娜", py: "Ānnà", fr: "Anna", en: "Anna"}
 lines:
 - n: 1
@@ -44,7 +45,7 @@ lines:
 - n: 6
   who: "小雨"
   h: "累！十一个小时，宝宝哭了十个小时！"
-  py: "Lèi! Shí yī ge xiǎoshí, bǎobǎo kūle shí ge xiǎoshí!"
+  py: "Lèi! Shíyī ge xiǎoshí, bǎobǎo kūle shí ge xiǎoshí!"
   fr: "Oui ! Onze heures de vol, et le bébé a pleuré dix heures !"
   en: "Yes! Eleven hours, and the baby cried for ten!"
 - n: 7
@@ -56,7 +57,7 @@ lines:
 - n: 8
   who: "陈明"
   h: "他叫陈一路。一路平安的“一路”！"
-  py: "Tā jiào chén yílù. Yílù píng'ān de “yílù”!"
+  py: "Tā jiào Chén Yīlù. Yílù píng'ān de “yílù”!"
   fr: "Il s'appelle Chen Yilu. 一路, comme dans « bon voyage » !"
   en: "His name's Chen Yilu. 一路, as in \"safe journey\"!"
 - n: 9
@@ -92,7 +93,7 @@ lines:
 - n: 14
   who: "小雨"
   h: "明天我们去参观铁塔吧！马克，你去过了吗？"
-  py: "Míngtiān wǒmen qù cānguān tiětǎ ba! Mǎkè, nǐ qùguole ma?"
+  py: "Míngtiān wǒmen qù cānguān tiětǎ ba! Mǎkè, nǐ qùguo le ma?"
   fr: "Demain, allons visiter la tour Eiffel ! Marc, tu y es allé, maintenant ?"
   en: "Let's visit the Eiffel Tower tomorrow! Marc, have you been now?"
 - n: 15
@@ -123,13 +124,14 @@ notes:
   fr: "臭豆腐 : l'odeur d'un fromage bien fait, le goût d'une croquette. La rencontre du tofu puant et du munster reste un grand moment des échanges franco-chinois."
   en: "臭豆腐: the smell of ripe cheese, the taste of a croquette. Stinky tofu meeting Munster is one of the great moments of Franco-Chinese exchange."
 words:
-- {w: "导游", py: "dǎoyóu", fr: "guide", en: "guide"}
 - {w: "时差", py: "shíchā", fr: "décalage horaire", en: "jet lag"}
 - {w: "宝宝", py: "bǎobǎo", fr: "bébé (tendre)", en: "baby (dear)"}
 - {w: "分店", py: "fēndiàn", fr: "succursale", en: "branch (shop)"}
+- {w: "蜗牛", py: "wōniú", fr: "escargot", en: "snail"}
 - {w: "奶酪", py: "nǎilào", fr: "fromage", en: "cheese"}
 - {w: "臭", py: "chòu", fr: "qui pue", en: "stinky"}
 - {w: "臭豆腐", py: "chòudòufǔ", fr: "tofu puant", en: "stinky tofu"}
+- {w: "时光", py: "shíguāng", fr: "temps", en: "time"}
 - {w: "一转眼", py: "yìzhuǎnyǎn", fr: "en un clin d'œil", en: "in the blink of an eye"}
 - {w: "小家伙", py: "xiǎojiāhuo", fr: "petit bonhomme", en: "little fellow"}
 - {w: "铁塔", py: "tiětǎ", fr: "tour (Eiffel)", en: "(Eiffel) Tower"}
@@ -138,12 +140,14 @@ words:
 - {w: "感到", py: "gǎndào", fr: "ressentir", en: "to feel"}
 exercise:
   translate:
-  - {h: "时间过得真快，一转眼就一年了。", py: "Shíjiānguo de zhēn kuài, yìzhuǎnyǎn jiù yì nián le.", fr: "Le temps passe vite, un an a filé en un clin d'œil.", en: "Time flies, a year has gone in the blink of an eye."}
+  - {h: "时间过得真快，一转眼就一年了。", py: "Shíjiān guò de zhēn kuài, yìzhuǎnyǎn jiù yì nián le.", fr: "Le temps passe vite, un an a filé en un clin d'œil.", en: "Time flies, a year has gone in the blink of an eye."}
   - {h: "我还没倒过来时差。", py: "Wǒ háiméi dǎoguòlái shíchā.", fr: "Je ne suis pas encore remis du décalage horaire.", en: "I haven't got over the jet lag yet."}
   - {h: "小雨的宝宝是春天出生的。", py: "Xiǎoyǔ de bǎobǎo shì chūntiān chūshēng de.", fr: "Le bébé de Xiaoyu est né au printemps.", en: "Xiaoyu's baby was born in spring."}
   - {h: "陈明想在巴黎开一家分店。", py: "Chén Míng xiǎng zài Bālí kāi yì jiā fēndiàn.", fr: "Chen Ming veut ouvrir une succursale à Paris.", en: "Chen Ming wants to open a branch in Paris."}
+  - {h: "你敢尝尝法国蜗牛吗？", py: "Nǐ gǎn cháng cháng Fǎguó wōniú ma?", fr: "Oserais-tu goûter les escargots ?", en: "Would you dare try French snails?"}
+  - {h: "美好的时光总是过得很快。", py: "Měi hǎo de shíguāng zǒngshì guò de hěn kuài.", cut: "美 好 的 时光 总是 过 得 很 快 。", fr: "Les bons moments passent toujours vite.", en: "Good times always go fast."}
   choose:
-  - {h: "时间＿＿得真快！", opts: ["去", "走", "过"], a: "过", py: "Shíjiānguo de zhēn kuài!", fr: "Comme le temps passe vite !", en: "How time flies!"}
+  - {h: "时间＿＿得真快！", opts: ["去", "走", "过"], a: "过", py: "Shíjiān guò de zhēn kuài!", fr: "Comme le temps passe vite !", en: "How time flies!"}
   - {h: "我叫安娜，平安的“＿＿”。", opts: ["一", "平", "安"], a: "安", py: "Wǒ jiào Ānnà, píng'ān de “ān”.", fr: "Je m'appelle Anna, avec le 安 de 平安.", en: "My name's Anna, with the 安 of 平安."}
   - {h: "我刚从中国回来，有＿＿，睡不着。", opts: ["奶酪", "宝宝", "时差"], a: "时差", py: "Wǒ gāng cóng Zhōngguó huílai, yǒu shíchā, shuìbuzháo.", fr: "Je rentre de Chine, avec le décalage horaire je n'arrive pas à dormir.", en: "I'm just back from China. I've got jet lag and can't sleep."}
   - {h: "我为你感到＿＿！", opts: ["遗憾", "尴尬", "骄傲"], a: "骄傲", py: "Wǒ wèi nǐ gǎndào jiāo'ào!", fr: "Je suis fier de toi !", en: "I'm proud of you!"}

@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "马克，六号桌说他们的菜被你端给三号桌了！"
-  py: "Mǎkè, liù hào zhuō shuō tā men de cài bèi nǐ duān gěi sān hào zhuō le!"
+  py: "Mǎkè, liù hào zhuō shuō tāmen de cài bèi nǐ duān gěi sān hào zhuō le!"
   fr: "Marc, la six dit que tu as servi leur plat à la trois !"
   en: "Marc, table six says you took their dish to table three!"
 - n: 4
@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "小雨"
   h: "冷静！别手忙脚乱！"
-  py: "Lěngjìng! Bié shǒumángjiǎoluàn!"
+  py: "Lěngjìng! Bié shǒu máng jiǎo luàn!"
   fr: "Du calme ! Ne t'affole pas !"
   en: "Calm down! Don't get in a muddle!"
 - n: 6
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "陈明"
   h: "免费？！马克，你到底是来帮忙的，还是来玩儿的？"
-  py: "Miǎnfèi?! Mǎkè, nǐ dàodǐ shì lái bāngmáng de, háishi lái wán'ér de?"
+  py: "Miǎnfèi?! Mǎkè, nǐ dàodǐ shì lái bāngmáng de, háishi lái wánr de?"
   fr: "Offert ?! Marc, tu es là pour aider ou pour t'amuser, au juste ?"
   en: "Free?! Marc, are you here to help or to play?"
 - n: 10
@@ -111,17 +111,27 @@ words:
 - {w: "弄错", py: "nòngcuò", fr: "se tromper", en: "to get wrong"}
 - {w: "抱歉", py: "bàoqiàn", fr: "désolé", en: "sorry"}
 - {w: "经验", py: "jīngyàn", fr: "expérience", en: "experience"}
+- {w: "小费", py: "xiǎofèi", fr: "pourboire", en: "tip"}
 - {w: "生意", py: "shēngyi", fr: "affaires", en: "business"}
-- {w: "手忙脚乱", py: "shǒumángjiǎoluàn", fr: "être débordé, s'affoler", en: "to be all in a muddle"}
-- {w: "帮忙", py: "bāngmáng", fr: "aider", en: "to help"}
+- {w: "忙不过来", py: "mángbuguòlái", fr: "être débordé", en: "to be swamped"}
+- {w: "手忙脚乱", py: "shǒu máng jiǎo luàn", fr: "être débordé, s'affoler", en: "to be all in a muddle"}
 - {w: "愉快", py: "yúkuài", fr: "agréable, joyeux", en: "pleasant"}
 - {w: "好喝", py: "hǎohē", fr: "bon (à boire)", en: "nice (to drink)"}
+- {w: "结账", py: "jiézhàng", fr: "régler l'addition", en: "to pay the bill"}
+- {w: "竟然", py: "jìngrán", fr: "contre toute attente", en: "unexpectedly"}
+- {w: "不断", py: "búduàn", fr: "sans cesse", en: "constantly"}
+- {w: "推", py: "tuī", fr: "pousser", en: "to push"}
+- {w: "拉", py: "lā", fr: "tirer", en: "to pull"}
 exercise:
   translate:
   - {h: "你到底想说什么？", py: "Nǐ dàodǐ xiǎng shuō shénme?", fr: "Qu'est-ce que tu veux dire, à la fin ?", en: "What on earth do you mean?"}
   - {h: "他毕竟是孩子，别生气。", py: "Tā bìjìng shì háizi, bié shēngqì.", fr: "C'est un enfant, après tout, ne te fâche pas.", en: "He's only a child, after all. Don't be angry."}
   - {h: "祝你生意越来越好！", py: "Zhù nǐ shēngyi yuèláiyuè hǎo!", fr: "Je souhaite que tes affaires aillent de mieux en mieux !", en: "May your business go from strength to strength!"}
   - {h: "他很有经验，大家都很满意。", py: "Tā hěn yǒu jīngyàn, dàjiā dōu hěn mǎnyì.", fr: "Il a beaucoup d'expérience, tout le monde est satisfait.", en: "He's very experienced, everyone's satisfied."}
+  - {h: "客人不断地来，我们忙不过来了。", py: "Kèrén búduàn de lái, wǒmen mángbuguòlái le.", fr: "Les clients arrivent sans cesse, nous sommes débordés.", en: "Customers keep coming, we can't keep up."}
+  - {h: "他竟然没有结账就走了！", py: "Tā jìngrán méiyǒu jiézhàng jiù zǒu le!", fr: "Il est parti sans payer, incroyable !", en: "He actually left without paying!"}
+  - {h: "门上写着“推”，不是“拉”。", py: "Mén shàng xiězhe “tuī”, bú shì “lā”.", fr: "Sur la porte, il est écrit « poussez », pas « tirez ».", en: "The door says \"push\", not \"pull\"."}
+  - {h: "在中国不用给小费。", py: "Zài Zhōngguó bú yòng gěi xiǎofèi.", fr: "En Chine, pas besoin de laisser de pourboire.", en: "You don't need to tip in China."}
   choose:
   - {h: "你＿＿来不来？", opts: ["毕竟", "据说", "到底"], a: "到底", py: "Nǐ dàodǐ lái bù lái?", fr: "Alors, tu viens ou pas, à la fin ?", en: "Are you coming or not?"}
   - {h: "＿＿是冬天，当然冷。", opts: ["难道", "究竟", "毕竟"], a: "毕竟", py: "Bìjìng shì dōngtiān, dāngrán lěng.", fr: "C'est l'hiver, après tout, bien sûr qu'il fait froid.", en: "It's winter, after all. Of course it's cold."}

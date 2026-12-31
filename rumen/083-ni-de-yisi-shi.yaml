@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "小雨"
   h: "并不是想换衣服，而是……陈明也在找酒店。"
-  py: "Bìngbúshì xiǎng huàn yīfu, érshì… Chén Míng yě zài zhǎo jiǔdiàn."
+  py: "Bìng bú shì xiǎng huàn yīfu, érshì… Chén Míng yě zài zhǎo jiǔdiàn."
   fr: "Pas du tout, c'est plutôt que… Chen Ming cherche un hôtel, lui aussi."
   en: "Not that, but rather… Chen Ming's looking for a hotel too."
 - n: 8
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "小雨"
   h: "马克！你是不是真的不明白？"
-  py: "Mǎkè! Nǐ shìbúshì zhēnde bù míngbai?"
+  py: "Mǎkè! Nǐ shì bu shì zhēn de bù míngbai?"
   fr: "Marc ! Tu ne comprends vraiment pas ?"
   en: "Marc! Do you really not get it?"
 - n: 10
@@ -109,25 +109,33 @@ notes:
   fr: "Dire les choses 委婉, de biais, évite l'embarras à chacun. L'auditeur est censé deviner ; Marc, lui, préfère les phrases courtes."
   en: "Saying things 委婉, indirectly, spares everyone embarrassment. The listener is meant to guess; Marc prefers short sentences."
 words:
-- {w: "是不是", py: "shìbúshì", fr: "est-ce que… ?", en: "is it that…?"}
-- {w: "并不是", py: "bìngbúshì", fr: "ce n'est pas du tout", en: "is not at all"}
+- {w: "是不是", py: "shì bu shì", fr: "est-ce que… ?", en: "is it that…?"}
+- {w: "并不是", py: "bìng bú shì", fr: "ce n'est pas du tout", en: "is not at all"}
 - {w: "而是", py: "érshì", fr: "mais (bien)", en: "but rather"}
-- {w: "直接", py: "zhíjiē", fr: "direct", en: "direct"}
+- {w: "尴尬", py: "gāngà", fr: "embarrassant", en: "awkward"}
 - {w: "婚礼", py: "hūnlǐ", fr: "mariage (cérémonie)", en: "wedding"}
 - {w: "伴郎", py: "bànláng", fr: "témoin (homme)", en: "best man"}
 - {w: "日期", py: "rìqī", fr: "date", en: "date"}
 - {w: "酒店", py: "jiǔdiàn", fr: "hôtel", en: "hotel"}
 - {w: "糊涂", py: "hútu", fr: "perdu, confus", en: "confused"}
-- {w: "答应", py: "dāying", fr: "accepter", en: "to agree"}
 - {w: "最近", py: "zuìjìn", fr: "ces temps-ci", en: "recently"}
 - {w: "还行", py: "háixíng", fr: "ça va", en: "not bad"}
 - {w: "恭喜", py: "gōngxǐ", fr: "félicitations", en: "congratulations"}
+- {w: "故意", py: "gùyì", fr: "exprès", en: "on purpose"}
+- {w: "表示", py: "biǎoshì", fr: "exprimer", en: "to express"}
+- {w: "烦恼", py: "fánnǎo", fr: "souci", en: "worry"}
+- {w: "心情", py: "xīnqíng", fr: "humeur", en: "mood"}
+- {w: "发送", py: "fāsòng", fr: "envoyer", en: "to send"}
+- {w: "短信", py: "duǎnxìn", fr: "SMS", en: "text message"}
 exercise:
   translate:
   - {h: "他不是不想来，而是没有时间。", py: "Tā bú shì bù xiǎng lái, érshì méiyǒu shíjiān.", fr: "Ce n'est pas qu'il ne veuille pas venir, c'est qu'il n'a pas le temps.", en: "It's not that he doesn't want to come, he has no time."}
-  - {h: "你是不是不舒服？", py: "Nǐ shìbúshì bù shūfu?", fr: "Tu ne te sens pas bien ?", en: "Aren't you feeling well?"}
-  - {h: "婚礼的日期确定了吗？", py: "Hūnlǐ de rìqī quèdìngle ma?", fr: "La date du mariage est fixée ?", en: "Has the wedding date been fixed?"}
+  - {h: "你是不是不舒服？", py: "Nǐ shì bu shì bù shūfu?", fr: "Tu ne te sens pas bien ?", en: "Aren't you feeling well?"}
+  - {h: "婚礼的日期确定了吗？", py: "Hūnlǐ de rìqī quèdìng le ma?", fr: "La date du mariage est fixée ?", en: "Has the wedding date been fixed?"}
   - {h: "我听糊涂了，你再说一遍。", py: "Wǒ tīng hútu le, nǐ zài shuō yí biàn.", fr: "Je suis perdu, répète.", en: "I'm confused, say it again."}
+  - {h: "我不是故意的，真尴尬！", py: "Wǒ bú shì gùyì de, zhēn gāngà!", fr: "Je ne l'ai pas fait exprès, c'est embarrassant !", en: "I didn't do it on purpose. How awkward!"}
+  - {h: "你今天心情不好，有什么烦恼吗？", py: "Nǐ jīntiān xīnqíng bù hǎo, yǒu shénme fánnǎo ma?", fr: "Tu es de mauvaise humeur, tu as des soucis ?", en: "You're in a bad mood today. Is something worrying you?"}
+  - {h: "他发送了一条短信，表示感谢。", py: "Tā fāsòngle yì tiáo duǎnxìn, biǎoshì gǎnxiè.", fr: "Il a envoyé un SMS pour exprimer ses remerciements.", en: "He sent a text to express his thanks."}
   choose:
   - {h: "我不是生气，＿＿担心你。", opts: ["于是", "还是", "而是"], a: "而是", py: "Wǒ bú shì shēngqì, érshì dānxīn nǐ.", fr: "Je ne suis pas fâché, je m'inquiète pour toi.", en: "I'm not angry, I'm worried about you."}
   - {h: "你的＿＿是，明天不上班？", opts: ["意思", "意见是", "故事"], a: "意思", py: "Nǐ de yìsi shì, míngtiān bú shàngbān?", fr: "Tu veux dire qu'on ne travaille pas demain ?", en: "You mean there's no work tomorrow?"}

@@ -130,21 +130,33 @@ words:
 - {w: "公交车", py: "gōngjiāochē", fr: "bus", en: "bus"}
 - {w: "那么", py: "nàme", fr: "aussi, tellement", en: "so, that"}
 - {w: "更", py: "gèng", fr: "encore plus", en: "even more"}
+- {w: "城市", py: "chéngshì", fr: "ville", en: "city"}
+- {w: "老", py: "lǎo", fr: "vieux", en: "old"}
+- {w: "小", py: "xiǎo", fr: "petit", en: "small"}
 - {w: "面包", py: "miànbāo", fr: "pain", en: "bread"}
 - {w: "得多", py: "de duō", fr: "beaucoup (plus)", en: "much (more)"}
 - {w: "热", py: "rè", fr: "chaud", en: "hot"}
 - {w: "夏天", py: "xiàtiān", fr: "été", en: "summer"}
 - {w: "觉得", py: "juéde", fr: "trouver, penser que", en: "to think, to feel"}
+- {w: "万", py: "wàn", fr: "dix mille", en: "ten thousand"}
+- {w: "人口", py: "rénkǒu", fr: "population", en: "population"}
 - {w: "哇", py: "wā", fr: "waouh", en: "wow"}
 - {w: "哈哈", py: "hāhā", fr: "ha ha", en: "ha ha"}
 - {w: "店", py: "diàn", fr: "magasin", en: "shop"}
 - {w: "上", py: "shàng", fr: "sur, dessus", en: "on, on top"}
+- {w: "个子", py: "gèzi", fr: "taille", en: "height"}
+- {w: "矮", py: "ǎi", fr: "petit (de taille)", en: "short"}
+- {w: "男孩儿", py: "nánháir", fr: "garçon", en: "boy"}
+- {w: "女孩儿", py: "nǚháir", fr: "fille", en: "girl"}
 exercise:
   translate:
   - {h: "今天比昨天热。", py: "Jīntiān bǐ zuótiān rè.", fr: "Il fait plus chaud aujourd'hui qu'hier.", en: "It's hotter today than yesterday."}
   - {h: "我姐姐比我大两岁。", py: "Wǒ jiějie bǐ wǒ dà liǎng suì.", fr: "Ma sœur a deux ans de plus que moi.", en: "My sister is two years older than me."}
   - {h: "咖啡没有茶那么便宜。", py: "Kāfēi méiyǒu chá nàme piányi.", fr: "Le café n'est pas aussi bon marché que le thé.", en: "Coffee isn't as cheap as tea."}
   - {h: "我觉得这本书更容易。", py: "Wǒ juéde zhè běn shū gèng róngyì.", fr: "Je trouve ce livre encore plus facile.", en: "I think this book is even easier."}
+  - {h: "这个城市的人口有八十万。", py: "Zhège chéngshì de rénkǒu yǒu bāshí wàn.", fr: "Cette ville compte huit cent mille habitants.", en: "This city has a population of eight hundred thousand."}
+  - {h: "那个男孩儿个子很高，女孩儿比他矮。", py: "Nàge nánháir gèzi hěn gāo, nǚháir bǐ tā ǎi.", fr: "Ce garçon est grand, la fille est plus petite que lui.", en: "That boy's tall; the girl's shorter than he is."}
+  - {h: "这个店很小，也很老。", py: "Zhège diàn hěn xiǎo, yě hěn lǎo.", fr: "Ce magasin est petit, et très vieux.", en: "This shop's small, and very old."}
   choose:
   - {h: "地铁＿＿公交车快。", opts: ["离", "很", "比"], a: "比", py: "Dìtiě bǐ gōngjiāochē kuài.", fr: "Le métro est plus rapide que le bus.", en: "The metro is faster than the bus."}
   - {h: "他没有我＿＿高。", opts: ["那么", "更", "得多"], a: "那么", py: "Tā méiyǒu wǒ nàme gāo.", fr: "Il n'est pas aussi grand que moi.", en: "He's not as tall as me."}

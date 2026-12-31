@@ -42,7 +42,7 @@ lines:
 - n: 6
   who: "林月"
   h: "哈哈！你哭了吗？"
-  py: "Hāhā! Nǐ kūle ma?"
+  py: "Hāhā! Nǐ kū le ma?"
   fr: "Ha ha ! Tu as pleuré ?"
   en: "Ha ha! Did you cry?"
 - n: 7
@@ -108,24 +108,34 @@ words:
 - {w: "于是", py: "yúshì", fr: "et alors, si bien que", en: "and so"}
 - {w: "记者", py: "jìzhě", fr: "journaliste", en: "journalist"}
 - {w: "发生", py: "fāshēng", fr: "se produire", en: "to happen"}
+- {w: "著名", py: "zhùmíng", fr: "célèbre", en: "famous"}
 - {w: "网友", py: "wǎngyǒu", fr: "internaute", en: "netizen"}
+- {w: "专家", py: "zhuānjiā", fr: "expert", en: "expert"}
 - {w: "采访", py: "cǎifǎng", fr: "interviewer", en: "to interview"}
 - {w: "几万", py: "jǐwàn", fr: "des dizaines de milliers", en: "tens of thousands"}
 - {w: "真实", py: "zhēnshí", fr: "réel", en: "real"}
-- {w: "求婚", py: "qiúhūn", fr: "demander en mariage", en: "to propose"}
+- {w: "国外", py: "guówài", fr: "à l'étranger", en: "abroad"}
 - {w: "外国", py: "wàiguó", fr: "étranger", en: "foreign"}
 - {w: "伤心", py: "shāngxīn", fr: "triste, le cœur brisé", en: "heartbroken"}
 - {w: "念", py: "niàn", fr: "lire à voix haute", en: "to read aloud"}
-- {w: "爱情", py: "àiqíng", fr: "amour", en: "love"}
-- {w: "不一定", py: "bùyídìng", fr: "pas forcément", en: "not necessarily"}
+- {w: "不一定", py: "bù yídìng", fr: "pas forcément", en: "not necessarily"}
+- {w: "怀疑", py: "huáiyí", fr: "douter", en: "to doubt"}
+- {w: "文章", py: "wénzhāng", fr: "article", en: "article"}
+- {w: "作者", py: "zuòzhě", fr: "auteur", en: "author"}
+- {w: "目的", py: "mùdì", fr: "but", en: "purpose"}
+- {w: "转发", py: "zhuǎnfā", fr: "partager (en ligne)", en: "to repost"}
+- {w: "篇", py: "piān", fr: "(classificateur des textes)", en: "(measure word for texts)"}
 exercise:
   translate:
   - {h: "据说这个作家只写过一本书。", py: "Jùshuō zhège zuòjiā zhǐ xiěguo yì běn shū.", fr: "On dit que cet écrivain n'a écrit qu'un livre.", en: "They say this writer only wrote one book."}
-  - {h: "外面下雨了，于是我们又回去了。", py: "Wàimiàn xiàyǔ le, yúshì wǒmen yòu huí qù le.", fr: "Il s'est mis à pleuvoir, alors nous sommes rentrés.", en: "It started raining, so we went back."}
+  - {h: "外面下雨了，于是我们又回去了。", py: "Wàimiàn xiàyǔ le, yúshì wǒmen yòu huíqu le.", fr: "Il s'est mis à pleuvoir, alors nous sommes rentrés.", en: "It started raining, so we went back."}
   - {h: "发生了什么事？", py: "Fāshēngle shénme shì?", fr: "Que s'est-il passé ?", en: "What happened?"}
-  - {h: "网上的新闻不一定是真实的。", py: "Wǎngshàng de xīnwén bùyídìng shì zhēnshí de.", fr: "Les nouvelles en ligne ne sont pas forcément vraies.", en: "News online isn't always true."}
+  - {h: "网上的新闻不一定是真实的。", py: "Wǎngshàng de xīnwén bù yídìng shì zhēnshí de.", fr: "Les nouvelles en ligne ne sont pas forcément vraies.", en: "News online isn't always true."}
+  - {h: "我怀疑这篇文章不是真的。", py: "Wǒ huáiyí zhè piān wénzhāng bú shì zhēn de.", fr: "Je doute que cet article soit vrai.", en: "I doubt this article's true."}
+  - {h: "这位著名专家在国外很有影响。", py: "Zhè wèi zhùmíng zhuānjiā zài guówài hěn yǒu yǐngxiǎng.", fr: "Ce célèbre expert a beaucoup d'influence à l'étranger.", en: "This famous expert is influential abroad."}
+  - {h: "别转发，作者的目的是骗钱！", py: "Bié zhuǎnfā, zuòzhě de mùdì shì piàn qián!", fr: "Ne le partage pas, le but de l'auteur est d'escroquer !", en: "Don't repost it, the author's out to cheat people!"}
   choose:
   - {h: "＿＿明天会下大雪。", opts: ["于是", "据说", "可见"], a: "据说", py: "Jùshuō míngtiān huì xià dà xuě.", fr: "On dit qu'il neigera beaucoup demain.", en: "They say there'll be heavy snow tomorrow."}
   - {h: "我找不到路，＿＿问了一位老人。", opts: ["于是", "据说", "反而"], a: "于是", py: "Wǒ zhǎo bú dào lù, yúshì wènle yí wèi lǎorén.", fr: "Je ne trouvais pas mon chemin, alors j'ai demandé à un vieil homme.", en: "I couldn't find the way, so I asked an old man."}
-  - {h: "我收到一＿＿微信。", opts: ["条", "件", "幅"], a: "条", py: "Wǒ shōudào yì tiáo wēixìn.", fr: "J'ai reçu un message WeChat.", en: "I got a WeChat message."}
+  - {h: "我收到一＿＿微信。", opts: ["条", "件", "幅"], a: "条", py: "Wǒ shōudào yì tiáo Wēixìn.", fr: "J'ai reçu un message WeChat.", en: "I got a WeChat message."}
   - {h: "这个城市有八百＿＿人。", opts: ["块", "万", "千"], a: "万", py: "Zhège chéngshì yǒu bā bǎi wàn rén.", fr: "Cette ville a huit millions d'habitants.", en: "This city has eight million people."}

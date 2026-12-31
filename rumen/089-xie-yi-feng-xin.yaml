@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "林月"
   h: "写信跟说话不一样。开头应该写：“尊敬的李老师：您好！”"
-  py: "Xiěxìn gēn shuōhuà bùyíyàng. Kāitóu yīnggāi xiě: “zūnjìng de Lǐ lǎoshī: nín hǎo!”"
+  py: "Xiěxìn gēn shuōhuà bù yíyàng. Kāitóu yīnggāi xiě: “zūnjìng de Lǐ lǎoshī: nín hǎo!”"
   fr: "On n'écrit pas comme on parle. Il faut commencer par : « Respectée Madame Li, bonjour ! »"
   en: "Writing isn't like speaking. You should begin: \"Respected Ms Li, hello!\""
 - n: 4
@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "林月"
   h: "改成：“一年来，我收获很大。”"
-  py: "Gǎichéng: “yìniánlái, wǒ shōuhuò hěn dà.”"
+  py: "Gǎichéng: “yì nián lái, wǒ shōuhuò hěn dà.”"
   fr: "Remplace par : « Depuis un an, j'ai beaucoup acquis. »"
   en: "Change it to: \"Over the past year I have gained much.\""
 - n: 6
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "马克"
   h: "敬礼？像警察一样？"
-  py: "Jìnglǐ? Xiàng jǐngchá yí yàng?"
+  py: "Jìnglǐ? Xiàng jǐngchá yíyàng?"
   fr: "Un salut ? Comme les policiers ?"
   en: "A salute? Like a policeman?"
 - n: 13
@@ -124,34 +124,38 @@ words:
 - {w: "其", py: "qí", fr: "son, leur (écrit)", en: "its, their (written)"}
 - {w: "而", py: "ér", fr: "et, mais (écrit)", en: "and, but (written)"}
 - {w: "尊敬", py: "zūnjìng", fr: "respecté", en: "respected"}
-- {w: "一年来", py: "yìniánlái", fr: "depuis un an", en: "over the past year"}
-- {w: "耐心", py: "nàixīn", fr: "patience", en: "patience"}
-- {w: "严格", py: "yángé", fr: "sévère", en: "strict"}
+- {w: "一年来", py: "yì nián lái", fr: "depuis un an", en: "over the past year"}
 - {w: "收获", py: "shōuhuò", fr: "récolte, acquis", en: "gain"}
 - {w: "敬礼", py: "jìnglǐ", fr: "salutations respectueuses", en: "yours respectfully"}
 - {w: "此致", py: "cǐzhì", fr: "(formule finale)", en: "(closing formula)"}
+- {w: "信封", py: "xìnfēng", fr: "enveloppe", en: "envelope"}
 - {w: "邮局", py: "yóujú", fr: "bureau de poste", en: "post office"}
 - {w: "写信", py: "xiěxìn", fr: "écrire une lettre", en: "to write a letter"}
-- {w: "正式", py: "zhèngshì", fr: "officiel", en: "formal"}
-- {w: "口语", py: "kǒuyǔ", fr: "langue parlée", en: "spoken language"}
 - {w: "难忘", py: "nánwàng", fr: "inoubliable", en: "unforgettable"}
 - {w: "开头", py: "kāitóu", fr: "début", en: "beginning"}
 - {w: "结尾", py: "jiéwěi", fr: "fin", en: "ending"}
 - {w: "文言", py: "wényán", fr: "chinois classique", en: "Classical Chinese"}
 - {w: "常", py: "cháng", fr: "souvent", en: "often"}
 - {w: "改成", py: "gǎichéng", fr: "changer en", en: "to change into"}
-- {w: "不一样", py: "bùyíyàng", fr: "différent", en: "different"}
+- {w: "不一样", py: "bù yíyàng", fr: "différent", en: "different"}
 - {w: "书面语", py: "shūmiànyǔ", fr: "langue écrite", en: "written language"}
 - {w: "美丽", py: "měilì", fr: "beau", en: "beautiful"}
 - {w: "日记", py: "rìjì", fr: "journal intime", en: "diary"}
+- {w: "尊重", py: "zūnzhòng", fr: "respecter", en: "to respect"}
+- {w: "回信", py: "huíxìn", fr: "répondre (à une lettre)", en: "to write back"}
+- {w: "详细", py: "xiángxì", fr: "détaillé", en: "detailed"}
+- {w: "因此", py: "yīncǐ", fr: "par conséquent", en: "therefore"}
 exercise:
   translate:
   - {h: "非常感谢您的帮助。", py: "Fēicháng gǎnxiè nín de bāngzhù.", fr: "Je vous remercie infiniment de votre aide.", en: "Thank you very much for your help."}
   - {h: "这次旅行真难忘。", py: "Zhè cì lǚxíng zhēn nánwàng.", fr: "Ce voyage est inoubliable.", en: "This trip is unforgettable."}
   - {h: "请把这封信寄到法国。", py: "Qǐng bǎ zhè fēng xìn jì dào Fǎguó.", fr: "Envoyez cette lettre en France, s'il vous plaît.", en: "Please post this letter to France."}
-  - {h: "口语跟书面语很不一样。", py: "Kǒuyǔ gēn shūmiànyǔ hěn bùyíyàng.", fr: "La langue parlée est très différente de la langue écrite.", en: "Spoken and written language are very different."}
+  - {h: "口语跟书面语很不一样。", py: "Kǒuyǔ gēn shūmiànyǔ hěn bù yíyàng.", fr: "La langue parlée est très différente de la langue écrite.", en: "Spoken and written language are very different."}
+  - {h: "信封上要写详细地址。", py: "Xìnfēng shàng yào xiě xiángxì dìzhǐ.", fr: "Il faut écrire l'adresse complète sur l'enveloppe.", en: "Write the full address on the envelope."}
+  - {h: "他很忙，因此没有回信。", py: "Tā hěn máng, yīncǐ méiyǒu huíxìn.", fr: "Il est très occupé, c'est pourquoi il n'a pas répondu.", en: "He's busy and therefore hasn't written back."}
+  - {h: "用“您”表示尊重。", py: "Yòng “nín” biǎoshì zūnzhòng.", fr: "On emploie 您 pour marquer le respect.", en: "Use 您 to show respect."}
   choose:
-  - {h: "他把这本小说翻译＿＿了法语。", opts: ["成", "而", "来"], a: "成", py: "Tā bǎ zhè běn xiǎoshuō fānyì chéngle fǎyǔ.", fr: "Il a traduit ce roman en français.", en: "He translated this novel into French."}
+  - {h: "他把这本小说翻译＿＿了法语。", opts: ["成", "而", "来"], a: "成", py: "Tā bǎ zhè běn xiǎoshuō fānyì chéngle Fǎyǔ.", fr: "Il a traduit ce roman en français.", en: "He translated this novel into French."}
   - {h: "这条街安静＿＿美丽。", opts: ["其", "之", "而"], a: "而", py: "Zhè tiáo jiē ānjìng ér měilì.", fr: "Cette rue est calme et belle.", en: "The street is quiet and beautiful."}
   - {h: "三年＿＿，他每天写日记。", opts: ["来", "前了", "去"], a: "来", py: "Sān nián lái, tā měitiān xiě rìjì.", fr: "Depuis trois ans, il tient un journal.", en: "For three years he has kept a diary."}
   - {h: "去邮局＿＿信。", opts: ["寄", "念", "发生"], a: "寄", py: "Qù yóujú jì xìn.", fr: "Va à la poste envoyer la lettre.", en: "Go and post the letter."}

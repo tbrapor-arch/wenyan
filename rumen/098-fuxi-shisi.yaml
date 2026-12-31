@@ -24,13 +24,14 @@ lines:
 - n: 1
   who: "李老师"
   h: "马克，第二册你看完了吗？"
-  py: "Mǎkè, dì èr cè nǐ kàn wánle ma?"
+  py: "Mǎkè, dì'èr cè nǐ kàn wán le ma?"
   fr: "Marc, tu as fini le tome deux ?"
   en: "Marc, have you finished volume two?"
 - n: 2
   who: "马克"
   h: "恐怕……还没有。"
-  py: "Kǒngpà… háiméi yǒu."
+  py: "Kǒngpà… hái méiyǒu."
+  cut: "恐怕 …… 还 没有 。"
   fr: "Je crains que… pas encore."
   en: "I'm afraid… not yet."
 - n: 3
@@ -48,7 +49,7 @@ lines:
 - n: 5
   who: "李老师"
   h: "马克！当初你每天背三十个词！"
-  py: "Mǎkè! Dāngchū nǐ měitiān bèi sān shí ge cí!"
+  py: "Mǎkè! Dāngchū nǐ měitiān bèi sānshí ge cí!"
   fr: "Marc ! À l'époque, tu apprenais trente mots par jour !"
   en: "Marc! Back then you learned thirty words a day!"
 - n: 6
@@ -59,8 +60,8 @@ lines:
   en: "Whenever I open the book, Doudou sits on it!"
 - n: 7
   who: "李老师"
-  h: "不要怪猫。首先，每天看一页；其次，每天写五个句子；最后，每个星期给我打一次电话。"
-  py: "Búyào guài māo. Shǒuxiān, měitiān kàn yí yè; qícì, měitiān xiě wǔ ge jùzi; zuìhòu, měi ge xīngqī gěi wǒ dǎ yí cì diànhuà."
+  h: "这不是猫的错。首先，每天看一页；其次，每天写五个句子；最后，每个星期给我打一次电话。"
+  py: "Zhè bú shì māo de cuò. Shǒuxiān, měitiān kàn yí yè; qícì, měitiān xiě wǔ ge jùzi; zuìhòu, měi ge xīngqī gěi wǒ dǎ yí cì diànhuà."
   fr: "N'accuse pas le chat. D'abord, une page par jour ; ensuite, cinq phrases par jour ; enfin, un appel par semaine."
   en: "Don't blame the cat. First, a page a day; second, five sentences a day; and lastly, a call to me every week."
 - n: 8
@@ -90,19 +91,19 @@ lines:
 - n: 12
   who: "马克"
   h: "有第三册吗？"
-  py: "Yǒu dì sān cè ma?"
+  py: "Yǒu dìsān cè ma?"
   fr: "Il y a un tome trois ?"
   en: "Is there a volume three?"
 exercise:
   translate:
   - {h: "每当过节的时候，她就想家。", py: "Měidāng guòjié de shíhou, tā jiù xiǎngjiā.", fr: "À chaque fête, elle a le mal du pays.", en: "Whenever there's a festival she gets homesick."}
   - {h: "原来你也会说汉语！", py: "Yuánlái nǐ yě huì shuō Hànyǔ!", fr: "Mais tu parles chinois, toi aussi !", en: "So you speak Chinese too!"}
-  - {h: "我舍不得离开这个城市。", py: "Wǒ shěbùde líkāi zhège chéngshì.", fr: "J'ai du mal à quitter cette ville.", en: "I hate to leave this city."}
-  - {h: "总之，方法不如坚持重要。", py: "Zǒngzhī, fāng fǎ bùrú jiānchí zhòngyào.", fr: "Bref, la méthode compte moins que la persévérance.", en: "In short, method matters less than perseverance."}
-  - {h: "祝大家身体健康，工作顺利！", py: "Zhù dàjiā shēntǐ jiànkāng, gōngzuò shùn lì!", fr: "Je vous souhaite à tous santé et réussite dans le travail !", en: "I wish you all good health and success at work!"}
+  - {h: "我舍不得离开这个城市。", py: "Wǒ shěbude líkāi zhège chéngshì.", fr: "J'ai du mal à quitter cette ville.", en: "I hate to leave this city."}
+  - {h: "总之，方法不如坚持重要。", py: "Zǒngzhī, fāngfǎ bùrú jiānchí zhòngyào.", fr: "Bref, la méthode compte moins que la persévérance.", en: "In short, method matters less than perseverance."}
+  - {h: "祝大家身体健康，工作顺利！", py: "Zhù dàjiā shēntǐ jiànkāng, gōngzuò shùnlì!", fr: "Je vous souhaite à tous santé et réussite dans le travail !", en: "I wish you all good health and success at work!"}
   choose:
   - {h: "走路＿＿骑车快。", opts: ["不见得", "不然", "不如"], a: "不如", py: "Zǒulù bùrú qíchē kuài.", fr: "La marche est moins rapide que le vélo.", en: "Walking isn't as fast as cycling."}
-  - {h: "考试很难，＿＿他通不过。", opts: ["祝福", "恐怕", "舍得"], a: "恐怕", py: "Kǎoshì hěn nán, kǒngpà tā tōng búguò.", fr: "L'examen est difficile, je crains qu'il ne le réussisse pas.", en: "The exam's hard, I'm afraid he won't pass."}
+  - {h: "考试很难，＿＿他不能通过。", opts: ["祝福", "恐怕", "舍得"], a: "恐怕", py: "Kǎoshì hěn nán, kǒngpà tā bù néng tōngguò.", fr: "L'examen est difficile, je crains qu'il ne le réussisse pas.", en: "The exam's hard, I'm afraid he won't pass."}
   - {h: "她＿＿是医生，后来当了作家。", opts: ["本来", "原来吗", "当"], a: "本来", py: "Tā běnlái shì yīshēng, hòulái dāngle zuòjiā.", fr: "Elle était médecin à l'origine, puis est devenue écrivain.", en: "She was originally a doctor, then became a writer."}
-  - {h: "从下个月＿＿，票要贵一点儿。", opts: ["来", "起", "过"], a: "起", py: "Cóng xiàgèyuè qǐ, piào yào guì yìdiǎnr.", fr: "À partir du mois prochain, les billets seront un peu plus chers.", en: "From next month tickets will cost a bit more."}
+  - {h: "从下个月＿＿，票要贵一点儿。", opts: ["来", "起", "过"], a: "起", py: "Cóng xià ge yuè qǐ, piào yào guì yìdiǎnr.", fr: "À partir du mois prochain, les billets seront un peu plus chers.", en: "From next month tickets will cost a bit more."}
   - {h: "便宜的＿＿不好。", opts: ["舍不得", "不见得", "恐怕"], a: "不见得", py: "Piányi de bújiànde bù hǎo.", fr: "Ce qui est bon marché n'est pas forcément mauvais.", en: "Cheap isn't necessarily bad."}

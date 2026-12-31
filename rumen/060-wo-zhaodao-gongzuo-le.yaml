@@ -12,7 +12,7 @@ lines:
 - n: 1
   who: "马克"
   h: "喂？……是的……好的……谢谢！再见！"
-  py: "Wéi?… Shìde… hǎode… xièxie! Zàijiàn!"
+  py: "Wéi?… Shì de… hǎo de… xièxie! Zàijiàn!"
   fr: "Allô ? … Oui… Très bien… Merci ! Au revoir !"
   en: "Hello? …Yes… OK… Thank you! Goodbye!"
 - n: 2
@@ -42,13 +42,13 @@ lines:
 - n: 6
   who: "林月"
   h: "真的？！哪家公司？"
-  py: "Zhēnde?! Nǎ jiā gōngsī?"
+  py: "Zhēn de?! Nǎ jiā gōngsī?"
   fr: "Vraiment ?! Dans quelle société ?"
   en: "Really?! Which company?"
 - n: 7
   who: "马克"
   h: "一家旅行社。他们让我介绍中国给法国游客！"
-  py: "Yì jiā lǚxíngshè. Tā men ràng wǒ jièshào Zhōngguó gěi Fǎguó yóukè!"
+  py: "Yì jiā lǚxíngshè. Tāmen ràng wǒ jièshào Zhōngguó gěi Fǎguó yóukè!"
   fr: "Une agence de voyages. Ils veulent que je présente la Chine aux touristes français !"
   en: "A travel agency. They want me to introduce China to French tourists!"
 - n: 8
@@ -84,7 +84,7 @@ lines:
 - n: 13
   who: "马克"
   h: "对，可以留下来了。你……为什么哭？"
-  py: "Duì, kěyǐ liúxiàlái le. Nǐ… wèishénme kū?"
+  py: "Duì, kěyǐ liú xiàlai le. Nǐ… wèishénme kū?"
   fr: "Oui, je peux rester. Tu… pourquoi tu pleures ?"
   en: "Yes, I can stay. You… why are you crying?"
 - n: 14
@@ -126,27 +126,42 @@ words:
 - {w: "激动", py: "jīdòng", fr: "ému, excité", en: "excited"}
 - {w: "工资", py: "gōngzī", fr: "salaire", en: "salary"}
 - {w: "合同", py: "hétong", fr: "contrat", en: "contract"}
+- {w: "通知", py: "tōngzhī", fr: "avertir", en: "to notify"}
 - {w: "旅行社", py: "lǚxíngshè", fr: "agence de voyages", en: "travel agency"}
+- {w: "正式", py: "zhèngshì", fr: "officiel", en: "formal"}
 - {w: "份", py: "fèn", fr: "(classificateur des emplois, documents)", en: "(measure word for jobs, documents)"}
 - {w: "祝贺", py: "zhùhè", fr: "féliciter", en: "to congratulate"}
 - {w: "骄傲", py: "jiāo'ào", fr: "fier", en: "proud"}
+- {w: "吃惊", py: "chījīng", fr: "étonné", en: "surprised"}
+- {w: "面试", py: "miànshì", fr: "entretien", en: "interview"}
+- {w: "条件", py: "tiáojiàn", fr: "condition", en: "condition"}
 - {w: "满意", py: "mǎnyì", fr: "satisfait", en: "satisfied"}
+- {w: "庆祝", py: "qìngzhù", fr: "fêter", en: "to celebrate"}
 - {w: "冰淇淋", py: "bīngqílín", fr: "glace", en: "ice cream"}
 - {w: "白", py: "bái", fr: "blanc, pâle", en: "white, pale"}
 - {w: "签", py: "qiān", fr: "signer", en: "to sign"}
-- {w: "留下来", py: "liúxiàlái", fr: "rester", en: "to stay on"}
-- {w: "是的", py: "shìde", fr: "oui", en: "yes"}
-- {w: "好的", py: "hǎode", fr: "d'accord", en: "OK"}
+- {w: "留下来", py: "liú xiàlai", fr: "rester", en: "to stay on"}
+- {w: "是的", py: "shì de", fr: "oui", en: "yes"}
+- {w: "好的", py: "hǎo de", fr: "d'accord", en: "OK"}
 - {w: "部", py: "bù", fr: "(classificateur des films)", en: "(measure word for films)"}
 - {w: "为", py: "wèi", fr: "pour", en: "for"}
+- {w: "收到", py: "shōudào", fr: "recevoir", en: "to receive"}
+- {w: "招聘", py: "zhāopìn", fr: "recruter", en: "to recruit"}
+- {w: "单位", py: "dānwèi", fr: "employeur", en: "workplace"}
+- {w: "填写", py: "tiánxiě", fr: "remplir", en: "to fill in"}
+- {w: "表格", py: "biǎogé", fr: "formulaire", en: "form"}
 exercise:
   translate:
   - {h: "这部电影让我哭了。", py: "Zhè bù diànyǐng ràng wǒ kū le.", fr: "Ce film m'a fait pleurer.", en: "This film made me cry."}
   - {h: "祝贺你找到了新工作！", py: "Zhùhè nǐ zhǎodàole xīn gōngzuò!", fr: "Félicitations pour ton nouveau travail !", en: "Congratulations on your new job!"}
   - {h: "从下个星期开始，我每天跑步。", py: "Cóng xià ge xīngqī kāishǐ, wǒ měitiān pǎobù.", fr: "À partir de la semaine prochaine, je cours tous les jours.", en: "Starting next week I'm running every day."}
-  - {h: "我把简历发给了二十家公司。", py: "Wǒ bǎ jiǎnlì fā gěile èr shí jiā gōngsī.", fr: "J'ai envoyé mon CV à vingt sociétés.", en: "I sent my CV to twenty companies."}
+  - {h: "我把简历发给了二十家公司。", py: "Wǒ bǎ jiǎnlì fā gěile èrshí jiā gōngsī.", fr: "J'ai envoyé mon CV à vingt sociétés.", en: "I sent my CV to twenty companies."}
+  - {h: "这个单位正在招聘，条件不错。", py: "Zhège dānwèi zhèngzài zhāopìn, tiáojiàn búcuò.", fr: "Cet employeur recrute, les conditions sont bonnes.", en: "This employer's recruiting and the conditions are good."}
+  - {h: "面试以前，要填写表格。", py: "Miànshì yǐqián, yào tiánxiě biǎogé.", fr: "Avant l'entretien, il faut remplir un formulaire.", en: "Before the interview you fill in a form."}
+  - {h: "收到正式通知的时候，他很吃惊。", py: "Shōudào zhèngshì tōngzhī de shíhou, tā hěn chījīng.", fr: "En recevant l'avis officiel, il a été très étonné.", en: "He was surprised when he got the formal notice."}
+  - {h: "我们应该庆祝一下！", py: "Wǒmen yīnggāi qìngzhù yíxià!", fr: "Il faut fêter ça !", en: "We should celebrate!"}
   choose:
-  - {h: "老师＿＿我们写二十个汉字。", opts: ["把", "被", "让"], a: "让", py: "Lǎoshī ràng wǒmen xiě èr shí ge hànzì.", fr: "Le professeur nous fait écrire vingt caractères.", en: "The teacher has us write twenty characters."}
+  - {h: "老师＿＿我们写二十个汉字。", opts: ["把", "被", "让"], a: "让", py: "Lǎoshī ràng wǒmen xiě èrshí ge hànzì.", fr: "Le professeur nous fait écrire vingt caractères.", en: "The teacher has us write twenty characters."}
   - {h: "别哭＿＿，没事！", opts: ["呢", "了", "过"], a: "了", py: "Bié kū le, méishì!", fr: "Arrête de pleurer, ce n'est rien !", en: "Stop crying, it's OK!"}
   - {h: "他找到了一＿＿好工作。", opts: ["件", "张", "份"], a: "份", py: "Tā zhǎodàole yí fèn hǎo gōngzuò.", fr: "Il a trouvé un bon travail.", en: "He's found a good job."}
   - {h: "爸爸为你＿＿！", opts: ["吃惊", "满意", "骄傲"], a: "骄傲", py: "Bàba wèi nǐ jiāo'ào!", fr: "Papa est fier de toi !", en: "Dad is proud of you!"}

@@ -26,7 +26,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "里面只有一些衣服。"
-  py: "Lǐmiàn zhǐ yǒu yì xiē yīfu."
+  py: "Lǐmiàn zhǐ yǒu yìxiē yīfu."
   fr: "Il n'y a que quelques vêtements dedans."
   en: "There are only some clothes in it."
 - n: 4
@@ -80,7 +80,7 @@ lines:
 - n: 12
   who: "马克"
   h: "哦……你把护照带来了吗？"
-  py: "Ò… nǐ bǎ hùzhào dài láile ma?"
+  py: "Ò… nǐ bǎ hùzhào dài lái le ma?"
   fr: "Oh… Tu as apporté ton passeport ?"
   en: "Oh… Did you bring your passport?"
 - n: 13
@@ -131,19 +131,33 @@ words:
 - {w: "双", py: "shuāng", fr: "paire", en: "pair"}
 - {w: "护照", py: "hùzhào", fr: "passeport", en: "passport"}
 - {w: "身份证", py: "shēnfènzhèng", fr: "carte d'identité", en: "ID card"}
+- {w: "旅行", py: "lǚxíng", fr: "voyager ; voyage", en: "to travel; trip"}
 - {w: "需要", py: "xūyào", fr: "avoir besoin de", en: "to need"}
-- {w: "些", py: "xiē", fr: "quelques", en: "some"}
 - {w: "抬", py: "tái", fr: "soulever (à plusieurs)", en: "to lift"}
+- {w: "忘记", py: "wàngjì", fr: "oublier", en: "to forget"}
 - {w: "留", py: "liú", fr: "laisser", en: "to leave (behind)"}
 - {w: "伞", py: "sǎn", fr: "parapluie", en: "umbrella"}
+- {w: "充电器", py: "chōngdiànqì", fr: "chargeur", en: "charger"}
 - {w: "条", py: "tiáo", fr: "(classificateur des objets longs)", en: "(measure word for long things)"}
 - {w: "上面", py: "shàngmiàn", fr: "dessus, en haut", en: "on top, above"}
+- {w: "卖", py: "mài", fr: "vendre", en: "to sell"}
+- {w: "上衣", py: "shàngyī", fr: "haut (vêtement)", en: "top"}
+- {w: "短裤", py: "duǎnkù", fr: "short", en: "shorts"}
+- {w: "牙膏", py: "yágāo", fr: "dentifrice", en: "toothpaste"}
+- {w: "袜子", py: "wàzi", fr: "chaussettes", en: "socks"}
+- {w: "外套", py: "wàitào", fr: "veste", en: "jacket"}
+- {w: "牌子", py: "páizi", fr: "marque ; panneau", en: "brand; sign"}
+- {w: "背包", py: "bēibāo", fr: "sac à dos", en: "backpack"}
 exercise:
   translate:
   - {h: "请把门关上。", py: "Qǐng bǎ mén guānshàng.", fr: "Ferme la porte, s'il te plaît.", en: "Close the door, please."}
   - {h: "我把手机忘在家里了。", py: "Wǒ bǎ shǒujī wàng zài jiā lǐ le.", fr: "J'ai oublié mon téléphone à la maison.", en: "I left my phone at home."}
   - {h: "别把伞放在地上。", py: "Bié bǎ sǎn fàng zài dìshàng.", fr: "Ne pose pas le parapluie par terre.", en: "Don't put the umbrella on the floor."}
   - {h: "你需要带一条裤子和一双鞋。", py: "Nǐ xūyào dài yì tiáo kùzi hé yì shuāng xié.", fr: "Il te faut un pantalon et une paire de chaussures.", en: "You need to bring trousers and a pair of shoes."}
+  - {h: "去旅行的时候，别忘记带充电器。", py: "Qù lǚxíng de shíhou, bié wàngjì dài chōngdiànqì.", fr: "N'oublie pas le chargeur en voyage.", en: "Don't forget your charger when you travel."}
+  - {h: "背包里有一件上衣、一条短裤和三双袜子。", py: "Bēibāo lǐ yǒu yí jiàn shàngyī, yì tiáo duǎnkù hé sān shuāng wàzi.", fr: "Dans le sac à dos, il y a un haut, un short et trois paires de chaussettes.", en: "In the backpack there's a top, a pair of shorts and three pairs of socks."}
+  - {h: "这件外套是什么牌子的？", py: "Zhè jiàn wàitào shì shénme páizi de?", fr: "De quelle marque est cette veste ?", en: "What brand is this jacket?"}
+  - {h: "这家店不卖牙膏。", py: "Zhè jiā diàn bú mài yágāo.", fr: "Ce magasin ne vend pas de dentifrice.", en: "This shop doesn't sell toothpaste."}
   choose:
   - {h: "我＿＿作业写完了。", opts: ["给", "把", "被"], a: "把", py: "Wǒ bǎ zuòyè xiě wán le.", fr: "J'ai fini mes devoirs.", en: "I've finished my homework."}
   - {h: "把书放＿＿桌子上。", opts: ["在", "着", "得"], a: "在", py: "Bǎ shū fàng zài zhuōzi shàng.", fr: "Pose le livre sur la table.", en: "Put the book on the table."}

@@ -33,7 +33,7 @@ lines:
 - n: 4
   who: "马克"
   h: "在这儿。你看，五号车厢，十二号。"
-  py: "Zài zhèr. Nǐ kàn, wǔ hào chēxiāng, shí èr hào."
+  py: "Zài zhèr. Nǐ kàn, wǔ hào chēxiāng, shí'èr hào."
   fr: "Le voilà. Regarde : wagon cinq, place douze."
   en: "Here. Look: carriage five, seat twelve."
 - n: 5
@@ -69,13 +69,13 @@ lines:
 - n: 10
   who: "马克"
   h: "谢谢你！哦，你在看法语小说？"
-  py: "Xièxie nǐ! Ò, nǐ zài kàn fǎyǔ xiǎoshuō?"
+  py: "Xièxie nǐ! Ò, nǐ zài kàn Fǎyǔ xiǎoshuō?"
   fr: "Merci ! Oh, tu lis un roman en français ?"
   en: "Thank you! Oh, you're reading a French novel?"
 - n: 11
   who: "林月"
   h: "对，我在学法语。快走吧！"
-  py: "Duì, wǒ zài xué fǎyǔ. Kuài zǒu ba!"
+  py: "Duì, wǒ zài xué Fǎyǔ. Kuài zǒu ba!"
   fr: "Oui, j'apprends le français. Mais file !"
   en: "Yes, I'm learning French. Go!"
 - n: 12
@@ -132,9 +132,11 @@ words:
 - {w: "上车", py: "shàngchē", fr: "monter (en voiture)", en: "to get on"}
 - {w: "下车", py: "xiàchē", fr: "descendre (de voiture)", en: "to get off"}
 - {w: "马上", py: "mǎshàng", fr: "tout de suite", en: "right away"}
+- {w: "坐下", py: "zuòxià", fr: "s'asseoir", en: "to sit down"}
 - {w: "小说", py: "xiǎoshuō", fr: "roman", en: "novel"}
 - {w: "看见", py: "kànjiàn", fr: "voir, apercevoir", en: "to see"}
 - {w: "帮", py: "bāng", fr: "aider", en: "to help"}
+- {w: "读", py: "dú", fr: "lire", en: "to read"}
 - {w: "五号", py: "wǔ hào", fr: "numéro cinq", en: "number five"}
 - {w: "跑", py: "pǎo", fr: "courir", en: "to run"}
 - {w: "半天", py: "bàntiān", fr: "un bon moment", en: "for ages"}
@@ -144,14 +146,20 @@ words:
 - {w: "再见", py: "zàijiàn", fr: "au revoir", en: "goodbye"}
 - {w: "学", py: "xué", fr: "apprendre", en: "to learn"}
 - {w: "起飞", py: "qǐfēi", fr: "décoller", en: "to take off"}
-- {w: "快点儿", py: "kuàidiǎn'ér", fr: "dépêche-toi", en: "hurry up"}
-- {w: "字", py: "zì", fr: "caractère", en: "character"}
+- {w: "快点儿", py: "kuàidiǎnr", fr: "dépêche-toi", en: "hurry up"}
+- {w: "出发", py: "chūfā", fr: "partir", en: "to set off"}
+- {w: "汽车", py: "qìchē", fr: "voiture", en: "car"}
+- {w: "路边", py: "lùbiān", fr: "bord de la route", en: "roadside"}
+- {w: "一半", py: "yíbàn", fr: "moitié", en: "half"}
 exercise:
   translate:
-  - {h: "快点儿，电影要开始了！", py: "Kuàidiǎn'ér, diànyǐng yào kāishǐ le!", fr: "Dépêche-toi, le film va commencer !", en: "Hurry up, the film's about to start!"}
+  - {h: "快点儿，电影要开始了！", py: "Kuàidiǎnr, diànyǐng yào kāishǐ le!", fr: "Dépêche-toi, le film va commencer !", en: "Hurry up, the film's about to start!"}
   - {h: "我的生日快要到了。", py: "Wǒ de shēngrì kuàiyào dào le.", fr: "C'est bientôt mon anniversaire.", en: "It's nearly my birthday."}
   - {h: "我们在哪儿下车？", py: "Wǒmen zài nǎr xiàchē?", fr: "Où est-ce qu'on descend ?", en: "Where do we get off?"}
   - {h: "这个字是什么意思？", py: "Zhège zì shì shénme yìsi?", fr: "Que veut dire ce caractère ?", en: "What does this character mean?"}
+  - {h: "请坐下，火车就要出发了。", py: "Qǐng zuòxià, huǒchē jiù yào chūfā le.", fr: "Asseyez-vous, le train va partir.", en: "Please sit down, the train's about to leave."}
+  - {h: "这本小说我读了一半。", py: "Zhè běn xiǎoshuō wǒ dúle yíbàn.", fr: "J'ai lu la moitié de ce roman.", en: "I've read half of this novel."}
+  - {h: "路边有很多汽车。", py: "Lùbiān yǒu hěn duō qìchē.", fr: "Il y a beaucoup de voitures au bord de la route.", en: "There are lots of cars by the roadside."}
   choose:
   - {h: "飞机快要起飞＿＿。", opts: ["过", "了", "的"], a: "了", py: "Fēijī kuàiyào qǐfēi le.", fr: "L'avion va bientôt décoller.", en: "The plane's about to take off."}
   - {h: "我看＿＿小雨了，她在门口。", opts: ["见", "书", "过"], a: "见", py: "Wǒ kànjiàn Xiǎoyǔ le, tā zài ménkǒu.", fr: "J'ai vu Xiaoyu, elle est devant la porte.", en: "I've spotted Xiaoyu, she's at the door."}

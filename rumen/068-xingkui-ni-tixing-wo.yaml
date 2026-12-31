@@ -24,13 +24,13 @@ lines:
 - n: 3
   who: "林月"
   h: "你再检查一下，万一提前了呢？"
-  py: "Nǐ zài jiǎnchá yíxià, wànyī tíqiánle ne?"
+  py: "Nǐ zài jiǎnchá yíxià, wànyī tíqián le ne?"
   fr: "Vérifie encore, et s'il était en avance ?"
   en: "Check again. What if it's early?"
 - n: 4
   who: "马克"
   h: "哎呀！航班提前了，九点二十就到了！"
-  py: "Āiyā! Hángbān tíqián le, jiǔ diǎn èr shí jiù dào le!"
+  py: "Āiyā! Hángbān tíqián le, jiǔ diǎn èrshí jiù dào le!"
   fr: "Mince ! Le vol est en avance, il arrive à neuf heures vingt !"
   en: "Oh no! The flight's early, it lands at nine twenty!"
 - n: 5
@@ -121,27 +121,38 @@ words:
 - {w: "提醒", py: "tíxǐng", fr: "rappeler", en: "to remind"}
 - {w: "航班", py: "hángbān", fr: "vol", en: "flight"}
 - {w: "提前", py: "tíqián", fr: "en avance", en: "ahead of time"}
+- {w: "降落", py: "jiàngluò", fr: "atterrir", en: "to land"}
 - {w: "拥抱", py: "yōngbào", fr: "serrer dans ses bras", en: "to hug"}
 - {w: "握手", py: "wòshǒu", fr: "serrer la main", en: "to shake hands"}
 - {w: "印象", py: "yìnxiàng", fr: "impression", en: "impression"}
 - {w: "充电", py: "chōngdiàn", fr: "recharger", en: "to charge"}
 - {w: "检查", py: "jiǎnchá", fr: "vérifier", en: "to check"}
 - {w: "亲", py: "qīn", fr: "embrasser", en: "to kiss"}
+- {w: "瘦", py: "shòu", fr: "maigre, mince", en: "thin"}
 - {w: "长胖", py: "zhǎngpàng", fr: "grossir", en: "to put on weight"}
 - {w: "一刻", py: "yíkè", fr: "un quart d'heure", en: "a quarter (hour)"}
 - {w: "练", py: "liàn", fr: "s'entraîner", en: "to practise"}
 - {w: "见到", py: "jiàndào", fr: "rencontrer", en: "to meet"}
-- {w: "够", py: "gòu", fr: "suffire", en: "enough"}
 - {w: "留下", py: "liúxià", fr: "laisser", en: "to leave (behind)"}
 - {w: "起不来", py: "qǐbulái", fr: "ne pas arriver à se lever", en: "can't get up"}
+- {w: "大约", py: "dàyuē", fr: "environ", en: "about"}
+- {w: "国际", py: "guójì", fr: "international", en: "international"}
+- {w: "推迟", py: "tuīchí", fr: "reporter", en: "to postpone"}
+- {w: "耐心", py: "nàixīn", fr: "patience", en: "patience"}
+- {w: "态度", py: "tàidu", fr: "attitude", en: "attitude"}
+- {w: "友好", py: "yǒuhǎo", fr: "amical", en: "friendly"}
 exercise:
   translate:
   - {h: "幸亏我带了伞，否则就麻烦了。", py: "Xìngkuī wǒ dàile sǎn, fǒuzé jiù máfan le.", fr: "Heureusement que j'avais un parapluie, sinon j'étais mal.", en: "Luckily I had an umbrella, or I'd have been in trouble."}
-  - {h: "你多带点儿钱，万一不够呢？", py: "Nǐ duō dài diǎn'ér qián, wànyī bú gòu ne?", fr: "Prends un peu plus d'argent, au cas où.", en: "Take some more money, just in case."}
+  - {h: "你多带点儿钱，万一不够呢？", py: "Nǐ duō dài diǎnr qián, wànyī bú gòu ne?", fr: "Prends un peu plus d'argent, au cas où.", en: "Take some more money, just in case."}
   - {h: "请提醒我明天早上开会。", py: "Qǐng tíxǐng wǒ míngtiān zǎoshang kāihuì.", fr: "Rappelle-moi la réunion de demain matin.", en: "Remind me about tomorrow morning's meeting."}
-  - {h: "他给我留下了很好的印象。", py: "Tā gěi wǒ liúxiàle hěn hǎode yìnxiàng.", fr: "Il m'a fait très bonne impression.", en: "He made a very good impression on me."}
+  - {h: "他给我留下了很好的印象。", py: "Tā gěi wǒ liúxiàle hěn hǎo de yìnxiàng.", fr: "Il m'a fait très bonne impression.", en: "He made a very good impression on me."}
+  - {h: "飞机大约半小时以后降落。", py: "Fēijī dàyuē bàn xiǎoshí yǐhòu jiàngluò.", fr: "L'avion atterrit dans environ une demi-heure.", en: "The plane lands in about half an hour."}
+  - {h: "国际航班推迟了，请耐心等一等。", py: "Guójì hángbān tuīchí le, qǐng nàixīn děng yì děng.", fr: "Le vol international est retardé, merci de patienter.", en: "The international flight's delayed, please be patient."}
+  - {h: "她瘦了很多，没问题吧？", py: "Tā shòule hěn duō, méi wèntí ba?", fr: "Elle a beaucoup maigri, ça va ?", en: "She's lost a lot of weight. Is she all right?"}
+  - {h: "那位服务员的态度很友好。", py: "Nà wèi fúwùyuán de tàidu hěn yǒuhǎo.", fr: "Ce serveur est très aimable.", en: "That waiter has a friendly manner."}
   choose:
   - {h: "＿＿没下雨，我没带伞。", opts: ["幸亏", "否则", "万一"], a: "幸亏", py: "Xìngkuī méi xiàyǔ, wǒ méi dài sǎn.", fr: "Heureusement qu'il n'a pas plu, je n'avais pas de parapluie.", en: "Luckily it didn't rain, I had no umbrella."}
-  - {h: "早点儿睡，＿＿明天起不来。", opts: ["幸亏", "否则", "即使"], a: "否则", py: "Zǎodiǎn'ér shuì, fǒuzé míngtiān qǐbulái.", fr: "Couche-toi tôt, sinon tu ne te lèveras pas demain.", en: "Go to bed early, or you won't get up tomorrow."}
+  - {h: "早点儿睡，＿＿明天起不来。", opts: ["幸亏", "否则", "即使"], a: "否则", py: "Zǎodiǎnr shuì, fǒuzé míngtiān qǐbulái.", fr: "Couche-toi tôt, sinon tu ne te lèveras pas demain.", en: "Go to bed early, or you won't get up tomorrow."}
   - {h: "手机快没电了，我要＿＿。", opts: ["检查", "充电", "提前"], a: "充电", py: "Shǒujī kuài méi diàn le, wǒ yào chōngdiàn.", fr: "Mon téléphone n'a presque plus de batterie, je dois le charger.", en: "My phone's dying, I need to charge it."}
-  - {h: "小孩＿＿得真快！", opts: ["长{zhǎng}", "变", "成"], a: "长{zhǎng}", py: "Xiǎohái zhǎng de zhēn kuài!", fr: "Comme les enfants grandissent vite !", en: "Kids grow so fast!"}
+  - {h: "小孩＿＿得真快！", opts: ["长", "变", "成"], a: "长", py: "Xiǎohái zhǎng de zhēn kuài!", fr: "Comme les enfants grandissent vite !", en: "Kids grow so fast!"}

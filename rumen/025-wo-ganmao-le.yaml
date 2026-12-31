@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "发烧了吗？"
-  py: "Fāshāole ma?"
+  py: "Fāshāo le ma?"
   fr: "Tu as de la fièvre ?"
   en: "Do you have a fever?"
 - n: 4
@@ -84,7 +84,8 @@ lines:
 - n: 13
   who: "小雨"
   h: "哈哈！别担心，你好好睡觉，明天就好了。"
-  py: "Hāhā! Bié dānxīn, nǐ hǎo hǎo shuìjiào, míngtiān jiù hǎo le."
+  py: "Hāhā! Bié dānxīn, nǐ hǎohǎo shuìjiào, míngtiān jiù hǎo le."
+  cut: "哈哈 ！ 别 担心 ， 你 好好 睡觉 ， 明天 就 好 了 。"
   fr: "Ha ha ! Ne t'inquiète pas, dors bien, demain ce sera passé."
   en: "Ha ha! Don't worry, get a good sleep and you'll be fine tomorrow."
 notes:
@@ -135,14 +136,24 @@ words:
 - {w: "嗓子", py: "sǎngzi", fr: "gorge", en: "throat"}
 - {w: "已经", py: "yǐjīng", fr: "déjà", en: "already"}
 - {w: "三十八", py: "sānshíbā", fr: "38", en: "38"}
+- {w: "好好", py: "hǎohǎo", fr: "bien, comme il faut", en: "properly, well"}
+- {w: "看病", py: "kànbìng", fr: "consulter un médecin", en: "to see a doctor"}
+- {w: "药店", py: "yàodiàn", fr: "pharmacie", en: "chemist's"}
+- {w: "病人", py: "bìngrén", fr: "malade", en: "patient"}
+- {w: "出院", py: "chūyuàn", fr: "sortir de l'hôpital", en: "to leave hospital"}
+- {w: "请假", py: "qǐngjià", fr: "demander un congé", en: "to ask for leave"}
+- {w: "着急", py: "zháojí", fr: "s'inquiéter", en: "to worry"}
 exercise:
   translate:
   - {h: "因为下雨，所以我们没去公园。", py: "Yīnwèi xiàyǔ, suǒyǐ wǒmen méi qù gōngyuán.", fr: "Comme il pleuvait, nous ne sommes pas allés au parc.", en: "Because it was raining, we didn't go to the park."}
   - {h: "我不想吃了。", py: "Wǒ bù xiǎng chī le.", fr: "Je n'ai plus envie de manger.", en: "I don't want to eat any more."}
   - {h: "你哪儿不舒服？", py: "Nǐ nǎr bù shūfu?", fr: "Où est-ce que tu as mal ?", en: "Where does it hurt?"}
   - {h: "她生病了，在家休息。", py: "Tā shēngbìng le, zài jiā xiūxi.", fr: "Elle est malade, elle se repose chez elle.", en: "She's ill, resting at home."}
+  - {h: "病人已经出院了，别着急。", py: "Bìngrén yǐjīng chūyuàn le, bié zháojí.", fr: "Le malade est déjà sorti de l'hôpital, ne t'inquiète pas.", en: "The patient's already out of hospital, don't worry."}
+  - {h: "我今天请假去医院看病。", py: "Wǒ jīntiān qǐngjià qù yīyuàn kànbìng.", fr: "Je prends ma journée pour aller voir le médecin à l'hôpital.", en: "I'm taking today off to see a doctor at the hospital."}
+  - {h: "药店在银行旁边。", py: "Yàodiàn zài yínháng pángbiān.", fr: "La pharmacie est à côté de la banque.", en: "The chemist's is next to the bank."}
   choose:
   - {h: "＿＿我生病了，所以没来。", opts: ["因为", "可是", "所以"], a: "因为", py: "Yīnwèi wǒ shēngbìng le, suǒyǐ méi lái.", fr: "Je ne suis pas venu parce que j'étais malade.", en: "I didn't come because I was ill."}
   - {h: "天气冷＿＿，多穿衣服！", opts: ["过", "了", "吗"], a: "了", py: "Tiānqì lěng le, duō chuān yīfu!", fr: "Il commence à faire froid, couvre-toi !", en: "It's getting cold, dress warmly!"}
   - {h: "我头＿＿。", opts: ["疼", "累", "忙"], a: "疼", py: "Wǒ tóu téng.", fr: "J'ai mal à la tête.", en: "I have a headache."}
-  - {h: "你＿＿吃药了吗？", opts: ["已经", "别", "还没"], a: "已经", py: "Nǐ yǐjīng chī yàole ma?", fr: "Tu as déjà pris le médicament ?", en: "Have you already taken the medicine?"}
+  - {h: "你＿＿吃药了吗？", opts: ["已经", "别", "还没"], a: "已经", py: "Nǐ yǐjīng chī yào le ma?", fr: "Tu as déjà pris le médicament ?", en: "Have you already taken the medicine?"}

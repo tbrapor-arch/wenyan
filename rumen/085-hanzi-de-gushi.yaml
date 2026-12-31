@@ -14,7 +14,7 @@ lines:
 - n: 1
   who: "李老师"
   h: "汉字是世界上最古老的文字之一。今天我所讲的，书上都没有。"
-  py: "Hànzì shì shìjièshàng zuì gǔlǎo de wénzì zhīyī. Jīntiān wǒ suǒ jiǎng de, shū shàng dōu méiyǒu."
+  py: "Hànzì shì shìjiè shàng zuì gǔlǎo de wénzì zhīyī. Jīntiān wǒ suǒ jiǎng de, shū shàng dōu méiyǒu."
   fr: "Les caractères chinois sont l'une des plus anciennes écritures du monde. Ce que je vais raconter aujourd'hui n'est pas dans le livre."
   en: "Chinese characters are one of the oldest scripts in the world. What I'll tell you today isn't in the book."
 - n: 2
@@ -38,7 +38,7 @@ lines:
 - n: 5
   who: "李老师"
   h: "对。一个人靠着树呢？"
-  py: "Duì. Yígèrén kàozhe shù ne?"
+  py: "Duì. Yí ge rén kàozhe shù ne?"
   fr: "Oui. Et une personne appuyée contre un arbre ?"
   en: "Right. And a person leaning on a tree?"
 - n: 6
@@ -50,7 +50,8 @@ lines:
 - n: 7
   who: "李老师"
   h: "“日”以及“月”放在一起呢？"
-  py: "“Rì” yǐjí “yuè” fàng zàiyìqǐ ne?"
+  py: "“Rì” yǐjí “yuè” fàng zài yìqǐ ne?"
+  cut: "“ 日 ” 以及 “ 月 ” 放 在 一起 呢 ？"
   fr: "Et le soleil 日 avec la lune 月 ?"
   en: "And the sun 日 together with the moon 月?"
 - n: 8
@@ -133,19 +134,20 @@ words:
 - {w: "靠", py: "kào", fr: "s'appuyer", en: "to lean"}
 - {w: "屋顶", py: "wūdǐng", fr: "toit", en: "roof"}
 - {w: "女人", py: "nǚrén", fr: "femme", en: "woman"}
+- {w: "笔画", py: "bǐhuà", fr: "trait", en: "stroke"}
 - {w: "平安", py: "píng'ān", fr: "paix, sécurité", en: "peace, safety"}
-- {w: "世界上", py: "shìjièshàng", fr: "au monde", en: "in the world"}
+- {w: "形状", py: "xíngzhuàng", fr: "forme", en: "shape"}
+- {w: "世界上", py: "shìjiè shàng", fr: "au monde", en: "in the world"}
+- {w: "数", py: "shǔ", fr: "nombre", en: "number"}
 - {w: "日", py: "rì", fr: "soleil, jour", en: "sun, day"}
 - {w: "亮", py: "liàng", fr: "lumineux, brillant", en: "bright"}
 - {w: "棵", py: "kē", fr: "(classificateur des arbres)", en: "(measure word for trees)"}
 - {w: "匹", py: "pǐ", fr: "(classificateur des chevaux)", en: "(measure word for horses)"}
-- {w: "马", py: "mǎ", fr: "cheval", en: "horse"}
 - {w: "木", py: "mù", fr: "bois, arbre", en: "wood, tree"}
 - {w: "林", py: "lín", fr: "bois (petit)", en: "woods"}
 - {w: "森", py: "sēn", fr: "forêt", en: "forest"}
 - {w: "明", py: "míng", fr: "clair", en: "bright"}
 - {w: "安", py: "ān", fr: "paix", en: "peace"}
-- {w: "古代", py: "gǔdài", fr: "Antiquité", en: "ancient times"}
 - {w: "真正", py: "zhēnzhèng", fr: "véritable", en: "real"}
 - {w: "下面", py: "xiàmiàn", fr: "dessous", en: "under"}
 - {w: "正", py: "zhèng", fr: "justement", en: "exactly"}
@@ -153,14 +155,21 @@ words:
 - {w: "一路", py: "yílù", fr: "en chemin", en: "all the way"}
 - {w: "一切", py: "yíqiè", fr: "tout", en: "everything"}
 - {w: "笔", py: "bǐ", fr: "stylo", en: "pen"}
+- {w: "树林", py: "shùlín", fr: "bois (petite forêt)", en: "woods"}
+- {w: "叶子", py: "yèzi", fr: "feuille", en: "leaf"}
+- {w: "例如", py: "lìrú", fr: "par exemple", en: "for example"}
+- {w: "黄", py: "huáng", fr: "jaune", en: "yellow"}
 exercise:
   translate:
   - {h: "上海是中国最大的城市之一。", py: "Shànghǎi shì Zhōngguó zuì dà de chéngshì zhīyī.", fr: "Shanghai est l'une des plus grandes villes de Chine.", en: "Shanghai is one of China's largest cities."}
   - {h: "这正是我所需要的。", py: "Zhè zhèng shì wǒ suǒ xūyào de.", fr: "C'est exactement ce dont j'ai besoin.", en: "This is exactly what I need."}
   - {h: "祝你一路平安！", py: "Zhù nǐ yílù píng'ān!", fr: "Bon voyage !", en: "Have a safe journey!"}
   - {h: "“森林”的“森”由三个“木”组成。", py: "“Sēnlín” de “sēn” yóu sān ge “mù” zǔchéng.", fr: "Le 森 de 森林 est composé de trois 木.", en: "The 森 of 森林 is made up of three 木."}
+  - {h: "很多字的形状像它们的意思，例如“山”。", py: "Hěn duō zì de xíngzhuàng xiàng tāmen de yìsi, lìrú “shān”.", fr: "La forme de bien des caractères ressemble à leur sens, par exemple 山.", en: "The shape of many characters resembles their meaning, for example 山."}
+  - {h: "你数一数，这个字有几个笔画？", py: "Nǐ shǔ yì shǔ, zhège zì yǒu jǐ ge bǐhuà?", fr: "Compte : combien de traits a ce caractère ?", en: "Count: how many strokes does this character have?"}
+  - {h: "树林里的叶子都黄了。", py: "Shùlín lǐ de yèzi dōu huáng le.", fr: "Les feuilles du bois ont toutes jauni.", en: "The leaves in the woods have all turned yellow."}
   choose:
-  - {h: "他是我最好的朋友之＿＿。", opts: ["一", "间", "前"], a: "一", py: "Tā shì wǒ zuì hǎode péngyou zhīyī.", fr: "C'est l'un de mes meilleurs amis.", en: "He's one of my best friends."}
+  - {h: "他是我最好的朋友之＿＿。", opts: ["一", "间", "前"], a: "一", py: "Tā shì wǒ zuì hǎo de péngyou zhīyī.", cut: "他 是 我 最 好 的 朋友 之一 。", fr: "C'est l'un de mes meilleurs amis.", en: "He's one of my best friends."}
   - {h: "这是我＿＿知道的一切。", opts: ["之", "所", "以"], a: "所", py: "Zhè shì wǒ suǒ zhīdào de yíqiè.", fr: "C'est tout ce que je sais.", en: "This is all I know."}
   - {h: "桌子上有笔、纸＿＿词典。", opts: ["以及", "以后", "以便"], a: "以及", py: "Zhuōzi shàng yǒu bǐ, zhǐ yǐjí cídiǎn.", fr: "Sur la table, il y a des stylos, du papier et un dictionnaire.", en: "On the table are pens, paper and a dictionary."}
   - {h: "门口有一＿＿大树。", opts: ["棵", "辆", "匹"], a: "棵", py: "Ménkǒu yǒu yì kē dà shù.", fr: "Il y a un grand arbre devant la porte.", en: "There's a big tree at the door."}

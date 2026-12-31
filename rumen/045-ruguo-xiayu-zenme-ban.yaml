@@ -14,7 +14,7 @@ lines:
 - n: 1
   who: "马克"
   h: "明天的计划很重要。如果下雨怎么办？"
-  py: "Míngtiān de jìhuà hěn zhòng yào. Rúguǒ xiàyǔ zěnme bàn?"
+  py: "Míngtiān de jìhuà hěn zhòngyào. Rúguǒ xiàyǔ zěnme bàn?"
   fr: "Le programme de demain, c'est important. Et s'il pleut ?"
   en: "Tomorrow's plan is important. What if it rains?"
 - n: 2
@@ -119,11 +119,15 @@ words:
 - {w: "门票", py: "ménpiào", fr: "billet d'entrée", en: "admission ticket"}
 - {w: "堵车", py: "dǔchē", fr: "embouteillage", en: "traffic jam"}
 - {w: "计划", py: "jìhuà", fr: "projet, plan", en: "plan"}
-- {w: "早点儿", py: "zǎodiǎn'ér", fr: "plus tôt", en: "earlier"}
+- {w: "安排", py: "ānpái", fr: "organiser", en: "to arrange"}
+- {w: "早点儿", py: "zǎodiǎnr", fr: "plus tôt", en: "earlier"}
+- {w: "取消", py: "qǔxiāo", fr: "annuler", en: "to cancel"}
 - {w: "改", py: "gǎi", fr: "modifier", en: "to change"}
 - {w: "晴天", py: "qíngtiān", fr: "beau temps", en: "sunny day"}
+- {w: "导游", py: "dǎoyóu", fr: "guide", en: "guide"}
 - {w: "冷静", py: "lěngjìng", fr: "calme, sang-froid", en: "calm"}
 - {w: "烦", py: "fán", fr: "agacer, énervé", en: "to annoy"}
+- {w: "顺利", py: "shùnlì", fr: "sans encombre", en: "smoothly"}
 - {w: "闹钟", py: "nàozhōng", fr: "réveil", en: "alarm clock"}
 - {w: "响", py: "xiǎng", fr: "sonner", en: "to ring"}
 - {w: "网上", py: "wǎngshàng", fr: "en ligne", en: "online"}
@@ -132,12 +136,20 @@ words:
 - {w: "队", py: "duì", fr: "file", en: "queue"}
 - {w: "上午", py: "shàngwǔ", fr: "matin", en: "morning"}
 - {w: "下午", py: "xiàwǔ", fr: "après-midi", en: "afternoon"}
+- {w: "放假", py: "fàngjià", fr: "être en congé", en: "to have time off"}
+- {w: "假期", py: "jiàqī", fr: "vacances", en: "holiday"}
+- {w: "只能", py: "zhǐnéng", fr: "ne pouvoir que", en: "can only"}
+- {w: "游戏", py: "yóuxì", fr: "jeu", en: "game"}
+- {w: "上网", py: "shàngwǎng", fr: "aller sur Internet", en: "to go online"}
 exercise:
   translate:
   - {h: "如果你有时间，就来我家吃饭吧。", py: "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā chī fàn ba.", fr: "Si tu as le temps, viens manger chez moi.", en: "If you have time, come and eat at my place."}
-  - {h: "要是不舒服的话，你就早点儿回去。", py: "Yàoshi bù shūfu dehuà, nǐ jiù zǎodiǎn'ér huí qù.", fr: "Si tu ne te sens pas bien, rentre plus tôt.", en: "If you don't feel well, go home early."}
+  - {h: "要是不舒服的话，你就早点儿回去。", py: "Yàoshi bù shūfu dehuà, nǐ jiù zǎodiǎnr huíqu.", fr: "Si tu ne te sens pas bien, rentre plus tôt.", en: "If you don't feel well, go home early."}
   - {h: "我们排了一个小时的队。", py: "Wǒmen páile yí ge xiǎoshí de duì.", fr: "Nous avons fait la queue une heure.", en: "We queued for an hour."}
   - {h: "参观的时间改了，不是上午，是下午。", py: "Cānguān de shíjiān gǎi le, bú shì shàngwǔ, shì xiàwǔ.", fr: "L'heure de la visite a changé : ce n'est pas le matin, c'est l'après-midi.", en: "The visit's been changed: not the morning, the afternoon."}
+  - {h: "导游把假期安排得很好，旅行很顺利。", py: "Dǎoyóu bǎ jiàqī ānpái de hěn hǎo, lǚxíng hěn shùnlì.", fr: "Le guide a bien organisé les vacances, le voyage s'est bien passé.", en: "The guide planned the holiday well and it went smoothly."}
+  - {h: "飞机取消了，我们只能坐火车。", py: "Fēijī qǔxiāo le, wǒmen zhǐnéng zuò huǒchē.", fr: "Le vol est annulé, on ne peut que prendre le train.", en: "The flight's cancelled, we can only take the train."}
+  - {h: "他一放假就上网玩游戏。", py: "Tā yí fàngjià jiù shàngwǎng wán yóuxì.", fr: "Dès qu'il est en congé, il joue en ligne.", en: "As soon as he has time off he plays games online."}
   choose:
   - {h: "＿＿明天是晴天，我们就去公园。", opts: ["虽然", "因为", "如果"], a: "如果", py: "Rúguǒ míngtiān shì qíngtiān, wǒmen jiù qù gōngyuán.", fr: "S'il fait beau demain, nous irons au parc.", en: "If it's sunny tomorrow, we'll go to the park."}
   - {h: "要是堵车，我们＿＿坐地铁。", opts: ["就", "还是", "才"], a: "就", py: "Yàoshi dǔchē, wǒmen jiù zuò dìtiě.", fr: "S'il y a des embouteillages, on prendra le métro.", en: "If there's a traffic jam, we'll take the metro."}

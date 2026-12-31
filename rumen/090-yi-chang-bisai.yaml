@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "这不公平！你再聪明，也只能选一个！"
-  py: "Zhè bù gōngpíng! Nǐ zài cōngming, yě zhǐ néng xuǎn yí ge!"
+  py: "Zhè bù gōngpíng! Nǐ zài cōngming, yě zhǐnéng xuǎn yí ge!"
   fr: "Ce n'est pas du jeu ! Tu as beau être malin, il faut choisir !"
   en: "That's not fair! However clever you are, you can only pick one!"
 - n: 4
@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "张伟"
   h: "我看了三十年球，再紧张也没用。喝啤酒吧。"
-  py: "Wǒ kànle sān shí nián qiú, zài jǐnzhāng yě méiyòng. Hē píjiǔ ba."
+  py: "Wǒ kànle sānshí nián qiú, zài jǐnzhāng yě méiyòng. Hē píjiǔ ba."
   fr: "Trente ans que je regarde le foot : s'énerver ne sert à rien. Buvons une bière."
   en: "I've watched football for thirty years. No amount of worrying helps. Have a beer."
 - n: 8
@@ -66,7 +66,7 @@ lines:
 - n: 10
   who: "马克"
   h: "一比一！哎，豆豆呢？"
-  py: "Yì bǐ yī! Āi, Dòudou ne?"
+  py: "Yī bǐ yī! Āi, Dòudou ne?"
   fr: "Un partout ! Tiens, où est Doudou ?"
   en: "One all! Hey, where's Doudou?"
 - n: 11
@@ -84,7 +84,7 @@ lines:
 - n: 13
   who: "张伟"
   h: "三十年了，我终于等到了！"
-  py: "Sān shí nián le, wǒ zhōngyú děng dào le!"
+  py: "Sānshí nián le, wǒ zhōngyú děng dào le!"
   fr: "Trente ans ! J'ai enfin vu ça !"
   en: "Thirty years! I've finally seen it!"
 - n: 14
@@ -126,13 +126,17 @@ notes:
   fr: "L'équipe de Chine de football masculin est, pour ses supporters, une longue école de patience et d'humour noir."
   en: "For its fans, China's men's football team is a long lesson in patience and dark humour."
 words:
+- {w: "场", py: "chǎng", fr: "(classificateur des matchs)", en: "(measure word for matches)"}
 - {w: "总算", py: "zǒngsuàn", fr: "enfin (ouf)", en: "at long last"}
 - {w: "终于", py: "zhōngyú", fr: "finalement", en: "finally"}
+- {w: "球迷", py: "qiúmí", fr: "supporter", en: "fan"}
 - {w: "进球", py: "jìnqiú", fr: "marquer un but", en: "to score"}
 - {w: "踢", py: "tī", fr: "donner un coup de pied, jouer", en: "to kick, to play"}
 - {w: "球", py: "qiú", fr: "ballon", en: "ball"}
+- {w: "裁判", py: "cáipàn", fr: "arbitre", en: "referee"}
 - {w: "平局", py: "píngjú", fr: "match nul", en: "draw"}
 - {w: "支持", py: "zhīchí", fr: "soutenir", en: "to support"}
+- {w: "激烈", py: "jīliè", fr: "acharné", en: "fierce"}
 - {w: "希望", py: "xīwàng", fr: "espérer ; espoir", en: "to hope; hope"}
 - {w: "公平", py: "gōngpíng", fr: "équitable", en: "fair"}
 - {w: "零", py: "líng", fr: "zéro", en: "zero"}
@@ -141,18 +145,23 @@ words:
 - {w: "吓跑", py: "xiàpǎo", fr: "faire fuir", en: "to scare off"}
 - {w: "上半场", py: "shàngbànchǎng", fr: "première mi-temps", en: "first half"}
 - {w: "下半场", py: "xiàbànchǎng", fr: "seconde mi-temps", en: "second half"}
-- {w: "选", py: "xuǎn", fr: "choisir", en: "to choose"}
-- {w: "哎", py: "āi", fr: "hé, tiens", en: "hey"}
 - {w: "马路", py: "mǎlù", fr: "rue, chaussée", en: "road"}
 - {w: "游泳", py: "yóuyǒng", fr: "nager", en: "to swim"}
+- {w: "乒乓球", py: "pīngpāngqiú", fr: "ping-pong", en: "table tennis"}
+- {w: "冠军", py: "guànjūn", fr: "champion", en: "champion"}
+- {w: "赢得", py: "yíngdé", fr: "remporter", en: "to win"}
+- {w: "喊", py: "hǎn", fr: "crier", en: "to shout"}
 exercise:
   translate:
   - {h: "再忙也要吃饭。", py: "Zài máng yě yào chī fàn.", fr: "Si occupé qu'on soit, il faut manger.", en: "However busy you are, you must eat."}
   - {h: "他终于找到了工作。", py: "Tā zhōngyú zhǎodàole gōngzuò.", fr: "Il a enfin trouvé du travail.", en: "He finally found a job."}
   - {h: "千万别告诉她！", py: "Qiānwàn bié gàosu tā!", fr: "Surtout, ne le lui dis pas !", en: "Whatever you do, don't tell her!"}
   - {h: "我希望我们的队能赢。", py: "Wǒ xīwàng wǒmen de duì néng yíng.", fr: "J'espère que notre équipe gagnera.", en: "I hope our team wins."}
+  - {h: "这场比赛很激烈，球迷们都在喊。", py: "Zhè chǎng bǐsài hěn jīliè, qiúmímen dōu zài hǎn.", fr: "Le match est acharné, les supporters crient.", en: "The match is fierce and the fans are shouting."}
+  - {h: "中国的乒乓球队很强，常常赢得冠军。", py: "Zhōngguó de pīngpāngqiú duì hěn qiáng, chángcháng yíngdé guànjūn.", fr: "L'équipe chinoise de ping-pong est forte, elle est souvent championne.", en: "China's table tennis team is strong and often wins the championship."}
+  - {h: "裁判到底在看什么？！", py: "Cáipàn dàodǐ zài kàn shénme?!", fr: "Mais qu'est-ce qu'il regarde, l'arbitre ?!", en: "What on earth's the referee looking at?!"}
   choose:
   - {h: "天气再冷，他＿＿要游泳。", opts: ["也", "才", "就"], a: "也", py: "Tiānqì zài lěng, tā yě yào yóuyǒng.", fr: "Si froid qu'il fasse, il va nager.", en: "However cold it is, he goes swimming."}
   - {h: "等了两个小时，车＿＿来了！", opts: ["总算", "毕竟", "千万"], a: "总算", py: "Děngle liǎng ge xiǎoshí, chē zǒngsuàn lái le!", fr: "Après deux heures d'attente, le bus arrive enfin !", en: "After two hours the bus came at last!"}
-  - {h: "过马路＿＿要小心！", opts: ["终于", "总算", "千万"], a: "千万", py: "Guo mǎlù qiānwàn yào xiǎoxīn!", fr: "Fais bien attention en traversant !", en: "Do be careful crossing the road!"}
+  - {h: "过马路＿＿要小心！", opts: ["终于", "总算", "千万"], a: "千万", py: "Guò mǎlù qiānwàn yào xiǎoxīn!", fr: "Fais bien attention en traversant !", en: "Do be careful crossing the road!"}
   - {h: "昨天的比赛，我们＿＿了，零比三。", opts: ["输", "支持", "希望"], a: "输", py: "Zuótiān de bǐsài, wǒmen shū le, líng bǐ sān.", fr: "Nous avons perdu le match hier, zéro à trois.", en: "We lost yesterday's match, three nil."}

@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "马克"
   h: "通过调查，我发现还有一个原因：他们不喜欢购物。"
-  py: "Tōngguò diàochá, wǒ fāxiàn hái yǒu yí ge yuányīn: tā men bù xǐhuan gòuwù."
+  py: "Tōngguò diàochá, wǒ fāxiàn hái yǒu yí ge yuányīn: tāmen bù xǐhuan gòuwù."
   fr: "Grâce à une enquête, j'ai découvert une autre raison : ils n'aiment pas le shopping."
   en: "From a survey I found another reason: they don't like the shopping."
 - n: 5
@@ -54,7 +54,7 @@ lines:
 - n: 8
   who: "马克"
   h: "她说，关于长城，书上都有；她想看普通人的生活。"
-  py: "Tā shuō, guānyú Chángchéng, shū shàng dōu yǒu; tā xiǎng kàn pǔtōngrén de shēnghuó."
+  py: "Tā shuō, guānyú Chángchéng, shū shàng dōu yǒu; tā xiǎng kàn pǔtōng rén de shēnghuó."
   fr: "Elle dit que la Muraille, c'est dans tous les livres ; elle veut voir la vie des gens ordinaires."
   en: "She says you can read about the Great Wall in books. She wants to see how ordinary people live."
 - n: 9
@@ -66,7 +66,7 @@ lines:
 - n: 10
   who: "马克"
   h: "早上去菜市场讲价，中午学包饺子，晚上去公园跟奶奶们跳舞！"
-  py: "Zǎoshang qù càishìchǎng jiǎngjià, zhōngwǔ xué bāo jiǎozi, wǎnshang qù gōngyuán gēn nǎinai men tiàowǔ!"
+  py: "Zǎoshang qù càishìchǎng jiǎngjià, zhōngwǔ xué bāo jiǎozi, wǎnshang qù gōngyuán gēn nǎinaimen tiàowǔ!"
   fr: "Le matin, marchander au marché ; à midi, apprendre à faire des raviolis ; le soir, danser au parc avec les mamies !"
   en: "Bargaining at the market in the morning, making dumplings at noon, dancing with the grannies in the park at night!"
 - n: 11
@@ -115,28 +115,34 @@ words:
 - {w: "由于", py: "yóuyú", fr: "en raison de", en: "owing to"}
 - {w: "讨论", py: "tǎolùn", fr: "discuter", en: "to discuss"}
 - {w: "旅行团", py: "lǚxíngtuán", fr: "groupe de voyageurs", en: "tour group"}
-- {w: "减少", py: "jiǎnshǎo", fr: "diminuer", en: "to decrease"}
-- {w: "原因", py: "yuányīn", fr: "raison", en: "reason"}
 - {w: "建议", py: "jiànyì", fr: "suggestion ; proposer", en: "suggestion; to suggest"}
 - {w: "路线", py: "lùxiàn", fr: "itinéraire", en: "route"}
 - {w: "购物", py: "gòuwù", fr: "faire des achats", en: "shopping"}
-- {w: "普通人", py: "pǔtōngrén", fr: "gens ordinaires", en: "ordinary people"}
+- {w: "普通人", py: "pǔtōng rén", fr: "gens ordinaires", en: "ordinary people"}
 - {w: "生活", py: "shēnghuó", fr: "vie ; vivre", en: "life; to live"}
 - {w: "菜市场", py: "càishìchǎng", fr: "marché", en: "food market"}
 - {w: "调查", py: "diàochá", fr: "enquête", en: "survey"}
+- {w: "发言", py: "fāyán", fr: "prendre la parole", en: "to speak (at a meeting)"}
 - {w: "同意", py: "tóngyì", fr: "être d'accord", en: "to agree"}
+- {w: "效果", py: "xiàoguǒ", fr: "effet, résultat", en: "effect, result"}
 - {w: "意见", py: "yìjiàn", fr: "avis, critique", en: "opinion"}
 - {w: "中午", py: "zhōngwǔ", fr: "midi", en: "noon"}
 - {w: "看法", py: "kànfǎ", fr: "point de vue", en: "view"}
 - {w: "晚点", py: "wǎndiǎn", fr: "avoir du retard", en: "to be late (transport)"}
-- {w: "一会儿", py: "yíhuìr", fr: "un moment", en: "a while"}
-- {w: "取消", py: "qǔxiāo", fr: "annuler", en: "to cancel"}
+- {w: "提出", py: "tíchū", fr: "proposer, avancer", en: "to put forward"}
+- {w: "反对", py: "fǎnduì", fr: "s'opposer", en: "to oppose"}
+- {w: "想法", py: "xiǎngfǎ", fr: "idée", en: "idea"}
+- {w: "接受", py: "jiēshòu", fr: "accepter", en: "to accept"}
+- {w: "大部分", py: "dàbùfen", fr: "la plupart", en: "most"}
 exercise:
   translate:
   - {h: "我想听听你关于这个问题的看法。", py: "Wǒ xiǎng tīng tīng nǐ guānyú zhège wèntí de kànfǎ.", fr: "J'aimerais entendre ton avis sur cette question.", en: "I'd like to hear your view on this question."}
   - {h: "由于下大雪，高铁晚点了。", py: "Yóuyú xià dà xuě, gāotiě wǎndiǎn le.", fr: "En raison de fortes chutes de neige, le TGV a du retard.", en: "Owing to heavy snow the train's late."}
   - {h: "我们是通过朋友认识的。", py: "Wǒmen shì tōngguò péngyou rènshi de.", fr: "On s'est connus par des amis.", en: "We met through friends."}
   - {h: "他在开会，你等一会儿再打。", py: "Tā zài kāihuì, nǐ děng yíhuìr zài dǎ.", fr: "Il est en réunion, rappelle dans un moment.", en: "He's in a meeting, call back in a while."}
+  - {h: "他提出了一个新想法，没有人反对。", py: "Tā tíchūle yí ge xīn xiǎngfǎ, méiyǒu rén fǎnduì.", fr: "Il a avancé une nouvelle idée, personne ne s'y est opposé.", en: "He put forward a new idea and nobody opposed it."}
+  - {h: "这个办法的效果很好，经理接受了。", py: "Zhège bànfǎ de xiàoguǒ hěn hǎo, jīnglǐ jiēshòu le.", fr: "Cette méthode donne de bons résultats, le directeur l'a acceptée.", en: "This approach works well and the manager accepted it."}
+  - {h: "会议上，大部分人都发言了。", py: "Huìyì shàng, dàbùfen rén dōu fāyán le.", fr: "À la réunion, la plupart des gens ont pris la parole.", en: "Most people spoke at the meeting."}
   choose:
   - {h: "这是一本＿＿中国历史的书。", opts: ["通过", "关于", "由于"], a: "关于", py: "Zhè shì yì běn guānyú Zhōngguó lìshǐ de shū.", fr: "C'est un livre sur l'histoire de Chine.", en: "This is a book about Chinese history."}
   - {h: "＿＿他病了，会议取消了。", opts: ["由于", "关于", "除了"], a: "由于", py: "Yóuyú tā bìng le, huìyì qǔxiāo le.", fr: "En raison de sa maladie, la réunion est annulée.", en: "Owing to his illness, the meeting's cancelled."}

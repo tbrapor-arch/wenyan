@@ -146,12 +146,21 @@ words:
 - {w: "穿", py: "chuān", fr: "mettre, porter (un vêtement)", en: "to put on, to wear"}
 - {w: "衣服", py: "yīfu", fr: "vêtement", en: "clothes"}
 - {w: "下雨", py: "xiàyǔ", fr: "pleuvoir", en: "to rain"}
+- {w: "玩", py: "wán", fr: "jouer, s'amuser", en: "to play"}
+- {w: "外边", py: "wàibian", fr: "dehors", en: "outside"}
+- {w: "午饭", py: "wǔfàn", fr: "déjeuner", en: "lunch"}
+- {w: "晚饭", py: "wǎnfàn", fr: "dîner", en: "dinner"}
+- {w: "早饭", py: "zǎofàn", fr: "petit déjeuner", en: "breakfast"}
+- {w: "牛奶", py: "niúnǎi", fr: "lait", en: "milk"}
+- {w: "学校", py: "xuéxiào", fr: "école", en: "school"}
 exercise:
   translate:
   - {h: "你在看什么书？", py: "Nǐ zài kàn shénme shū?", fr: "Quel livre tu lis ?", en: "What book are you reading?"}
   - {h: "我妈妈在法国工作。", py: "Wǒ māma zài Fǎguó gōngzuò.", fr: "Ma mère travaille en France.", en: "My mother works in France."}
   - {h: "他没在学习，他在看电视呢。", py: "Tā méi zài xuéxí, tā zài kàn diànshì ne.", fr: "Il n'étudie pas, il regarde la télé.", en: "He isn't studying, he's watching TV."}
   - {h: "外面正在下雨。", py: "Wàimiàn zhèngzài xiàyǔ.", fr: "Il pleut dehors en ce moment.", en: "It's raining outside right now."}
+  - {h: "孩子在外边玩呢。", py: "Háizi zài wàibian wán ne.", fr: "Les enfants jouent dehors.", en: "The children are playing outside."}
+  - {h: "早饭我喝牛奶，午饭在学校吃，晚饭在家吃。", py: "Zǎofàn wǒ hē niúnǎi, wǔfàn zài xuéxiào chī, wǎnfàn zài jiā chī.", fr: "Au petit déjeuner je bois du lait, je déjeune à l'école et je dîne à la maison.", en: "I have milk for breakfast, lunch at school and dinner at home."}
   choose:
   - {h: "小雨＿＿穿衣服呢。", opts: ["在", "是", "有"], a: "在", py: "Xiǎoyǔ zài chuān yīfu ne.", fr: "Xiaoyu s'habille.", en: "Xiaoyu's getting dressed."}
   - {h: "我＿＿在睡觉！", opts: ["太", "没", "不是"], a: "没", py: "Wǒ méi zài shuìjiào!", fr: "Je ne dors pas !", en: "I'm not sleeping!"}

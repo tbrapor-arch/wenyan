@@ -47,7 +47,7 @@
   const noteText = n => md(n.text != null ? n.text : Z(n, lang()), T.key, CFG[T.key].zhRun);
   function exTranslate(e){
     const c = CFG[T.key], cl = !!(c.classical || c.rootsClassical), h = e.toks ? null : Z(e, "h");
-    return `<div class="q">${e.toks ? `<div class="txt"${zs(e.toks.map(x => SIMP ? x.s : x.t).join(""))}>${sentHTML(e.toks)}</div>` : `<div class="txt"${CL(cl)}${zs(h)}>${han(h, cl)}</div>`}
+    return `<div class="q">${e.toks ? `${sayHTML(e)}<div class="txt"${zs(e.toks.map(x => SIMP ? x.s : x.t).join(""))}>${sentHTML(e.toks)}</div>` : `<div class="txt"${CL(cl)}${zs(h)}>${han(h, cl)}</div>`}
       ${e.py && !e.toks ? `<div class="py">${esc(e.py)}</div>` : ""}
       ${e.src ? `<div class="src">${esc(e.src)}${e.to ? ` · <button class="ref" data-to="${e.to.track}/${e.to.id}">${t_("open")}</button>` : ""}</div>` : ""}
       <details class="ans"><summary>${t_("answer")}</summary><p>${esc(tx(e))}</p>${e.tests ? `<p class="tests">${t_("practises")}: ${md(e.tests, T.key, run => han(run, cl))}</p>` : ""}</details></div>`;

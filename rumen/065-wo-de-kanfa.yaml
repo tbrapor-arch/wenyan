@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "马克"
   h: "分手？他们分手了？"
-  py: "Fēnshǒu? Tā men fēnshǒu le?"
+  py: "Fēnshǒu? Tāmen fēnshǒu le?"
   fr: "Quitté ? Ils se sont séparés ?"
   en: "Broke up? They broke up?"
 - n: 5
@@ -112,11 +112,13 @@ words:
 - {w: "认为", py: "rènwéi", fr: "estimer", en: "to believe, to consider"}
 - {w: "看来", py: "kànlai", fr: "apparemment", en: "apparently"}
 - {w: "可见", py: "kějiàn", fr: "on voit que", en: "it can be seen that"}
+- {w: "导演", py: "dǎoyǎn", fr: "réalisateur", en: "director"}
 - {w: "主角", py: "zhǔjué", fr: "personnage principal", en: "main character"}
 - {w: "无聊", py: "wúliáo", fr: "ennuyeux", en: "boring"}
 - {w: "精彩", py: "jīngcǎi", fr: "formidable", en: "brilliant"}
 - {w: "感动", py: "gǎndòng", fr: "émouvoir ; ému", en: "to move; moved"}
 - {w: "结局", py: "jiéjú", fr: "dénouement", en: "ending"}
+- {w: "爱情", py: "àiqíng", fr: "amour", en: "love"}
 - {w: "相反", py: "xiāngfǎn", fr: "au contraire", en: "opposite"}
 - {w: "复杂", py: "fùzá", fr: "compliqué", en: "complicated"}
 - {w: "纸巾", py: "zhǐjīn", fr: "mouchoir en papier", en: "tissue"}
@@ -125,14 +127,21 @@ words:
 - {w: "分手", py: "fēnshǒu", fr: "rompre", en: "to break up"}
 - {w: "理由", py: "lǐyóu", fr: "raison, motif", en: "reason"}
 - {w: "广告", py: "guǎnggào", fr: "publicité", en: "advert"}
-- {w: "爱人", py: "àiren", fr: "celui, celle qu'on aime ; conjoint", en: "loved one; spouse"}
 - {w: "打哈欠", py: "dǎ hāqian", fr: "bâiller", en: "to yawn"}
+- {w: "幽默", py: "yōumò", fr: "humour", en: "humorous"}
+- {w: "电视剧", py: "diànshìjù", fr: "série télévisée", en: "TV series"}
+- {w: "内容", py: "nèiróng", fr: "contenu", en: "content"}
+- {w: "作品", py: "zuòpǐn", fr: "œuvre", en: "work"}
+- {w: "判断", py: "pànduàn", fr: "juger", en: "to judge"}
 exercise:
   translate:
   - {h: "我认为健康比钱重要。", py: "Wǒ rènwéi jiànkāng bǐ qián zhòngyào.", fr: "J'estime que la santé compte plus que l'argent.", en: "I believe health matters more than money."}
   - {h: "天黑了，看来他不会来了。", py: "Tiānhēi le, kànlai tā bú huì lái le.", fr: "Il fait nuit, il ne viendra sans doute plus.", en: "It's dark, it looks as if he won't come."}
   - {h: "请给我一张纸巾，我太感动了。", py: "Qǐng gěi wǒ yì zhāng zhǐjīn, wǒ tài gǎndòng le.", fr: "Donne-moi un mouchoir, je suis trop ému.", en: "Give me a tissue, I'm so moved."}
   - {h: "你们别吵架，各说各的理由吧。", py: "Nǐmen bié chǎojià, gè shuō gè de lǐyóu ba.", fr: "Ne vous disputez pas, donnez chacun vos raisons.", en: "Don't quarrel, each of you give your reasons."}
+  - {h: "这位导演的作品都很幽默。", py: "Zhè wèi dǎoyǎn de zuòpǐn dōu hěn yōumò.", fr: "Toutes les œuvres de ce réalisateur sont pleines d'humour.", en: "This director's works are all humorous."}
+  - {h: "电视剧的内容是一个爱情故事。", py: "Diànshìjù de nèiróng shì yí ge àiqíng gùshi.", fr: "La série raconte une histoire d'amour.", en: "The TV series is a love story."}
+  - {h: "我不能判断他说得对不对。", py: "Wǒ bù néng pànduàn tā shuō de duì bú duì.", fr: "Je ne peux pas juger s'il a raison.", en: "I can't judge whether he's right."}
   choose:
   - {h: "我＿＿这个办法最好。", opts: ["以为", "看来", "认为"], a: "认为", py: "Wǒ rènwéi zhège bànfǎ zuì hǎo.", fr: "J'estime que cette solution est la meilleure.", en: "I believe this is the best way."}
   - {h: "你又打哈欠了，＿＿你很累。", opts: ["即使", "关于", "看来"], a: "看来", py: "Nǐ yòu dǎ hāqian le, kànlai nǐ hěn lèi.", fr: "Tu bâilles encore, on dirait que tu es fatigué.", en: "You're yawning again, you seem tired."}

@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "你休息了吗？"
-  py: "Nǐ xiūxile ma?"
+  py: "Nǐ xiūxi le ma?"
   fr: "Tu t'es reposé ?"
   en: "Did you rest?"
 - n: 4
@@ -42,7 +42,7 @@ lines:
 - n: 6
   who: "马克"
   h: "不！刚才一位老太太超过了我。她八十二岁！"
-  py: "Bù! Gāngcái yí wèi lǎotàitai chāoguòle wǒ. Tā bā shí èr suì!"
+  py: "Bù! Gāngcái yí wèi lǎotàitai chāoguòle wǒ. Tā bāshí'èr suì!"
   fr: "Non ! Une vieille dame vient de me dépasser. Elle a quatre-vingt-deux ans !"
   en: "No! An old lady just overtook me. She's eighty-two!"
 - n: 7
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "马克"
   h: "倒数第二名！"
-  py: "Dàoshǔ dì èr míng!"
+  py: "Dàoshǔ dì'èr míng!"
   fr: "Avant-dernier !"
   en: "Second to last!"
 - n: 13
@@ -118,13 +118,18 @@ words:
 - {w: "尽管", py: "jǐnguǎn", fr: "bien que", en: "even though"}
 - {w: "反而", py: "fǎn'ér", fr: "au contraire", en: "on the contrary, instead"}
 - {w: "困难", py: "kùnnan", fr: "difficulté", en: "difficulty"}
+- {w: "马拉松", py: "mǎlāsōng", fr: "marathon", en: "marathon"}
 - {w: "训练", py: "xùnliàn", fr: "s'entraîner ; entraînement", en: "to train; training"}
 - {w: "放弃", py: "fàngqì", fr: "abandonner", en: "to give up"}
 - {w: "终点", py: "zhōngdiǎn", fr: "arrivée", en: "finish line"}
+- {w: "起点", py: "qǐdiǎn", fr: "départ", en: "starting line"}
 - {w: "奖牌", py: "jiǎngpái", fr: "médaille", en: "medal"}
 - {w: "拿到", py: "nádào", fr: "obtenir", en: "to get"}
+- {w: "速度", py: "sùdù", fr: "vitesse", en: "speed"}
 - {w: "超过", py: "chāoguò", fr: "dépasser", en: "to overtake"}
+- {w: "勇敢", py: "yǒnggǎn", fr: "courageux", en: "brave"}
 - {w: "老太太", py: "lǎotàitai", fr: "vieille dame", en: "old lady"}
+- {w: "志愿者", py: "zhìyuànzhě", fr: "bénévole", en: "volunteer"}
 - {w: "失去", py: "shīqù", fr: "perdre", en: "to lose"}
 - {w: "信心", py: "xìnxīn", fr: "confiance", en: "confidence"}
 - {w: "目标", py: "mùbiāo", fr: "but", en: "goal"}
@@ -132,14 +137,23 @@ words:
 - {w: "倒数", py: "dàoshǔ", fr: "en partant de la fin", en: "from the end"}
 - {w: "追", py: "zhuī", fr: "poursuivre", en: "to chase"}
 - {w: "胜利", py: "shènglì", fr: "victoire", en: "victory"}
+- {w: "教练", py: "jiàoliàn", fr: "entraîneur", en: "coach"}
+- {w: "成为", py: "chéngwéi", fr: "devenir", en: "to become"}
+- {w: "全身", py: "quánshēn", fr: "tout le corps", en: "whole body"}
+- {w: "痛", py: "tòng", fr: "douloureux", en: "painful"}
+- {w: "队长", py: "duìzhǎng", fr: "capitaine", en: "team captain"}
 exercise:
   translate:
   - {h: "尽管很晚了，他还在工作。", py: "Jǐnguǎn hěn wǎn le, tā hái zài gōngzuò.", fr: "Bien qu'il soit très tard, il travaille encore.", en: "Even though it's very late, he's still working."}
   - {h: "吃了药，我反而更难受了。", py: "Chīle yào, wǒ fǎn'ér gèng nánshòu le.", fr: "J'ai pris le médicament, et je me sens encore plus mal.", en: "I took the medicine and felt even worse."}
   - {h: "别失去信心，坚持就是胜利！", py: "Bié shīqù xìnxīn, jiānchí jiù shì shènglì!", fr: "Ne perds pas confiance : tenir, c'est vaincre !", en: "Don't lose heart: to persist is to win!"}
-  - {h: "我的目标是跑完二十一公里。", py: "Wǒ de mùbiāo shì pǎo wán èr shí yī gōnglǐ.", fr: "Mon but est de courir les vingt et un kilomètres.", en: "My goal is to run the full twenty-one kilometres."}
+  - {h: "我的目标是跑完二十一公里。", py: "Wǒ de mùbiāo shì pǎo wán èrshíyī gōnglǐ.", fr: "Mon but est de courir les vingt et un kilomètres.", en: "My goal is to run the full twenty-one kilometres."}
+  - {h: "教练说，速度不重要，重要的是坚持。", py: "Jiàoliàn shuō, sùdù bú zhòngyào, zhòngyào de shì jiānchí.", fr: "L'entraîneur dit que la vitesse n'importe pas, l'important est de tenir.", en: "The coach says speed doesn't matter; persevering does."}
+  - {h: "起点有很多志愿者。", py: "Qǐdiǎn yǒu hěn duō zhìyuànzhě.", fr: "Il y a beaucoup de bénévoles au départ.", en: "There are lots of volunteers at the start."}
+  - {h: "跑完马拉松，我全身都痛。", py: "Pǎo wán mǎlāsōng, wǒ quánshēn dōu tòng.", fr: "Après le marathon, j'avais mal partout.", en: "After the marathon my whole body ached."}
+  - {h: "她很勇敢，后来成为了队长。", py: "Tā hěn yǒnggǎn, hòulái chéngwéile duìzhǎng.", fr: "Elle est courageuse, elle est ensuite devenue capitaine.", en: "She was brave and later became captain."}
   choose:
   - {h: "＿＿很贵，买的人还是很多。", opts: ["如果", "尽管", "为了"], a: "尽管", py: "Jǐnguǎn hěn guì, mǎi de rén háishi hěn duō.", fr: "Bien que ce soit cher, il y a beaucoup d'acheteurs.", en: "Even though it's expensive, plenty of people buy it."}
   - {h: "雨没停，＿＿越下越大。", opts: ["而且", "反而", "所以"], a: "反而", py: "Yǔ méi tíng, fǎn'ér yuè xià yuè dà.", fr: "La pluie n'a pas cessé, au contraire, elle redouble.", en: "The rain didn't stop; it got heavier instead."}
   - {h: "有困难也别＿＿！", opts: ["训练", "放弃", "超过"], a: "放弃", py: "Yǒu kùnnan yě bié fàngqì!", fr: "Même si c'est difficile, n'abandonne pas !", en: "Don't give up even if it's hard!"}
-  - {h: "他跑得很快，得了第一＿＿。", opts: ["个人", "位", "名"], a: "名", py: "Tā pǎo de hěn kuài, dele dìyī míng.", fr: "Il court vite, il a fini premier.", en: "He's fast, he came first."}
+  - {h: "他跑得很快，得了第一＿＿。", opts: ["个人", "位", "名"], a: "名", py: "Tā pǎo de hěn kuài, déle dìyī míng.", fr: "Il court vite, il a fini premier.", en: "He's fast, he came first."}

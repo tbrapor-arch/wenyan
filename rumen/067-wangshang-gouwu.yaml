@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "马克"
   h: "我也不记得了。那天晚上睡不着，无论看见什么都想买……"
-  py: "Wǒ yě bú jìde le. Nàtiān wǎnshang shuìbuzháo, wúlùn kànjiàn shénmedōu xiǎng mǎi…"
+  py: "Wǒ yě bú jìde le. Nàtiān wǎnshang shuìbuzháo, wúlùn kànjiàn shénme dōu xiǎng mǎi…"
   fr: "Je ne sais plus. Cette nuit-là, je n'arrivais pas à dormir, tout ce que je voyais, je voulais l'acheter…"
   en: "I don't remember. I couldn't sleep that night, and whatever I saw, I wanted…"
 - n: 5
@@ -66,19 +66,19 @@ lines:
 - n: 10
   who: "马克"
   h: "怎么可能？只要三十九块，质量特别好！"
-  py: "Zěnmekěnéng? Zhǐyào sān shí jiǔ kuài, zhìliàng tèbié hǎo!"
+  py: "Zěnme kěnéng? Zhǐyào sānshíjiǔ kuài, zhìliàng tèbié hǎo!"
   fr: "Comment est-ce possible ? Trente-neuf yuans, excellente qualité !"
   en: "How can that be? Only thirty-nine, top quality!"
 - n: 11
   who: "林月"
   h: "你仔细看商品说明了吗？“玩具沙发，给猫玩儿”。"
-  py: "Nǐ zǐxì kàn shāngpǐn shuōmíngle ma? “Wánjù shāfā, gěi māo wán'ér”."
+  py: "Nǐ zǐxì kàn shāngpǐn shuōmíng le ma? “Wánjù shāfā, gěi māo wánr”."
   fr: "Tu as bien lu la description ? « Canapé jouet, pour chat »."
   en: "Did you read the description carefully? \"Toy sofa, for cats\"."
 - n: 12
   who: "马克"
   h: "……无论如何，豆豆会喜欢的！"
-  py: "… Wúlùnrúhé, Dòudou huì xǐhuan de!"
+  py: "… Wúlùn rúhé, Dòudou huì xǐhuan de!"
   fr: "… Quoi qu'il en soit, Doudou va adorer !"
   en: "…Anyway, Doudou will love it!"
 - n: 13
@@ -123,6 +123,7 @@ words:
 - {w: "网购", py: "wǎnggòu", fr: "acheter en ligne", en: "to shop online"}
 - {w: "快递", py: "kuàidì", fr: "livraison express, colis", en: "express delivery"}
 - {w: "无论", py: "wúlùn", fr: "peu importe", en: "no matter"}
+- {w: "退", py: "tuì", fr: "rendre, renvoyer", en: "to return"}
 - {w: "厘米", py: "límǐ", fr: "centimètre", en: "centimetre"}
 - {w: "商品", py: "shāngpǐn", fr: "article", en: "goods"}
 - {w: "大小", py: "dàxiǎo", fr: "taille", en: "size"}
@@ -130,22 +131,30 @@ words:
 - {w: "玩具", py: "wánjù", fr: "jouet", en: "toy"}
 - {w: "签字", py: "qiānzì", fr: "signer", en: "to sign"}
 - {w: "仔细", py: "zǐxì", fr: "attentivement", en: "carefully"}
-- {w: "说明", py: "shuōmíng", fr: "description, notice", en: "description"}
 - {w: "退货", py: "tuìhuò", fr: "retourner un article", en: "to return goods"}
 - {w: "评价", py: "píngjià", fr: "évaluation, avis", en: "review"}
-- {w: "质量", py: "zhìliàng", fr: "qualité", en: "quality"}
-- {w: "玩儿", py: "wán'ér", fr: "jouer", en: "to play"}
-- {w: "无论如何", py: "wúlùnrúhé", fr: "quoi qu'il en soit", en: "in any case"}
-- {w: "怎么可能", py: "zěnmekěnéng", fr: "comment est-ce possible", en: "how is that possible"}
+- {w: "玩儿", py: "wánr", fr: "jouer", en: "to play"}
+- {w: "无论如何", py: "wúlùn rúhé", fr: "quoi qu'il en soit", en: "in any case"}
+- {w: "怎么可能", py: "zěnme kěnéng", fr: "comment est-ce possible", en: "how is that possible"}
 - {w: "那天", py: "nàtiān", fr: "ce jour-là", en: "that day"}
+- {w: "说明书", py: "shuōmíngshū", fr: "notice", en: "instructions"}
+- {w: "使用", py: "shǐyòng", fr: "utiliser", en: "to use"}
+- {w: "方式", py: "fāngshì", fr: "manière", en: "way"}
+- {w: "提供", py: "tígōng", fr: "fournir", en: "to provide"}
+- {w: "信息", py: "xìnxī", fr: "information", en: "information"}
+- {w: "网页", py: "wǎngyè", fr: "page web", en: "web page"}
+- {w: "差一点儿", py: "chàyìdiǎnr", fr: "faillir", en: "nearly"}
 exercise:
   translate:
   - {h: "无论多贵，她都要买。", py: "Wúlùn duō guì, tā dōu yào mǎi.", fr: "Quel que soit le prix, elle veut l'acheter.", en: "However expensive, she wants it."}
   - {h: "这件衣服太小了，我想退货。", py: "Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng tuìhuò.", fr: "Ce vêtement est trop petit, je veux le retourner.", en: "This is too small, I want to return it."}
   - {h: "请在这儿签字。", py: "Qǐng zài zhèr qiānzì.", fr: "Signez ici, s'il vous plaît.", en: "Please sign here."}
   - {h: "买东西以前，要仔细看评价。", py: "Mǎi dōngxi yǐqián, yào zǐxì kàn píngjià.", fr: "Avant d'acheter, il faut bien lire les avis.", en: "Read the reviews carefully before buying."}
+  - {h: "说明书上写着使用方式。", py: "Shuōmíngshū shàng xiězhe shǐyòng fāngshì.", fr: "Le mode d'emploi est indiqué sur la notice.", en: "The instructions explain how to use it."}
+  - {h: "这个网页提供很多信息。", py: "Zhège wǎngyè tígōng hěn duō xìnxī.", fr: "Cette page web fournit beaucoup d'informations.", en: "This web page provides a lot of information."}
+  - {h: "我差一点儿把沙发退了。", py: "Wǒ chàyìdiǎnr bǎ shāfā tuì le.", fr: "J'ai failli renvoyer le canapé.", en: "I nearly returned the sofa."}
   choose:
   - {h: "＿＿是谁，都要排队。", opts: ["虽然", "无论", "由于"], a: "无论", py: "Wúlùn shì shéi, dōu yào pái duì.", fr: "Qui que ce soit, il faut faire la queue.", en: "No matter who you are, you must queue."}
-  - {h: "我的＿＿到了吗？ — 到了，在门口。", opts: ["合同", "会议", "快递"], a: "快递", py: "Wǒ de kuàidì dàole ma? — Dào le, zài ménkǒu.", fr: "Mon colis est arrivé ? — Oui, devant la porte.", en: "Has my parcel come? — Yes, at the door."}
+  - {h: "我的＿＿到了吗？ — 到了，在门口。", opts: ["合同", "会议", "快递"], a: "快递", py: "Wǒ de kuàidì dào le ma? — Dào le, zài ménkǒu.", fr: "Mon colis est arrivé ? — Oui, devant la porte.", en: "Has my parcel come? — Yes, at the door."}
   - {h: "别担心，他会来＿＿。", opts: ["的", "了吧", "过"], a: "的", py: "Bié dānxīn, tā huì lái de.", fr: "Ne t'inquiète pas, il viendra.", en: "Don't worry, he'll come."}
   - {h: "这双鞋的＿＿不对，太大了。", opts: ["颜色红", "大小", "质量好"], a: "大小", py: "Zhè shuāng xié de dàxiǎo bú duì, tài dà le.", fr: "La pointure n'est pas la bonne, c'est trop grand.", en: "The size is wrong, they're too big."}

@@ -151,19 +151,29 @@ words:
 - {w: "不好意思", py: "bù hǎoyìsi", fr: "être gêné ; désolé", en: "embarrassed; sorry"}
 - {w: "游客", py: "yóukè", fr: "touriste", en: "tourist"}
 - {w: "离", py: "lí", fr: "(distance) de", en: "from (distance)"}
+- {w: "去年", py: "qùnián", fr: "l'an dernier", en: "last year"}
 - {w: "别人", py: "biéren", fr: "les autres", en: "other people"}
 - {w: "告诉", py: "gàosu", fr: "dire (à quelqu'un)", en: "to tell"}
 - {w: "近", py: "jìn", fr: "proche", en: "near"}
 - {w: "高", py: "gāo", fr: "haut, grand", en: "high, tall"}
 - {w: "什么时候", py: "shénme shíhou", fr: "quand", en: "when"}
 - {w: "别", py: "bié", fr: "ne… pas (défense)", en: "don't"}
-- {w: "星期天", py: "Xīngqītiān", fr: "dimanche", en: "Sunday"}
+- {w: "星期天", py: "xīngqītiān", fr: "dimanche", en: "Sunday"}
+- {w: "前年", py: "qiánnián", fr: "il y a deux ans", en: "the year before last"}
+- {w: "出国", py: "chūguó", fr: "aller à l'étranger", en: "to go abroad"}
+- {w: "经常", py: "jīngcháng", fr: "souvent", en: "often"}
+- {w: "旅游", py: "lǚyóu", fr: "faire du tourisme", en: "to travel"}
+- {w: "爱好", py: "àihào", fr: "passe-temps", en: "hobby"}
+- {w: "机票", py: "jīpiào", fr: "billet d'avion", en: "plane ticket"}
 exercise:
   translate:
   - {h: "你吃过饺子吗？", py: "Nǐ chīguo jiǎozi ma?", fr: "Tu as déjà mangé des raviolis chinois ?", en: "Have you ever eaten dumplings?"}
   - {h: "我去过两次上海。", py: "Wǒ qùguo liǎng cì Shànghǎi.", fr: "Je suis allé deux fois à Shanghai.", en: "I've been to Shanghai twice."}
   - {h: "我家离地铁站很近。", py: "Wǒ jiā lí dìtiě zhàn hěn jìn.", fr: "Ma maison est tout près du métro.", en: "My home is very near the metro."}
   - {h: "他从来没坐过飞机。", py: "Tā cónglái méi zuòguo fēijī.", fr: "Il n'a jamais pris l'avion.", en: "He has never been on a plane."}
+  - {h: "我爸爸妈妈经常出国旅游。", py: "Wǒ bàba māma jīngcháng chūguó lǚyóu.", fr: "Mes parents voyagent souvent à l'étranger.", en: "My parents often travel abroad."}
+  - {h: "去年的机票很贵，前年的很便宜。", py: "Qùnián de jīpiào hěn guì, qiánnián de hěn piányi.", fr: "Les billets d'avion étaient chers l'an dernier, bon marché l'année d'avant.", en: "Plane tickets were dear last year and cheap the year before."}
+  - {h: "你的爱好是什么？", py: "Nǐ de àihào shì shénme?", fr: "Quel est ton passe-temps ?", en: "What's your hobby?"}
   choose:
   - {h: "你看＿＿这本书吗？", opts: ["在", "过", "吧"], a: "过", py: "Nǐ kànguo zhè běn shū ma?", fr: "Tu as déjà lu ce livre ?", en: "Have you read this book?"}
   - {h: "我＿＿没喝过这个茶。", opts: ["从来", "别", "只"], a: "从来", py: "Wǒ cónglái méi hēguo zhège chá.", fr: "Je n'ai jamais bu ce thé.", en: "I've never drunk this tea."}

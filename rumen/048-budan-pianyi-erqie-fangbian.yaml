@@ -12,7 +12,7 @@ lines:
 - n: 1
   who: "马克"
   h: "小雨，才二十号，我就没钱了！"
-  py: "Xiǎoyǔ, cái èr shí hào, wǒ jiù méi qián le!"
+  py: "Xiǎoyǔ, cái èrshí hào, wǒ jiù méi qián le!"
   fr: "Xiaoyu, on n'est que le vingt, et je n'ai plus d'argent !"
   en: "Xiaoyu, it's only the twentieth and I'm out of money!"
 - n: 2
@@ -96,7 +96,7 @@ lines:
 - n: 15
   who: "小雨"
   h: "十公斤？！你一个人怎么吃得完？"
-  py: "Shí gōngjīn?! Nǐ yígèrén zěnme chī de wán?"
+  py: "Shí gōngjīn?! Nǐ yí ge rén zěnme chī de wán?"
   fr: "Dix kilos ?! Comment vas-tu manger ça tout seul ?"
   en: "Ten kilos?! How will you eat all that on your own?"
 notes:
@@ -126,7 +126,6 @@ notes:
   fr: "**老外** lǎowài « étranger » : familier, le plus souvent sans méchanceté."
   en: "**老外** lǎowài \"foreigner\": informal, usually without malice."
 words:
-- {w: "卖", py: "mài", fr: "vendre", en: "to sell"}
 - {w: "省", py: "shěng", fr: "économiser", en: "to save"}
 - {w: "不但", py: "búdàn", fr: "non seulement", en: "not only"}
 - {w: "而且", py: "érqiě", fr: "mais aussi, de plus", en: "but also"}
@@ -141,21 +140,33 @@ words:
 - {w: "讲价", py: "jiǎngjià", fr: "marchander", en: "to bargain"}
 - {w: "算", py: "suàn", fr: "compter ; laisser tomber", en: "to count; forget it"}
 - {w: "免费", py: "miǎnfèi", fr: "gratuit", en: "free"}
+- {w: "质量", py: "zhìliàng", fr: "qualité", en: "quality"}
+- {w: "省钱", py: "shěngqián", fr: "économiser", en: "to save money"}
 - {w: "袋", py: "dài", fr: "sac (classificateur)", en: "bag (measure word)"}
 - {w: "送", py: "sòng", fr: "offrir ; livrer", en: "to give; to deliver"}
 - {w: "公斤", py: "gōngjīn", fr: "kilo", en: "kilogram"}
 - {w: "大妈", py: "dàmā", fr: "madame (âgée)", en: "older lady"}
 - {w: "老外", py: "lǎowài", fr: "étranger (familier)", en: "foreigner (casual)"}
+- {w: "零钱", py: "língqián", fr: "monnaie", en: "small change"}
 - {w: "骗", py: "piàn", fr: "tromper", en: "to cheat"}
 - {w: "开玩笑", py: "kāiwánxiào", fr: "plaisanter", en: "to joke"}
 - {w: "哟", py: "yō", fr: "tiens !", en: "oh!"}
 - {w: "少", py: "shǎo", fr: "peu, moins", en: "few, less"}
+- {w: "价钱", py: "jiàqian", fr: "prix", en: "price"}
+- {w: "收入", py: "shōurù", fr: "revenu", en: "income"}
+- {w: "减少", py: "jiǎnshǎo", fr: "diminuer", en: "to decrease"}
+- {w: "几乎", py: "jīhū", fr: "presque", en: "almost"}
+- {w: "咱们", py: "zánmen", fr: "nous (toi et moi)", en: "we (you and I)"}
+- {w: "该", py: "gāi", fr: "devoir", en: "should"}
 exercise:
   translate:
   - {h: "她不但会唱歌，而且会跳舞。", py: "Tā búdàn huì chàng gē, érqiě huì tiàowǔ.", fr: "Elle sait non seulement chanter, mais aussi danser.", en: "She can not only sing but dance."}
   - {h: "我开玩笑呢，别生气！", py: "Wǒ kāiwánxiào ne, bié shēngqì!", fr: "Je plaisante, ne te fâche pas !", en: "I'm joking, don't be angry!"}
   - {h: "他送我一袋苹果。", py: "Tā sòng wǒ yí dài píngguǒ.", fr: "Il m'offre un sac de pommes.", en: "He gave me a bag of apples."}
   - {h: "西瓜多少钱一公斤？", py: "Xīguā duōshao qián yì gōngjīn?", fr: "Combien le kilo de pastèque ?", en: "How much is a kilo of watermelon?"}
+  - {h: "这个月的收入减少了，咱们该省钱了。", py: "Zhège yuè de shōurù jiǎnshǎo le, zánmen gāi shěngqián le.", fr: "Nos revenus ont baissé ce mois-ci, il faut faire des économies.", en: "Our income's down this month, we should save."}
+  - {h: "价钱便宜，但是质量很差。", py: "Jiàqian piányi, dànshì zhìliàng hěn chà.", fr: "Le prix est bas, mais la qualité est mauvaise.", en: "It's cheap but poor quality."}
+  - {h: "我几乎没有零钱了。", py: "Wǒ jīhū méiyǒu língqián le.", fr: "Je n'ai presque plus de monnaie.", en: "I've almost no change left."}
   choose:
   - {h: "这儿的水果不但新鲜，＿＿便宜。", opts: ["而且", "但是", "所以"], a: "而且", py: "Zhèr de shuǐguǒ búdàn xīnxiān, érqiě piányi.", fr: "Les fruits d'ici sont frais, et en plus bon marché.", en: "The fruit here is fresh, and cheap too."}
   - {h: "坐地铁很＿＿，十分钟就到了。", opts: ["方便", "免费了", "新鲜"], a: "方便", py: "Zuò dìtiě hěn fāngbiàn, shí fēnzhōng jiù dào le.", fr: "Le métro est très pratique, on y est en dix minutes.", en: "The metro's handy, you're there in ten minutes."}

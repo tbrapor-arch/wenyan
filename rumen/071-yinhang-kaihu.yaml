@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "银行职员"
   h: "您的姓名跟护照上的不一样。"
-  py: "Nín de xìngmíng gēn hùzhào shàng de bù yí yàng."
+  py: "Nín de xìngmíng gēn hùzhào shàng de bù yíyàng."
   fr: "Votre nom n'est pas le même que sur le passeport."
   en: "Your name isn't the same as in your passport."
 - n: 6
@@ -66,7 +66,7 @@ lines:
 - n: 10
   who: "马克"
   h: "……这是第四张了！"
-  py: "… Zhè shì dì sì zhāng le!"
+  py: "… Zhè shì dìsì zhāng le!"
   fr: "… C'est le quatrième !"
   en: "…This is the fourth!"
 - n: 11
@@ -114,6 +114,7 @@ words:
 - {w: "为了", py: "wèile", fr: "pour, afin de", en: "in order to"}
 - {w: "填", py: "tián", fr: "remplir", en: "to fill in"}
 - {w: "表", py: "biǎo", fr: "formulaire ; montre", en: "form; watch"}
+- {w: "存", py: "cún", fr: "déposer, enregistrer", en: "to deposit, to save"}
 - {w: "取", py: "qǔ", fr: "retirer", en: "to withdraw, to collect"}
 - {w: "职业", py: "zhíyè", fr: "profession", en: "occupation"}
 - {w: "国籍", py: "guójí", fr: "nationalité", en: "nationality"}
@@ -124,15 +125,21 @@ words:
 - {w: "输入", py: "shūrù", fr: "saisir", en: "to type in"}
 - {w: "姓名", py: "xìngmíng", fr: "nom et prénom", en: "full name"}
 - {w: "正确", py: "zhèngquè", fr: "correct", en: "correct"}
-- {w: "忘记", py: "wàngjì", fr: "oublier", en: "to forget"}
 - {w: "联系", py: "liánxì", fr: "contacter", en: "to contact"}
-- {w: "房子", py: "fángzi", fr: "maison, logement", en: "house, flat"}
+- {w: "证件", py: "zhèngjiàn", fr: "papiers", en: "ID documents"}
+- {w: "允许", py: "yǔnxǔ", fr: "permettre", en: "to permit"}
+- {w: "直接", py: "zhíjiē", fr: "directement", en: "directly"}
+- {w: "扫码", py: "sǎomǎ", fr: "scanner un code", en: "to scan a code"}
 exercise:
   translate:
   - {h: "为了健康，我每天走路上班。", py: "Wèile jiànkāng, wǒ měitiān zǒulù shàngbān.", fr: "Pour ma santé, je vais travailler à pied.", en: "For my health I walk to work."}
   - {h: "请留下您的电话，以便我们通知您。", py: "Qǐng liúxià nín de diànhuà, yǐbiàn wǒmen tōngzhī nín.", fr: "Laissez votre numéro afin que nous puissions vous prévenir.", en: "Please leave your number so we can let you know."}
   - {h: "我想取一千块钱。", py: "Wǒ xiǎng qǔ yì qiān kuài qián.", fr: "Je voudrais retirer mille yuans.", en: "I'd like to withdraw a thousand yuan."}
   - {h: "你少给了我五块钱。", py: "Nǐ shǎo gěile wǒ wǔ kuài qián.", fr: "Tu m'as donné cinq yuans de moins.", en: "You've given me five yuan too little."}
+  - {h: "办理的时候，请带证件。", py: "Bànlǐ de shíhou, qǐng dài zhèngjiàn.", fr: "Apportez vos papiers pour la démarche.", en: "Bring your ID when you come to do this."}
+  - {h: "我每个月存五百块。", py: "Wǒ měi ge yuè cún wǔ bǎi kuài.", fr: "J'épargne cinq cents yuans par mois.", en: "I save five hundred a month."}
+  - {h: "现在可以直接扫码付钱。", py: "Xiànzài kěyǐ zhíjiē sǎomǎ fù qián.", fr: "On peut maintenant payer directement en scannant un code.", en: "Now you can pay directly by scanning a code."}
+  - {h: "这儿不允许打电话。", py: "Zhèr bù yǔnxǔ dǎ diànhuà.", fr: "Il est interdit de téléphoner ici.", en: "Phone calls aren't allowed here."}
   choose:
   - {h: "＿＿买房子，他每天加班。", opts: ["为了", "因为", "由于"], a: "为了", py: "Wèile mǎi fángzi, tā měitiān jiābān.", fr: "Pour acheter un logement, il fait des heures sup tous les jours.", en: "To buy a flat, he works overtime every day."}
   - {h: "请写清楚，＿＿我们联系您。", opts: ["以便", "以前", "以为"], a: "以便", py: "Qǐng xiě qīngchu, yǐbiàn wǒmen liánxì nín.", fr: "Écrivez lisiblement, afin que nous puissions vous contacter.", en: "Write clearly so that we can contact you."}

@@ -1,0 +1,149 @@
+id: 82
+slug: qu-mianshi
+title: "去面试"
+title_py: "Qù miànshì"
+title_fr: "L'entretien d'embauche"
+title_en: "The job interview"
+status: draft
+setting:
+  fr: "Marc et Lin Yue sont mariés depuis le printemps. Lin Yue passe un entretien, en visio, avec un éditeur parisien qui cherche une traductrice. L'éditrice parle chinois."
+  en: "Marc and Lin Yue were married in the spring. Lin Yue has a video interview with a Paris publisher looking for a translator. The editor speaks Chinese."
+lines:
+- n: 1
+  who: "编辑"
+  h: "您好！请先做一个自我介绍。"
+  py: "Nín hǎo! Qǐng xiān zuò yí ge zìwǒ jièshào."
+  fr: "Bonjour ! Présentez-vous, je vous prie."
+  en: "Hello! Please introduce yourself first."
+- n: 2
+  who: "林月"
+  h: "您好！我叫林月，在书店工作了五年，从来没有离开过书。"
+  py: "Nín hǎo! Wǒ jiào Lín Yuè, zài shūdiàn gōngzuòle wǔ nián, cónglái méiyǒu líkāiguo shū."
+  fr: "Bonjour ! Je m'appelle Lin Yue, j'ai travaillé cinq ans en librairie, je n'ai jamais quitté les livres."
+  en: "Hello! My name's Lin Yue. I've worked in a bookshop for five years and have never been away from books."
+- n: 3
+  who: "编辑"
+  h: "您为什么申请翻译这个职位？"
+  py: "Nín wèishénme shēnqǐng fānyì zhège zhíwèi?"
+  fr: "Pourquoi postulez-vous comme traductrice ?"
+  en: "Why are you applying to be a translator?"
+- n: 4
+  who: "林月"
+  h: "我从小就喜欢文学。把法国小说介绍给中国读者，是我的梦想。"
+  py: "Wǒ cóngxiǎo jiù xǐhuan wénxué. Bǎ Fǎguó xiǎoshuō jièshào gěi Zhōngguó dúzhě, shì wǒ de mèngxiǎng."
+  fr: "J'aime la littérature depuis l'enfance. Mon rêve est de faire connaître les romans français aux lecteurs chinois."
+  en: "I've loved literature since I was little. My dream is to bring French novels to Chinese readers."
+- n: 5
+  who: "编辑"
+  h: "您的优点和缺点是什么？"
+  py: "Nín de yōudiǎn hé quēdiǎn shì shénme?"
+  fr: "Vos qualités et vos défauts ?"
+  en: "What are your strengths and weaknesses?"
+- n: 6
+  who: "林月"
+  h: "优点是认真。缺点……我丈夫说我并没有缺点。"
+  py: "Yōudiǎn shì rènzhēn. Quēdiǎn… wǒ zhàngfu shuō wǒ bìng méiyǒu quēdiǎn."
+  fr: "Ma qualité : je suis sérieuse. Mes défauts… mon mari dit que je n'en ai aucun."
+  en: "My strength is that I'm conscientious. Weaknesses… my husband says I haven't any."
+- n: 7
+  who: "马克"
+  h: "她做的菜太辣了！"
+  py: "Tā zuò de cài tài là le!"
+  fr: "Elle cuisine trop épicé !"
+  en: "Her cooking's too spicy!"
+- n: 8
+  who: "编辑"
+  h: "……那是谁？"
+  py: "… Nà shì shéi?"
+  fr: "… Qui est-ce ?"
+  en: "…Who's that?"
+- n: 9
+  who: "林月"
+  h: "对不起！那是我丈夫。他的优点并不是安静……"
+  py: "Duìbuqǐ! Nà shì wǒ zhàngfu. Tā de yōudiǎn bìng bú shì ānjìng…"
+  fr: "Pardon ! C'est mon mari. Le silence n'est pas vraiment sa qualité…"
+  en: "I'm sorry! That's my husband. Being quiet is not exactly his strong point…"
+- n: 10
+  who: "编辑"
+  h: "哈哈！您很诚实。如果我们录取您，您可以来巴黎工作吗？"
+  py: "Hāhā! Nín hěn chéngshí. Rúguǒ wǒmen lùqǔ nín, nín kěyǐ lái Bālí gōngzuò ma?"
+  fr: "Ha ha ! Vous êtes honnête. Si nous vous retenons, pourrez-vous venir travailler à Paris ?"
+  en: "Ha ha! You're honest. If we take you, could you come and work in Paris?"
+- n: 11
+  who: "林月"
+  h: "巴黎？……我需要跟我丈夫商量一下。"
+  py: "Bālí?… Wǒ xūyào gēn wǒ zhàngfu shāngliang yíxià."
+  fr: "Paris ? … Il faut que j'en parle à mon mari."
+  en: "Paris? …I need to talk it over with my husband."
+- n: 12
+  who: "马克"
+  h: "她可以！我们可以！"
+  py: "Tā kěyǐ! Wǒmen kěyǐ!"
+  fr: "Elle peut ! Nous pouvons !"
+  en: "She can! We can!"
+notes:
+- n: 1
+  line: 6
+  topic: grammar
+  fr: "**并** + 不 / 没 : « pas du tout (contrairement à ce qu'on pourrait croire) ». 我并没有缺点."
+  en: "**并** + 不 / 没: \"not in fact (contrary to what you might think)\". 我并没有缺点."
+- n: 2
+  line: 2
+  topic: grammar
+  fr: "**从来**没…过 (L19 n.2) porte sur toute une vie ; ici, sur toute une carrière. **从小** « depuis tout petit »."
+  en: "**从来**没…过 (L19 n.2) covers a whole life; here, a whole career. **从小** \"since childhood\"."
+- n: 3
+  line: 3
+  topic: vocab
+  fr: "Langue d'entretien : 您, 申请, 职位, 录取. À la maison on dirait 找工作, 要你."
+  en: "Interview language: 您, 申请, 职位, 录取. At home you'd say 找工作, 要你."
+- n: 4
+  line: 6
+  topic: culture
+  fr: "Parler de ses qualités heurte la modestie (谦虚) ; citer l'avis d'un tiers permet de le faire sans rougir."
+  en: "Praising yourself clashes with modesty (谦虚); quoting someone else lets you do it without blushing."
+words:
+- {w: "出版社", py: "chūbǎnshè", fr: "maison d'édition", en: "publishing house"}
+- {w: "申请", py: "shēnqǐng", fr: "postuler", en: "to apply"}
+- {w: "职位", py: "zhíwèi", fr: "poste", en: "position"}
+- {w: "并", py: "bìng", fr: "(insiste sur la négation)", en: "(stresses a negative)"}
+- {w: "优点", py: "yōudiǎn", fr: "qualité", en: "strong point"}
+- {w: "缺点", py: "quēdiǎn", fr: "défaut", en: "weak point"}
+- {w: "能力", py: "nénglì", fr: "capacité", en: "ability"}
+- {w: "丰富", py: "fēngfù", fr: "riche", en: "rich"}
+- {w: "文学", py: "wénxué", fr: "littérature", en: "literature"}
+- {w: "要求", py: "yāoqiú", fr: "exigence ; exiger", en: "requirement; to require"}
+- {w: "自我", py: "zìwǒ", fr: "soi", en: "self"}
+- {w: "谦虚", py: "qiānxū", fr: "modeste", en: "modest"}
+- {w: "诚实", py: "chéngshí", fr: "honnête", en: "honest"}
+- {w: "完美", py: "wánměi", fr: "parfait", en: "perfect"}
+- {w: "梦想", py: "mèngxiǎng", fr: "rêve, idéal", en: "dream"}
+- {w: "机会", py: "jīhuì", fr: "occasion", en: "opportunity"}
+- {w: "考虑", py: "kǎolǜ", fr: "réfléchir à", en: "to consider"}
+- {w: "录取", py: "lùqǔ", fr: "retenir, admettre", en: "to accept, to hire"}
+- {w: "读者", py: "dúzhě", fr: "lecteur", en: "reader"}
+- {w: "商量", py: "shāngliang", fr: "discuter, se concerter", en: "to talk over"}
+- {w: "从小", py: "cóngxiǎo", fr: "depuis l'enfance", en: "since childhood"}
+- {w: "职员", py: "zhíyuán", fr: "employé", en: "staff member"}
+- {w: "出版", py: "chūbǎn", fr: "publier", en: "to publish"}
+- {w: "毕业生", py: "bìyèshēng", fr: "diplômé", en: "graduate"}
+- {w: "优秀", py: "yōuxiù", fr: "excellent", en: "excellent"}
+- {w: "标准", py: "biāozhǔn", fr: "critère", en: "standard"}
+- {w: "符合", py: "fúhé", fr: "correspondre à", en: "to meet, to match"}
+- {w: "表现", py: "biǎoxiàn", fr: "se montrer ; prestation", en: "to perform; performance"}
+- {w: "强", py: "qiáng", fr: "fort", en: "strong"}
+exercise:
+  translate:
+  - {h: "我并不讨厌他，只是不太了解他。", py: "Wǒ bìng bù tǎoyàn tā, zhǐshì bú tài liǎojiě tā.", fr: "Je ne le déteste pas, simplement je le connais peu.", en: "I don't hate him, I just don't know him well."}
+  - {h: "这个机会很好，你应该考虑一下。", py: "Zhège jīhuì hěn hǎo, nǐ yīnggāi kǎolǜ yíxià.", fr: "C'est une belle occasion, tu devrais y réfléchir.", en: "It's a good opportunity, you should think about it."}
+  - {h: "公司对职员的要求很高。", py: "Gōngsī duì zhíyuán de yāoqiú hěn gāo.", fr: "La société est exigeante avec ses employés.", en: "The company demands a lot of its staff."}
+  - {h: "谁都有缺点，没有人是完美的。", py: "Shéi dōu yǒu quēdiǎn, méiyǒu rén shì wánměi de.", fr: "Tout le monde a des défauts, personne n'est parfait.", en: "Everyone has faults, nobody's perfect."}
+  - {h: "她能力很强，经验也很丰富。", py: "Tā nénglì hěn qiáng, jīngyàn yě hěn fēngfù.", fr: "Elle est très compétente et a une riche expérience.", en: "She's very able and has rich experience."}
+  - {h: "这位毕业生很优秀，也很谦虚。", py: "Zhè wèi bìyèshēng hěn yōuxiù, yě hěn qiānxū.", fr: "Ce diplômé est excellent, et modeste.", en: "This graduate's excellent, and modest too."}
+  - {h: "他的表现符合我们的标准。", py: "Tā de biǎoxiàn fúhé wǒmen de biāozhǔn.", fr: "Sa prestation répond à nos critères.", en: "His performance meets our standards."}
+  - {h: "这家出版社出版外国小说。", py: "Zhè jiā chūbǎnshè chūbǎn wàiguó xiǎoshuō.", fr: "Cette maison d'édition publie des romans étrangers.", en: "This publishing house publishes foreign novels."}
+  choose:
+  - {h: "汉语＿＿不难，只是要练习。", opts: ["并", "才", "都"], a: "并", py: "Hànyǔ bìng bù nán, zhǐshì yào liànxí.", fr: "Le chinois n'est pas difficile, en fait : il faut juste s'exercer.", en: "Chinese isn't actually hard, you just have to practise."}
+  - {h: "他＿＿不迟到。", opts: ["于是", "毕竟", "从来"], a: "从来", py: "Tā cónglái bù chídào.", fr: "Il n'est jamais en retard.", en: "He's never late."}
+  - {h: "我想＿＿这个职位。", opts: ["回答", "申请", "录取"], a: "申请", py: "Wǒ xiǎng shēnqǐng zhège zhíwèi.", fr: "Je voudrais postuler à cet emploi.", en: "I'd like to apply for this position."}
+  - {h: "这件事要跟妈妈＿＿一下。", opts: ["负责", "商量", "考试"], a: "商量", py: "Zhè jiàn shì yào gēn māma shāngliang yíxià.", fr: "Il faut que j'en discute avec maman.", en: "I need to talk this over with mum."}

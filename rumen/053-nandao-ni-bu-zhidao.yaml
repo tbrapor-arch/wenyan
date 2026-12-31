@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "小雨"
   h: "朋友？你陪她整理书，整理到十一点！"
-  py: "Péngyou? Nǐ péi tā zhěnglǐ shū, zhěnglǐ dào shí yī diǎn!"
+  py: "Péngyou? Nǐ péi tā zhěnglǐ shū, zhěnglǐ dào shíyī diǎn!"
   fr: "Amis ? Tu l'as aidée à ranger des livres jusqu'à onze heures !"
   en: "Friends? You stayed tidying books with her until eleven!"
 - n: 8
@@ -84,7 +84,7 @@ lines:
 - n: 13
   who: "小雨"
   h: "林月在微信上发了照片。你在书店里睡着了，嘴还开着！"
-  py: "Lín Yuè zài wēixìn shàng fāle zhàopiàn. Nǐ zài shūdiàn lǐ shuìzháo le, zuǐ hái kāizhe!"
+  py: "Lín Yuè zài Wēixìn shàng fāle zhàopiàn. Nǐ zài shūdiàn lǐ shuìzháo le, zuǐ hái kāizhe!"
   fr: "Lin Yue a mis une photo sur WeChat. Tu t'étais endormi dans la librairie, la bouche ouverte !"
   en: "Lin Yue posted a photo on WeChat. You'd fallen asleep in the bookshop with your mouth open!"
 notes:
@@ -112,21 +112,31 @@ words:
 - {w: "难道", py: "nándào", fr: "est-ce que par hasard… ?!", en: "surely not…?"}
 - {w: "围", py: "wéi", fr: "enrouler autour du cou", en: "to wrap round"}
 - {w: "误会", py: "wùhuì", fr: "malentendu", en: "misunderstanding"}
+- {w: "脸红", py: "liǎnhóng", fr: "rougir", en: "to blush"}
 - {w: "关系", py: "guānxi", fr: "relation", en: "relationship"}
 - {w: "秘密", py: "mìmì", fr: "secret", en: "secret"}
 - {w: "整个", py: "zhěnggè", fr: "tout entier", en: "whole"}
 - {w: "发现", py: "fāxiàn", fr: "découvrir", en: "to discover"}
+- {w: "说明", py: "shuōmíng", fr: "montrer, expliquer", en: "to show, to explain"}
 - {w: "发", py: "fā", fr: "envoyer", en: "to send"}
-- {w: "微信", py: "wēixìn", fr: "WeChat", en: "WeChat"}
+- {w: "微信", py: "Wēixìn", fr: "WeChat", en: "WeChat"}
 - {w: "陪", py: "péi", fr: "accompagner", en: "to keep company"}
 - {w: "嘴", py: "zuǐ", fr: "bouche", en: "mouth"}
 - {w: "之间", py: "zhījiān", fr: "entre", en: "between"}
+- {w: "帮助", py: "bāngzhù", fr: "aider", en: "to help"}
+- {w: "互相", py: "hùxiāng", fr: "mutuellement", en: "each other"}
+- {w: "害羞", py: "hàixiū", fr: "timide", en: "shy"}
+- {w: "感情", py: "gǎnqíng", fr: "sentiment", en: "feeling, affection"}
+- {w: "肯定", py: "kěndìng", fr: "certainement", en: "certainly"}
 exercise:
   translate:
   - {h: "难道你一个字都不认识？", py: "Nándào nǐ yí ge zì dōu bú rènshi?", fr: "Tu ne connais donc pas un seul caractère ?", en: "Don't you know a single character?"}
   - {h: "这是我们的秘密，别告诉别人。", py: "Zhè shì wǒmen de mìmì, bié gàosu biéren.", fr: "C'est notre secret, ne le dis à personne.", en: "This is our secret, don't tell anyone."}
   - {h: "我们之间有一个误会。", py: "Wǒmen zhījiān yǒu yí ge wùhuì.", fr: "Il y a un malentendu entre nous.", en: "There's a misunderstanding between us."}
   - {h: "昨天我看书看到两点。", py: "Zuótiān wǒ kàn shū kàn dào liǎng diǎn.", fr: "Hier j'ai lu jusqu'à deux heures.", en: "I read until two last night."}
+  - {h: "你脸红了，说明你也喜欢她！", py: "Nǐ liǎnhóng le, shuōmíng nǐ yě xǐhuan tā!", fr: "Tu rougis, ça montre que tu l'aimes bien aussi !", en: "You're blushing, which shows you like her too!"}
+  - {h: "他们互相帮助，感情很好。", py: "Tāmen hùxiāng bāngzhù, gǎnqíng hěn hǎo.", fr: "Ils s'entraident et s'entendent bien.", en: "They help each other and are close."}
+  - {h: "他非常害羞，肯定不敢说。", py: "Tā fēicháng hàixiū, kěndìng bù gǎn shuō.", fr: "Il est très timide, il n'osera certainement pas le dire.", en: "He's very shy, he certainly won't dare say it."}
   choose:
   - {h: "＿＿你忘了我的生日吗？", opts: ["虽然", "难道", "只要"], a: "难道", py: "Nándào nǐ wàngle wǒ de shēngrì ma?", fr: "Tu aurais oublié mon anniversaire ?!", en: "Surely you haven't forgotten my birthday?"}
   - {h: "他工作＿＿很晚。", opts: ["在", "着", "到"], a: "到", py: "Tā gōngzuò dào hěn wǎn.", fr: "Il travaille jusque tard.", en: "He works until late."}

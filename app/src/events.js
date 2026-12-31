@@ -35,6 +35,8 @@
     if (act === "sheetback") return sheetBackFn && sheetBackFn();
     if (act === "show"){ $("#zh-" + ds.i).hidden = false; return b.remove(); }
     if (act === "showall"){ $$(".txt[hidden]").forEach(x => x.hidden = false); return $$(".showzh").forEach(x => x.remove()); }
+    if (act === "say") return sayOne(b);
+    if (act === "playall") return playAll(b);
     if (act === "opt") return rumenOpt(b);
     if (act === "save") return saveFile();
     if (act === "load") return $("#file").click();

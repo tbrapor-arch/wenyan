@@ -36,19 +36,19 @@ lines:
 - n: 5
   who: "马克"
   h: "票这么难买，为什么一定要回去？"
-  py: "Piào zhème nán mǎi, wèishénme yí dìng yào huí qù?"
+  py: "Piào zhème nán mǎi, wèishénme yídìng yào huíqu?"
   fr: "Si c'est si dur d'avoir un billet, pourquoi tiennent-ils tant à rentrer ?"
   en: "If tickets are so hard to get, why must they go back?"
 - n: 6
   who: "小雨"
   h: "不管多远，不管多累，除夕都要跟家人团圆。这是传统。"
-  py: "Bùguǎn duōyuǎn, bùguǎn duō lèi, Chúxī dōu yào gēn jiārén tuányuán. Zhè shì chuántǒng."
+  py: "Bùguǎn duō yuǎn, bùguǎn duō lèi, chúxī dōu yào gēn jiārén tuányuán. Zhè shì chuántǒng."
   fr: "Peu importe la distance, peu importe la fatigue, le soir du réveillon on se réunit en famille. C'est la tradition."
   en: "However far, however tired, you spend New Year's Eve with your family. It's tradition."
 - n: 7
   who: "马克"
   h: "那我只能一个人过年了……"
-  py: "Nà wǒ zhǐ néng yígèrén guònián le…"
+  py: "Nà wǒ zhǐnéng yí ge rén guònián le…"
   fr: "Alors je le passerai tout seul…"
   en: "Then I'll have to spend it alone…"
 - n: 8
@@ -90,7 +90,7 @@ lines:
 - n: 14
   who: "小雨"
   h: "因为“福倒了”，听起来就是“福到了”！"
-  py: "Yīnwèi “fú dào le”, tīngqǐlái jiù shì “fú dào le”!"
+  py: "Yīnwèi “fú dào le”, tīng qǐlai jiù shì “fú dào le”!"
   fr: "Parce que « le bonheur est renversé » sonne comme « le bonheur est arrivé » !"
   en: "Because \"fortune is upside down\" sounds like \"fortune has arrived\"!"
 notes:
@@ -126,33 +126,45 @@ words:
 - {w: "老家", py: "lǎojiā", fr: "pays natal, région d'origine", en: "home town"}
 - {w: "抢", py: "qiǎng", fr: "s'arracher", en: "to grab, to snatch"}
 - {w: "高铁", py: "gāotiě", fr: "TGV", en: "high-speed train"}
+- {w: "亲戚", py: "qīnqi", fr: "parents, proches", en: "relatives"}
 - {w: "打扫", py: "dǎsǎo", fr: "faire le ménage", en: "to clean"}
 - {w: "贴", py: "tiē", fr: "coller", en: "to stick"}
 - {w: "福", py: "fú", fr: "bonheur, bonne fortune", en: "good fortune"}
 - {w: "倒", py: "dào", fr: "à l'envers", en: "upside down"}
+- {w: "孤单", py: "gūdān", fr: "seul, esseulé", en: "lonely"}
 - {w: "传统", py: "chuántǒng", fr: "tradition", en: "tradition"}
 - {w: "团圆", py: "tuányuán", fr: "se réunir en famille", en: "to reunite"}
-- {w: "除夕", py: "Chúxī", fr: "réveillon du Nouvel An", en: "New Year's Eve"}
-- {w: "多远", py: "duōyuǎn", fr: "à quelle distance", en: "how far"}
+- {w: "除夕", py: "chúxī", fr: "réveillon du Nouvel An", en: "New Year's Eve"}
+- {w: "多远", py: "duō yuǎn", fr: "à quelle distance", en: "how far"}
 - {w: "必须", py: "bìxū", fr: "devoir absolument", en: "must"}
+- {w: "红包", py: "hóngbāo", fr: "enveloppe rouge", en: "red envelope"}
 - {w: "祝", py: "zhù", fr: "souhaiter", en: "to wish"}
 - {w: "新年", py: "xīnnián", fr: "nouvelle année", en: "New Year"}
 - {w: "家人", py: "jiārén", fr: "famille", en: "family members"}
 - {w: "不过", py: "búguò", fr: "cependant", en: "however"}
-- {w: "听起来", py: "tīngqǐlái", fr: "à l'oreille, ça sonne", en: "to sound like"}
+- {w: "听起来", py: "tīng qǐlai", fr: "à l'oreille, ça sonne", en: "to sound like"}
 - {w: "没错", py: "méicuò", fr: "c'est juste", en: "that's right"}
-- {w: "不行", py: "bùxíng", fr: "pas question", en: "no way"}
 - {w: "跑步", py: "pǎobù", fr: "courir", en: "to run, to jog"}
 - {w: "快乐", py: "kuàilè", fr: "joyeux", en: "happy"}
-- {w: "老", py: "lǎo", fr: "vieux", en: "old"}
+- {w: "假", py: "jiǎ", fr: "congé", en: "leave, holiday"}
+- {w: "全家", py: "quánjiā", fr: "toute la famille", en: "whole family"}
+- {w: "年底", py: "niándǐ", fr: "fin d'année", en: "end of the year"}
+- {w: "聚会", py: "jùhuì", fr: "réunion (entre amis)", en: "get-together"}
+- {w: "晚安", py: "wǎn'ān", fr: "bonne nuit", en: "good night"}
+- {w: "梦", py: "mèng", fr: "rêve", en: "dream"}
+- {w: "过节", py: "guòjié", fr: "célébrer une fête", en: "to celebrate a festival"}
 exercise:
   translate:
   - {h: "不管天气怎么样，他每天都跑步。", py: "Bùguǎn tiānqì zěnmeyàng, tā měitiān dōu pǎobù.", fr: "Quel que soit le temps, il court tous les jours.", en: "Whatever the weather, he runs every day."}
   - {h: "你看起来很累。", py: "Nǐ kàn qǐlai hěn lèi.", fr: "Tu as l'air fatigué.", en: "You look tired."}
   - {h: "祝你新年快乐！", py: "Zhù nǐ xīnnián kuàilè!", fr: "Bonne année !", en: "Happy New Year!"}
   - {h: "我们放七天假。", py: "Wǒmen fàng qī tiān jiǎ.", fr: "Nous avons sept jours de congé.", en: "We have seven days off."}
+  - {h: "春节的时候，孩子们最喜欢红包。", py: "Chūnjié de shíhou, háizimen zuì xǐhuan hóngbāo.", fr: "Au Nouvel An, ce que les enfants préfèrent, ce sont les enveloppes rouges.", en: "At Spring Festival children love the red envelopes most."}
+  - {h: "年底我们全家聚会，非常热闹。", py: "Niándǐ wǒmen quánjiā jùhuì, fēicháng rènao.", fr: "En fin d'année, toute la famille se réunit, c'est très animé.", en: "At the end of the year the whole family gets together. It's very lively."}
+  - {h: "他一个亲戚也没有，过节的时候很孤单。", py: "Tā yí ge qīnqi yě méiyǒu, guòjié de shíhou hěn gūdān.", fr: "Il n'a aucun parent, il est bien seul pendant les fêtes.", en: "He has no relatives and is lonely at festivals."}
+  - {h: "晚安，做个好梦！", py: "Wǎn'ān, zuò ge hǎo mèng!", fr: "Bonne nuit, fais de beaux rêves !", en: "Good night, sweet dreams!"}
   choose:
   - {h: "＿＿多忙，他都给妈妈打电话。", opts: ["只要", "虽然", "不管"], a: "不管", py: "Bùguǎn duō máng, tā dōu gěi māma dǎ diànhuà.", fr: "Aussi occupé soit-il, il téléphone à sa mère.", en: "However busy he is, he calls his mum."}
-  - {h: "这首歌听＿＿很老。", opts: ["上去了", "出来", "起来"], a: "起来", py: "Zhè shǒu gē tīngqǐlái hěn lǎo.", fr: "Cette chanson a l'air ancienne.", en: "This song sounds old."}
+  - {h: "这首歌听＿＿很老。", opts: ["上去了", "出来", "起来"], a: "起来", py: "Zhè shǒu gē tīng qǐlai hěn lǎo.", fr: "Cette chanson a l'air ancienne.", en: "This song sounds old."}
   - {h: "不管谁来，我＿＿高兴。", opts: ["都", "就", "才"], a: "都", py: "Bùguǎn shéi lái, wǒ dōu gāoxìng.", fr: "Peu importe qui vient, je suis content.", en: "Whoever comes, I'm happy."}
   - {h: "我把照片＿＿在墙上了。", opts: ["倒", "贴", "抢"], a: "贴", py: "Wǒ bǎ zhàopiàn tiē zài qiáng shàng le.", fr: "J'ai collé la photo au mur.", en: "I stuck the photo on the wall."}

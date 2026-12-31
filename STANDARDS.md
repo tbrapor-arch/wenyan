@@ -371,6 +371,9 @@ text, notes are numbered, and every 7th lesson is a review.
   from its place in `rumen/plan.yaml`). Milestones: NHSK 1 ≈ L21, NHSK 2 ≈ L35, NHSK 3 ≈ L63,
   NHSK 4 = L100. The build prints each lesson's count against its quota, by NHSK level, and the
   course's NHSK 1–4 coverage. Words outside NHSK are allowed (names of dishes, places) but count.
+- **As written (30 Dec 2026):** 2,016 words. NHSK 1 291/300, NHSK 2 186/197, NHSK 3 406/493, NHSK 4 575/990; the rest
+  outside NHSK 1–4. From lesson 15 the scene came first and the words after, so the quota is a guide, not a target.
+- **Cast after lesson 14:** 林月 (bookseller, later Marc's wife), 陈明 (cook, marries 小雨), 赵经理, the cat 豆豆.
 - **Second wave** from lesson 50: with lesson N, redo lesson N − 49 the other way round
   (`#rumen/1/wave`: translation shown, "Show Chinese" per line). Done separately.
 - Grammar follows the NHSK grammar syllabus, loosely; `plan.yaml` gives each lesson its points.
@@ -402,8 +405,8 @@ form is OpenCC's too, never the NHSK list's own column (which has 嵗, 䛐, 几,
   (so an NHSK compound not taught yet, 个人 in 几个人, can't swallow two taught words). Notes are cut
   on all of NHSK, so any Chinese word in a note gets a card.
   Every word in a dialogue or an exercise must be taught in this lesson or an earlier one
-  (a warning in `draft`, an error from `good` up). Every new word must be used in the dialogue as a
-  word of its own, and is taught only once.
+  (a warning in `draft`, an error from `good` up). Every new word must be used in the dialogue or an
+  exercise as a word of its own, and is taught only once.
 - **Pinyin.** Words joined as in ordinary pinyin, sentence capitals, proper names capitalised.
   Dictionary tones, with two exceptions written as spoken: 不 bú and 一 yí / yì before the tones that
   change them. Third-tone sandhi (你好 ní hǎo) is not written; L1 n.2 explains it. Neutral tones
@@ -428,3 +431,12 @@ form is OpenCC's too, never the NHSK list's own column (which has 嵗, 䛐, 几,
 - **Tap a note number** for the note in the sheet, with previous / next; the line is highlighted.
 - Practice: translate (answer on tap), then multiple choice (a right answer fills the gap and shows the
   full sentence with pinyin and translation).
+
+### Audio (tools/tts.py)
+
+- **Two voices for the whole course**, one woman (zf_001) and one man (zm_010), Kokoro-82M-v1.1-zh, Apache 2.0.
+  `rumen/voices.tsv` gives each speaker's voice; a new speaker needs a row.
+- The model gets **our pinyin**, not the characters, plus third-tone sandhi: a wrong reading is a wrong `py`, fix it there.
+- Clips: every dialogue line and translation exercise. Slower in L1–21 (0.85) and L22–49 (0.92). Made by hand
+  (`python3 -I tools/tts.py --model DIR`, then commit `audio/`); an edited line is silent until then (`--check`).
+- `cut` also works on an exercise, when the automatic cut is wrong.

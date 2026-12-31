@@ -83,7 +83,7 @@ lines:
 - n: 12
   who: "乐乐"
   h: "我会背二十首！我教你吧！"
-  py: "Wǒ huì bèi èr shí shǒu! Wǒ jiāo nǐ ba!"
+  py: "Wǒ huì bèi èrshí shǒu! Wǒ jiāo nǐ ba!"
   fr: "Moi, j'en connais vingt par cœur ! Je vais t'apprendre !"
   en: "I know twenty by heart! I'll teach you!"
 - n: 13
@@ -128,30 +128,39 @@ words:
 - {w: "历史", py: "lìshǐ", fr: "histoire", en: "history"}
 - {w: "连", py: "lián", fr: "même", en: "even"}
 - {w: "皇帝", py: "huángdì", fr: "empereur", en: "emperor"}
+- {w: "古代", py: "gǔdài", fr: "Antiquité", en: "ancient times"}
 - {w: "首都", py: "shǒudū", fr: "capitale", en: "capital"}
 - {w: "小孩", py: "xiǎohái", fr: "enfant", en: "child"}
 - {w: "文化", py: "wénhuà", fr: "culture", en: "culture"}
 - {w: "了解", py: "liǎojiě", fr: "connaître, bien comprendre", en: "to understand"}
 - {w: "简单", py: "jiǎndān", fr: "simple", en: "simple"}
 - {w: "回答", py: "huídá", fr: "répondre", en: "to answer"}
-- {w: "故事", py: "gùshi", fr: "histoire", en: "story"}
 - {w: "讲", py: "jiǎng", fr: "raconter", en: "to tell"}
+- {w: "统一", py: "tǒngyī", fr: "unifier", en: "to unify"}
 - {w: "班", py: "bān", fr: "classe", en: "class"}
 - {w: "年级", py: "niánjí", fr: "année (scolaire)", en: "grade, year"}
 - {w: "第一", py: "dìyī", fr: "premier", en: "first"}
 - {w: "诗", py: "shī", fr: "poème", en: "poem"}
 - {w: "背", py: "bèi", fr: "réciter par cœur", en: "to recite from memory"}
 - {w: "刚刚", py: "gānggang", fr: "à l'instant", en: "just now"}
+- {w: "比如", py: "bǐrú", fr: "par exemple", en: "for example"}
 - {w: "丢脸", py: "diūliǎn", fr: "perdre la face", en: "to lose face"}
 - {w: "好玩儿", py: "hǎowánr", fr: "amusant", en: "fun"}
 - {w: "小学", py: "xiǎoxué", fr: "école primaire", en: "primary school"}
 - {w: "爷爷", py: "yéye", fr: "grand-père", en: "grandfather"}
+- {w: "课堂", py: "kètáng", fr: "classe, cours", en: "classroom"}
+- {w: "知识", py: "zhīshi", fr: "savoir", en: "knowledge"}
+- {w: "影响", py: "yǐngxiǎng", fr: "influencer ; influence", en: "to influence; influence"}
+- {w: "总是", py: "zǒngshì", fr: "toujours", en: "always"}
 exercise:
   translate:
   - {h: "我太忙了，连吃饭的时间都没有。", py: "Wǒ tài máng le, lián chī fàn de shíjiān dōu méiyǒu.", fr: "Je suis si occupé que je n'ai même pas le temps de manger.", en: "I'm so busy I don't even have time to eat."}
   - {h: "这个问题连老师也不会回答。", py: "Zhège wèntí lián lǎoshī yě bú huì huídá.", fr: "Même le professeur ne sait pas répondre à cette question.", en: "Even the teacher can't answer this question."}
   - {h: "给我讲一个故事吧！", py: "Gěi wǒ jiǎng yí ge gùshi ba!", fr: "Raconte-moi une histoire !", en: "Tell me a story!"}
   - {h: "你们班有多少学生？", py: "Nǐmen bān yǒu duōshao xuésheng?", fr: "Combien d'élèves y a-t-il dans votre classe ?", en: "How many students are in your class?"}
+  - {h: "他知识很多，比如，古代历史他都懂。", py: "Tā zhīshi hěn duō, bǐrú, gǔdài lìshǐ tā dōu dǒng.", fr: "Il sait beaucoup de choses : l'histoire ancienne, par exemple, il la connaît toute.", en: "He knows a lot; for example, he understands all of ancient history."}
+  - {h: "秦始皇统一了中国，对后来的影响很大。", py: "Qín Shǐhuáng tǒngyīle Zhōngguó, duì hòulái de yǐngxiǎng hěn dà.", fr: "Qin Shihuang a unifié la Chine et eu une grande influence sur la suite.", en: "Qin Shihuang unified China and had a great influence on what followed."}
+  - {h: "课堂上，她总是第一个回答。", py: "Kètáng shàng, tā zǒngshì dìyī ge huídá.", fr: "En classe, c'est toujours elle qui répond la première.", en: "In class she's always first to answer."}
   choose:
   - {h: "＿＿爷爷都会用手机！", opts: ["把", "连", "除了"], a: "连", py: "Lián yéye dōu huì yòng shǒujī!", fr: "Même grand-père sait se servir d'un téléphone !", en: "Even grandpa can use a mobile!"}
   - {h: "他连一句话＿＿没说。", opts: ["就", "才", "也"], a: "也", py: "Tā lián yí jù huà yě méi shuō.", fr: "Il n'a pas dit un seul mot.", en: "He didn't say a single word."}

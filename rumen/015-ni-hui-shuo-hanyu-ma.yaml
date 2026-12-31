@@ -140,15 +140,21 @@ words:
 - {w: "汉字", py: "hànzì", fr: "caractère chinois", en: "Chinese character"}
 - {w: "再", py: "zài", fr: "de nouveau", en: "again"}
 - {w: "回", py: "huí", fr: "rentrer, retourner", en: "to go back"}
-- {w: "法语", py: "fǎyǔ", fr: "français (langue)", en: "French (language)"}
+- {w: "法语", py: "Fǎyǔ", fr: "français (langue)", en: "French (language)"}
+- {w: "他们", py: "tāmen", fr: "ils, eux", en: "they (men, mixed)"}
+- {w: "她们", py: "tāmen", fr: "elles", en: "they (women)"}
+- {w: "爱", py: "ài", fr: "aimer", en: "to love"}
+- {w: "白天", py: "báitiān", fr: "journée", en: "daytime"}
 exercise:
   translate:
   - {h: "我会说一点儿汉语。", py: "Wǒ huì shuō yìdiǎnr Hànyǔ.", fr: "Je parle un peu chinois.", en: "I speak a little Chinese."}
   - {h: "你会开车吗？", py: "Nǐ huì kāichē ma?", fr: "Tu sais conduire ?", en: "Can you drive?"}
   - {h: "明天我不能来。", py: "Míngtiān wǒ bù néng lái.", fr: "Je ne peux pas venir demain.", en: "I can't come tomorrow."}
   - {h: "我可以坐这儿吗？", py: "Wǒ kěyǐ zuò zhèr ma?", fr: "Je peux m'asseoir ici ?", en: "May I sit here?"}
+  - {h: "他们会说汉语，她们不会。", py: "Tāmen huì shuō Hànyǔ, tāmen bú huì.", fr: "Eux parlent chinois, elles non.", en: "They (the men) speak Chinese, they (the women) don't."}
+  - {h: "我爱喝茶，白天喝，晚上也喝。", py: "Wǒ ài hē chá, báitiān hē, wǎnshang yě hē.", fr: "J'adore le thé : j'en bois le jour, et le soir aussi.", en: "I love tea: I drink it in the daytime and in the evening too."}
   choose:
-  - {h: "他＿＿说法语吗？他是法国人！", opts: ["会", "在", "要"], a: "会", py: "Tā huì shuō fǎyǔ ma? Tā shì Fǎguó rén!", fr: "Il parle français ? Il est français !", en: "Does he speak French? He's French!"}
+  - {h: "他＿＿说法语吗？他是法国人！", opts: ["会", "在", "要"], a: "会", py: "Tā huì shuō Fǎyǔ ma? Tā shì Fǎguó rén!", fr: "Il parle français ? Il est français !", en: "Does he speak French? He's French!"}
   - {h: "对不起，我听不＿＿。", opts: ["会", "懂", "好"], a: "懂", py: "Duìbuqǐ, wǒ tīng bu dǒng.", fr: "Pardon, je ne comprends pas.", en: "Sorry, I don't understand."}
   - {h: "您能＿＿说吗？", opts: ["也", "再", "还"], a: "再", py: "Nín néng zài shuō ma?", fr: "Vous pouvez répéter ?", en: "Can you say that again?"}
   - {h: "你会写＿＿吗？", opts: ["名", "汉语", "汉字"], a: "汉字", py: "Nǐ huì xiě hànzì ma?", fr: "Tu sais écrire les caractères ?", en: "Can you write characters?"}

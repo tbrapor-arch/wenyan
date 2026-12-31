@@ -66,13 +66,13 @@ lines:
 - n: 10
   who: "林月妈妈"
   h: "对年轻人来说，找工作压力很大。"
-  py: "Duì niánqīngrén láishuō, zhǎo gōngzuò yālì hěn dà."
+  py: "Duì niánqīng rén láishuō, zhǎo gōngzuò yālì hěn dà."
   fr: "Pour les jeunes, chercher du travail est très stressant."
   en: "For young people, job-hunting is a lot of pressure."
 - n: 11
   who: "马克"
   h: "对。可是对我来说，跟朋友在一起最重要。"
-  py: "Duì. Kěshì duì wǒ láishuō, gēn péngyou zàiyìqǐ zuì zhòngyào."
+  py: "Duì. Kěshì duì wǒ láishuō, gēn péngyou zài yìqǐ zuì zhòngyào."
   fr: "Oui. Mais pour moi, le plus important, c'est d'être avec ses amis."
   en: "Yes. But for me, being with friends matters most."
 - n: 12
@@ -117,29 +117,41 @@ words:
 - {w: "来说", py: "láishuō", fr: "pour ce qui est de", en: "as for"}
 - {w: "将来", py: "jiānglái", fr: "avenir", en: "future"}
 - {w: "感兴趣", py: "gǎnxìngqù", fr: "s'intéresser à", en: "to be interested"}
-- {w: "重要", py: "zhòngyào", fr: "important", en: "important"}
 - {w: "专业", py: "zhuānyè", fr: "spécialité (études)", en: "major, field"}
 - {w: "经济", py: "jīngjì", fr: "économie", en: "economics"}
+- {w: "家庭", py: "jiātíng", fr: "famille, foyer", en: "family"}
 - {w: "健康", py: "jiànkāng", fr: "santé ; en bonne santé", en: "health; healthy"}
+- {w: "幸福", py: "xìngfú", fr: "bonheur ; heureux", en: "happiness; happy"}
 - {w: "压力", py: "yālì", fr: "pression", en: "pressure"}
+- {w: "父亲", py: "fùqīn", fr: "père", en: "father"}
+- {w: "母亲", py: "mǔqīn", fr: "mère", en: "mother"}
 - {w: "回国", py: "huíguó", fr: "rentrer au pays", en: "to go back home"}
 - {w: "毕业", py: "bìyè", fr: "être diplômé", en: "to graduate"}
+- {w: "环境", py: "huánjìng", fr: "environnement", en: "environment"}
 - {w: "热情", py: "rèqíng", fr: "chaleureux", en: "warm, friendly"}
+- {w: "适应", py: "shìyìng", fr: "s'adapter", en: "to adapt"}
 - {w: "出汗", py: "chūhàn", fr: "transpirer", en: "to sweat"}
 - {w: "实习", py: "shíxí", fr: "stage", en: "internship"}
 - {w: "结束", py: "jiéshù", fr: "finir", en: "to end"}
-- {w: "年轻人", py: "niánqīngrén", fr: "jeunes", en: "young people"}
-- {w: "在一起", py: "zàiyìqǐ", fr: "être ensemble", en: "to be together"}
+- {w: "年轻人", py: "niánqīng rén", fr: "jeunes", en: "young people"}
+- {w: "在一起", py: "zài yìqǐ", fr: "être ensemble", en: "to be together"}
 - {w: "足球", py: "zúqiú", fr: "football", en: "football"}
-- {w: "大学", py: "dàxué", fr: "université", en: "university"}
+- {w: "研究", py: "yánjiū", fr: "étudier, recherche", en: "to research"}
+- {w: "性格", py: "xìnggé", fr: "caractère", en: "personality"}
+- {w: "活泼", py: "huópo", fr: "vif, enjoué", en: "lively"}
+- {w: "博士", py: "bóshì", fr: "doctorat, docteur", en: "PhD"}
 exercise:
   translate:
   - {h: "对我来说，汉字比语法难。", py: "Duì wǒ láishuō, hànzì bǐ yǔfǎ nán.", fr: "Pour moi, les caractères sont plus difficiles que la grammaire.", en: "For me, characters are harder than grammar."}
   - {h: "他对足球很感兴趣。", py: "Tā duì zúqiú hěn gǎnxìngqù.", fr: "Il s'intéresse beaucoup au football.", en: "He's very interested in football."}
   - {h: "大学毕业以后，他留在了上海。", py: "Dàxué bìyè yǐhòu, tā liú zàile Shànghǎi.", fr: "Après son diplôme, il est resté à Shanghai.", en: "After graduating he stayed in Shanghai."}
   - {h: "这家人对客人非常热情。", py: "Zhè jiā rén duì kèrén fēicháng rèqíng.", fr: "Cette famille est très chaleureuse avec ses invités.", en: "This family's very warm to guests."}
+  - {h: "我母亲性格活泼，父亲很安静。", py: "Wǒ mǔqīn xìnggé huópo, fùqīn hěn ānjìng.", fr: "Ma mère est de nature enjouée, mon père est calme.", en: "My mother's lively, my father's quiet."}
+  - {h: "他已经适应了新的环境。", py: "Tā yǐjīng shìyìngle xīn de huánjìng.", fr: "Il s'est déjà adapté à son nouveau milieu.", en: "He's already adapted to his new surroundings."}
+  - {h: "她有一个幸福的家庭。", py: "Tā yǒu yí ge xìngfú de jiātíng.", fr: "Elle a une famille heureuse.", en: "She has a happy family."}
+  - {h: "他是博士，研究中国历史。", py: "Tā shì bóshì, yánjiū Zhōngguó lìshǐ.", fr: "Il est docteur, il étudie l'histoire de Chine.", en: "He has a PhD and researches Chinese history."}
   choose:
   - {h: "＿＿老人来说，健康最重要。", opts: ["跟", "对", "把"], a: "对", py: "Duì lǎorén láishuō, jiànkāng zuì zhòngyào.", fr: "Pour les personnes âgées, le plus important est la santé.", en: "For old people, health matters most."}
   - {h: "我对历史＿＿。", opts: ["喜欢", "有意思", "感兴趣"], a: "感兴趣", py: "Wǒ duì lìshǐ gǎnxìngqù.", fr: "Je m'intéresse à l'histoire.", en: "I'm interested in history."}
-  - {h: "同事们＿＿我很好。", opts: ["为了", "对", "给"], a: "对", py: "Tóngshì men duì wǒ hěn hǎo.", fr: "Mes collègues sont gentils avec moi.", en: "My colleagues are nice to me."}
+  - {h: "同事们＿＿我很好。", opts: ["为了", "对", "给"], a: "对", py: "Tóngshìmen duì wǒ hěn hǎo.", fr: "Mes collègues sont gentils avec moi.", en: "My colleagues are nice to me."}
   - {h: "电影几点＿＿？", opts: ["结束", "毕业", "离开"], a: "结束", py: "Diànyǐng jǐ diǎn jiéshù?", fr: "À quelle heure finit le film ?", en: "What time does the film end?"}

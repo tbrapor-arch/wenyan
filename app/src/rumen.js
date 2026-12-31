@@ -5,14 +5,16 @@
     wave: "Deuxième vague", waveDo: "Avec cette leçon, refaites la leçon {n} en sens inverse : lisez la traduction, dites le chinois.",
     waveIntro: "Chaque ligne montre la traduction. Dites-la en chinois à voix haute, puis touchez « Voir le chinois » pour vérifier.",
     showZh: "Voir le chinois", showAll: "Tout afficher", homeKicker: "Débutant", written: "Dialogues écrits pour le cours",
-    about: "Le mandarin depuis zéro, à la manière d'Assimil : 100 leçons qui suivent Marc pendant un an à Pékin, jusqu'au NHSK 4 (2 000 mots).",
+    about: "Le mandarin depuis zéro, à la manière d'Assimil : 100 leçons qui suivent Marc pendant un an à Pékin, puis de retour à Paris : 2 000 mots, l'essentiel du NHSK 1 à 3 et plus de la moitié du NHSK 4.",
+    listen: "Écouter", listenAll: "Écouter le dialogue", stop: "Arrêter", synth: "Voix de synthèse (une femme, un homme)",
     nhsk: "Mots appris (leçons terminées)"});
   Object.assign(UI.en, {plan: "The 100 lessons", planned: "to come", dialogue: "Dialogue", words: "New words", practice: "Practice",
     translate: "Translate", choose: "Pick the right word", name: "name", outside: "not in NHSK", auto: "NHSK list (English)",
     wave: "Second wave", waveDo: "With this lesson, also redo lesson {n} the other way round: read the translation, say the Chinese.",
     waveIntro: "Each line shows the translation. Say it in Chinese out loud, then tap “Show Chinese” to check.",
     showZh: "Show Chinese", showAll: "Show all", homeKicker: "Start", written: "Dialogues written for the course",
-    about: "Mandarin from zero, the Assimil way: 100 lessons following Marc through a year in Beijing, up to NHSK 4 (2,000 words).",
+    about: "Mandarin from zero, the Assimil way: 100 lessons following Marc through a year in Beijing, and back to Paris: 2,000 words, most of NHSK 1–3 and over half of NHSK 4.",
+    listen: "Listen", listenAll: "Listen to the dialogue", stop: "Stop", synth: "Synthetic voices (a woman, a man)",
     nhsk: "Words learned (lessons done)"});
   CFG.rumen.zhRun = rumenRun;
 
@@ -55,9 +57,9 @@
     const notesBy = {}, who = [...new Set(L.lines.map(l => l.who))], lg = lang();
     (L.notes || []).forEach((n, i) => (notesBy[n.line] ||= []).push(i));
     const trHTML = (l, cv) => `<div class="tr ${cv ? "cvt" : ""}">${esc(tx(l))}${l["lit_" + lg] ? `<span class="lit">${esc(l["lit_" + lg])}</span>` : ""}</div>`;
-    return `<h2 id="dlg">${t_("dialogue")}</h2>
+    return `<h2 id="dlg">${t_("dialogue")}</h2>${wave ? "" : playAllHTML()}
       <div class="dlg">${L.lines.map((l, li) => `<div class="sent" id="line-${l.n}" ${wave ? "" : `data-cv="${li}"`}>
-        <div class="who">${l.who ? `<span class="av ${["", "b", "c"][who.indexOf(l.who) % 3]}">${esc([...Z(l, "who")][0])}</span>${esc(Z(l, "who"))}` : ""}<span class="n">${l.n}</span></div>
+        <div class="who">${l.who ? `<span class="av ${["", "b", "c"][who.indexOf(l.who) % 3]}">${esc([...Z(l, "who")][0])}</span>${esc(Z(l, "who"))}` : ""}${wave ? "" : sayHTML(l)}<span class="n">${l.n}</span></div>
         ${wave ? `${trHTML(l)}<button class="showzh" data-act="show" data-i="${li}">${t_("showZh")}</button><div class="txt" id="zh-${li}" hidden${zs(sentText(l.toks))}>${sentHTML(l.toks)}</div>`
           : `<div class="txt"${zs(sentText(l.toks))}>${sentHTML(l.toks)}</div>${trHTML(l, true)}`}
         ${wave ? "" : `<div class="under">${(notesBy[l.n] || []).map(k => `<button class="nlink" data-note="${k}" aria-label="${t_("note")} ${k + 1}">${k + 1}</button>`).join("")}</div>`}

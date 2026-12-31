@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "马克"
   h: "真厉害！您赢了吗？"
-  py: "Zhēn lìhai! Nín yíngle ma?"
+  py: "Zhēn lìhai! Nín yíng le ma?"
   fr: "Bravo ! Et vous gagnez ?"
   en: "Impressive! Do you win?"
 - n: 5
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "爷爷"
   h: "永远不能！它下棋下得好，可是不会生气，没意思。"
-  py: "Yǒngyuǎn bù néng! Tā xiàqí xià de hǎo, kěshì bú huì shēngqì, méiyìsi."
+  py: "Yǒngyuǎn bù néng! Tā xiàqí xià de hǎo, kěshì bú huì shēngqì, méi yìsi."
   fr: "Jamais ! Il joue bien, mais il ne se fâche pas, ce n'est pas drôle."
   en: "Never! It plays well, but it doesn't get angry. No fun."
 - n: 10
@@ -113,11 +113,13 @@ words:
 - {w: "科技", py: "kējì", fr: "technologie", en: "technology"}
 - {w: "发展", py: "fāzhǎn", fr: "développement", en: "development"}
 - {w: "机器人", py: "jīqìrén", fr: "robot", en: "robot"}
+- {w: "人工智能", py: "réngōng zhìnéng", fr: "intelligence artificielle", en: "artificial intelligence"}
 - {w: "变化", py: "biànhuà", fr: "changement", en: "change"}
 - {w: "改变", py: "gǎibiàn", fr: "changer", en: "to change"}
 - {w: "信", py: "xìn", fr: "lettre", en: "letter"}
 - {w: "视频", py: "shìpín", fr: "vidéo, appel vidéo", en: "video"}
-- {w: "互联网", py: "Hùliánwǎng", fr: "Internet", en: "the Internet"}
+- {w: "互联网", py: "hùliánwǎng", fr: "Internet", en: "the Internet"}
+- {w: "发明", py: "fāmíng", fr: "inventer ; invention", en: "to invent"}
 - {w: "孙女", py: "sūnnǚ", fr: "petite-fille", en: "granddaughter"}
 - {w: "下棋", py: "xiàqí", fr: "jouer aux échecs", en: "to play chess"}
 - {w: "象棋", py: "xiàngqí", fr: "échecs chinois", en: "Chinese chess"}
@@ -129,18 +131,26 @@ words:
 - {w: "封", py: "fēng", fr: "(classificateur des lettres)", en: "(measure word for letters)"}
 - {w: "厉害", py: "lìhai", fr: "fort, impressionnant", en: "impressive"}
 - {w: "停电", py: "tíngdiàn", fr: "panne de courant", en: "power cut"}
-- {w: "盘", py: "pán", fr: "partie ; plat", en: "game; dish"}
 - {w: "学会", py: "xuéhuì", fr: "apprendre (avec succès)", en: "to learn (successfully)"}
-- {w: "没意思", py: "méiyìsi", fr: "pas drôle, ennuyeux", en: "no fun"}
+- {w: "没意思", py: "méi yìsi", fr: "pas drôle, ennuyeux", en: "no fun"}
 - {w: "年龄", py: "niánlíng", fr: "âge", en: "age"}
 - {w: "比赛", py: "bǐsài", fr: "match, compétition", en: "match, competition"}
-- {w: "城市", py: "chéngshì", fr: "ville", en: "city"}
+- {w: "技术", py: "jìshù", fr: "technique", en: "technology"}
+- {w: "科学", py: "kēxué", fr: "science", en: "science"}
+- {w: "社会", py: "shèhuì", fr: "société", en: "society"}
+- {w: "童年", py: "tóngnián", fr: "enfance", en: "childhood"}
+- {w: "回忆", py: "huíyì", fr: "souvenir", en: "memory"}
+- {w: "世纪", py: "shìjì", fr: "siècle", en: "century"}
 exercise:
   translate:
-  - {h: "随着年龄的增加，他越来越喜欢安静。", py: "Suízhe niánlíng de zēng jiā, tā yuèláiyuè xǐhuan ānjìng.", fr: "Avec l'âge, il aime de plus en plus le calme.", en: "As he gets older, he likes quiet more and more."}
+  - {h: "随着年龄的增加，他越来越喜欢安静。", py: "Suízhe niánlíng de zēngjiā, tā yuèláiyuè xǐhuan ānjìng.", fr: "Avec l'âge, il aime de plus en plus le calme.", en: "As he gets older, he likes quiet more and more."}
   - {h: "在老师的帮助下，我通过了考试。", py: "Zài lǎoshī de bāngzhù xià, wǒ tōngguòle kǎoshì.", fr: "Avec l'aide du professeur, j'ai réussi l'examen.", en: "With the teacher's help I passed the exam."}
   - {h: "互联网改变了我们的生活。", py: "Hùliánwǎng gǎibiànle wǒmen de shēnghuó.", fr: "Internet a changé notre vie.", en: "The Internet has changed our lives."}
   - {h: "你输了，别不高兴。", py: "Nǐ shū le, bié bù gāoxìng.", fr: "Tu as perdu, ne sois pas fâché.", en: "You lost, don't be upset."}
+  - {h: "科学技术改变了社会。", py: "Kēxué jìshù gǎibiànle shèhuì.", fr: "La science et la technique ont changé la société.", en: "Science and technology have changed society."}
+  - {h: "爷爷常常回忆过去，讲他的童年。", py: "Yéye chángcháng huíyì guòqù, jiǎng tā de tóngnián.", fr: "Grand-père évoque souvent le passé et raconte son enfance.", en: "Grandpa often recalls the past and tells of his childhood."}
+  - {h: "手机是二十世纪发明的。", py: "Shǒujī shì èrshí shìjì fāmíng de.", fr: "Le téléphone portable a été inventé au vingtième siècle.", en: "The mobile phone was invented in the twentieth century."}
+  - {h: "人工智能会代替老师吗？", py: "Réngōng zhìnéng huì dàitì lǎoshī ma?", fr: "L'intelligence artificielle remplacera-t-elle les professeurs ?", en: "Will artificial intelligence replace teachers?"}
   choose:
   - {h: "＿＿城市的发展，车越来越多。", opts: ["通过", "按照", "随着"], a: "随着", py: "Suízhe chéngshì de fāzhǎn, chē yuèláiyuè duō.", fr: "Avec le développement de la ville, il y a de plus en plus de voitures.", en: "As the city develops, there are more and more cars."}
   - {h: "在大家的帮助＿＿，他找到了家。", opts: ["下", "里", "上"], a: "下", py: "Zài dàjiā de bāngzhù xià, tā zhǎodàole jiā.", fr: "Avec l'aide de tous, il a retrouvé sa maison.", en: "With everyone's help he found his way home."}

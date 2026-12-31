@@ -12,7 +12,7 @@ lines:
 - n: 1
   who: "李老师"
   h: "马克，作业写完了吗？"
-  py: "Mǎkè, zuòyè xiě wánle ma?"
+  py: "Mǎkè, zuòyè xiě wán le ma?"
   fr: "Marc, tu as fini tes devoirs ?"
   en: "Marc, have you finished your homework?"
 - n: 2
@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "李老师"
   h: "写得真干净！你看懂课文了吗？"
-  py: "Xiě de zhēn gānjìng! Nǐ kàn dǒng kèwénle ma?"
+  py: "Xiě de zhēn gānjìng! Nǐ kàn dǒng kèwén le ma?"
   fr: "Que c'est propre ! Tu as compris le texte ?"
   en: "How neat! Did you understand the text?"
 - n: 4
@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "李老师"
   h: "真奇怪。第三个句子是：“我是马克的邻居张伟”。"
-  py: "Zhēn qíguài. Dì sān ge jùzi shì: “wǒ shì Mǎkè de línjū Zhāng Wěi”."
+  py: "Zhēn qíguài. Dìsān ge jùzi shì: “wǒ shì Mǎkè de línjū Zhāng Wěi”."
   fr: "C'est curieux. La troisième phrase dit : « Je suis Zhang Wei, le voisin de Marc. »"
   en: "How strange. The third sentence says: \"I am Zhang Wei, Marc's neighbour.\""
 - n: 8
@@ -60,7 +60,7 @@ lines:
 - n: 9
   who: "李老师"
   h: "第四个句子：“李老师，马克睡着了，我帮他写完”。"
-  py: "Dì sì ge jùzi: “Lǐ lǎoshī, Mǎkè shuìzháo le, wǒ bāng tā xiě wán”."
+  py: "Dìsì ge jùzi: “Lǐ lǎoshī, Mǎkè shuìzháo le, wǒ bāng tā xiě wán”."
   fr: "La quatrième : « Madame Li, Marc s'est endormi, je finis pour lui. »"
   en: "The fourth: \"Ms Li, Marc has fallen asleep, I'm finishing it for him.\""
 - n: 10
@@ -120,19 +120,31 @@ words:
 - {w: "干净", py: "gānjìng", fr: "propre, net", en: "clean, neat"}
 - {w: "找到", py: "zhǎodào", fr: "trouver", en: "to find"}
 - {w: "句子", py: "jùzi", fr: "phrase", en: "sentence"}
+- {w: "一定", py: "yídìng", fr: "sûrement", en: "certainly"}
+- {w: "帮忙", py: "bāngmáng", fr: "donner un coup de main", en: "to lend a hand"}
 - {w: "明白", py: "míngbai", fr: "comprendre (clairement)", en: "to see, to understand"}
+- {w: "像", py: "xiàng", fr: "ressembler à", en: "to look like"}
 - {w: "重新", py: "chóngxīn", fr: "à nouveau, depuis le début", en: "over again"}
 - {w: "遍", py: "biàn", fr: "fois (du début à la fin)", en: "time (from start to finish)"}
 - {w: "课文", py: "kèwén", fr: "texte de la leçon", en: "lesson text"}
 - {w: "睡着", py: "shuìzháo", fr: "s'endormir", en: "to fall asleep"}
+- {w: "本子", py: "běnzi", fr: "cahier", en: "notebook"}
+- {w: "题", py: "tí", fr: "question, exercice", en: "question"}
+- {w: "认真", py: "rènzhēn", fr: "sérieux", en: "serious, careful"}
+- {w: "学期", py: "xuéqī", fr: "semestre", en: "term"}
+- {w: "数学", py: "shùxué", fr: "mathématiques", en: "maths"}
+- {w: "把", py: "bǎ", fr: "(place l'objet avant le verbe)", en: "(puts the object before the verb)"}
 exercise:
   translate:
   - {h: "我找到手机了！", py: "Wǒ zhǎodào shǒujī le!", fr: "J'ai trouvé mon téléphone !", en: "I've found my phone!"}
-  - {h: "这本书你看完了吗？", py: "Zhè běn shū nǐ kàn wánle ma?", fr: "Tu as fini ce livre ?", en: "Have you finished this book?"}
+  - {h: "这本书你看完了吗？", py: "Zhè běn shū nǐ kàn wán le ma?", fr: "Tu as fini ce livre ?", en: "Have you finished this book?"}
   - {h: "对不起，我没听懂。", py: "Duìbuqǐ, wǒ méi tīng dǒng.", fr: "Pardon, je n'ai pas compris.", en: "Sorry, I didn't understand."}
   - {h: "请你再说一遍。", py: "Qǐng nǐ zài shuō yí biàn.", fr: "Répète, s'il te plaît.", en: "Please say it again."}
+  - {h: "她很像她妈妈，学习很认真。", py: "Tā hěn xiàng tā māma, xuéxí hěn rènzhēn.", fr: "Elle ressemble à sa mère, elle étudie sérieusement.", en: "She's like her mother and studies hard."}
+  - {h: "这个学期的数学题真难，你能帮忙吗？", py: "Zhège xuéqī de shùxué tí zhēn nán, nǐ néng bāngmáng ma?", fr: "Les exercices de maths de ce semestre sont durs, tu peux m'aider ?", en: "This term's maths questions are hard, can you help?"}
+  - {h: "把你的本子给我，我一定看。", py: "Bǎ nǐ de běnzi gěi wǒ, wǒ yídìng kàn.", fr: "Donne-moi ton cahier, je le regarderai sans faute.", en: "Give me your notebook, I'll definitely look at it."}
   choose:
   - {h: "作业我还没写＿＿。", opts: ["完", "会", "见"], a: "完", py: "Zuòyè wǒ háiméi xiě wán.", fr: "Je n'ai pas encore fini mes devoirs.", en: "I haven't finished my homework yet."}
-  - {h: "你看＿＿小雨了吗？她在哪儿？", opts: ["见", "完", "懂"], a: "见", py: "Nǐ kànjiàn Xiǎoyǔle ma? Tā zài nǎr?", fr: "Tu as vu Xiaoyu ? Où est-elle ?", en: "Have you seen Xiaoyu? Where is she?"}
+  - {h: "你看＿＿小雨了吗？她在哪儿？", opts: ["见", "完", "懂"], a: "见", py: "Nǐ kànjiàn Xiǎoyǔ le ma? Tā zài nǎr?", fr: "Tu as vu Xiaoyu ? Où est-elle ?", en: "Have you seen Xiaoyu? Where is she?"}
   - {h: "这个电影我看了两＿＿。", opts: ["本", "句", "遍"], a: "遍", py: "Zhège diànyǐng wǒ kànle liǎng biàn.", fr: "J'ai vu ce film deux fois.", en: "I've watched this film twice."}
   - {h: "我＿＿听见你说什么。", opts: ["不", "别", "没"], a: "没", py: "Wǒ méi tīngjiàn nǐ shuō shénme.", fr: "Je n'ai pas entendu ce que tu disais.", en: "I didn't hear what you said."}

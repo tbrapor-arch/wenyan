@@ -122,6 +122,7 @@ words:
 - {w: "零下", py: "língxià", fr: "en dessous de zéro", en: "below zero"}
 - {w: "下雪", py: "xiàxuě", fr: "neiger", en: "to snow"}
 - {w: "可能", py: "kěnéng", fr: "peut-être, sans doute", en: "maybe"}
+- {w: "出门", py: "chūmén", fr: "sortir de chez soi", en: "to go out"}
 - {w: "件", py: "jiàn", fr: "(classificateur des vêtements)", en: "(measure word for clothes)"}
 - {w: "大衣", py: "dàyī", fr: "manteau", en: "coat"}
 - {w: "帽子", py: "màozi", fr: "bonnet, chapeau", en: "hat"}
@@ -133,6 +134,11 @@ words:
 - {w: "怕", py: "pà", fr: "craindre", en: "to be afraid of"}
 - {w: "冬天", py: "dōngtiān", fr: "hiver", en: "winter"}
 - {w: "回来", py: "huílai", fr: "revenir", en: "to come back"}
+- {w: "晴", py: "qíng", fr: "dégagé (ciel)", en: "clear, sunny"}
+- {w: "阴", py: "yīn", fr: "couvert", en: "overcast"}
+- {w: "有时候", py: "yǒushíhou", fr: "parfois", en: "sometimes"}
+- {w: "雨衣", py: "yǔyī", fr: "imperméable", en: "raincoat"}
+- {w: "蓝", py: "lán", fr: "bleu", en: "blue"}
 exercise:
   translate:
   - {h: "明天天气怎么样？", py: "Míngtiān tiānqì zěnmeyàng?", fr: "Quel temps fera-t-il demain ?", en: "What will the weather be like tomorrow?"}
@@ -140,6 +146,9 @@ exercise:
   - {h: "你多吃一点儿吧！", py: "Nǐ duō chī yìdiǎnr ba!", fr: "Mange donc un peu plus !", en: "Do eat a bit more!"}
   - {h: "外面雨很大，你别去了。", py: "Wàimiàn yǔ hěn dà, nǐ bié qù le.", fr: "Il pleut fort, n'y va pas.", en: "It's raining hard, don't go."}
   - {h: "我喜欢雪，可是我怕冷。", py: "Wǒ xǐhuan xuě, kěshì wǒ pà lěng.", fr: "J'aime la neige, mais je suis frileux.", en: "I like snow, but I feel the cold."}
+  - {h: "北京的天有时候晴，有时候阴。", py: "Běijīng de tiān yǒushíhou qíng, yǒushíhou yīn.", fr: "Le ciel de Pékin est tantôt clair, tantôt couvert.", en: "Beijing's sky is sometimes clear, sometimes overcast."}
+  - {h: "下雨了，出门要穿雨衣。", py: "Xiàyǔ le, chūmén yào chuān yǔyī.", fr: "Il pleut, mets un imperméable pour sortir.", en: "It's raining, wear a raincoat when you go out."}
+  - {h: "冬天的天很蓝。", py: "Dōngtiān de tiān hěn lán.", fr: "En hiver, le ciel est très bleu.", en: "The sky's very blue in winter."}
   choose:
   - {h: "今天＿＿冷。", opts: ["多", "一点儿", "有点儿"], a: "有点儿", py: "Jīntiān yǒudiǎnr lěng.", fr: "Il fait un peu froid aujourd'hui.", en: "It's a bit cold today."}
   - {h: "你觉得这件衣服＿＿？", opts: ["怎么", "什么", "怎么样"], a: "怎么样", py: "Nǐ juéde zhè jiàn yīfu zěnmeyàng?", fr: "Comment tu trouves ce vêtement ?", en: "What do you think of this?"}

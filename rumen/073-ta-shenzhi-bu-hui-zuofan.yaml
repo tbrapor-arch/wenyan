@@ -116,6 +116,7 @@ words:
 - {w: "受伤", py: "shòushāng", fr: "se blesser", en: "to be injured"}
 - {w: "锅", py: "guō", fr: "casserole, wok", en: "wok, pan"}
 - {w: "油", py: "yóu", fr: "huile", en: "oil"}
+- {w: "火", py: "huǒ", fr: "feu", en: "fire"}
 - {w: "葱", py: "cōng", fr: "ciboule", en: "spring onion"}
 - {w: "炒", py: "chǎo", fr: "sauter (au wok)", en: "to stir-fry"}
 - {w: "煮", py: "zhǔ", fr: "faire bouillir", en: "to boil"}
@@ -127,17 +128,26 @@ words:
 - {w: "外卖", py: "wàimài", fr: "plat à emporter", en: "takeaway"}
 - {w: "惊喜", py: "jīngxǐ", fr: "(bonne) surprise", en: "surprise"}
 - {w: "失败", py: "shībài", fr: "échouer", en: "to fail"}
+- {w: "步", py: "bù", fr: "pas, étape", en: "step"}
 - {w: "粗", py: "cū", fr: "grossier, épais", en: "thick"}
 - {w: "细", py: "xì", fr: "fin", en: "thin"}
 - {w: "关火", py: "guānhuǒ", fr: "éteindre le feu", en: "to turn off the heat"}
 - {w: "味儿", py: "wèir", fr: "odeur, goût", en: "smell, taste"}
 - {w: "开火", py: "kāihuǒ", fr: "allumer le feu", en: "to turn on the heat"}
+- {w: "熟", py: "shú", fr: "cuit", en: "cooked"}
+- {w: "做法", py: "zuòfǎ", fr: "façon de faire", en: "method"}
+- {w: "快餐", py: "kuàicān", fr: "restauration rapide", en: "fast food"}
+- {w: "午餐", py: "wǔcān", fr: "déjeuner", en: "lunch"}
+- {w: "晚餐", py: "wǎncān", fr: "dîner", en: "dinner"}
 exercise:
   translate:
   - {h: "他很忙，甚至没有时间睡觉。", py: "Tā hěn máng, shènzhì méiyǒu shíjiān shuìjiào.", fr: "Il est très occupé, il n'a même pas le temps de dormir.", en: "He's so busy he doesn't even have time to sleep."}
   - {h: "汤里再放一勺酱油。", py: "Tāng lǐ zài fàng yì sháo jiàngyóu.", fr: "Rajoute une cuillère de sauce de soja dans la soupe.", en: "Add another spoonful of soy sauce to the soup."}
   - {h: "等你来了，我们再吃。", py: "Děng nǐ lái le, wǒmen zài chī.", fr: "On mangera quand tu seras là.", en: "We'll eat when you get here."}
   - {h: "小心，刀很快！", py: "Xiǎoxīn, dāo hěn kuài!", fr: "Attention, le couteau coupe bien !", en: "Careful, the knife's sharp!"}
+  - {h: "火太大了，肉还没熟就糊了。", py: "Huǒ tài dà le, ròu háiméi shú jiù hú le.", fr: "Le feu était trop fort, la viande a brûlé avant d'être cuite.", en: "The heat was too high; the meat burnt before it was cooked."}
+  - {h: "这个菜的做法很简单，只有三步。", py: "Zhège cài de zuòfǎ hěn jiǎndān, zhǐyǒu sān bù.", fr: "La recette est simple : trois étapes.", en: "This dish is simple to make, just three steps."}
+  - {h: "午餐吃快餐，晚餐自己做。", py: "Wǔcān chī kuàicān, wǎncān zìjǐ zuò.", fr: "Fast-food à midi, dîner fait maison.", en: "Fast food for lunch, home cooking for dinner."}
   choose:
   - {h: "老师都不认识这个字，＿＿我呢！", opts: ["甚至", "何况", "除了"], a: "何况", py: "Lǎoshī dōu bú rènshi zhège zì, hékuàng wǒ ne!", fr: "Même le professeur ne connaît pas ce caractère, alors moi !", en: "Even the teacher doesn't know this character, let alone me!"}
   - {h: "鸡蛋要＿＿十分钟。", opts: ["切", "煮", "抽"], a: "煮", py: "Jīdàn yào zhǔ shí fēnzhōng.", fr: "Il faut faire cuire l'œuf dix minutes.", en: "Boil the egg for ten minutes."}

@@ -12,13 +12,13 @@ lines:
 - n: 1
   who: "林月"
   h: "卡车十点到！你们把东西都装好了吗？"
-  py: "Kǎchē shí diǎn dào! Nǐmen bǎ dōngxi dōu zhuāng hǎole ma?"
+  py: "Kǎchē shí diǎn dào! Nǐmen bǎ dōngxi dōu zhuāng hǎo le ma?"
   fr: "Le camion arrive à dix heures ! Vous avez tout emballé ?"
   en: "The lorry's coming at ten! Have you packed everything?"
 - n: 2
   who: "马克"
   h: "差不多了。我把书放进箱子里了，把垃圾扔出去了。"
-  py: "Chàbùduō le. Wǒ bǎ shū fàng jìn xiāngzi lǐ le, bǎ lājī rēng chūqù le."
+  py: "Chàbuduō le. Wǒ bǎ shū fàng jìn xiāngzi lǐ le, bǎ lājī rēng chūqù le."
   fr: "Presque. J'ai mis les livres dans les cartons et jeté les ordures."
   en: "Nearly. I've put the books in boxes and thrown the rubbish out."
 - n: 3
@@ -66,7 +66,7 @@ lines:
 - n: 10
   who: "马克"
   h: "糟糕！我把它也装进去了吗？"
-  py: "Zāogāo! Wǒ bǎ tā yě zhuāng jìnqùle ma?"
+  py: "Zāogāo! Wǒ bǎ tā yě zhuāng jìnqù le ma?"
   fr: "Catastrophe ! Je l'aurais emballé avec ?"
   en: "Oh no! Did I pack him too?"
 - n: 11
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "马克"
   h: "二十个箱子，刚装好……"
-  py: "Èr shí ge xiāngzi, gāng zhuāng hǎo…"
+  py: "Èrshí ge xiāngzi, gāng zhuāng hǎo…"
   fr: "Vingt cartons, tout juste fermés…"
   en: "Twenty boxes, only just packed…"
 - n: 13
@@ -110,30 +110,40 @@ notes:
   en: "第一个搬家**的** \"the first to move\": 的 with no noun after it (L6 n.4)."
 words:
 - {w: "搬家", py: "bānjiā", fr: "déménager", en: "to move house"}
+- {w: "房东", py: "fángdōng", fr: "propriétaire", en: "landlord"}
 - {w: "房租", py: "fángzū", fr: "loyer", en: "rent"}
 - {w: "客厅", py: "kètīng", fr: "salon", en: "living room"}
+- {w: "家具", py: "jiājù", fr: "meubles", en: "furniture"}
 - {w: "卡车", py: "kǎchē", fr: "camion", en: "lorry"}
 - {w: "装", py: "zhuāng", fr: "charger, mettre dans", en: "to pack, to load"}
 - {w: "扔", py: "rēng", fr: "jeter", en: "to throw away"}
 - {w: "垃圾", py: "lājī", fr: "déchets", en: "rubbish"}
+- {w: "擦", py: "cā", fr: "essuyer", en: "to wipe"}
 - {w: "破", py: "pò", fr: "cassé, abîmé", en: "broken, torn"}
+- {w: "收拾", py: "shōushi", fr: "ranger", en: "to tidy up"}
 - {w: "盘子", py: "pánzi", fr: "assiette", en: "plate"}
 - {w: "小区", py: "xiǎoqū", fr: "résidence", en: "housing estate"}
 - {w: "乱", py: "luàn", fr: "en désordre", en: "messy"}
-- {w: "差点儿", py: "chàdiǎn'ér", fr: "faillir", en: "nearly"}
-- {w: "差不多", py: "chàbùduō", fr: "à peu près, presque", en: "almost"}
+- {w: "差点儿", py: "chàdiǎnr", fr: "faillir", en: "nearly"}
+- {w: "差不多", py: "chàbuduō", fr: "à peu près, presque", en: "almost"}
 - {w: "地", py: "de", fr: "(adverbe : -ment)", en: "(adverb: -ly)"}
-- {w: "刚才", py: "gāngcái", fr: "tout à l'heure", en: "just now"}
-- {w: "放心", py: "fàngxīn", fr: "ne pas s'inquiéter", en: "to rest assured"}
 - {w: "打破", py: "dǎpò", fr: "casser", en: "to break"}
+- {w: "房子", py: "fángzi", fr: "maison, logement", en: "house, flat"}
+- {w: "进", py: "jìn", fr: "entrer", en: "to enter"}
+- {w: "楼", py: "lóu", fr: "étage, immeuble", en: "floor, building"}
+- {w: "厕所", py: "cèsuǒ", fr: "toilettes", en: "toilet"}
+- {w: "台", py: "tái", fr: "(classificateur des machines)", en: "(measure word for machines)"}
 exercise:
   translate:
   - {h: "请把垃圾带走。", py: "Qǐng bǎ lājī dài zǒu.", fr: "Emportez vos déchets, s'il vous plaît.", en: "Please take your rubbish with you."}
   - {h: "他慢慢地把门打开了。", py: "Tā màn màn de bǎ mén dǎkāi le.", fr: "Il a ouvert lentement la porte.", en: "He slowly opened the door."}
   - {h: "这个小区很安静，房租也不贵。", py: "Zhège xiǎoqū hěn ānjìng, fángzū yě bú guì.", fr: "Cette résidence est calme, et le loyer n'est pas cher.", en: "This estate's quiet and the rent isn't high."}
-  - {h: "我差点儿忘了你的生日！", py: "Wǒ chàdiǎn'ér wàngle nǐ de shēngrì!", fr: "J'ai failli oublier ton anniversaire !", en: "I nearly forgot your birthday!"}
+  - {h: "我差点儿忘了你的生日！", py: "Wǒ chàdiǎnr wàngle nǐ de shēngrì!", fr: "J'ai failli oublier ton anniversaire !", en: "I nearly forgot your birthday!"}
+  - {h: "收拾房间，擦窗户，洗厕所……真累！", py: "Shōushi fángjiān, cā chuānghu, xǐ cèsuǒ… zhēn lèi!", fr: "Ranger, laver les vitres, nettoyer les toilettes… c'est épuisant !", en: "Tidying up, wiping the windows, cleaning the toilet… exhausting!"}
+  - {h: "房东把房子和家具都留给我们了。", py: "Fángdōng bǎ fángzi hé jiājù dōu liú gěi wǒmen le.", fr: "Le propriétaire nous a laissé la maison et tous les meubles.", en: "The landlord left us the house and all the furniture."}
+  - {h: "厨房里有一台新冰箱。", py: "Chúfáng lǐ yǒu yì tái xīn bīngxiāng.", fr: "Il y a un réfrigérateur neuf dans la cuisine.", en: "There's a new fridge in the kitchen."}
   choose:
   - {h: "把桌子搬＿＿客厅去吧。", opts: ["到", "完", "着"], a: "到", py: "Bǎ zhuōzi bān dào kètīng qù ba.", fr: "Porte la table dans le salon.", en: "Move the table to the living room."}
   - {h: "她高兴＿＿笑了。", opts: ["得", "地", "的"], a: "地", py: "Tā gāoxìng de xiào le.", fr: "Elle a ri joyeusement.", en: "She laughed happily."}
   - {h: "我＿＿搬家，东西很乱。", opts: ["才能", "刚才了", "刚"], a: "刚", py: "Wǒ gāng bānjiā, dōngxi hěn luàn.", fr: "Je viens de déménager, tout est en désordre.", en: "I've just moved, everything's a mess."}
-  - {h: "把破的盘子＿＿了吧。", opts: ["擦", "装", "扔"], a: "扔", py: "Bǎ pò de pánzi rēngle ba.", fr: "Jette l'assiette cassée.", en: "Throw away the broken plate."}
+  - {h: "把破的盘子＿＿了吧。", opts: ["擦", "装", "扔"], a: "扔", py: "Bǎ pò de pánzi rēng le ba.", fr: "Jette l'assiette cassée.", en: "Throw away the broken plate."}

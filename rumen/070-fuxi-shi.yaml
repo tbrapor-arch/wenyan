@@ -52,37 +52,37 @@ lines:
 - n: 6
   who: "马克"
   h: "没有。她无论如何都要去，坐在椅子上教奶奶们唱法国歌！"
-  py: "Méiyǒu. Tā wúlùnrúhé dōu yào qù, zuò zài yǐzi shàng jiāo nǎinai men chàng Fǎguó gē!"
+  py: "Méiyǒu. Tā wúlùn rúhé dōu yào qù, zuò zài yǐzi shàng jiāo nǎinaimen chàng Fǎguó gē!"
   fr: "Non. Elle a tenu à y aller quand même : assise sur une chaise, elle a appris des chansons françaises aux mamies !"
   en: "No. She insisted on going anyway, and sat on a chair teaching the grannies French songs!"
 - n: 7
   who: "赵经理"
   h: "看来效果不错。其他客人呢？"
-  py: "Kànlai xiào guǒ búcuò. Qí tā kèrén ne?"
+  py: "Kànlai xiàoguǒ búcuò. Qítā kèrén ne?"
   fr: "On dirait que ça a marché. Et les autres clients ?"
   en: "It seems to have worked. And the other customers?"
 - n: 8
   who: "马克"
   h: "通过讲价，他们会用汉语说一百了。有一个人买了三十双筷子！"
-  py: "Tōngguò jiǎngjià, tā men huì yòng Hànyǔ shuō yì bǎi le. Yǒu yígèrén mǎile sān shí shuāng kuàizi!"
+  py: "Tōngguò jiǎngjià, tāmen huì yòng Hànyǔ shuō yì bǎi le. Yǒu yí ge rén mǎile sānshí shuāng kuàizi!"
   fr: "En marchandant, ils ont appris à compter jusqu'à cent. L'un d'eux a acheté trente paires de baguettes !"
   en: "By bargaining they learned to count to a hundred. One of them bought thirty pairs of chopsticks!"
 - n: 9
   who: "赵经理"
   h: "好！这条路线，明年我们非增加不可！"
-  py: "Hǎo! Zhè tiáo lùxiàn, míngnián wǒmen fēi zēng jiā bùkě!"
+  py: "Hǎo! Zhè tiáo lùxiàn, míngnián wǒmen fēi zēngjiā bùkě!"
   fr: "Très bien ! Cet itinéraire, il faut absolument en proposer davantage l'an prochain !"
   en: "Good! Next year we absolutely must run more of these!"
 - n: 10
   who: "马克"
   h: "太好了！经理，我妈妈问，她可以当导游吗？"
-  py: "Tài hǎo le! Jīnglǐ, wǒ māma wèn, tā kěyǐ dāng dǎo yóu ma?"
+  py: "Tài hǎo le! Jīnglǐ, wǒ māma wèn, tā kěyǐ dāng dǎoyóu ma?"
   fr: "Super ! Madame, ma mère demande si elle peut être guide ?"
   en: "Great! My mum's asking: can she be a guide?"
 exercise:
   translate:
   - {h: "关于工资，我们明天再讨论。", py: "Guānyú gōngzī, wǒmen míngtiān zài tǎolùn.", fr: "Au sujet du salaire, on en reparle demain.", en: "As for the salary, we'll discuss it tomorrow."}
-  - {h: "幸亏有你的帮助，不然我完成不了。", py: "Xìngkuī yǒu nǐ de bāngzhù, bùrán wǒ wánchéng bù le.", fr: "Heureusement que tu m'as aidé, sinon je n'aurais pas fini.", en: "Good thing you helped, or I couldn't have finished."}
+  - {h: "幸亏有你的帮助，不然我完成不了。", py: "Xìngkuī yǒu nǐ de bāngzhù, bùrán wǒ wánchéng bu liǎo.", fr: "Heureusement que tu m'as aidé, sinon je n'aurais pas fini.", en: "Good thing you helped, or I couldn't have finished."}
   - {h: "无论去哪儿，他都带着词典。", py: "Wúlùn qù nǎr, tā dōu dàizhe cídiǎn.", fr: "Où qu'il aille, il emporte son dictionnaire.", en: "Wherever he goes, he takes a dictionary."}
   - {h: "我认为你应该仔细检查合同。", py: "Wǒ rènwéi nǐ yīnggāi zǐxì jiǎnchá hétong.", fr: "J'estime que tu devrais bien vérifier le contrat.", en: "I think you should check the contract carefully."}
   - {h: "万一航班取消了，怎么办？", py: "Wànyī hángbān qǔxiāo le, zěnme bàn?", fr: "Et si le vol était annulé ?", en: "What if the flight's cancelled?"}

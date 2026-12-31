@@ -135,17 +135,24 @@ words:
 - {w: "奶茶", py: "nǎichá", fr: "thé au lait", en: "milk tea"}
 - {w: "鸡蛋", py: "jīdàn", fr: "œuf", en: "egg"}
 - {w: "从", py: "cóng", fr: "de, depuis", en: "from"}
-- {w: "把", py: "bǎ", fr: "(place l'objet avant le verbe)", en: "(puts the object before the verb)"}
 - {w: "关上", py: "guānshàng", fr: "fermer", en: "to close"}
 - {w: "出去", py: "chūqù", fr: "sortir", en: "to go out"}
 - {w: "冰箱", py: "bīngxiāng", fr: "réfrigérateur", en: "fridge"}
 - {w: "楼上", py: "lóushàng", fr: "en haut", en: "upstairs"}
+- {w: "做客", py: "zuòkè", fr: "être invité", en: "to be a guest"}
+- {w: "遇见", py: "yùjiàn", fr: "rencontrer par hasard", en: "to run into"}
+- {w: "照顾", py: "zhàogu", fr: "s'occuper de", en: "to take care of"}
+- {w: "杂志", py: "zázhì", fr: "magazine", en: "magazine"}
+- {w: "报纸", py: "bàozhǐ", fr: "journal", en: "newspaper"}
 exercise:
   translate:
   - {h: "他从法国带来了很多巧克力。", py: "Tā cóng Fǎguó dài láile hěn duō qiǎokèlì.", fr: "Il a rapporté beaucoup de chocolat de France.", en: "He brought lots of chocolate from France."}
   - {h: "请把门关上，别让猫出去。", py: "Qǐng bǎ mén guānshàng, bié ràng māo chūqù.", fr: "Ferme la porte, ne laisse pas sortir le chat.", en: "Close the door, don't let the cat out."}
   - {h: "你要喝奶茶还是热水？", py: "Nǐ yào hē nǎichá háishi rèshuǐ?", fr: "Tu veux du thé au lait ou de l'eau chaude ?", en: "Do you want milk tea or hot water?"}
   - {h: "冰箱里有鸡蛋，你拿过来吧。", py: "Bīngxiāng lǐ yǒu jīdàn, nǐ ná guòlái ba.", fr: "Il y a des œufs au réfrigérateur, apporte-les.", en: "There are eggs in the fridge, bring them over."}
+  - {h: "我在楼下遇见了邻居。", py: "Wǒ zài lóuxià yùjiànle línjū.", fr: "J'ai croisé le voisin en bas.", en: "I ran into the neighbour downstairs."}
+  - {h: "我们去朋友家做客，他很会照顾客人。", py: "Wǒmen qù péngyou jiā zuòkè, tā hěn huì zhàogu kèrén.", fr: "Nous étions invités chez un ami, il sait s'occuper de ses hôtes.", en: "We were guests at a friend's; he looks after people well."}
+  - {h: "桌子上有报纸和杂志。", py: "Zhuōzi shàng yǒu bàozhǐ hé zázhì.", fr: "Il y a des journaux et des magazines sur la table.", en: "There are newspapers and magazines on the table."}
   choose:
   - {h: "我在楼上，你快上＿＿吧！", opts: ["去", "来", "过"], a: "来", py: "Wǒ zài lóushàng, nǐ kuài shàng lái ba!", fr: "Je suis en haut, monte vite !", en: "I'm upstairs, come up, quick!"}
   - {h: "外面下雨了，我们进＿＿吧。", opts: ["去", "出", "过"], a: "去", py: "Wàimiàn xiàyǔ le, wǒmen jìnqù ba.", fr: "Il pleut, entrons.", en: "It's raining, let's go in."}

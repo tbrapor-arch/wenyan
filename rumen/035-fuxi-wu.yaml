@@ -36,7 +36,7 @@ lines:
 - n: 3
   who: "林月"
   h: "哈哈！他在你家住多长时间？"
-  py: "Hāhā! Tā zài nǐ jiā zhù duōzhǎngshíjiān?"
+  py: "Hāhā! Tā zài nǐ jiā zhù duō cháng shíjiān?"
   fr: "Ha ha ! Il reste combien de temps chez vous ?"
   en: "Ha ha! How long is he staying with you?"
 - n: 4

@@ -115,17 +115,29 @@ words:
 - {w: "紧张", py: "jǐnzhāng", fr: "stressé, nerveux", en: "nervous"}
 - {w: "词", py: "cí", fr: "paroles, mot", en: "lyrics, word"}
 - {w: "比较", py: "bǐjiào", fr: "plutôt", en: "rather"}
+- {w: "一样", py: "yíyàng", fr: "pareil", en: "the same"}
 - {w: "记得", py: "jìde", fr: "se souvenir", en: "to remember"}
-- {w: "清楚", py: "qīngchu", fr: "clair", en: "clear"}
+- {w: "开心", py: "kāixīn", fr: "joyeux", en: "happy"}
 - {w: "棒", py: "bàng", fr: "super, génial", en: "great"}
 - {w: "楼下", py: "lóuxià", fr: "en bas", en: "downstairs"}
 - {w: "非常", py: "fēicháng", fr: "extrêmement", en: "extremely"}
+- {w: "表演", py: "biǎoyǎn", fr: "spectacle ; se produire", en: "performance; to perform"}
+- {w: "节目", py: "jiémù", fr: "émission, numéro", en: "programme, act"}
+- {w: "晚会", py: "wǎnhuì", fr: "soirée", en: "evening party"}
+- {w: "难听", py: "nántīng", fr: "désagréable à entendre", en: "awful to hear"}
+- {w: "歌手", py: "gēshǒu", fr: "chanteur", en: "singer"}
+- {w: "一块儿", py: "yíkuàir", fr: "ensemble", en: "together"}
+- {w: "大家", py: "dàjiā", fr: "tout le monde", en: "everyone"}
 exercise:
   translate:
   - {h: "他开车开得太快了。", py: "Tā kāichē kāi de tài kuài le.", fr: "Il conduit trop vite.", en: "He drives too fast."}
   - {h: "这首歌是谁教你唱的？", py: "Zhè shǒu gē shì shéi jiāo nǐ chàng de?", fr: "Qui t'a appris cette chanson ?", en: "Who taught you this song?"}
   - {h: "昨天我睡得不好。", py: "Zuótiān wǒ shuì de bù hǎo.", fr: "J'ai mal dormi hier.", en: "I slept badly last night."}
   - {h: "她跳舞跳得非常好。", py: "Tā tiàowǔ tiào de fēicháng hǎo.", fr: "Elle danse extrêmement bien.", en: "She dances extremely well."}
+  - {h: "晚会的节目很有意思，大家都很开心。", py: "Wǎnhuì de jiémù hěn yǒu yìsi, dàjiā dōu hěn kāixīn.", fr: "Les numéros de la soirée étaient amusants, tout le monde s'est amusé.", en: "The acts at the party were fun and everyone had a good time."}
+  - {h: "你的手机跟我的一样。", py: "Nǐ de shǒujī gēn wǒ de yíyàng.", fr: "Ton téléphone est le même que le mien.", en: "Your phone's the same as mine."}
+  - {h: "这个歌手唱得很难听。", py: "Zhège gēshǒu chàng de hěn nántīng.", fr: "Ce chanteur chante affreusement.", en: "This singer sounds awful."}
+  - {h: "我们一块儿看表演吧。", py: "Wǒmen yíkuàir kàn biǎoyǎn ba.", fr: "Allons voir le spectacle ensemble.", en: "Let's watch the show together."}
   choose:
   - {h: "你说＿＿很清楚。", opts: ["得", "了", "的"], a: "得", py: "Nǐ shuō de hěn qīngchu.", fr: "Tu parles très clairement.", en: "You speak very clearly."}
   - {h: "我唱得＿＿。", opts: ["不好", "没好", "别好"], a: "不好", py: "Wǒ chàng de bù hǎo.", fr: "Je chante mal.", en: "I sing badly."}

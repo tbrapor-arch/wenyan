@@ -18,6 +18,7 @@
   }
   function route(){
     sheetRedraw = false; closeSheet();    // this draws the page anyway
+    stopAudio();
     const r = parseHash();
     H.dataset.theme = S.night ? "dark" : "light"; H.dataset.py = S.pinyin; H.classList.toggle("cover", S.cover);
     delete app.dataset.layout;

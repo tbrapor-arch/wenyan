@@ -24,7 +24,7 @@ lines:
 - n: 3
   who: "小雨"
   h: "对，除夕大家都一边吃年夜饭，一边看春晚。"
-  py: "Duì, Chúxī dàjiā dōu yìbiān chī niányèfàn, yìbiān kàn chūnwǎn."
+  py: "Duì, chúxī dàjiā dōu yìbiān chī niányèfàn, yìbiān kàn chūnwǎn."
   fr: "Oui, pour le réveillon, tout le monde dîne en regardant le gala."
   en: "Yes, on New Year's Eve everyone has dinner while watching the gala."
 - n: 4
@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "小雨妈妈"
   h: "不能吃完！一定要剩一点儿！"
-  py: "Bù néng chī wán! Yí dìng yào shèng yìdiǎnr!"
+  py: "Bù néng chī wán! Yídìng yào shèng yìdiǎnr!"
   fr: "Surtout pas ! Il faut en laisser un peu !"
   en: "No! You must leave a little!"
 - n: 6
@@ -119,25 +119,33 @@ words:
 - {w: "春晚", py: "chūnwǎn", fr: "gala télévisé du Nouvel An", en: "New Year TV gala"}
 - {w: "硬币", py: "yìngbì", fr: "pièce de monnaie", en: "coin"}
 - {w: "运气", py: "yùnqi", fr: "chance", en: "luck"}
-- {w: "恭喜发财", py: "gōngxǐfācái", fr: "bonne année et prospérité", en: "wishing you prosperity"}
+- {w: "鞭炮", py: "biānpào", fr: "pétards", en: "firecrackers"}
+- {w: "恭喜发财", py: "gōngxǐ fācái", fr: "bonne année et prospérité", en: "wishing you prosperity"}
 - {w: "牙", py: "yá", fr: "dent", en: "tooth"}
 - {w: "硬", py: "yìng", fr: "dur", en: "hard"}
 - {w: "剩", py: "shèng", fr: "laisser, rester", en: "to be left over"}
 - {w: "笑话", py: "xiàohua", fr: "blague", en: "joke"}
 - {w: "吉利", py: "jílì", fr: "de bon augure", en: "lucky"}
+- {w: "习俗", py: "xísú", fr: "coutume", en: "custom"}
 - {w: "余", py: "yú", fr: "surplus", en: "surplus"}
 - {w: "哎呀", py: "āiyā", fr: "aïe !", en: "ouch!"}
 - {w: "年年", py: "niánnián", fr: "chaque année", en: "every year"}
 - {w: "做饭", py: "zuòfàn", fr: "cuisiner", en: "to cook"}
 - {w: "洗", py: "xǐ", fr: "laver", en: "to wash"}
+- {w: "夜", py: "yè", fr: "nuit", en: "night"}
+- {w: "兴奋", py: "xīngfèn", fr: "excité", en: "excited"}
+- {w: "民族", py: "mínzú", fr: "ethnie", en: "ethnic group"}
 exercise:
   translate:
   - {h: "别一边走路一边看手机！", py: "Bié yìbiān zǒulù yìbiān kàn shǒujī!", fr: "Ne marche pas en regardant ton téléphone !", en: "Don't walk while looking at your phone!"}
   - {h: "这个房间又大又便宜。", py: "Zhège fángjiān yòu dà yòu piányi.", fr: "Cette chambre est à la fois grande et bon marché.", en: "This room is both big and cheap."}
-  - {h: "恭喜发财，红包拿来！", py: "Gōngxǐfācái, hóng bāo ná lái!", fr: "Bonne année, prospérité, et par ici l'enveloppe rouge !", en: "Happy New Year, and hand over the red envelope!"}
+  - {h: "恭喜发财，红包拿来！", py: "Gōngxǐ fācái, hóngbāo ná lái!", fr: "Bonne année, prospérité, et par ici l'enveloppe rouge !", en: "Happy New Year, and hand over the red envelope!"}
   - {h: "爷爷喜欢一边喝酒一边讲笑话。", py: "Yéye xǐhuan yìbiān hē jiǔ yìbiān jiǎng xiàohua.", fr: "Grand-père aime raconter des blagues en buvant un verre.", en: "Grandpa likes telling jokes over a drink."}
+  - {h: "夜里十二点，到处都是鞭炮声。", py: "Yè lǐ shí'èr diǎn, dàochù dōu shì biānpào shēng.", fr: "À minuit, on entend des pétards partout.", en: "At midnight there's the sound of firecrackers everywhere."}
+  - {h: "每个民族都有自己的习俗。", py: "Měi ge mínzú dōu yǒu zìjǐ de xísú.", fr: "Chaque ethnie a ses coutumes.", en: "Every ethnic group has its own customs."}
+  - {h: "孩子们兴奋得睡不着。", py: "Háizimen xīngfèn de shuìbuzháo.", fr: "Les enfants sont trop excités pour dormir.", en: "The children are too excited to sleep."}
   choose:
   - {h: "她＿＿做饭一边听音乐。", opts: ["又", "一边", "先"], a: "一边", py: "Tā yìbiān zuòfàn yìbiān tīng yīnyuè.", fr: "Elle cuisine en écoutant de la musique.", en: "She listens to music while cooking."}
   - {h: "这个菜又酸＿＿甜。", opts: ["还", "再", "又"], a: "又", py: "Zhège cài yòu suān yòu tián.", fr: "Ce plat est à la fois aigre et sucré.", en: "This dish is both sour and sweet."}
   - {h: "先洗手，＿＿吃饭。", opts: ["又", "再", "还"], a: "再", py: "Xiān xǐ shǒu, zài chī fàn.", fr: "Lave-toi d'abord les mains, puis mange.", en: "Wash your hands first, then eat."}
-  - {h: "今天我＿＿不好，什么都没买到。", opts: ["运气", "习俗", "硬币"], a: "运气", py: "Jīntiān wǒ yùnqi bù hǎo, shénmedōu méi mǎi dào.", fr: "Je n'ai pas eu de chance aujourd'hui, je n'ai rien trouvé.", en: "I was unlucky today, I couldn't buy anything."}
+  - {h: "今天我＿＿不好，什么都没买到。", opts: ["运气", "习俗", "硬币"], a: "运气", py: "Jīntiān wǒ yùnqi bù hǎo, shénme dōu méi mǎi dào.", fr: "Je n'ai pas eu de chance aujourd'hui, je n'ai rien trouvé.", en: "I was unlucky today, I couldn't buy anything."}

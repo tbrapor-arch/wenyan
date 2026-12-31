@@ -14,7 +14,7 @@ lines:
 - n: 1
   who: "赵经理"
   h: "你迟到了四十分钟。第一天上班就迟到！"
-  py: "Nǐ chídàole sì shí fēnzhōng. Dìyī tiān shàngbān jiù chídào!"
+  py: "Nǐ chídàole sìshí fēnzhōng. Dìyī tiān shàngbān jiù chídào!"
   fr: "Vous avez quarante minutes de retard. Dès le premier jour !"
   en: "You're forty minutes late. On your very first day!"
 - n: 2
@@ -74,13 +74,13 @@ lines:
 - n: 11
   who: "赵经理"
   h: "你负责法国来的旅行团。明天早上七点去机场接他们。"
-  py: "Nǐ fùzé Fǎguó lái de lǚxíng tuán. Míngtiān zǎoshang qī diǎn qù jīchǎng jiē tā men."
+  py: "Nǐ fùzé Fǎguó lái de lǚxíng tuán. Míngtiān zǎoshang qī diǎn qù jīchǎng jiē tāmen."
   fr: "Vous vous occupez des groupes français. Demain, sept heures, à l'aéroport."
   en: "You're in charge of the French groups. Meet them at the airport at seven tomorrow."
 - n: 12
   who: "马克"
   h: "没问题！我一定不迟到！"
-  py: "Méi wèntí! Wǒ yí dìng bù chídào!"
+  py: "Méi wèntí! Wǒ yídìng bù chídào!"
   fr: "Pas de problème ! Je serai à l'heure, c'est promis !"
   en: "No problem! I won't be late!"
 - n: 13
@@ -119,24 +119,33 @@ words:
 - {w: "办公桌", py: "bàngōngzhuō", fr: "bureau (meuble)", en: "desk"}
 - {w: "电脑", py: "diànnǎo", fr: "ordinateur", en: "computer"}
 - {w: "密码", py: "mìmǎ", fr: "mot de passe", en: "password"}
+- {w: "打印机", py: "dǎyìnjī", fr: "imprimante", en: "printer"}
 - {w: "复印", py: "fùyìn", fr: "photocopier", en: "to photocopy"}
 - {w: "文件", py: "wénjiàn", fr: "document, dossier", en: "document"}
 - {w: "欢迎", py: "huānyíng", fr: "bienvenue", en: "welcome"}
 - {w: "团", py: "tuán", fr: "groupe (de touristes)", en: "tour group"}
 - {w: "负责", py: "fùzé", fr: "être responsable de", en: "to be in charge of"}
+- {w: "熟悉", py: "shúxī", fr: "bien connaître", en: "to be familiar with"}
 - {w: "遇到", py: "yùdào", fr: "rencontrer, tomber sur", en: "to run into"}
+- {w: "原因", py: "yuányīn", fr: "raison", en: "reason"}
 - {w: "楼梯", py: "lóutī", fr: "escalier", en: "stairs"}
 - {w: "层", py: "céng", fr: "étage", en: "floor"}
+- {w: "原谅", py: "yuánliàng", fr: "pardonner", en: "to forgive"}
 - {w: "任务", py: "rènwu", fr: "tâche, mission", en: "task"}
 - {w: "右边", py: "yòubian", fr: "à droite", en: "on the right"}
-- {w: "通知", py: "tōngzhī", fr: "avis", en: "notice"}
-- {w: "旅行", py: "lǚxíng", fr: "voyage", en: "travel"}
+- {w: "责任", py: "zérèn", fr: "responsabilité", en: "responsibility"}
+- {w: "部门", py: "bùmén", fr: "service", en: "department"}
+- {w: "出差", py: "chūchāi", fr: "être en déplacement", en: "to be away on business"}
 exercise:
   translate:
   - {h: "他被经理批评了。", py: "Tā bèi jīnglǐ pīpíng le.", fr: "Il s'est fait gronder par le directeur.", en: "He was told off by the manager."}
   - {h: "请帮我复印这份文件。", py: "Qǐng bāng wǒ fùyìn zhè fèn wénjiàn.", fr: "Photocopiez-moi ce document, s'il vous plaît.", en: "Please photocopy this document for me."}
-  - {h: "我的办公室在十二层。", py: "Wǒ de bàngōngshì zài shí èr céng.", fr: "Mon bureau est au douzième étage.", en: "My office is on the twelfth floor."}
+  - {h: "我的办公室在十二层。", py: "Wǒ de bàngōngshì zài shí'èr céng.", fr: "Mon bureau est au douzième étage.", en: "My office is on the twelfth floor."}
   - {h: "你忘了电脑的密码吗？", py: "Nǐ wàngle diànnǎo de mìmǎ ma?", fr: "Tu as oublié le mot de passe de l'ordinateur ?", en: "Have you forgotten the computer password?"}
+  - {h: "我还不熟悉这个部门。", py: "Wǒ hái bù shúxī zhège bùmén.", fr: "Je ne connais pas encore bien ce service.", en: "I don't know this department well yet."}
+  - {h: "打印机坏了，原因是什么？", py: "Dǎyìnjī huài le, yuányīn shì shénme?", fr: "L'imprimante est en panne, pour quelle raison ?", en: "The printer's broken. What's the reason?"}
+  - {h: "请原谅我，这是我的责任。", py: "Qǐng yuánliàng wǒ, zhè shì wǒ de zérèn.", fr: "Pardonnez-moi, c'est ma responsabilité.", en: "Please forgive me, it's my responsibility."}
+  - {h: "经理出差了，明天才回来。", py: "Jīnglǐ chūchāi le, míngtiān cái huílai.", fr: "Le directeur est en déplacement, il ne rentre que demain.", en: "The manager's away on business and won't be back till tomorrow."}
   choose:
   - {h: "我的电脑＿＿妹妹弄坏了。", opts: ["被", "把", "从"], a: "被", py: "Wǒ de diànnǎo bèi mèimei nòng huài le.", fr: "Ma sœur a cassé mon ordinateur.", en: "My computer was broken by my sister."}
   - {h: "今天早上我＿＿了李老师。", opts: ["负责", "批评", "遇到"], a: "遇到", py: "Jīntiān zǎoshang wǒ yùdàole Lǐ lǎoshī.", fr: "Ce matin, je suis tombé sur Mme Li.", en: "I ran into Ms Li this morning."}

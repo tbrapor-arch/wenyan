@@ -132,15 +132,27 @@ words:
 - {w: "地上", py: "dìshàng", fr: "par terre", en: "on the floor"}
 - {w: "害怕", py: "hàipà", fr: "avoir peur", en: "to be scared"}
 - {w: "男人", py: "nánrén", fr: "homme", en: "man"}
+- {w: "大声", py: "dàshēng", fr: "fort, à voix haute", en: "loudly"}
 - {w: "叔叔", py: "shūshu", fr: "oncle ; monsieur", en: "uncle; sir"}
 - {w: "以为", py: "yǐwéi", fr: "croire (à tort)", en: "to think (wrongly)"}
 - {w: "红色", py: "hóngsè", fr: "rouge", en: "red"}
+- {w: "洗衣机", py: "xǐyījī", fr: "machine à laver", en: "washing machine"}
+- {w: "空调", py: "kōngtiáo", fr: "climatiseur", en: "air conditioner"}
+- {w: "卫生间", py: "wèishēngjiān", fr: "toilettes, salle de bains", en: "bathroom"}
+- {w: "突然", py: "tūrán", fr: "soudain", en: "suddenly"}
+- {w: "好像", py: "hǎoxiàng", fr: "on dirait que", en: "it seems"}
+- {w: "小孩儿", py: "xiǎoháir", fr: "enfant", en: "child"}
+- {w: "毛巾", py: "máojīn", fr: "serviette", en: "towel"}
+- {w: "脏", py: "zāng", fr: "sale", en: "dirty"}
 exercise:
   translate:
   - {h: "她穿着一件红色的大衣。", py: "Tā chuānzhe yí jiàn hóngsè de dàyī.", fr: "Elle porte un manteau rouge.", en: "She's wearing a red coat."}
   - {h: "门口放着很多鞋。", py: "Ménkǒu fàngzhe hěn duō xié.", fr: "Il y a plein de chaussures devant la porte.", en: "There are lots of shoes at the door."}
-  - {h: "我以为今天是星期五！", py: "Wǒ yǐwéi jīntiān shì xīngqī wǔ!", fr: "Je croyais qu'on était vendredi !", en: "I thought today was Friday!"}
+  - {h: "我以为今天是星期五！", py: "Wǒ yǐwéi jīntiān shì xīngqīwǔ!", fr: "Je croyais qu'on était vendredi !", en: "I thought today was Friday!"}
   - {h: "别站着，请坐！", py: "Bié zhànzhe, qǐng zuò!", fr: "Ne restez pas debout, asseyez-vous !", en: "Don't stand there, have a seat!"}
+  - {h: "卫生间里的灯突然关了，小孩儿大声叫妈妈。", py: "Wèishēngjiān lǐ de dēng tūrán guān le, xiǎoháir dàshēng jiào māma.", fr: "La lumière de la salle de bains s'est éteinte d'un coup, l'enfant a appelé sa mère en criant.", en: "The bathroom light suddenly went off and the child shouted for mum."}
+  - {h: "毛巾脏了，放在洗衣机里吧。", py: "Máojīn zāng le, fàng zài xǐyījī lǐ ba.", fr: "La serviette est sale, mets-la dans la machine.", en: "The towel's dirty, put it in the washing machine."}
+  - {h: "空调好像还开着呢。", py: "Kōngtiáo hǎoxiàng hái kāizhe ne.", fr: "On dirait que le climatiseur est encore allumé.", en: "The air con seems to be still on."}
   choose:
   - {h: "灯还开＿＿呢。", opts: ["着", "了", "过"], a: "着", py: "Dēng hái kāizhe ne.", fr: "La lumière est encore allumée.", en: "The light's still on."}
   - {h: "他戴着＿＿。", opts: ["鞋", "大衣", "眼镜"], a: "眼镜", py: "Tā dàizhe yǎnjìng.", fr: "Il porte des lunettes.", en: "He's wearing glasses."}

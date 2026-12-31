@@ -109,10 +109,10 @@ notes:
   en: "You don't arrive empty-handed: 特产, your home region's speciality, is the traveller's standard gift."
 words:
 - {w: "既然", py: "jìrán", fr: "puisque", en: "since"}
-- {w: "接", py: "jiē", fr: "aller chercher", en: "to pick up"}
 - {w: "伯母", py: "bómǔ", fr: "madame (mère d'un ami)", en: "ma'am (friend's mother)"}
 - {w: "麻烦", py: "máfan", fr: "déranger ; ennui", en: "to trouble; trouble"}
 - {w: "顿", py: "dùn", fr: "(classificateur des repas)", en: "(measure word for meals)"}
+- {w: "特产", py: "tèchǎn", fr: "spécialité locale", en: "local speciality"}
 - {w: "打扰", py: "dǎrǎo", fr: "déranger", en: "to disturb"}
 - {w: "火锅", py: "huǒguō", fr: "fondue chinoise", en: "hotpot"}
 - {w: "见过", py: "jiànguò", fr: "avoir déjà vu", en: "to have seen"}
@@ -126,12 +126,20 @@ words:
 - {w: "辣椒", py: "làjiāo", fr: "piment", en: "chilli"}
 - {w: "车站", py: "chēzhàn", fr: "gare, station", en: "station"}
 - {w: "明年", py: "míngnián", fr: "l'an prochain", en: "next year"}
+- {w: "旅客", py: "lǚkè", fr: "voyageur", en: "traveller"}
+- {w: "打招呼", py: "dǎzhāohu", fr: "saluer", en: "to greet"}
+- {w: "对面", py: "duìmiàn", fr: "en face", en: "opposite"}
+- {w: "孙子", py: "sūnzi", fr: "petit-fils", en: "grandson"}
+- {w: "有趣", py: "yǒuqù", fr: "amusant", en: "interesting, fun"}
 exercise:
   translate:
   - {h: "既然你不舒服，就别去上班了。", py: "Jìrán nǐ bù shūfu, jiù bié qù shàngbān le.", fr: "Puisque tu ne te sens pas bien, ne va pas travailler.", en: "Since you're not well, don't go to work."}
   - {h: "你能去机场接我吗？", py: "Nǐ néng qù jīchǎng jiē wǒ ma?", fr: "Tu peux venir me chercher à l'aéroport ?", en: "Can you pick me up at the airport?"}
   - {h: "麻烦您帮我拍一张照片。", py: "Máfan nín bāng wǒ pāi yì zhāng zhàopiàn.", fr: "Pourriez-vous me prendre en photo ?", en: "Could you take a photo of me, please?"}
   - {h: "你愿意跟我一起去吗？", py: "Nǐ yuànyì gēn wǒ yìqǐ qù ma?", fr: "Tu veux bien venir avec moi ?", en: "Would you like to come with me?"}
+  - {h: "每个地方都有自己的特产。", py: "Měi ge dìfang dōu yǒu zìjǐ de tèchǎn.", fr: "Chaque endroit a ses spécialités.", en: "Every place has its own specialities."}
+  - {h: "对面的旅客跟我打招呼，真有趣。", py: "Duìmiàn de lǚkè gēn wǒ dǎzhāohu, zhēn yǒuqù.", fr: "Le voyageur d'en face m'a salué, c'était amusant.", en: "The traveller opposite greeted me, what fun."}
+  - {h: "奶奶一定很想她的孙子。", py: "Nǎinai yídìng hěn xiǎng tā de sūnzi.", fr: "Grand-mère doit beaucoup se languir de son petit-fils.", en: "Grandma must miss her grandson a lot."}
   choose:
   - {h: "＿＿大家都到了，我们就开始吧。", opts: ["除了", "既然", "虽然"], a: "既然", py: "Jìrán dàjiā dōu dào le, wǒmen jiù kāishǐ ba.", fr: "Puisque tout le monde est là, commençons.", en: "Since everyone's here, let's start."}
   - {h: "我去车站＿＿妈妈。", opts: ["带", "接", "借"], a: "接", py: "Wǒ qù chēzhàn jiē māma.", fr: "Je vais chercher maman à la gare.", en: "I'm going to meet mum at the station."}

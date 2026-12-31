@@ -12,19 +12,19 @@ lines:
 - n: 1
   who: "李老师"
   h: "“我的老师像老虎一样马马虎虎。”"
-  py: "“Wǒ de lǎoshī xiàng lǎohǔ yí yàng mǎmǎhǔhǔ.”"
+  py: "“Wǒ de lǎoshī xiàng lǎohǔ yíyàng mǎmǎhūhū.”"
   fr: "« Mon professeur est négligent comme un tigre. »"
   en: "\"My teacher is as careless as a tiger.\""
 - n: 2
   who: "马克"
   h: "因为“马马虎虎”里有老虎！"
-  py: "Yīnwèi “mǎmǎhǔhǔ” lǐ yǒu lǎohǔ!"
+  py: "Yīnwèi “mǎmǎhūhū” lǐ yǒu lǎohǔ!"
   fr: "Parce qu'il y a un tigre dans 马马虎虎 !"
   en: "Because there's a tiger in 马马虎虎!"
 - n: 3
   who: "李老师"
   h: "“马马虎虎”的意思是不认真！我不认真吗？"
-  py: "“Mǎmǎhǔhǔ” de yìsi shì bú rèn zhēn! Wǒ bú rèn zhēn ma?"
+  py: "“Mǎmǎhūhū” de yìsi shì bú rènzhēn! Wǒ bú rènzhēn ma?"
   fr: "Ça veut dire « pas sérieux » ! Je ne suis pas sérieuse ?"
   en: "It means \"not careful\"! Am I not careful?"
 - n: 4
@@ -36,7 +36,7 @@ lines:
 - n: 5
   who: "李老师"
   h: "下面：“每天早上，我在公交车站守株待兔。”"
-  py: "Xiàmiàn: “měitiān zǎoshang, wǒ zài gōngjiāochē zhàn shǒuzhūdàitù.”"
+  py: "Xiàmiàn: “měitiān zǎoshang, wǒ zài gōngjiāochē zhàn shǒu zhū dài tù.”"
   fr: "Ensuite : « Chaque matin, à l'arrêt de bus, j'attends le lapin près de la souche. »"
   en: "Next: \"Every morning at the bus stop I guard the stump and wait for a rabbit.\""
 - n: 6
@@ -48,13 +48,13 @@ lines:
 - n: 7
   who: "李老师"
   h: "其实……有一点儿道理。“守株待兔”来自一个古代的故事：一个农民看见兔子撞在树上死了，就天天坐在那儿等兔子。"
-  py: "Qíshí… yǒu yìdiǎnr dàoli. “Shǒuzhūdàitù” láizì yí ge gǔdài de gùshi: yí ge nóngmín kànjiàn tùzi zhuàng zài shù shàng sǐ le, jiù tiāntiān zuò zài nàr děng tùzi."
+  py: "Qíshí… yǒu yìdiǎnr dàoli. “Shǒu zhū dài tù” láizì yí ge gǔdài de gùshi: yí ge nóngmín kànjiàn tùzi zhuàng zài shù shàng sǐ le, jiù tiāntiān zuò zài nàr děng tùzi."
   fr: "En fait… ce n'est pas faux. Cela vient d'une histoire ancienne : un paysan vit un lapin mourir en heurtant un arbre, et chaque jour il s'assit là pour en attendre d'autres."
   en: "Actually… you have a point. It comes from an ancient story: a farmer saw a rabbit run into a tree and die, so he sat there every day waiting for more."
 - n: 8
   who: "马克"
   h: "他等到了吗？"
-  py: "Tā děng dàole ma?"
+  py: "Tā děng dào le ma?"
   fr: "Il en a eu d'autres ?"
   en: "Did he get any?"
 - n: 9
@@ -72,13 +72,13 @@ lines:
 - n: 11
   who: "李老师"
   h: "最后一句：“老师给我讲语法，就是对牛弹琴。”"
-  py: "Zuìhòu yí jù: “lǎoshī gěi wǒ jiǎng yǔfǎ, jiù shì duìniútánqín.”"
+  py: "Zuìhòu yí jù: “lǎoshī gěi wǒ jiǎng yǔfǎ, jiù shì duì niú tán qín.”"
   fr: "Dernière phrase : « Le professeur m'explique la grammaire : elle joue de la cithare devant un bœuf. »"
   en: "Last sentence: \"When my teacher explains grammar to me, she's playing the zither to an ox.\""
 - n: 12
   who: "马克"
   h: "错了吗？"
-  py: "Cuòle ma?"
+  py: "Cuò le ma?"
   fr: "C'est faux ?"
   en: "Is it wrong?"
 - n: 13
@@ -110,29 +110,38 @@ notes:
   en: "…死了，**就**天天坐在那儿: in a story 就 brings on what happened next (L18 n.6)."
 words:
 - {w: "成语", py: "chéngyǔ", fr: "expression en quatre caractères", en: "four-character idiom"}
-- {w: "马马虎虎", py: "mǎmǎhǔhǔ", fr: "couci-couça, négligemment", en: "so-so, careless"}
-- {w: "自相矛盾", py: "zìxiāngmáodùn", fr: "se contredire", en: "to contradict oneself"}
-- {w: "画蛇添足", py: "huàshétiānzú", fr: "en faire trop", en: "to overdo it"}
-- {w: "守株待兔", py: "shǒuzhūdàitù", fr: "attendre sans rien faire", en: "to wait idly for luck"}
-- {w: "对牛弹琴", py: "duìniútánqín", fr: "parler à un sourd", en: "to talk over someone's head"}
+- {w: "马马虎虎", py: "mǎmǎhūhū", fr: "couci-couça, négligemment", en: "so-so, careless"}
+- {w: "自相矛盾", py: "zìxiāng máodùn", fr: "se contredire", en: "to contradict oneself"}
+- {w: "画蛇添足", py: "huà shé tiān zú", fr: "en faire trop", en: "to overdo it"}
+- {w: "守株待兔", py: "shǒu zhū dài tù", fr: "attendre sans rien faire", en: "to wait idly for luck"}
+- {w: "对牛弹琴", py: "duì niú tán qín", fr: "parler à un sourd", en: "to talk over someone's head"}
 - {w: "作文", py: "zuòwén", fr: "rédaction", en: "composition"}
 - {w: "农民", py: "nóngmín", fr: "paysan", en: "farmer"}
 - {w: "兔子", py: "tùzi", fr: "lapin", en: "rabbit"}
 - {w: "撞", py: "zhuàng", fr: "heurter", en: "to bump into"}
+- {w: "蛇", py: "shé", fr: "serpent", en: "snake"}
+- {w: "添", py: "tiān", fr: "ajouter", en: "to add"}
 - {w: "来自", py: "láizì", fr: "venir de", en: "to come from"}
 - {w: "其实", py: "qíshí", fr: "en fait", en: "actually"}
+- {w: "夸", py: "kuā", fr: "complimenter", en: "to praise"}
 - {w: "道理", py: "dàoli", fr: "raison, logique", en: "sense, reason"}
 - {w: "老虎", py: "lǎohǔ", fr: "tigre", en: "tiger"}
 - {w: "天天", py: "tiāntiān", fr: "tous les jours", en: "every day"}
-- {w: "篇", py: "piān", fr: "(classificateur des textes)", en: "(measure word for texts)"}
+- {w: "表扬", py: "biǎoyáng", fr: "féliciter", en: "to commend"}
+- {w: "自学", py: "zìxué", fr: "apprendre seul", en: "to teach oneself"}
+- {w: "钢琴", py: "gāngqín", fr: "piano", en: "piano"}
+- {w: "弹", py: "tán", fr: "jouer (piano)", en: "to play (piano)"}
 exercise:
   translate:
-  - {h: "你的汉语怎么样？ — 马马虎虎。", py: "Nǐ de Hànyǔ zěnmeyàng? — Mǎmǎhǔhǔ.", fr: "Comment est ton chinois ? — Couci-couça.", en: "How's your Chinese? — So-so."}
-  - {h: "别画蛇添足了，这样就很好。", py: "Bié huàshétiānzú le, zhèyàng jiù hěn hǎo.", fr: "N'en rajoute pas, c'est très bien comme ça.", en: "Don't overdo it, it's fine as it is."}
-  - {h: "他昨天说喜欢，今天说讨厌，真是自相矛盾！", py: "Tā zuótiān shuō xǐhuan, jīntiān shuō tǎoyàn, zhēn shì zìxiāngmáodùn!", fr: "Hier il disait aimer, aujourd'hui détester : il se contredit !", en: "Yesterday he liked it, today he hates it. What a contradiction!"}
+  - {h: "你的汉语怎么样？ — 马马虎虎。", py: "Nǐ de Hànyǔ zěnmeyàng? — Mǎmǎhūhū.", fr: "Comment est ton chinois ? — Couci-couça.", en: "How's your Chinese? — So-so."}
+  - {h: "别画蛇添足了，这样就很好。", py: "Bié huà shé tiān zú le, zhèyàng jiù hěn hǎo.", fr: "N'en rajoute pas, c'est très bien comme ça.", en: "Don't overdo it, it's fine as it is."}
+  - {h: "他昨天说喜欢，今天说讨厌，真是自相矛盾！", py: "Tā zuótiān shuō xǐhuan, jīntiān shuō tǎoyàn, zhēn shì zìxiāng máodùn!", fr: "Hier il disait aimer, aujourd'hui détester : il se contredit !", en: "Yesterday he liked it, today he hates it. What a contradiction!"}
   - {h: "请帮我改一下这篇作文。", py: "Qǐng bāng wǒ gǎi yíxià zhè piān zuòwén.", fr: "Corrige-moi cette rédaction, s'il te plaît.", en: "Please correct this composition for me."}
+  - {h: "蛇没有脚，不用添！", py: "Shé méiyǒu jiǎo, bú yòng tiān!", fr: "Un serpent n'a pas de pattes, inutile d'en ajouter !", en: "A snake has no feet, there's no need to add any!"}
+  - {h: "她弹钢琴弹得很好，老师表扬了她。", py: "Tā tán gāngqín tán de hěn hǎo, lǎoshī biǎoyángle tā.", fr: "Elle joue bien du piano, le professeur l'a félicitée.", en: "She plays the piano well and the teacher praised her."}
+  - {h: "他自学汉语，大家都夸他。", py: "Tā zìxué Hànyǔ, dàjiā dōu kuā tā.", fr: "Il apprend le chinois tout seul, tout le monde l'admire.", en: "He's teaching himself Chinese and everyone praises him."}
   choose:
-  - {h: "他做什么都＿＿，经理很生气。", opts: ["马马虎虎", "画蛇添足", "一路平安"], a: "马马虎虎", py: "Tā zuò shénmedōu mǎmǎhǔhǔ, jīnglǐ hěn shēngqì.", fr: "Il bâcle tout, le directeur est furieux.", en: "He's careless in everything, and the manager's furious."}
-  - {h: "给他讲音乐是＿＿。", opts: ["守株待兔", "对牛弹琴", "一路平安"], a: "对牛弹琴", py: "Gěi tā jiǎng yīnyuè shì duìniútánqín.", fr: "Lui parler de musique, c'est parler à un mur.", en: "Talking to him about music is a waste of breath."}
-  - {h: "找工作不能＿＿，要自己努力！", opts: ["守株待兔", "马马虎虎地", "自相矛盾"], a: "守株待兔", py: "Zhǎo gōngzuò bù néng shǒuzhūdàitù, yào zìjǐ nǔlì!", fr: "On ne trouve pas de travail en attendant que ça tombe, il faut se bouger !", en: "You can't just wait for a job to fall in your lap!"}
+  - {h: "他做什么都＿＿，经理很生气。", opts: ["马马虎虎", "画蛇添足", "一路平安"], a: "马马虎虎", py: "Tā zuò shénme dōu mǎmǎhūhū, jīnglǐ hěn shēngqì.", fr: "Il bâcle tout, le directeur est furieux.", en: "He's careless in everything, and the manager's furious."}
+  - {h: "给他讲音乐是＿＿。", opts: ["守株待兔", "对牛弹琴", "一路平安"], a: "对牛弹琴", py: "Gěi tā jiǎng yīnyuè shì duì niú tán qín.", fr: "Lui parler de musique, c'est parler à un mur.", en: "Talking to him about music is a waste of breath."}
+  - {h: "找工作不能＿＿，要自己努力！", opts: ["守株待兔", "马马虎虎地", "自相矛盾"], a: "守株待兔", py: "Zhǎo gōngzuò bù néng shǒu zhū dài tù, yào zìjǐ nǔlì!", fr: "On ne trouve pas de travail en attendant que ça tombe, il faut se bouger !", en: "You can't just wait for a job to fall in your lap!"}
   - {h: "这个成语＿＿一个古代故事。", opts: ["来自", "以来", "来到"], a: "来自", py: "Zhège chéngyǔ láizì yí ge gǔdài gùshi.", fr: "Cette expression vient d'une histoire ancienne.", en: "This idiom comes from an ancient story."}

@@ -39,6 +39,24 @@ self.addEventListener('fetch', e => {
     }));
     return;
   }
+  if (url.origin === location.origin && url.pathname.startsWith(ROOT + 'audio/')) {
+    // a clip: ?v= changes with its text, so the cache is right for good. The whole file is kept, and a Range request
+    // (Safari sends one for every audio) is answered with its part.
+    e.respondWith(caches.open(MEDIA).then(async c => {
+      let r = await c.match(req.url);
+      if (!r) {
+        r = await fetch(req.url);
+        if (r.status !== 200) return r;
+        await c.put(req.url, r.clone());
+      }
+      const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.get('range') || '');
+      if (!m) return r;
+      const buf = await r.arrayBuffer(), a = +m[1], b = m[2] ? Math.min(+m[2], buf.byteLength - 1) : buf.byteLength - 1;
+      return new Response(buf.slice(a, b + 1), {status: 206, headers: {'Content-Type': 'audio/mpeg', 'Accept-Ranges': 'bytes',
+        'Content-Range': `bytes ${a}-${b}/${buf.byteLength}`, 'Content-Length': String(b - a + 1)}});
+    }));
+    return;
+  }
   const media = url.hostname === 'fonts.gstatic.com' || (url.origin === location.origin && /\.png$/.test(url.pathname));
   if (media) {
     e.respondWith(caches.open(MEDIA).then(c => c.match(req).then(hit => hit || fetch(req).then(r => {

@@ -24,13 +24,13 @@ lines:
 - n: 3
   who: "阿姨"
   h: "是一个人来的吗？"
-  py: "Shì yígèrén lái de ma?"
+  py: "Shì yí ge rén lái de ma?"
   fr: "Tu es venu seul ?"
   en: "Did you come alone?"
 - n: 4
   who: "马克"
   h: "对，一个人。"
-  py: "Duì, yígèrén."
+  py: "Duì, yí ge rén."
   fr: "Oui, tout seul."
   en: "Yes, alone."
 - n: 5
@@ -42,7 +42,7 @@ lines:
 - n: 6
   who: "马克"
   h: "想。我每个星期天给他们打电话。"
-  py: "Xiǎng. Wǒ měi ge Xīngqītiān gěi tā men dǎ diànhuà."
+  py: "Xiǎng. Wǒ měi ge xīngqītiān gěi tāmen dǎ diànhuà."
   fr: "Si. Je leur téléphone tous les dimanches."
   en: "They do. I call them every Sunday."
 - n: 7
@@ -66,13 +66,13 @@ lines:
 - n: 10
   who: "阿姨"
   h: "真的？我跟我丈夫也是在火车上认识的！是四十年前，春天……"
-  py: "Zhēnde? Wǒ gēn wǒ zhàngfu yě shì zài huǒchē shàng rènshi de! Shì sì shí nián qián, chūntiān…"
+  py: "Zhēn de? Wǒ gēn wǒ zhàngfu yě shì zài huǒchē shàng rènshi de! Shì sìshí nián qián, chūntiān…"
   fr: "Vraiment ? Mon mari et moi, c'est aussi dans un train ! C'était il y a quarante ans, au printemps…"
   en: "Really? My husband and I met on a train too! It was forty years ago, in spring…"
 - n: 11
   who: "马克"
   h: "他也坐错车了吗？"
-  py: "Tā yě zuò cuò chēle ma?"
+  py: "Tā yě zuò cuò chē le ma?"
   fr: "Il s'était trompé de train, lui aussi ?"
   en: "Was he on the wrong train too?"
 - n: 12
@@ -120,22 +120,34 @@ notes:
   fr: "四十年**前** « il y a quarante ans » : durée + 前 (ou 以前)."
   en: "四十年**前** \"forty years ago\": duration + 前 (or 以前)."
 words:
-- {w: "去年", py: "qùnián", fr: "l'an dernier", en: "last year"}
+- {w: "秋天", py: "qiūtiān", fr: "automne", en: "autumn"}
 - {w: "春天", py: "chūntiān", fr: "printemps", en: "spring"}
+- {w: "爱人", py: "àiren", fr: "conjoint", en: "spouse"}
 - {w: "妻子", py: "qīzi", fr: "épouse", en: "wife"}
 - {w: "丈夫", py: "zhàngfu", fr: "mari", en: "husband"}
 - {w: "姑娘", py: "gūniang", fr: "jeune fille", en: "girl, young lady"}
-- {w: "一个人", py: "yígèrén", fr: "seul", en: "alone"}
+- {w: "一个人", py: "yí ge rén", fr: "seul", en: "alone"}
+- {w: "离开", py: "líkāi", fr: "quitter", en: "to leave"}
 - {w: "习惯", py: "xíguàn", fr: "habitude ; être habitué", en: "habit; to be used to"}
+- {w: "国家", py: "guójiā", fr: "pays", en: "country"}
+- {w: "相信", py: "xiāngxìn", fr: "croire", en: "to believe"}
+- {w: "故事", py: "gùshi", fr: "histoire", en: "story"}
 - {w: "父母", py: "fùmǔ", fr: "parents", en: "parents"}
 - {w: "前", py: "qián", fr: "avant, il y a", en: "ago, before"}
 - {w: "骑车", py: "qíchē", fr: "faire du vélo", en: "to cycle"}
+- {w: "好久", py: "hǎojiǔ", fr: "longtemps", en: "a long time"}
+- {w: "外地", py: "wàidì", fr: "ailleurs (hors de sa ville)", en: "other parts of the country"}
+- {w: "四季", py: "sìjì", fr: "les quatre saisons", en: "the four seasons"}
 exercise:
   translate:
   - {h: "你是怎么来的？ — 我是骑车来的。", py: "Nǐ shì zěnme lái de? — Wǒ shì qíchē lái de.", fr: "Comment es-tu venu ? — À vélo.", en: "How did you get here? — By bike."}
   - {h: "这个包是在哪儿买的？", py: "Zhège bāo shì zài nǎr mǎi de?", fr: "Où as-tu acheté ce sac ?", en: "Where was this bag bought?"}
   - {h: "我很想我的妻子和孩子。", py: "Wǒ hěn xiǎng wǒ de qīzi hé háizi.", fr: "Ma femme et mes enfants me manquent beaucoup.", en: "I miss my wife and children very much."}
   - {h: "我还没习惯这儿的天气。", py: "Wǒ háiméi xíguàn zhèr de tiānqì.", fr: "Je ne suis pas encore habitué au temps d'ici.", en: "I'm not used to the weather here yet."}
+  - {h: "我离开那个国家好久了。", py: "Wǒ líkāi nàge guójiā hǎojiǔ le.", fr: "J'ai quitté ce pays depuis longtemps.", en: "I left that country a long time ago."}
+  - {h: "北京的四季，秋天最漂亮。", py: "Běijīng de sìjì, qiūtiān zuì piàoliang.", fr: "Des quatre saisons, à Pékin, l'automne est la plus belle.", en: "Of Beijing's four seasons autumn is the loveliest."}
+  - {h: "你相信这个故事吗？", py: "Nǐ xiāngxìn zhège gùshi ma?", fr: "Tu crois à cette histoire ?", en: "Do you believe this story?"}
+  - {h: "他爱人在外地工作。", py: "Tā àiren zài wàidì gōngzuò.", fr: "Sa femme travaille dans une autre ville.", en: "His wife works in another part of the country."}
   choose:
   - {h: "他是昨天到＿＿。", opts: ["了", "过", "的"], a: "的", py: "Tā shì zuótiān dào de.", fr: "C'est hier qu'il est arrivé.", en: "It was yesterday that he arrived."}
   - {h: "你们＿＿在哪儿认识的？", opts: ["在", "是", "有"], a: "是", py: "Nǐmen shì zài nǎr rènshi de?", fr: "Où vous êtes-vous connus ?", en: "Where did you meet?"}

@@ -22,7 +22,7 @@ lines:
 - n: 1
   who: "林月"
   h: "马克，出版社来信了。他们录取我了。"
-  py: "Mǎkè, chū bǎn shè lái xìn le. Tā men lùqǔ wǒ le."
+  py: "Mǎkè, chūbǎnshè lái xìn le. Tāmen lùqǔ wǒ le."
   fr: "Marc, la maison d'édition a écrit. Ils me prennent."
   en: "Marc, the publisher's written. They're taking me."
 - n: 2
@@ -58,7 +58,7 @@ lines:
 - n: 7
   who: "林月"
   h: "哈哈！那我们不仅要去，还要快点儿去！"
-  py: "Hāhā! Nà wǒmen bùjǐn yào qù, hái yào kuàidiǎn'ér qù!"
+  py: "Hāhā! Nà wǒmen bùjǐn yào qù, hái yào kuàidiǎnr qù!"
   fr: "Ha ha ! Alors il faut non seulement y aller, mais vite !"
   en: "Ha ha! Then we must not only go, but go soon!"
 - n: 8
@@ -82,12 +82,12 @@ lines:
 - n: 11
   who: "林月"
   h: "当然跟我们一起去！它要学法语了！"
-  py: "Dāngrán gēn wǒmen yìqǐ qù! Tā yào xué fǎyǔ le!"
+  py: "Dāngrán gēn wǒmen yìqǐ qù! Tā yào xué Fǎyǔ le!"
   fr: "Il vient avec nous, bien sûr ! Il va apprendre le français !"
   en: "He's coming with us, of course! He'll have to learn French!"
 exercise:
   translate:
-  - {h: "我并不是不喜欢这个菜，而是吃饱了。", py: "Wǒ bìngbúshì bù xǐhuan zhège cài, érshì chī bǎo le.", fr: "Ce n'est pas que je n'aime pas ce plat, je n'ai plus faim.", en: "It's not that I don't like this dish, I'm full."}
+  - {h: "我并不是不喜欢这个菜，而是吃饱了。", py: "Wǒ bìng bú shì bù xǐhuan zhège cài, érshì chī bǎo le.", fr: "Ce n'est pas que je n'aime pas ce plat, je n'ai plus faim.", en: "It's not that I don't like this dish, I'm full."}
   - {h: "据说这家店以面条为主。", py: "Jùshuō zhè jiā diàn yǐ miàntiáo wèi zhǔ.", fr: "On dit que ce restaurant sert surtout des nouilles.", en: "They say this place mainly does noodles."}
   - {h: "你到底喝茶还是喝咖啡？", py: "Nǐ dàodǐ hē chá háishi hē kāfēi?", fr: "Alors, thé ou café, à la fin ?", en: "So is it tea or coffee?"}
   - {h: "她毕竟没有经验，我们帮帮她吧。", py: "Tā bìjìng méiyǒu jīngyàn, wǒmen bāng bāng tā ba.", fr: "Elle n'a pas d'expérience, après tout, aidons-la.", en: "She has no experience, after all. Let's help her."}

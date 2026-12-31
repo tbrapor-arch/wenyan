@@ -36,3 +36,8 @@
   .who{padding-top:0}
   .tr,.under{grid-column:1}
 }
+.q>.say{float:right;margin:4px 0 0 8px}
+.say{width:30px;height:30px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--seal);font-size:11px;cursor:pointer;padding:0 0 0 2px;flex:none}
+.playing .say{background:var(--seal);color:var(--paper);border-color:var(--seal)}
+.sent.playing{background:linear-gradient(90deg,var(--seal-soft),transparent 70%)}
+.listen{display:flex;gap:6px 14px;align-items:center;flex-wrap:wrap;margin:10px 0 4px;font-size:13px;color:var(--ink-2)}

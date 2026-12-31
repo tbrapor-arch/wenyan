@@ -22,7 +22,7 @@ lines:
 - n: 1
   who: "小雨"
   h: "马克！祝贺你搬家！新房子又大又漂亮！"
-  py: "Mǎkè! Zhùhè nǐ bānjiā! Xīn fáng zi yòu dà yòu piàoliang!"
+  py: "Mǎkè! Zhùhè nǐ bānjiā! Xīn fángzi yòu dà yòu piàoliang!"
   fr: "Marc ! Félicitations pour le déménagement ! C'est grand et beau !"
   en: "Marc! Congratulations on the move! The new place is big and lovely!"
 - n: 2
@@ -40,7 +40,7 @@ lines:
 - n: 4
   who: "马克"
   h: "在箱子里。二十个箱子，我不知道在哪个里面……"
-  py: "Zài xiāngzi lǐ. Èr shí ge xiāngzi, wǒ bù zhīdào zài nǎge lǐmiàn…"
+  py: "Zài xiāngzi lǐ. Èrshí ge xiāngzi, wǒ bù zhīdào zài nǎge lǐmiàn…"
   fr: "Dans un carton. Il y en a vingt, je ne sais pas lequel…"
   en: "In a box. There are twenty boxes and I don't know which…"
 - n: 5
@@ -70,7 +70,7 @@ lines:
 - n: 9
   who: "小雨"
   h: "不管怎么样，今天都要庆祝！你有什么？"
-  py: "Bùguǎn zěnmeyàng, jīntiān dōu yào qìng zhù! Nǐ yǒu shénme?"
+  py: "Bùguǎn zěnmeyàng, jīntiān dōu yào qìngzhù! Nǐ yǒu shénme?"
   fr: "Quoi qu'il en soit, on fête ça ! Tu as quoi ?"
   en: "No matter what, we're celebrating! What do you have?"
 - n: 10

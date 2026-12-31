@@ -34,19 +34,19 @@ lines:
 - n: 3
   who: "马克"
   h: "不是！我求婚了！"
-  py: "Bú shì! Wǒ qiú hūn le!"
+  py: "Bú shì! Wǒ qiúhūn le!"
   fr: "Non ! J'ai fait ma demande !"
   en: "No! I proposed!"
 - n: 4
   who: "小雨"
   h: "真的？！在哪儿？"
-  py: "Zhēnde?! Zài nǎr?"
+  py: "Zhēn de?! Zài nǎr?"
   fr: "C'est vrai ?! Où ça ?"
   en: "Really?! Where?"
 - n: 5
   who: "马克"
   h: "在黄山上，看日出的时候。简直像电影一样！"
-  py: "Zài Huángshān shàng, kàn rì chū de shíhou. Jiǎnzhí xiàng diànyǐng yí yàng!"
+  py: "Zài Huángshān shàng, kàn rìchū de shíhou. Jiǎnzhí xiàng diànyǐng yíyàng!"
   fr: "Sur les monts Huangshan, au lever du soleil. Comme au cinéma !"
   en: "On Huangshan, at sunrise. Just like in a film!"
 - n: 6
@@ -76,7 +76,7 @@ lines:
 - n: 10
   who: "小雨"
   h: "哈哈！那林月生气了吗？"
-  py: "Hāhā! Nà Lín Yuè shēngqìle ma?"
+  py: "Hāhā! Nà Lín Yuè shēngqì le ma?"
   fr: "Ha ha ! Et Lin Yue s'est fâchée ?"
   en: "Ha ha! Was Lin Yue angry?"
 - n: 11
@@ -87,14 +87,14 @@ lines:
   en: "No, just the opposite. She said this story's better than wearing a ring!"
 exercise:
   translate:
-  - {h: "为了看日出，我们三点就起床了。", py: "Wèile kàn rì chū, wǒmen sān diǎn jiù qǐchuáng le.", fr: "Pour voir le lever du soleil, nous nous sommes levés dès trois heures.", en: "To see the sunrise we got up at three."}
+  - {h: "为了看日出，我们三点就起床了。", py: "Wèile kàn rìchū, wǒmen sān diǎn jiù qǐchuáng le.", fr: "Pour voir le lever du soleil, nous nous sommes levés dès trois heures.", en: "To see the sunrise we got up at three."}
   - {h: "他甚至忘了自己的生日。", py: "Tā shènzhì wàngle zìjǐ de shēngrì.", fr: "Il a même oublié son propre anniversaire.", en: "He even forgot his own birthday."}
   - {h: "与其买外卖，不如自己做饭。", py: "Yǔqí mǎi wàimài, bùrú zìjǐ zuòfàn.", fr: "Plutôt que de commander, mieux vaut cuisiner soi-même.", en: "Better to cook than order a takeaway."}
   - {h: "随着时间的变化，大家都忘记了这件事。", py: "Suízhe shíjiān de biànhuà, dàjiā dōu wàngjìle zhè jiàn shì.", fr: "Avec le temps, tout le monde a oublié cette histoire.", en: "As time went by, everyone forgot about it."}
   - {h: "尽管输了，他还是很高兴。", py: "Jǐnguǎn shū le, tā háishi hěn gāoxìng.", fr: "Bien qu'il ait perdu, il est content.", en: "Even though he lost, he's still happy."}
   choose:
   - {h: "我宁可走路，＿＿不坐他的车。", opts: ["才", "也", "就"], a: "也", py: "Wǒ nìngkě zǒulù, yě bú zuò tā de chē.", fr: "Je préfère marcher que monter dans sa voiture.", en: "I'd rather walk than get in his car."}
-  - {h: "他长得＿＿爸爸一样高。", opts: ["随着", "跟着", "像"], a: "像", py: "Tā zhǎng de xiàng bàba yí yàng gāo.", fr: "Il est aussi grand que son père.", en: "He's grown as tall as his father."}
+  - {h: "他长得＿＿爸爸一样高。", opts: ["随着", "跟着", "像"], a: "像", py: "Tā zhǎng de xiàng bàba yíyàng gāo.", fr: "Il est aussi grand que son père.", en: "He's grown as tall as his father."}
   - {h: "我都搬不动，＿＿你！", opts: ["反而", "甚至", "何况"], a: "何况", py: "Wǒ dōu bān bú dòng, hékuàng nǐ!", fr: "Même moi, je n'arrive pas à le porter, alors toi !", en: "Even I can't move it, let alone you!"}
   - {h: "请提前通知我，＿＿我准备。", opts: ["因为", "以便", "为了"], a: "以便", py: "Qǐng tíqián tōngzhī wǒ, yǐbiàn wǒ zhǔnbèi.", fr: "Préviens-moi à l'avance, que je puisse me préparer.", en: "Let me know in advance so I can prepare."}
-  - {h: "在大夫的帮助＿＿，他恢复了健康。", opts: ["前", "下", "里"], a: "下", py: "Zài dàifu de bāngzhù xià, tā huī fùle jiànkāng.", fr: "Avec l'aide du médecin, il a retrouvé la santé.", en: "With the doctor's help he recovered."}
+  - {h: "在大夫的帮助＿＿，他恢复了健康。", opts: ["前", "下", "里"], a: "下", py: "Zài dàifu de bāngzhù xià, tā huīfùle jiànkāng.", fr: "Avec l'aide du médecin, il a retrouvé la santé.", en: "With the doctor's help he recovered."}

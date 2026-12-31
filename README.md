@@ -12,7 +12,7 @@ throughout.
 
 | Tab | Track | Folder | What |
 |---|---|---|---|
-| 入門 | Start | `rumen/` | Mandarin from zero to NHSK 4, 100 Assimil-style dialogue lessons, notes in French or English (§13) |
+| 入門 | Start | `rumen/` | Mandarin from zero, 100 Assimil-style dialogue lessons (2,000 words: most of NHSK 1–3, over half of NHSK 4), notes in French or English, synthetic voices (§13) |
 | 文言 | Classical | `lessons/` | fables first, then the 論語 and on (STANDARDS §1–7) |
 | 白話 | Modern prose | `baihua/` | the written language beyond HSK 5 (2012 lists), through public-domain essays and fiction (§11) |
 | 成語 | Idioms | `chengyu/` | by modern frequency, twenty at a time (§10) |
@@ -35,6 +35,7 @@ tools/build_app.py      joins app/index.template.html + app/src/ (order: PARTS) 
 tools/zh_words.py       the dictionary: cuts every Chinese text of the app into words, reads them, builds the table
                         the page carries (Tsheh-tû's port of the Shūjià reader's model; python3 -I tools/zh_words.py 句子)
 tools/rumen.py          入門: word cut, pinyin check, NHSK counts, word cards
+tools/tts.py            入門: the audio (two Kokoro voices, given our pinyin) → audio/ + audio/index.json
 tools/rumen_quote.py    入門: quotes one-line YAML values (French « : » breaks plain YAML)
 tools/overrides.yaml    fixes for OpenCC in classical contexts
 tools/fill_pinyin.py    pinyin for 成語 example sentences (+ tools/chengyu-pinyin-words.yaml)
@@ -105,10 +106,13 @@ ticks the lesson on its tile.
 | 19 | 朝三暮四 | 莊子·齊物論 | draft: 7 glosses pending (勞, 神明, 狙公, 芧, 和, 天鈞, 兩行); text = 四部叢刊, compared with the TLS text and 王先謙《莊子集解》 |
 | 20 | 兩小兒辯日 | 列子·湯問 | draft: 2 glosses pending (盤盂, 為); text = 四部叢刊, compared with 四庫全書 and the TLS text |
 | 21 | 複習三 | review of 15–20 | draft |
+| 入門 1–100 | dialogues and reviews | written for the course | draft: pinyin checked by the build; Chinese not read by a native speaker; synthetic audio |
 | 白話 1 | 落花生 | 許地山, 1922 | draft: text compared with the edition by an automated reader; 38 glosses unchecked |
 | 成語 1–10 | the 200 most frequent 成語 | wordfreq ranking | draft: every example and origin passes the private checker; example pinyin generated (AUTO) |
 
 ## License
+
+Audio (`audio/`): made with [Kokoro-82M-v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh) (Apache 2.0), synthetic voices.
 
 Lessons, notes and translations: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 Code: MIT. The classical texts themselves are public domain. See STANDARDS.md §6 for the sources

@@ -6,7 +6,7 @@ title_fr: "Après le travail"
 title_en: "After work"
 status: draft
 setting:
-  fr: "Six heures du soir, au bureau. Marc cherche quoi faire de ses soirées ; Zhang Wei a une réponse toute prête, Xiaoyu en a une autre."
+  fr: "Six heures du soir, au bureau. Marc cherche quoi faire de ses soirées. Xiaoyu a une idée."
   en: "Six p.m. at the office. Marc wonders what to do in the evenings. Xiaoyu has an idea."
 lines:
 - n: 1
@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "小雨"
   h: "跳舞！你来吗？很有意思！"
-  py: "Tiàowǔ! Nǐ lái ma? Hěn yǒuyìsi!"
+  py: "Tiàowǔ! Nǐ lái ma? Hěn yǒu yìsi!"
   fr: "De la danse ! Tu viens ? C'est très amusant !"
   en: "Dancing! Want to come? It's great fun!"
 - n: 5
@@ -54,7 +54,7 @@ lines:
 - n: 8
   who: "小雨"
   h: "对，奶奶们每天晚上都来。我刚来的时候，什么都不会。"
-  py: "Duì, nǎinai men měi tiān wǎnshang dōu lái. Wǒ gāng lái de shíhou, shénme dōu bú huì."
+  py: "Duì, nǎinaimen měi tiān wǎnshang dōu lái. Wǒ gāng lái de shíhou, shénme dōu bú huì."
   fr: "Oui, les mamies viennent tous les soirs. Quand j'ai commencé, je ne savais rien faire."
   en: "Yes, the grannies come every evening. When I first came, I couldn't do a thing."
 - n: 9
@@ -78,13 +78,13 @@ lines:
 - n: 12
   who: "马克"
   h: "二十五岁。您呢？"
-  py: "Èr shí wǔ suì. Nín ne?"
+  py: "Èrshíwǔ suì. Nín ne?"
   fr: "Vingt-cinq ans. Et vous ?"
   en: "Twenty-five. And you?"
 - n: 13
   who: "奶奶"
   h: "八十一！明天下班以后再来！"
-  py: "Bā shí yī! Míngtiān xiàbān yǐhòu zài lái!"
+  py: "Bāshíyī! Míngtiān xiàbān yǐhòu zài lái!"
   fr: "Quatre-vingt-un ! Reviens demain après le travail !"
   en: "Eighty-one! Come back tomorrow after work!"
 notes:
@@ -132,7 +132,7 @@ words:
 - {w: "音乐", py: "yīnyuè", fr: "musique", en: "music"}
 - {w: "刚", py: "gāng", fr: "venir de", en: "just (now)"}
 - {w: "回家", py: "huíjiā", fr: "rentrer chez soi", en: "to go home"}
-- {w: "有意思", py: "yǒuyìsi", fr: "intéressant, amusant", en: "interesting, fun"}
+- {w: "有意思", py: "yǒu yìsi", fr: "intéressant, amusant", en: "interesting, fun"}
 - {w: "奶奶", py: "nǎinai", fr: "grand-mère", en: "grandmother"}
 - {w: "跟着", py: "gēnzhe", fr: "suivre", en: "to follow"}
 - {w: "左", py: "zuǒ", fr: "gauche", en: "left"}
@@ -144,13 +144,24 @@ words:
 - {w: "小伙子", py: "xiǎohuǒzi", fr: "jeune homme", en: "young man"}
 - {w: "杯", py: "bēi", fr: "verre, tasse (classificateur)", en: "cup, glass (measure word)"}
 - {w: "下课", py: "xiàkè", fr: "finir les cours", en: "to finish class"}
-- {w: "小", py: "xiǎo", fr: "petit", en: "small"}
+- {w: "体育馆", py: "tǐyùguǎn", fr: "gymnase", en: "sports hall"}
+- {w: "篮球", py: "lánqiú", fr: "basket", en: "basketball"}
+- {w: "羽毛球", py: "yǔmáoqiú", fr: "badminton", en: "badminton"}
+- {w: "网球", py: "wǎngqiú", fr: "tennis", en: "tennis"}
+- {w: "路上", py: "lùshang", fr: "en chemin", en: "on the way"}
+- {w: "回去", py: "huíqu", fr: "rentrer, retourner", en: "to go back"}
+- {w: "左边", py: "zuǒbian", fr: "à gauche", en: "on the left"}
+- {w: "一直", py: "yìzhí", fr: "tout droit ; toujours", en: "straight; all along"}
 exercise:
   translate:
   - {h: "上班以前我喝一杯咖啡。", py: "Shàngbān yǐqián wǒ hē yì bēi kāfēi.", fr: "Avant le travail, je bois un café.", en: "Before work I drink a coffee."}
   - {h: "吃饭的时候别看手机！", py: "Chī fàn de shíhou bié kàn shǒujī!", fr: "Ne regarde pas ton téléphone en mangeant !", en: "Don't look at your phone while eating!"}
   - {h: "我以前不喜欢运动。", py: "Wǒ yǐqián bù xǐhuan yùndòng.", fr: "Avant, je n'aimais pas le sport.", en: "I didn't use to like sport."}
   - {h: "下课以后，我们去喝茶吧。", py: "Xiàkè yǐhòu, wǒmen qù hē chá ba.", fr: "Après le cours, allons boire un thé.", en: "After class, let's go for tea."}
+  - {h: "下班以后，他在体育馆打篮球。", py: "Xiàbān yǐhòu, tā zài tǐyùguǎn dǎ lánqiú.", fr: "Après le travail, il joue au basket au gymnase.", en: "After work he plays basketball at the sports hall."}
+  - {h: "你喜欢打羽毛球还是网球？", py: "Nǐ xǐhuan dǎ yǔmáoqiú háishi wǎngqiú?", fr: "Tu préfères le badminton ou le tennis ?", en: "Do you prefer badminton or tennis?"}
+  - {h: "一直走，公园在左边。", py: "Yìzhí zǒu, gōngyuán zài zuǒbian.", fr: "Va tout droit, le parc est à gauche.", en: "Go straight on, the park's on the left."}
+  - {h: "回去的路上，我买了菜。", py: "Huíqu de lùshang, wǒ mǎile cài.", fr: "Sur le chemin du retour, j'ai fait des courses.", en: "On the way back I bought some food."}
   choose:
   - {h: "下班＿＿我去超市。", opts: ["的", "以后", "呢"], a: "以后", py: "Xiàbān yǐhòu wǒ qù chāoshì.", fr: "Après le travail, je vais au supermarché.", en: "After work I go to the supermarket."}
   - {h: "我小的＿＿住在里昂。", opts: ["以后", "时候", "时间"], a: "时候", py: "Wǒ xiǎo de shíhou zhù zài Lǐ'áng.", fr: "Quand j'étais petit, j'habitais à Lyon.", en: "When I was little I lived in Lyon."}

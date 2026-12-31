@@ -30,7 +30,7 @@ lines:
 - n: 4
   who: "小雨"
   h: "你给司机打电话了吗？"
-  py: "Nǐ gěi sījī dǎ diànhuàle ma?"
+  py: "Nǐ gěi sījī dǎ diànhuà le ma?"
   fr: "Tu as appelé le chauffeur ?"
   en: "Did you call the driver?"
 - n: 5
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "小雨"
   h: "真奇怪……你听见了吗？你的包里有声音！"
-  py: "Zhēn qíguài… nǐ tīngjiànle ma? Nǐ de bāo lǐ yǒu shēngyīn!"
+  py: "Zhēn qíguài… nǐ tīngjiàn le ma? Nǐ de bāo lǐ yǒu shēngyīn!"
   fr: "Bizarre… Tu as entendu ? Il y a un bruit dans ton sac !"
   en: "That's strange… Did you hear that? There's a sound in your bag!"
 - n: 13
@@ -152,12 +152,23 @@ words:
 - {w: "公司", py: "gōngsī", fr: "société, entreprise", en: "company"}
 - {w: "司机", py: "sījī", fr: "chauffeur", en: "driver"}
 - {w: "上课", py: "shàngkè", fr: "aller en cours", en: "to go to class"}
+- {w: "那些", py: "nàxiē", fr: "ces… (là)", en: "those"}
+- {w: "哪些", py: "nǎxiē", fr: "lesquels", en: "which ones"}
+- {w: "那里", py: "nàli", fr: "là-bas", en: "there"}
+- {w: "这边", py: "zhèbiān", fr: "par ici", en: "over here"}
+- {w: "饭店", py: "fàndiàn", fr: "restaurant, hôtel", en: "restaurant, hotel"}
+- {w: "一些", py: "yìxiē", fr: "quelques", en: "some"}
+- {w: "女士", py: "nǚshì", fr: "madame", en: "madam"}
+- {w: "有些", py: "yǒuxiē", fr: "certains", en: "some"}
 exercise:
   translate:
   - {h: "我昨天买了两本书。", py: "Wǒ zuótiān mǎile liǎng běn shū.", fr: "Hier j'ai acheté deux livres.", en: "I bought two books yesterday."}
   - {h: "他没给我打电话。", py: "Tā méi gěi wǒ dǎ diànhuà.", fr: "Il ne m'a pas téléphoné.", en: "He didn't call me."}
-  - {h: "你吃饭了吗？", py: "Nǐ chī fànle ma?", fr: "Tu as mangé ?", en: "Have you eaten?"}
+  - {h: "你吃饭了吗？", py: "Nǐ chī fàn le ma?", fr: "Tu as mangé ?", en: "Have you eaten?"}
   - {h: "这个包一千二百块。", py: "Zhège bāo yì qiān èr bǎi kuài.", fr: "Ce sac coûte mille deux cents yuans.", en: "This bag is twelve hundred yuan."}
+  - {h: "那些包是哪些女士的？", py: "Nàxiē bāo shì nǎxiē nǚshì de?", fr: "À quelles dames sont ces sacs ?", en: "Which ladies do those bags belong to?"}
+  - {h: "我买了一些苹果，有些很贵。", py: "Wǒ mǎile yìxiē píngguǒ, yǒuxiē hěn guì.", fr: "J'ai acheté des pommes, certaines étaient chères.", en: "I bought some apples, some of them were dear."}
+  - {h: "饭店在那里，商店在这边。", py: "Fàndiàn zài nàli, shāngdiàn zài zhèbiān.", fr: "Le restaurant est là-bas, le magasin par ici.", en: "The restaurant's over there, the shop's over here."}
   choose:
   - {h: "昨天晚上我看＿＿一个电影。", opts: ["的", "了", "呢"], a: "了", py: "Zuótiān wǎnshang wǒ kànle yí ge diànyǐng.", fr: "J'ai vu un film hier soir.", en: "I watched a film last night."}
   - {h: "他＿＿来上课。", opts: ["没", "太", "不"], a: "没", py: "Tā méi lái shàngkè.", fr: "Il n'est pas venu en cours.", en: "He didn't come to class."}

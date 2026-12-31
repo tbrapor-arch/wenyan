@@ -24,7 +24,7 @@ lines:
 - n: 1
   who: "林月妈妈"
   h: "熊猫呢？我怎么什么都看不见？"
-  py: "Xióngmāo ne? Wǒ zěnme shénmedōu kànbújiàn?"
+  py: "Xióngmāo ne? Wǒ zěnme shénme dōu kànbujiàn?"
   fr: "Et les pandas ? Pourquoi je ne vois rien ?"
   en: "Where are the pandas? Why can't I see anything?"
 - n: 2
@@ -36,7 +36,7 @@ lines:
 - n: 3
   who: "林月妈妈"
   h: "跟你在书店里一样！"
-  py: "Gēn nǐ zài shūdiàn lǐ yí yàng!"
+  py: "Gēn nǐ zài shūdiàn lǐ yíyàng!"
   fr: "Comme toi dans la librairie !"
   en: "Just like you in the bookshop!"
 - n: 4
@@ -47,8 +47,8 @@ lines:
   en: "Has absolutely everybody seen that photo?"
 - n: 5
   who: "林月妈妈"
-  h: "对，我们家的人都看过，连奶奶都看了！"
-  py: "Duì, wǒmen jiā de rén dōu kànguo, lián nǎinai dōu kàn le!"
+  h: "对，我家的人都看过，连奶奶都看了！"
+  py: "Duì, wǒ jiā de rén dōu kànguo, lián nǎinai dōu kàn le!"
   fr: "Oui, toute la famille, même la grand-mère !"
   en: "Yes, the whole family, even grandma!"
 - n: 6
@@ -60,7 +60,7 @@ lines:
 - n: 7
   who: "林月妈妈"
   h: "没有！奶奶说，这个孩子很认真，只有认真工作的人才会这么累。"
-  py: "Méiyǒu! Nǎinai shuō, zhège háizi hěn rèn zhēn, zhǐyǒu rèn zhēn gōngzuò de rén cái huì zhème lèi."
+  py: "Méiyǒu! Nǎinai shuō, zhège háizi hěn rènzhēn, zhǐyǒu rènzhēn gōngzuò de rén cái huì zhème lèi."
   fr: "Mais non ! Grand-mère a dit : ce garçon est sérieux, il n'y a que les gens qui travaillent sérieusement pour être aussi fatigués."
   en: "Not at all! Grandma said: that boy's serious. Only people who work hard get that tired."
 - n: 8
@@ -72,7 +72,7 @@ lines:
 - n: 9
   who: "林月妈妈"
   h: "你看，那只熊猫站起来了！"
-  py: "Nǐ kàn, nà zhǐ xióngmāo zhànqǐlái le!"
+  py: "Nǐ kàn, nà zhǐ xióngmāo zhàn qǐlai le!"
   fr: "Regarde, ce panda se lève !"
   en: "Look, that panda's getting up!"
 - n: 10
@@ -84,15 +84,15 @@ lines:
 - n: 11
   who: "林月妈妈"
   h: "也跟你一样！既然你们这么像，你们就一起拍一张吧！"
-  py: "Yě gēn nǐ yí yàng! Jìrán nǐmen zhème xiàng, nǐmen jiù yìqǐ pāi yì zhāng ba!"
+  py: "Yě gēn nǐ yíyàng! Jìrán nǐmen zhème xiàng, nǐmen jiù yìqǐ pāi yì zhāng ba!"
   fr: "Là aussi, comme toi ! Puisque vous vous ressemblez tant, faites une photo ensemble !"
   en: "Just like you again! Since you two are so alike, have a photo together!"
 exercise:
   translate:
   - {h: "只要天气好，我们就去爬山。", py: "Zhǐyào tiānqì hǎo, wǒmen jiù qù pá shān.", fr: "S'il fait beau, nous irons en montagne.", en: "As long as the weather's good, we'll go hiking."}
-  - {h: "他什么都不懂，可是什么都说。", py: "Tā shénmedōu bù dǒng, kěshì shénmedōu shuō.", fr: "Il ne comprend rien à rien, mais il parle de tout.", en: "He understands nothing but talks about everything."}
+  - {h: "他什么都不懂，可是什么都说。", py: "Tā shénme dōu bù dǒng, kěshì shénme dōu shuō.", fr: "Il ne comprend rien à rien, mais il parle de tout.", en: "He understands nothing but talks about everything."}
   - {h: "既然你对话剧感兴趣，我们一起去看吧。", py: "Jìrán nǐ duì huàjù gǎnxìngqù, wǒmen yìqǐ qù kàn ba.", fr: "Puisque tu t'intéresses au théâtre, allons-y ensemble.", en: "Since you're interested in plays, let's go together."}
-  - {h: "对他来说，家庭比工作重要。", py: "Duì tā láishuō, jiā tíng bǐ gōngzuò zhòngyào.", fr: "Pour lui, la famille compte plus que le travail.", en: "For him, family matters more than work."}
+  - {h: "对他来说，家庭比工作重要。", py: "Duì tā láishuō, jiātíng bǐ gōngzuò zhòngyào.", fr: "Pour lui, la famille compte plus que le travail.", en: "For him, family matters more than work."}
   - {h: "只有妈妈才知道我最喜欢吃什么。", py: "Zhǐyǒu māma cái zhīdào wǒ zuì xǐhuan chī shénme.", fr: "Seule maman sait ce que je préfère manger.", en: "Only mum knows what I like eating best."}
   choose:
   - {h: "只要你说慢一点儿，我＿＿听得懂。", opts: ["才", "就", "都"], a: "就", py: "Zhǐyào nǐ shuō màn yìdiǎnr, wǒ jiù tīng de dǒng.", fr: "Si tu parles un peu plus lentement, je comprends.", en: "As long as you speak slower, I understand."}

@@ -22,6 +22,7 @@ import yaml
 from opencc import OpenCC
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rumen import Rumen
+import tts
 import build_app
 import zh_words
 
@@ -33,7 +34,7 @@ STATUS = {"draft", "good", "solid"}
 TRACKS = [
     {"key": "rumen", "dir": "rumen", "zh": "入門", "en": "Start",
      "about": "Mandarin from zero, the Assimil way: 100 lessons that follow Marc through a year in Beijing, "
-              "up to NHSK 4 (2,000 words). Explanations in French or English."},
+              "2,000 words, most of NHSK 1-3 and over half of NHSK 4. Explanations in French or English."},
     {"key": "wenyan", "dir": "lessons", "zh": "文言", "en": "Classical",
      "about": "Classical Chinese through real texts: fables first, then the 論語, argument, narrative and verse."},
     {"key": "baihua", "dir": "baihua", "zh": "白話", "en": "Modern prose",
@@ -314,6 +315,8 @@ def main():
     for f, L in loaded["chengyu"]:
         check_chengyu(L, f)
     rumen = Rumen(fail).track(loaded["rumen"])
+    clips = sum(tts.attach(L) for _, L in loaded["rumen"])     # the audio made for exactly this text (tools/tts.py)
+    print(f"入門 audio: {clips} clips")
     if errors:
         sys.exit("\n".join(errors))
     check = "--check" in sys.argv

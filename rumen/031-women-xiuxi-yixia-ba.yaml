@@ -134,6 +134,7 @@ words:
 - {w: "手", py: "shǒu", fr: "main", en: "hand"}
 - {w: "照片", py: "zhàopiàn", fr: "photo", en: "photo"}
 - {w: "拍", py: "pāi", fr: "prendre (une photo)", en: "to take (a photo)"}
+- {w: "帅", py: "shuài", fr: "beau (garçon)", en: "handsome"}
 - {w: "尝", py: "cháng", fr: "goûter", en: "to taste"}
 - {w: "点心", py: "diǎnxin", fr: "petit gâteau", en: "snack, pastry"}
 - {w: "聊天儿", py: "liáotiānr", fr: "bavarder", en: "to chat"}
@@ -147,12 +148,21 @@ words:
 - {w: "滑走", py: "huázǒu", fr: "glisser au loin", en: "to slide away"}
 - {w: "聊", py: "liáo", fr: "bavarder", en: "to chat"}
 - {w: "张", py: "zhāng", fr: "(classificateur des objets plats)", en: "(measure word for flat things)"}
+- {w: "照", py: "zhào", fr: "prendre (une photo)", en: "to take (a photo)"}
+- {w: "相机", py: "xiàngjī", fr: "appareil photo", en: "camera"}
+- {w: "花园", py: "huāyuán", fr: "jardin", en: "garden"}
+- {w: "草地", py: "cǎodì", fr: "pelouse", en: "lawn"}
+- {w: "花", py: "huā", fr: "fleur", en: "flower"}
+- {w: "清楚", py: "qīngchu", fr: "net, clair", en: "clear"}
 exercise:
   translate:
   - {h: "你试试这件衣服。", py: "Nǐ shì shì zhè jiàn yīfu.", fr: "Essaie ce vêtement.", en: "Try this on."}
   - {h: "请等一下，我马上来。", py: "Qǐng děng yíxià, wǒ mǎshàng lái.", fr: "Attendez un instant, j'arrive.", en: "Wait a moment, I'm coming."}
   - {h: "我们去公园走走吧。", py: "Wǒmen qù gōngyuán zǒu zǒu ba.", fr: "Allons faire un tour au parc.", en: "Let's go for a walk in the park."}
   - {h: "我可以看一下你的票吗？", py: "Wǒ kěyǐ kàn yíxià nǐ de piào ma?", fr: "Je peux voir votre billet ?", en: "May I see your ticket?"}
+  - {h: "你的相机真新，照的照片一定很清楚。", py: "Nǐ de xiàngjī zhēn xīn, zhào de zhàopiàn yídìng hěn qīngchu.", fr: "Ton appareil est tout neuf, il doit faire des photos très nettes.", en: "Your camera's brand new, it must take clear photos."}
+  - {h: "花园里的花开了，草地也很漂亮。", py: "Huāyuán lǐ de huā kāi le, cǎodì yě hěn piàoliang.", fr: "Les fleurs du jardin sont ouvertes, et la pelouse est belle aussi.", en: "The garden flowers are out, and the lawn's lovely too."}
+  - {h: "他真帅！", py: "Tā zhēn shuài!", fr: "Qu'il est beau !", en: "He's so handsome!"}
   choose:
   - {h: "你尝＿＿这个菜！", opts: ["尝", "一下儿吗", "试"], a: "尝", py: "Nǐ cháng cháng zhège cài!", fr: "Goûte ce plat !", en: "Try this dish!"}
   - {h: "我想买两＿＿票。", opts: ["本", "张", "件"], a: "张", py: "Wǒ xiǎng mǎi liǎng zhāng piào.", fr: "Je voudrais deux billets.", en: "I'd like two tickets."}

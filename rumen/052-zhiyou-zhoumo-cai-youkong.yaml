@@ -18,7 +18,7 @@ lines:
 - n: 2
   who: "林月"
   h: "我只有星期天下午才有空。怎么了？"
-  py: "Wǒ zhǐyǒu Xīngqītiān xiàwǔ cái yǒukòng. Zěnme le?"
+  py: "Wǒ zhǐyǒu xīngqītiān xiàwǔ cái yǒukòng. Zěnme le?"
   fr: "Je ne suis libre que dimanche après-midi. Pourquoi ?"
   en: "I'm only free on Sunday afternoon. Why?"
 - n: 3
@@ -36,13 +36,13 @@ lines:
 - n: 5
   who: "马克"
   h: "可是话剧只有星期六晚上才上演……"
-  py: "Kěshì huàjù zhǐyǒu xīngqī liù wǎnshang cái shàngyǎn…"
+  py: "Kěshì huàjù zhǐyǒu xīngqīliù wǎnshang cái shàngyǎn…"
   fr: "Mais la pièce ne se joue que le samedi soir…"
   en: "But the play's only on on Saturday evening…"
 - n: 6
   who: "林月"
   h: "星期六我要加班。周末顾客最多！"
-  py: "Xīngqī liù wǒ yào jiābān. Zhōumò gùkè zuì duō!"
+  py: "Xīngqīliù wǒ yào jiābān. Zhōumò gùkè zuì duō!"
   fr: "Samedi, je fais des heures sup. C'est le week-end qu'il y a le plus de clients !"
   en: "I'm working overtime on Saturday. Weekends are the busiest!"
 - n: 7
@@ -60,25 +60,25 @@ lines:
 - n: 9
   who: "马克"
   h: "那我星期六去你的书店，帮你整理书！"
-  py: "Nà wǒ xīngqī liù qù nǐ de shūdiàn, bāng nǐ zhěnglǐ shū!"
+  py: "Nà wǒ xīngqīliù qù nǐ de shūdiàn, bāng nǐ zhěnglǐ shū!"
   fr: "Alors samedi je viens t'aider à ranger !"
   en: "Then I'll come to your shop on Saturday and help you tidy!"
 - n: 10
   who: "林月"
   h: "真的？你不看话剧了？"
-  py: "Zhēnde? Nǐ bú kàn huàjù le?"
+  py: "Zhēn de? Nǐ bú kàn huàjù le?"
   fr: "Vraiment ? Et le théâtre ?"
   en: "Really? What about the play?"
 - n: 11
   who: "马克"
   h: "只有跟你一起看才有意思。"
-  py: "Zhǐyǒu gēn nǐ yìqǐ kàn cái yǒuyìsi."
+  py: "Zhǐyǒu gēn nǐ yìqǐ kàn cái yǒu yìsi."
   fr: "Il n'y a qu'avec toi que c'est intéressant."
   en: "It's only fun if I see it with you."
 - n: 12
   who: "林月"
   h: "……那你来吧。带点儿吃的！"
-  py: "… Nà nǐ lái ba. Dài diǎn'ér chī de!"
+  py: "… Nà nǐ lái ba. Dài diǎnr chī de!"
   fr: "… Alors viens. Et apporte de quoi manger !"
   en: "…Then come. Bring some food!"
 - n: 13
@@ -121,17 +121,17 @@ notes:
   fr: "带点儿吃的 : 点儿 = 一点儿 ; 吃的 « de quoi manger », 喝的 « de quoi boire » (verbe + 的 = nom)."
   en: "带点儿吃的: 点儿 = 一点儿; 吃的 \"something to eat\", 喝的 \"something to drink\" (verb + 的 = noun)."
 words:
-- {w: "只有", py: "zhǐyǒu", fr: "seulement si", en: "only if"}
 - {w: "周末", py: "zhōumò", fr: "week-end", en: "weekend"}
 - {w: "有空", py: "yǒukòng", fr: "être libre", en: "to be free"}
 - {w: "书店", py: "shūdiàn", fr: "librairie", en: "bookshop"}
 - {w: "约", py: "yuē", fr: "donner rendez-vous", en: "to arrange to meet"}
 - {w: "话剧", py: "huàjù", fr: "pièce de théâtre", en: "play"}
 - {w: "剧院", py: "jùyuàn", fr: "théâtre", en: "theatre"}
+- {w: "演员", py: "yǎnyuán", fr: "acteur", en: "actor"}
 - {w: "整理", py: "zhěnglǐ", fr: "ranger", en: "to tidy"}
 - {w: "加班", py: "jiābān", fr: "faire des heures supplémentaires", en: "to work overtime"}
 - {w: "辛苦", py: "xīnkǔ", fr: "pénible, dur", en: "hard, tiring"}
-- {w: "顾客", py: "gùkè", fr: "client", en: "customer"}
+- {w: "答应", py: "dāying", fr: "accepter, promettre", en: "to agree, to promise"}
 - {w: "见面", py: "jiànmiàn", fr: "se voir", en: "to meet"}
 - {w: "上演", py: "shàngyǎn", fr: "être joué", en: "to be on (a play)"}
 - {w: "关门", py: "guānmén", fr: "fermer (magasin)", en: "to close"}
@@ -140,16 +140,23 @@ words:
 - {w: "作家", py: "zuòjiā", fr: "écrivain", en: "writer"}
 - {w: "法文", py: "fǎwén", fr: "français (écrit)", en: "French (written)"}
 - {w: "本来", py: "běnlái", fr: "à l'origine", en: "originally"}
-- {w: "点儿", py: "diǎn'ér", fr: "un peu de", en: "a bit of"}
+- {w: "点儿", py: "diǎnr", fr: "un peu de", en: "a bit of"}
 - {w: "等等", py: "děngděng", fr: "attends", en: "hang on"}
 - {w: "书名", py: "shūmíng", fr: "titre", en: "title"}
 - {w: "当", py: "dāng", fr: "être (métier)", en: "to be (a job)"}
+- {w: "京剧", py: "jīngjù", fr: "opéra de Pékin", en: "Peking opera"}
+- {w: "准时", py: "zhǔnshí", fr: "à l'heure", en: "on time"}
+- {w: "空", py: "kōng", fr: "vide, libre", en: "empty"}
+- {w: "演", py: "yǎn", fr: "jouer (un rôle)", en: "to act"}
 exercise:
   translate:
   - {h: "只有努力才能学好汉语。", py: "Zhǐyǒu nǔlì cái néng xué hǎo Hànyǔ.", fr: "Ce n'est qu'en travaillant qu'on apprend bien le chinois.", en: "Only hard work will get you good Chinese."}
-  - {h: "他昨天晚上十二点才回家。", py: "Tā zuótiān wǎnshang shí èr diǎn cái huíjiā.", fr: "Il n'est rentré qu'à minuit hier soir.", en: "He didn't get home until midnight last night."}
+  - {h: "他昨天晚上十二点才回家。", py: "Tā zuótiān wǎnshang shí'èr diǎn cái huíjiā.", fr: "Il n'est rentré qu'à minuit hier soir.", en: "He didn't get home until midnight last night."}
   - {h: "我们几点见面？", py: "Wǒmen jǐ diǎn jiànmiàn?", fr: "On se retrouve à quelle heure ?", en: "What time shall we meet?"}
   - {h: "我本来想当作家，现在是老师。", py: "Wǒ běnlái xiǎng dāng zuòjiā, xiànzài shì lǎoshī.", fr: "Je voulais être écrivain au départ, maintenant je suis professeur.", en: "I originally wanted to be a writer; now I'm a teacher."}
+  - {h: "京剧的演员演得真好！", py: "Jīngjù de yǎnyuán yǎn de zhēn hǎo!", fr: "Les acteurs de l'opéra de Pékin jouent merveilleusement !", en: "The Peking opera actors perform so well!"}
+  - {h: "她答应了我，八点准时见面。", py: "Tā dāyingle wǒ, bā diǎn zhǔnshí jiànmiàn.", fr: "Elle a accepté : rendez-vous à huit heures précises.", en: "She agreed: we meet at eight on the dot."}
+  - {h: "前面还有两个空座位。", py: "Qiánmiàn hái yǒu liǎng ge kōng zuòwèi.", fr: "Il reste deux places libres devant.", en: "There are still two empty seats at the front."}
   choose:
   - {h: "只有她来，我＿＿去。", opts: ["就", "也", "才"], a: "才", py: "Zhǐyǒu tā lái, wǒ cái qù.", fr: "Je n'irai que si elle vient.", en: "I'll go only if she comes."}
   - {h: "我八点就到了，他九点＿＿来。", opts: ["就", "都", "才"], a: "才", py: "Wǒ bā diǎn jiù dào le, tā jiǔ diǎn cái lái.", fr: "J'étais là dès huit heures, il n'est arrivé qu'à neuf.", en: "I was there by eight, he didn't come until nine."}

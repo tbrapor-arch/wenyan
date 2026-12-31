@@ -221,13 +221,13 @@ class Rumen:
                 r[k + "_t"] = self.note_text(r.get(k), L)
         ex = L.get("exercise") or {}
         for i, e in enumerate(ex.get("translate", [])):
-            e["toks"] = self.sentence(f, L, f"translate {i + 1}", e["h"], e.get("py"), intro=intro)
+            e["toks"] = self.sentence(f, L, f"translate {i + 1}", e["h"], e.get("py"), e.get("cut"), intro=intro)
         for i, e in enumerate(ex.get("choose", [])):
             if GAP not in e["h"] or e["a"] not in e["opts"]:
                 self.fail(f, f"choose {i + 1}: needs {GAP} in h and the answer among opts")
                 continue
             full = e["h"].replace(GAP, e["a"])
-            e["toks"] = self.sentence(f, L, f"choose {i + 1}", full, e.get("py"), intro=intro)
+            e["toks"] = self.sentence(f, L, f"choose {i + 1}", full, e.get("py"), e.get("cut"), intro=intro)
             e["h_t"] = s2t.convert(e["h"])
             e["opts_t"] = [s2t.convert(o) for o in e["opts"]]
         used = {t.get("k") for l in L["lines"] for t in l["toks"]}

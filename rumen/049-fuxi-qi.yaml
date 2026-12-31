@@ -22,7 +22,7 @@ lines:
 - n: 1
   who: "马克"
   h: "陈明，救救我！我家除了西红柿以外，什么都没有！"
-  py: "Chén Míng, jiù jiù wǒ! Wǒ jiā chúle xīhóngshì yǐwài, shénmedōu méiyǒu!"
+  py: "Chén Míng, jiù jiù wǒ! Wǒ jiā chúle xīhóngshì yǐwài, shénme dōu méiyǒu!"
   fr: "Chen Ming, au secours ! Chez moi, il n'y a que des tomates !"
   en: "Chen Ming, help! There's nothing in my flat but tomatoes!"
 - n: 2
@@ -89,7 +89,7 @@ exercise:
   translate:
   - {h: "他一回家就看电视。", py: "Tā yì huíjiā jiù kàn diànshì.", fr: "Dès qu'il rentre, il regarde la télé.", en: "He watches TV as soon as he gets home."}
   - {h: "要是你不想去，就告诉我。", py: "Yàoshi nǐ bù xiǎng qù, jiù gàosu wǒ.", fr: "Si tu ne veux pas y aller, dis-le-moi.", en: "If you don't want to go, tell me."}
-  - {h: "除了咖啡，我什么都没喝。", py: "Chúle kāfēi, wǒ shénmedōu méi hē.", fr: "Je n'ai rien bu à part du café.", en: "I've drunk nothing but coffee."}
+  - {h: "除了咖啡，我什么都没喝。", py: "Chúle kāfēi, wǒ shénme dōu méi hē.", fr: "Je n'ai rien bu à part du café.", en: "I've drunk nothing but coffee."}
   - {h: "天越来越热，西瓜越来越便宜。", py: "Tiān yuèláiyuè rè, xīguā yuèláiyuè piányi.", fr: "Il fait de plus en plus chaud, et les pastèques sont de moins en moins chères.", en: "It's getting hotter, and watermelons are getting cheaper."}
   - {h: "连我奶奶都会讲价。", py: "Lián wǒ nǎinai dōu huì jiǎngjià.", fr: "Même ma grand-mère sait marchander.", en: "Even my grandmother can bargain."}
   choose:

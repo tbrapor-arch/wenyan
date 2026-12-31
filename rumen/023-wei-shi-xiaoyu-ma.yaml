@@ -48,19 +48,20 @@ lines:
 - n: 7
   who: "马克"
   h: "二十五岁……"
-  py: "Èr shí wǔ suì…"
+  py: "Èrshíwǔ suì…"
   fr: "Vingt-cinq ans…"
   en: "Twenty-five…"
 - n: 8
   who: "小雨妈妈"
   h: "结婚了吗？"
-  py: "Jiéhūnle ma?"
+  py: "Jiéhūn le ma?"
   fr: "Tu es marié ?"
   en: "Are you married?"
 - n: 9
   who: "马克"
   h: "还没有。"
-  py: "Háiméi yǒu."
+  py: "Hái méiyǒu."
+  cut: "还 没有 。"
   fr: "Pas encore."
   en: "Not yet."
 - n: 10
@@ -133,6 +134,7 @@ words:
 - {w: "喂", py: "wéi", fr: "allô", en: "hello (on the phone)"}
 - {w: "位", py: "wèi", fr: "(classificateur poli des personnes)", en: "(polite measure word for people)"}
 - {w: "阿姨", py: "āyí", fr: "tante ; madame (génération des parents)", en: "auntie; ma'am"}
+- {w: "正好", py: "zhènghǎo", fr: "justement", en: "as it happens"}
 - {w: "洗澡", py: "xǐzǎo", fr: "prendre une douche", en: "to have a shower"}
 - {w: "事", py: "shì", fr: "affaire, chose", en: "matter, thing"}
 - {w: "让", py: "ràng", fr: "laisser, faire (faire)", en: "to let, to have (someone do)"}
@@ -142,16 +144,24 @@ words:
 - {w: "号码", py: "hàomǎ", fr: "numéro", en: "number"}
 - {w: "电话", py: "diànhuà", fr: "téléphone", en: "phone"}
 - {w: "妈", py: "mā", fr: "maman", en: "mum"}
+- {w: "不行", py: "bùxíng", fr: "pas possible", en: "no way"}
 - {w: "还没", py: "háiméi", fr: "pas encore", en: "not yet"}
+- {w: "接", py: "jiē", fr: "décrocher ; aller chercher", en: "to answer; to pick up"}
+- {w: "儿子", py: "érzi", fr: "fils", en: "son"}
 - {w: "没事", py: "méishì", fr: "ce n'est rien", en: "it's nothing"}
 - {w: "请", py: "qǐng", fr: "prier de, s'il vous plaît", en: "please, to ask"}
 - {w: "跟", py: "gēn", fr: "avec", en: "with"}
+- {w: "夫妻", py: "fūqī", fr: "couple marié", en: "husband and wife"}
+- {w: "关机", py: "guānjī", fr: "éteindre (un appareil)", en: "to switch off"}
 exercise:
   translate:
   - {h: "喂，请问李老师在吗？", py: "Wéi, qǐngwèn Lǐ lǎoshī zài ma?", fr: "Allô, est-ce que Mme Li est là ?", en: "Hello, is Ms Li there, please?"}
   - {h: "我还没给他打电话。", py: "Wǒ háiméi gěi tā dǎ diànhuà.", fr: "Je ne lui ai pas encore téléphoné.", en: "I haven't called him yet."}
   - {h: "你有她的电话号码吗？", py: "Nǐ yǒu tā de diànhuà hàomǎ ma?", fr: "Tu as son numéro de téléphone ?", en: "Do you have her phone number?"}
   - {h: "妈妈不让我喝咖啡。", py: "Māma bú ràng wǒ hē kāfēi.", fr: "Maman ne me laisse pas boire de café.", en: "Mum doesn't let me drink coffee."}
+  - {h: "他关机了，不接电话。", py: "Tā guānjī le, bù jiē diànhuà.", fr: "Il a éteint son téléphone, il ne répond pas.", en: "His phone's off, he isn't answering."}
+  - {h: "他们夫妻有两个儿子。", py: "Tāmen fūqī yǒu liǎng ge érzi.", fr: "Ce couple a deux fils.", en: "The couple have two sons."}
+  - {h: "现在不行，我正好有事。", py: "Xiànzài bùxíng, wǒ zhènghǎo yǒu shì.", fr: "Là, ce n'est pas possible, justement j'ai à faire.", en: "Not now, as it happens I'm busy."}
   choose:
   - {h: "您是哪＿＿？", opts: ["个", "本", "位"], a: "位", py: "Nín shì nǎ wèi?", fr: "Qui est à l'appareil ?", en: "Who's calling?"}
   - {h: "请＿＿他等一等。", opts: ["在", "让", "给"], a: "让", py: "Qǐng ràng tā děng yì děng.", fr: "Dites-lui d'attendre un peu.", en: "Please have him wait a moment."}

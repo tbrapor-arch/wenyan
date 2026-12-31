@@ -32,6 +32,7 @@ starts with a one-line comment saying what it owns.
 | 6 | `lesson.js` | the lesson page (`showLesson`, `hero`, `finish`), the sections `SEC` (`pages`, `notes`, `words`, `practice`, `recap`, `culture`), `markLine`, word chips, `syncHeights` |
 | 7 | `chengyu.js` | 成語 sections: `frames`, `cards` |
 | 8 | `sheet.js` | bottom sheet: `openSheet`, `closeSheet`, `sheetOpen`, `sheetReveal`, the one way back (`sheetCur`, `sheetBack`), `redrawLater` (a redraw waits for the sheet to close); the word card (`openCard`, `cardHTML`, its `.dx` = `dictExtra`), the note (`openNote`), `courseGloss(word, classical)` (our gloss, for the dictionary sheet; classical: the lesson's own only) |
+| 8b | `audio.js` | 入門 clips: `sayHTML`, `playAllHTML`, `sayOne`, `playAll`, `stopAudio` (called by `route`) |
 | 9 | `rumen.js` | 入門 only: its strings, tokens (`sentHTML`), its word cards (`rumenCard`, `rumenKey`) and the words in its notes (`rumenRun`), dialogue and second wave, new words, multiple choice, NHSK bars and the 100-lesson plan (`rumenHome`) |
 | 10 | `dict.js` | dictionary (table built by `tools/zh_words.py`): `dictScript`, `dictLang` (read `SIMP` / `S` / `lang()`), `zhCut`, `zhLine`, `zhLineClassical`, `zhPieces`, `zhHTML`, `openZh`, `openZhWord`, `dictExtra`, `zhAdd`, `ZH_V`, `DICT_CREDIT`; the delegated `.ztok` click handler (keys: events.js) |
 | 11 | `settings.js` | Settings page, progress file (Save / Load) |

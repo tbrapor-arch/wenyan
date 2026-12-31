@@ -48,7 +48,7 @@ lines:
 - n: 7
   who: "林月"
   h: "十四公里！加油！"
-  py: "Shí sì gōnglǐ! Jiāyóu!"
+  py: "Shísì gōnglǐ! Jiāyóu!"
   fr: "Quatorze ! Courage !"
   en: "Fourteen! Come on!"
 - n: 8
@@ -78,7 +78,7 @@ lines:
 - n: 12
   who: "林月"
   h: "十一公里。你后悔了吗？"
-  py: "Shí yī gōnglǐ. Nǐ hòuhuǐle ma?"
+  py: "Shíyī gōnglǐ. Nǐ hòuhuǐ le ma?"
   fr: "Onze. Tu regrettes ?"
   en: "Eleven. Do you regret it?"
 - n: 13
@@ -119,8 +119,8 @@ words:
 - {w: "越来越", py: "yuèláiyuè", fr: "de plus en plus", en: "more and more"}
 - {w: "越", py: "yuè", fr: "(plus… plus)", en: "(the more… the more)"}
 - {w: "城墙", py: "chéngqiáng", fr: "remparts", en: "city wall"}
-- {w: "公里", py: "gōnglǐ", fr: "kilomètre", en: "kilometre"}
 - {w: "天黑", py: "tiānhēi", fr: "la nuit tombe", en: "to get dark"}
+- {w: "太阳", py: "tàiyang", fr: "soleil", en: "sun"}
 - {w: "风景", py: "fēngjǐng", fr: "paysage", en: "scenery"}
 - {w: "手套", py: "shǒutào", fr: "gants", en: "gloves"}
 - {w: "耳朵", py: "ěrduo", fr: "oreille", en: "ear"}
@@ -131,16 +131,27 @@ words:
 - {w: "后悔", py: "hòuhuǐ", fr: "regretter", en: "to regret"}
 - {w: "后边", py: "hòubiān", fr: "derrière", en: "behind"}
 - {w: "出口", py: "chūkǒu", fr: "sortie", en: "exit"}
+- {w: "入口", py: "rùkǒu", fr: "entrée", en: "entrance"}
+- {w: "租", py: "zū", fr: "louer", en: "to rent"}
+- {w: "重要", py: "zhòngyào", fr: "important", en: "important"}
 - {w: "暖和", py: "nuǎnhuo", fr: "chaud, tiède", en: "warm"}
 - {w: "骑不了", py: "qíbuliǎo", fr: "ne pas pouvoir monter", en: "can't ride"}
+- {w: "运动员", py: "yùndòngyuán", fr: "sportif", en: "athlete"}
+- {w: "锻炼", py: "duànliàn", fr: "faire de l'exercice", en: "to exercise"}
+- {w: "身高", py: "shēngāo", fr: "taille", en: "height"}
+- {w: "散步", py: "sànbù", fr: "se promener", en: "to go for a walk"}
 exercise:
   translate:
   - {h: "你的汉语越来越好了！", py: "Nǐ de Hànyǔ yuèláiyuè hǎo le!", fr: "Ton chinois est de mieux en mieux !", en: "Your Chinese is getting better and better!"}
   - {h: "雨越下越大。", py: "Yǔ yuè xià yuè dà.", fr: "Il pleut de plus en plus fort.", en: "It's raining harder and harder."}
   - {h: "太冷了，我忘了戴手套。", py: "Tài lěng le, wǒ wàngle dài shǒutào.", fr: "Il fait trop froid, j'ai oublié mes gants.", en: "It's freezing, I forgot my gloves."}
   - {h: "我的腿太短，骑不了这辆车。", py: "Wǒ de tuǐ tài duǎn, qíbuliǎo zhè liàng chē.", fr: "J'ai les jambes trop courtes pour ce vélo.", en: "My legs are too short to ride this bike."}
+  - {h: "太阳出来了，我们去散步吧。", py: "Tàiyang chūlái le, wǒmen qù sànbù ba.", fr: "Le soleil est là, allons nous promener.", en: "The sun's out, let's go for a walk."}
+  - {h: "每天锻炼很重要。", py: "Měitiān duànliàn hěn zhòngyào.", fr: "Il est important de faire de l'exercice tous les jours.", en: "Daily exercise is important."}
+  - {h: "他是运动员，身高两米。", py: "Tā shì yùndòngyuán, shēngāo liǎng mǐ.", fr: "C'est un sportif, il mesure deux mètres.", en: "He's an athlete, two metres tall."}
+  - {h: "在入口可以租自行车。", py: "Zài rùkǒu kěyǐ zū zìxíngchē.", fr: "On peut louer des vélos à l'entrée.", en: "You can rent bikes at the entrance."}
   choose:
   - {h: "天＿＿冷了。", opts: ["比较", "更", "越来越"], a: "越来越", py: "Tiān yuèláiyuè lěng le.", fr: "Il fait de plus en plus froid.", en: "It's getting colder and colder."}
   - {h: "这本小说我越看＿＿喜欢。", opts: ["越", "就", "更"], a: "越", py: "Zhè běn xiǎoshuō wǒ yuè kàn yuè xǐhuan.", fr: "Plus je lis ce roman, plus je l'aime.", en: "The more I read this novel, the more I like it."}
-  - {h: "你什么时候＿＿我词典？", opts: ["给了", "借", "还{huán}"], a: "还{huán}", py: "Nǐ shénme shíhou huán wǒ cídiǎn?", fr: "Quand me rends-tu mon dictionnaire ?", en: "When will you give me back my dictionary?"}
+  - {h: "你什么时候＿＿我词典？", opts: ["给了", "借", "还"], a: "还", py: "Nǐ shénme shíhou huán wǒ cídiǎn?", fr: "Quand me rends-tu mon dictionnaire ?", en: "When will you give me back my dictionary?"}
   - {h: "坚持一下，＿＿！", opts: ["加油", "小心", "后悔"], a: "加油", py: "Jiānchí yíxià, jiāyóu!", fr: "Tiens bon, courage !", en: "Hold on, you can do it!"}
