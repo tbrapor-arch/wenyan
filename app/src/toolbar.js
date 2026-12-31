@@ -11,7 +11,7 @@
         <button class="tg" id="tScript" data-act="script" title="Traditional / simplified">${SIMP ? "简 → 繁" : "繁 → 简"}</button>
         ${c.py !== "none" ? `<button class="tg" id="tPy" data-act="pinyin" aria-pressed="${S.pinyin !== "off"}" title="Pinyin: shown / on tap / off">${PYLABEL[S.pinyin] || (SIMP ? "汉字" : "漢字")}</button>` : ""}
         ${c.langs.length > 1 ? `<button class="tg" id="tLang" data-act="lang">${S.rlang === "fr" ? "FR → EN" : "EN → FR"}</button>` : ""}
-        ${!wave && c.cover(L) ? `<button class="tg" id="tCover" data-act="cover" aria-pressed="${S.cover}" title="${esc(t_("cover"))}">Cover</button>` : ""}
+        ${!wave && c.cover(L) ? `<button class="tg" id="tCover" data-act="cover" aria-pressed="${S.cover}" title="${esc(t_("cover"))}">${ONLY && lang() === "fr" ? "Cacher" : "Cover"}</button>` : ""}
       </div></div>`;
   }
   // the switches, in the toolbar and in Settings: true when the click was one of them

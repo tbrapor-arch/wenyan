@@ -2,10 +2,13 @@
      one-time migration, Z (script), t_ (UI strings), progress (markDone, getProgress, setProgress) */
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
   const H = document.documentElement, app = $("#app");
+  // the beginner edition (tools/site.py: _site/debutant/, <html data-only="rumen">): 入門 and Settings alone, with its own
+  // storage, so it never sees the full app's sync token or private module on the same browser
+  const ONLY = H.dataset.only === "rumen", KEYS = ONLY ? "wyd." : "wy.";
   const store = {
-    get(k, d){ try{ const v = localStorage.getItem("wy." + k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
-    set(k, v){ try{ localStorage.setItem("wy." + k, JSON.stringify(v)); }catch(e){} },
-    has(k){ try{ return localStorage.getItem("wy." + k) !== null; }catch(e){ return false; } }
+    get(k, d){ try{ const v = localStorage.getItem(KEYS + k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } },
+    set(k, v){ try{ localStorage.setItem(KEYS + k, JSON.stringify(v)); }catch(e){} },
+    has(k){ try{ return localStorage.getItem(KEYS + k) !== null; }catch(e){ return false; } }
   };
   const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const today = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;

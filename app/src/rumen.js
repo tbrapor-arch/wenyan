@@ -108,6 +108,6 @@
     const cov = ["1", "2", "3", "4"].map(k => `<span>NHSK ${k}</span><span class="bar"><i style="width:${Math.min(100, 100 * got[k] / T.nhsk_total[k])}%"></i></span><span>${got[k]} / ${T.nhsk_total[k]}</span>`).join("");
     return {kicker: t_("homeKicker"), title: SIMP ? "入门" : "入門", about: t_("about"), gridTitle: t_("plan"),
       extra: `<div class="cov" aria-label="${esc(t_("nhsk"))}">${cov}</div>`,
-      tiles: T.plan.map(p => { const l = byId[p.id]; return p.review ? {id: p.id, l, rev: true, z: "復習"} : {id: p.id, l, z: l ? Z(l, "title") : Z(p, "zh"), te: l ? tx(l, "title_") : p[lang()]}; }),
+      tiles: T.plan.map(p => { const l = byId[p.id]; return p.review ? {id: p.id, l, rev: true, z: SIMP ? "复习" : "復習"} : {id: p.id, l, z: l ? Z(l, "title") : Z(p, "zh"), te: l ? tx(l, "title_") : p[lang()]}; }),
       footer: "NHSK = HSK 3.0, syllabus of November 2025 (word list: github.com/bezlant/hsk-3-vocabulary, CC BY-SA 4.0). Course content CC BY-SA 4.0 · code MIT."};
   }

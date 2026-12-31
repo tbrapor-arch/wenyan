@@ -102,7 +102,7 @@
   addEventListener("hashchange", route);
   // another tab of this browser changed the progress: read it again and redraw (after the sheet closes, if one is open)
   addEventListener("storage", e => {
-    if (e.key !== null && e.key !== "wy.done" && e.key !== "wy.marks") return;
+    if (e.key !== null && e.key !== KEYS + "done" && e.key !== KEYS + "marks") return;
     doneReload(); if (typeof marksReload === "function") marksReload();
     if (course) redrawLater();
   });

@@ -7,9 +7,11 @@ Adds to the page's <head>: a Content Security Policy, the manifest, the home-scr
 full-screen launch; copies app/pwa/ (manifest, icons, the offline service worker, its __BUILD__ filled in).
 The page links a manifest only here: the single file (dist/wenyan.html) and app/dist/index.html stay plain pages,
 with no service worker and no sync (app/src/sync.js checks for the manifest link).
+Also writes _site/debutant/, the beginner edition (入門 only), installable on its own.
 """
 import base64
 import hashlib
+import json
 import re
 import shutil
 import sys
@@ -81,6 +83,60 @@ for f in sorted(PWA.iterdir()):
         shutil.copy(f, OUT / f.name)
 if (ROOT / "audio").exists():      # 入門 audio (tools/tts.py): fetched one clip at a time, kept by the service worker
     shutil.copytree(ROOT / "audio", OUT / "audio", ignore=shutil.ignore_patterns("index.json"))
+
+
+# The beginner edition, _site/debutant/: 入門 alone, a separate app to install (own manifest, icons, offline copy and
+# storage). Same code and same build; the clips are those of the full site (../audio/). To give to someone who only
+# wants the beginner course.
+def once(text, old, new, n=1):
+    if text.count(old) != n:
+        sys.exit(f"site.py: debutant: expected {n} × {old[:70]!r}, found {text.count(old)}")
+    return text.replace(old, new)
+
+
+def beginner(page):
+    m = re.search(r'(<script id="course-data" type="application/json">)(.*?)(</script>)', page, re.S)
+    course = json.loads(m.group(2))
+    for t in course["tracks"]:
+        if t["key"] != "rumen":
+            t["lessons"] = []
+            t.pop("dict", None)
+    data = json.dumps(course, ensure_ascii=False).replace("<", "\\u003c")
+    for old, new in OTHER_TABS:
+        data = once(data, json.dumps(old, ensure_ascii=False)[1:-1], json.dumps(new, ensure_ascii=False)[1:-1], 2)   # each note in both scripts
+    data = data.replace('"audio/', '"../audio/')
+    out = page[:m.start(2)] + data + page[m.end(2):]
+    out = once(out, '<html lang="en">', '<html lang="fr" data-only="rumen">')
+    out = once(out, "<title>Wenyan 文言</title>", "<title>Chinois débutant · 入门</title>")
+    out = once(out, '<a class="brand" href="#wenyan">文言<small>Wenyan</small></a>', '<a class="brand" href="#rumen">入门<small>Chinois débutant</small></a>')
+    out = once(out, 'name="apple-mobile-web-app-title" content="文言"', 'name="apple-mobile-web-app-title" content="Chinois"')
+    return re.sub(r'(<meta name="description" content=")[^"]*', r"\1Le chinois mandarin depuis zéro, à la manière d'Assimil : 100 leçons avec voix.", out, count=1)
+
+
+# what the 入門 notes say of the other tabs, which this edition does not have
+OTHER_TABS = [
+    (" Vérifiez dans l'onglet 文言, où les cochons sont encore des 豕.", ""),
+    (" Look in the 文言 tab, where pigs are still 豕.", ""),
+    (" L'onglet 成語 de l'application en présente deux cents.", ""),
+    (" The 成語 tab of this app has two hundred.", ""),
+    (" Vous pouvez lire le texte d'origine : 文言 leçon 1.", ""),
+    (" You can read the original text: 文言 lesson 1.", ""),
+    (" À voir à l'œuvre dès la leçon 1 de l'onglet 文言.", ""),
+    (" See it at work from lesson 1 of the 文言 tab.", ""),
+    (" ; l'onglet 文言 vous attend.", "."),
+    ("; the 文言 tab is waiting for you.", "."),
+    ("puis des lectures graduées, l'onglet 成語, et 白話 pour la prose moderne.", "puis des lectures graduées."),
+    ("then graded readers, the 成語 tab, and 白話 for modern prose.", "then graded readers."),
+]
+SUB = OUT / "debutant"
+SUB.mkdir()
+sub_html = beginner(html)
+(SUB / "index.html").write_text(sub_html, encoding="utf-8")
+for f in sorted((ROOT / "app" / "pwa-debutant").iterdir()):
+    shutil.copy(f, SUB / f.name)
+sw = (OUT / "sw.js").read_text(encoding="utf-8").replace(build, hashlib.sha1(sub_html.encode()).hexdigest()[:10])
+sw = once(sw, "'wenyan-shell-'", "'debutant-shell-'")
+(SUB / "sw.js").write_text(once(sw, "new URL('audio/'", "new URL('../audio/'"), encoding="utf-8")
 (OUT / ".nojekyll").touch()
 size = sum(p.stat().st_size for p in OUT.iterdir() if p.is_file())
 print(f"{OUT.relative_to(ROOT) if OUT.is_relative_to(ROOT) else OUT}: installable site, build {build}, {size // 1024} KB")

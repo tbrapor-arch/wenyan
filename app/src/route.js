@@ -1,6 +1,6 @@
   /* route.js: TABS, parseHash, currentTab, drawTabs, route (draws the page for the hash), rerender */
   // #rumen · #rumen/12 · #rumen/52/wave · #wenyan/3 · #baihua/1/n5 (a note) · #chengyu/3 · #settings
-  const TABS = [["rumen", "入門", "Start"], ["wenyan", "文言", "Classical"], ["baihua", "白話", "Prose"], ["chengyu", "成語", "Idioms"],
+  const TABS = ONLY ? [["rumen", "入门", "Leçons"], ["settings", "设置", "Réglages"]] : [["rumen", "入門", "Start"], ["wenyan", "文言", "Classical"], ["baihua", "白話", "Prose"], ["chengyu", "成語", "Idioms"],
                 ["settings", "設定", "Settings"]];
   // a private module's tabs (module.js) go before Settings; they are never stored as the last tab
   const allTabs = () => [...TABS.slice(0, -1), ...(typeof moduleTabs === "function" ? moduleTabs() : []), TABS[TABS.length - 1]];

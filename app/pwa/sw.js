@@ -4,15 +4,17 @@
 // fonts' stylesheet is answered from the cache and refreshed behind. api.github.com is left alone: sync talks to
 // GitHub live, and the private module keeps its own files in the page's cache (app/src/module.js).
 const VERSION = '__BUILD__';
-const SHELL = 'wenyan-shell-' + VERSION, MEDIA = 'wenyan-media-1';
+const NAME = 'wenyan-shell-';                    // the beginner edition has its own (tools/site.py)
+const SHELL = NAME + VERSION, MEDIA = 'wenyan-media-1';
 const PRECACHE = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 const ROOT = new URL('./', self.registration.scope).pathname;
+const AUDIO = new URL('audio/', self.registration.scope).pathname;
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => (k.startsWith('wenyan-shell-') && k !== SHELL) || (k.startsWith('wenyan-media-') && k !== MEDIA)).map(k => caches.delete(k))))
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => (k.startsWith(NAME) && k !== SHELL) || (k.startsWith('wenyan-media-') && k !== MEDIA)).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -39,7 +41,7 @@ self.addEventListener('fetch', e => {
     }));
     return;
   }
-  if (url.origin === location.origin && url.pathname.startsWith(ROOT + 'audio/')) {
+  if (url.origin === location.origin && url.pathname.startsWith(AUDIO)) {
     // a clip: ?v= changes with its text, so the cache is right for good. The whole file is kept, and a Range request
     // (Safari sends one for every audio) is answered with its part.
     e.respondWith(caches.open(MEDIA).then(async c => {

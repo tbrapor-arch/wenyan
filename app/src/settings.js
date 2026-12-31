@@ -1,7 +1,24 @@
   /* settings.js: the Settings page (one set of switches for every track; progress file) */
+  // the beginner edition's page: in French, without sync or the other tracks
+  function beginnerSettings(seg, sw){
+    app.innerHTML = `<div class="set"><div class="kicker">Réglages</div><h1>设置</h1>
+      <div class="row"><div class="l">Pinyin<small>Au-dessus de chaque mot, au toucher, ou jamais.</small></div>
+        ${seg("pinyin", S.pinyin, [["above", "Affiché"], ["tap", "Au toucher"], ["off", "Masqué"]])}</div>
+      <div class="row"><div class="l">Cacher la traduction<small>Lisez d'abord le chinois, puis touchez une ligne pour vérifier.</small></div>${sw("cover", S.cover)}</div>
+      <div class="row"><div class="l">Caractères<small>Les leçons sont écrites en caractères simplifiés.</small></div>
+        ${seg("script", S.script === "trad" ? "trad" : "simp", [["simp", "简 Simplifiés"], ["trad", "繁 Traditionnels"]])}</div>
+      <div class="row"><div class="l">Langue des explications</div>${seg("lang", S.rlang, [["fr", "Français"], ["en", "English"]])}</div>
+      <div class="row"><div class="l">Mode nuit</div>${sw("night", S.night)}</div>
+      <h2>Progression</h2>
+      <div class="row"><div class="l">Leçons terminées : ${Object.keys(done).length}<small>Gardé dans cette application seulement. Enregistrez un fichier pour changer d'appareil.</small></div>
+        <button class="btn ghost" id="save" data-act="save">Enregistrer</button><button class="btn ghost" id="load" data-act="load">Charger</button><input type="file" id="file" accept="application/json,.json" hidden></div>
+      <footer>Leçons, notes et traductions CC BY-SA 4.0 · code MIT.${typeof DICT_CREDIT === "string" && DICT_CREDIT ? " " + DICT_CREDIT : ""}</footer></div>`;
+    scrollTo(0, 0);
+  }
   function showSettings(){
     const seg = (act, cur, opts) => `<div class="seg" role="group">${opts.map(([v, label]) => `<button class="tg" data-act="${act}" data-v="${v}" aria-pressed="${cur === v}">${label}</button>`).join("")}</div>`;
-    const sw = (act, on) => seg(act, on ? "on" : "off", [["on", "On"], ["off", "Off"]]);
+    const sw = (act, on) => seg(act, on ? "on" : "off", [["on", ONLY ? "Oui" : "On"], ["off", ONLY ? "Non" : "Off"]]);
+    if (ONLY) return beginnerSettings(seg, sw);
     app.innerHTML = `<div class="set"><div class="kicker">Settings</div><h1>設定</h1>
       <div class="row"><div class="l">Characters<small>入門 is written in simplified characters, 文言, 白話 and 成語 in traditional; the other script is derived from it.</small></div>
         ${seg("script", S.script, [["src", "As written"], ["trad", "繁 Traditional"], ["simp", "简 Simplified"]])}</div>

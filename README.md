@@ -71,6 +71,9 @@ A push to `main` builds the app and publishes `_site/` on GitHub Pages (`.github
 installable app that works offline, with optional sync of progress between devices through a secret GitHub gist
 (docs/sync-and-private-module.md).
 
+The same build also gives a beginner edition, https://tbrapor-arch.github.io/wenyan/debutant/: 入門 alone, in French and
+simplified characters by default, installable as its own app, with its own progress (`tools/site.py`, `app/pwa-debutant/`).
+
 ## Using it
 
 Tap a word for its card, a superscript number for its note, a reference (L3 n.5, 文言 L1 n.4) to jump to that note.
