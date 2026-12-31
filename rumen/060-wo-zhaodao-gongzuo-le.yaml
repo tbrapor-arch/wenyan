@@ -47,14 +47,14 @@ lines:
   en: "Really?! Which company?"
 - n: 7
   who: "马克"
-  h: "一家旅行社。他们让我介绍中国给法国游客！"
-  py: "Yì jiā lǚxíngshè. Tāmen ràng wǒ jièshào Zhōngguó gěi Fǎguó yóukè!"
+  h: "一家旅行社。他们让我给法国游客介绍中国！"
+  py: "Yì jiā lǚxíngshè. Tāmen ràng wǒ gěi Fǎguó yóukè jièshào Zhōngguó!"
   fr: "Une agence de voyages. Ils veulent que je présente la Chine aux touristes français !"
   en: "A travel agency. They want me to introduce China to French tourists!"
 - n: 8
   who: "林月"
-  h: "太好了！这个消息使我太激动了！"
-  py: "Tài hǎo le! Zhège xiāoxi shǐ wǒ tài jīdòng le!"
+  h: "太好了！这个消息使我非常激动！"
+  py: "Tài hǎo le! Zhège xiāoxi shǐ wǒ fēicháng jīdòng!"
   fr: "Formidable ! Quelle nouvelle, je suis tout émue !"
   en: "Wonderful! This news has got me so excited!"
 - n: 9

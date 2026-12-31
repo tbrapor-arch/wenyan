@@ -6,8 +6,8 @@ title_fr: "L'histoire des caractères"
 title_en: "The story of characters"
 status: draft
 setting:
-  fr: "Dernière leçon avant l'été avec Mme Li. Plus de manuel : une histoire de caractères. Lele, sa fille, est là."
-  en: "The last class with Ms Li before summer. No textbook: the story of characters. Her daughter Lele is there."
+  fr: "L'un des derniers cours avec Mme Li. Plus de manuel : une histoire de caractères. Lele, sa fille, est là."
+  en: "One of the last classes with Ms Li. No textbook: the story of characters. Her daughter Lele is there."
 names:
 - {w: "乐乐", py: "Lèle", fr: "Lele", en: "Lele"}
 lines:
@@ -49,9 +49,9 @@ lines:
   en: "休! To rest! My favourite character!"
 - n: 7
   who: "李老师"
-  h: "“日”以及“月”放在一起呢？"
-  py: "“Rì” yǐjí “yuè” fàng zài yìqǐ ne?"
-  cut: "“ 日 ” 以及 “ 月 ” 放 在 一起 呢 ？"
+  h: "“日”和“月”放在一起呢？"
+  py: "“Rì” hé “yuè” fàng zài yìqǐ ne?"
+  cut: "“ 日 ” 和 “ 月 ” 放 在 一起 呢 ？"
   fr: "Et le soleil 日 avec la lune 月 ?"
   en: "And the sun 日 together with the moon 月?"
 - n: 8
@@ -108,7 +108,7 @@ notes:
   fr: "**所** + verbe + 的 « ce que l'on… » : 我所讲的 « ce que je raconte ». Écrit ; à l'oral, 我讲的 suffit."
   en: "**所** + verb + 的 \"that which\": 我所讲的 \"what I tell\". Written style; in speech 我讲的 is enough."
 - n: 3
-  line: 7
+  line: 0
   topic: grammar
   fr: "**以及** yǐjí « ainsi que » relie des noms, dans un texte soigné."
   en: "**以及** yǐjí \"as well as\" joins nouns in formal writing."
@@ -138,7 +138,7 @@ words:
 - {w: "平安", py: "píng'ān", fr: "paix, sécurité", en: "peace, safety"}
 - {w: "形状", py: "xíngzhuàng", fr: "forme", en: "shape"}
 - {w: "世界上", py: "shìjiè shàng", fr: "au monde", en: "in the world"}
-- {w: "数", py: "shǔ", fr: "nombre", en: "number"}
+- {w: "数", py: "shǔ", fr: "compter", en: "to count"}
 - {w: "日", py: "rì", fr: "soleil, jour", en: "sun, day"}
 - {w: "亮", py: "liàng", fr: "lumineux, brillant", en: "bright"}
 - {w: "棵", py: "kē", fr: "(classificateur des arbres)", en: "(measure word for trees)"}

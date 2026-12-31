@@ -6,8 +6,8 @@ title_fr: "Quel temps fait-il ?"
 title_en: "What's the weather like?"
 status: draft
 setting:
-  fr: "Un matin de novembre. Marc demande la météo à Xiaoyu avant de sortir, puis n'en fait qu'à sa tête."
-  en: "A November morning. Marc asks Xiaoyu about the weather before going out, then does as he pleases."
+  fr: "Un matin de novembre. Marc demande la météo à Xiaoyu avant de sortir, puis n'en fait qu'à sa tête. À la ligne 10, il est déjà de retour."
+  en: "A November morning. Marc asks Xiaoyu about the weather before going out, then does as he pleases. By line 10 he is already back."
 lines:
 - n: 1
   who: "马克"

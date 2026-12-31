@@ -59,8 +59,8 @@ lines:
   en: "I walked for three hours, I called you, and you didn't even hear it!"
 - n: 7
   who: "小雨"
-  h: "对不起！店里在看电视，声音太大了。"
-  py: "Duìbuqǐ! Diàn lǐ zài kàn diànshì, shēngyīn tài dà le."
+  h: "对不起！店里有电视，声音太大了。"
+  py: "Duìbuqǐ! Diàn lǐ yǒu diànshì, shēngyīn tài dà le."
   fr: "Désolée ! Dans le magasin il y avait la télé, le son était trop fort."
   en: "Sorry! The TV was on in the shop, it was too loud."
 - n: 8

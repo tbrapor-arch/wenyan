@@ -6,7 +6,7 @@ title_fr: "Depuis combien de temps tu étudies ?"
 title_en: "How long have you studied?"
 status: draft
 setting:
-  fr: "Au bureau, un visiteur important s'étonne du chinois de Marc. Une photo circule."
+  fr: "Au bureau, un visiteur important s'étonne du chinois de Marc."
   en: "At the office, an important visitor is amazed by Marc's Chinese."
 names:
 - {w: "王经理", py: "Wáng jīnglǐ", fr: "M. Wang, le directeur", en: "Mr Wang, the manager"}

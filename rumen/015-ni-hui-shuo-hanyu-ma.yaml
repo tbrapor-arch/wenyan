@@ -77,8 +77,8 @@ lines:
   en: "Great! Where are you flying to?"
 - n: 12
   who: "马克"
-  h: "飞机？对不起，我听不懂……您能再说吗？"
-  py: "Fēijī? Duìbuqǐ, wǒ tīng bu dǒng… nín néng zài shuō ma?"
+  h: "飞机？对不起，我听不懂……您能再说一遍吗？"
+  py: "Fēijī? Duìbuqǐ, wǒ tīng bu dǒng… nín néng zài shuō yí biàn ma?"
   fr: "L'avion ? Pardon, je ne comprends pas… Vous pouvez répéter ?"
   en: "Plane? Sorry, I don't understand… Can you say that again?"
 - n: 13
@@ -125,6 +125,7 @@ notes:
   fr: "**可以** kěyǐ demande ou donne la permission. En fin de phrase, 可以吗？ « c'est possible ? » rend toute demande polie."
   en: "**可以** kěyǐ asks for or gives permission. At the end, 可以吗？ \"is that OK?\" makes any request polite."
 words:
+- {w: "一遍", py: "yí biàn", fr: "une fois (du début à la fin)", en: "once (from start to finish)"}
 - {w: "得", py: "de", fr: "(particule après le verbe)", en: "(particle after a verb)"}
 - {w: "会", py: "huì", fr: "savoir (faire)", en: "can, to know how to"}
 - {w: "说", py: "shuō", fr: "parler, dire", en: "to speak, to say"}
@@ -156,5 +157,5 @@ exercise:
   choose:
   - {h: "他＿＿说法语吗？他是法国人！", opts: ["会", "在", "要"], a: "会", py: "Tā huì shuō Fǎyǔ ma? Tā shì Fǎguó rén!", fr: "Il parle français ? Il est français !", en: "Does he speak French? He's French!"}
   - {h: "对不起，我听不＿＿。", opts: ["会", "懂", "好"], a: "懂", py: "Duìbuqǐ, wǒ tīng bu dǒng.", fr: "Pardon, je ne comprends pas.", en: "Sorry, I don't understand."}
-  - {h: "您能＿＿说吗？", opts: ["也", "再", "还"], a: "再", py: "Nín néng zài shuō ma?", fr: "Vous pouvez répéter ?", en: "Can you say that again?"}
+  - {h: "您能＿＿说一遍吗？", opts: ["也", "再", "还"], a: "再", py: "Nín néng zài shuō yí biàn ma?", fr: "Vous pouvez répéter ?", en: "Can you say that again?"}
   - {h: "你会写＿＿吗？", opts: ["名", "汉语", "汉字"], a: "汉字", py: "Nǐ huì xiě hànzì ma?", fr: "Tu sais écrire les caractères ?", en: "Can you write characters?"}

@@ -84,8 +84,8 @@ lines:
   en: "To your boyfriend!"
 - n: 13
   who: "小雨"
-  h: "他只是我的同事！快给我电话！"
-  py: "Tā zhǐshì wǒ de tóngshì! Kuài gěi wǒ diànhuà!"
+  h: "他只是我的同事！快，电话给我！"
+  py: "Tā zhǐshì wǒ de tóngshì! Kuài, diànhuà gěi wǒ!"
   fr: "C'est juste mon collègue ! Passe-moi le téléphone, vite !"
   en: "He's just my colleague! Give me the phone, quick!"
 - n: 14

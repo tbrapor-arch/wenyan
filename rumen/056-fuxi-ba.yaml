@@ -65,10 +65,10 @@ lines:
   en: "Not at all! Grandma said: that boy's serious. Only people who work hard get that tired."
 - n: 8
   who: "马克"
-  h: "您奶奶……对我真好！"
-  py: "Nín nǎinai… duì wǒ zhēn hǎo!"
-  fr: "Votre grand-mère… est vraiment gentille !"
-  en: "Your grandmother's… very kind to me!"
+  h: "奶奶……对我真好！"
+  py: "Nǎinai… duì wǒ zhēn hǎo!"
+  fr: "La grand-mère… est vraiment gentille avec moi !"
+  en: "Grandma's… very kind to me!"
 - n: 9
   who: "林月妈妈"
   h: "你看，那只熊猫站起来了！"

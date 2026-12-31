@@ -124,7 +124,6 @@ words:
 - {w: "公共", py: "gōnggòng", fr: "public", en: "public"}
 - {w: "距离", py: "jùlí", fr: "distance", en: "distance"}
 - {w: "确实", py: "quèshí", fr: "vraiment", en: "indeed"}
-- {w: "倍", py: "bèi", fr: "fois", en: "times"}
 - {w: "稍微", py: "shāowēi", fr: "un peu", en: "slightly"}
 exercise:
   translate:
@@ -133,7 +132,7 @@ exercise:
   - {h: "平时我不坐这辆车，太挤了。", py: "Píngshí wǒ bú zuò zhè liàng chē, tài jǐ le.", fr: "D'habitude, je ne prends pas ce bus, il est bondé.", en: "I don't usually take this bus, it's too crowded."}
   - {h: "路很滑，小心一点儿。", py: "Lù hěn huá, xiǎoxīn yìdiǎnr.", fr: "La route est glissante, fais attention.", en: "The road's slippery, be careful."}
   - {h: "公共交通确实很方便。", py: "Gōnggòng jiāotōng quèshí hěn fāngbiàn.", fr: "Les transports publics sont vraiment pratiques.", en: "Public transport's really convenient."}
-  - {h: "坐地铁稍微贵一点儿，可是快两倍。", py: "Zuò dìtiě shāowēi guì yìdiǎnr, kěshì kuài liǎng bèi.", fr: "Le métro est un peu plus cher, mais deux fois plus rapide.", en: "The metro's slightly dearer but twice as fast."}
+  - {h: "坐地铁稍微贵一点儿，可是快得多。", py: "Zuò dìtiě shāowēi guì yìdiǎnr, kěshì kuài de duō.", fr: "Le métro est un peu plus cher, mais bien plus rapide.", en: "The metro's slightly dearer but much faster."}
   - {h: "从这儿到车站，距离不远。", py: "Cóng zhèr dào chēzhàn, jùlí bù yuǎn.", fr: "D'ici à la gare, la distance est faible.", en: "It's no great distance from here to the station."}
   choose:
   - {h: "与其买新的，＿＿修旧的。", opts: ["不但", "不然", "不如"], a: "不如", py: "Yǔqí mǎi xīn de, bùrú xiū jiù de.", fr: "Plutôt que d'en acheter un neuf, mieux vaut réparer l'ancien.", en: "Better to repair the old one than buy a new one."}

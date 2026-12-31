@@ -110,8 +110,8 @@ notes:
   en: "十点**就**能完成: 就 = \"as early as ten\"; with 才 it would be \"not until\" (L52 n.2)."
 words:
 - {w: "不得不", py: "bùdébù", fr: "être obligé de", en: "to have to"}
-- {w: "非", py: "fēi", fr: "non", en: "not"}
-- {w: "不可", py: "bùkě", fr: "impossible de ne pas", en: "must"}
+- {w: "非", py: "fēi", fr: "(avec 不可) absolument", en: "(with 不可) absolutely"}
+- {w: "不可", py: "bùkě", fr: "(après 非…) il le faut", en: "(after 非…) it must be"}
 - {w: "翻译", py: "fānyì", fr: "traduire ; traducteur", en: "to translate; translator"}
 - {w: "急", py: "jí", fr: "urgent, pressé", en: "urgent"}
 - {w: "页", py: "yè", fr: "page", en: "page"}

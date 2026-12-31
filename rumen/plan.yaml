@@ -57,7 +57,7 @@ lessons:
 - {id: 43, zh: 一到西安就去吃面, fr: "Des nouilles dès l'arrivée à Xi'an", en: "Noodles as soon as we reach Xi'an", gram: "一…就…"}
 - {id: 44, zh: 越来越冷了,    fr: "Il fait de plus en plus froid", en: "It's getting colder", gram: "越来越 · 越…越…"}
 - {id: 45, zh: 如果下雨怎么办？, fr: "Et s'il pleut ?",      en: "What if it rains?",      gram: "如果…就… · 要是"}
-- {id: 46, zh: 除了饺子以外,  fr: "À part les raviolis",    en: "Apart from dumplings",   gram: "除了…以外"}
+- {id: 46, zh: 除了牛肉以外,  fr: "À part le bœuf",         en: "Apart from beef",   gram: "除了…以外"}
 - {id: 47, zh: 连小孩都知道,  fr: "Même les enfants le savent", en: "Even kids know it",   gram: "连…都 / 也"}
 - {id: 48, zh: 不但便宜，而且方便, fr: "Pas cher, et en plus pratique", en: "Cheap, and handy too", gram: "不但…而且…"}
 - {id: 49, review: true}

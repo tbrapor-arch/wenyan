@@ -6,8 +6,8 @@ title_fr: "Chez le médecin"
 title_en: "Seeing a doctor"
 status: draft
 setting:
-  fr: "La mère de Marc s'est tordu le pied en dansant avec les mamies. Marc traduit chez le médecin."
-  en: "Marc's mother twisted her foot dancing with the grannies. Marc interprets at the doctor's."
+  fr: "La mère de Marc s'est tordu le pied en dansant avec les mamies. Marc traduit chez le médecin (elle parle français avec lui)."
+  en: "Marc's mother twisted her foot dancing with the grannies. Marc interprets at the doctor's (she speaks French with him)."
 lines:
 - n: 1
   who: "大夫"

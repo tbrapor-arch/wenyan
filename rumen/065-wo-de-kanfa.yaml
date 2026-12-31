@@ -128,7 +128,7 @@ words:
 - {w: "理由", py: "lǐyóu", fr: "raison, motif", en: "reason"}
 - {w: "广告", py: "guǎnggào", fr: "publicité", en: "advert"}
 - {w: "打哈欠", py: "dǎ hāqian", fr: "bâiller", en: "to yawn"}
-- {w: "幽默", py: "yōumò", fr: "humour", en: "humorous"}
+- {w: "幽默", py: "yōumò", fr: "drôle, plein d'humour", en: "humorous"}
 - {w: "电视剧", py: "diànshìjù", fr: "série télévisée", en: "TV series"}
 - {w: "内容", py: "nèiróng", fr: "contenu", en: "content"}
 - {w: "作品", py: "zuòpǐn", fr: "œuvre", en: "work"}
@@ -146,4 +146,4 @@ exercise:
   - {h: "我＿＿这个办法最好。", opts: ["以为", "看来", "认为"], a: "认为", py: "Wǒ rènwéi zhège bànfǎ zuì hǎo.", fr: "J'estime que cette solution est la meilleure.", en: "I believe this is the best way."}
   - {h: "你又打哈欠了，＿＿你很累。", opts: ["即使", "关于", "看来"], a: "看来", py: "Nǐ yòu dǎ hāqian le, kànlai nǐ hěn lèi.", fr: "Tu bâilles encore, on dirait que tu es fatigué.", en: "You're yawning again, you seem tired."}
   - {h: "这本小说很＿＿，我一天就看完了。", opts: ["精彩", "冷静", "相反"], a: "精彩", py: "Zhè běn xiǎoshuō hěn jīngcǎi, wǒ yì tiān jiù kàn wán le.", fr: "Ce roman est formidable, je l'ai lu en un jour.", en: "The novel's brilliant, I finished it in a day."}
-  - {h: "他没学过汉语，＿＿他不是装的！", opts: ["可见", "既然", "不管"], a: "可见", py: "Tā méi xuéguo Hànyǔ, kějiàn tā bú shì zhuāng de!", fr: "Il n'a pas appris le chinois, on voit donc qu'il ne fait pas semblant !", en: "He's never studied Chinese, so clearly he isn't pretending!"}
+  - {h: "老师问的问题他都不会，＿＿他没复习。", opts: ["可见", "既然", "不管"], a: "可见", py: "Lǎoshī wèn de wèntí tā dōu bú huì, kějiàn tā méi fùxí.", fr: "Il n'a su répondre à aucune question du professeur : on voit bien qu'il n'a pas révisé.", en: "He couldn't answer any of the teacher's questions, which shows he hasn't revised."}

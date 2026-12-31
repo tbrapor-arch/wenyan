@@ -106,8 +106,8 @@ notes:
 - n: 1
   line: 1
   topic: grammar
-  fr: "Les trois premières répliques sont celles de la **leçon 1**. Relisez-la : il a fallu cent leçons pour en rire."
-  en: "The first three lines are those of **lesson 1**. Go back and read it: it took a hundred lessons to be able to laugh at it."
+  fr: "Les premières répliques sont celles de la **leçon 1**, rôles inversés. Relisez-la : il a fallu cent leçons pour en rire."
+  en: "The first lines are those of **lesson 1**, with the roles swapped. Go back and read it: it took a hundred lessons to be able to laugh at it."
 - n: 2
   line: 8
   topic: vocab
@@ -142,7 +142,7 @@ exercise:
   translate:
   - {h: "时间过得真快，一转眼就一年了。", py: "Shíjiān guò de zhēn kuài, yìzhuǎnyǎn jiù yì nián le.", fr: "Le temps passe vite, un an a filé en un clin d'œil.", en: "Time flies, a year has gone in the blink of an eye."}
   - {h: "我还没倒过来时差。", py: "Wǒ háiméi dǎoguòlái shíchā.", fr: "Je ne suis pas encore remis du décalage horaire.", en: "I haven't got over the jet lag yet."}
-  - {h: "小雨的宝宝是春天出生的。", py: "Xiǎoyǔ de bǎobǎo shì chūntiān chūshēng de.", fr: "Le bébé de Xiaoyu est né au printemps.", en: "Xiaoyu's baby was born in spring."}
+  - {h: "小雨的宝宝是夏天出生的。", py: "Xiǎoyǔ de bǎobǎo shì xiàtiān chūshēng de.", fr: "Le bébé de Xiaoyu est né en été.", en: "Xiaoyu's baby was born in summer."}
   - {h: "陈明想在巴黎开一家分店。", py: "Chén Míng xiǎng zài Bālí kāi yì jiā fēndiàn.", fr: "Chen Ming veut ouvrir une succursale à Paris.", en: "Chen Ming wants to open a branch in Paris."}
   - {h: "你敢尝尝法国蜗牛吗？", py: "Nǐ gǎn cháng cháng Fǎguó wōniú ma?", fr: "Oserais-tu goûter les escargots ?", en: "Would you dare try French snails?"}
   - {h: "美好的时光总是过得很快。", py: "Měi hǎo de shíguāng zǒngshì guò de hěn kuài.", cut: "美 好 的 时光 总是 过 得 很 快 。", fr: "Les bons moments passent toujours vite.", en: "Good times always go fast."}

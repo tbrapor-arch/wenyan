@@ -65,8 +65,8 @@ lines:
   en: "Is it good?"
 - n: 10
   who: "马克"
-  h: "太好吃了！虽然贵，可是花得值！"
-  py: "Tài hǎochī le! Suīrán guì, kěshì huā de zhí!"
+  h: "太好吃了！虽然贵，可是值！"
+  py: "Tài hǎochī le! Suīrán guì, kěshì zhí!"
   fr: "Délicieux ! C'est cher, mais ça les vaut !"
   en: "Delicious! It's pricey, but worth it!"
 - n: 11
@@ -143,7 +143,7 @@ words:
 - {w: "刷", py: "shuā", fr: "passer (une carte)", en: "to swipe"}
 exercise:
   translate:
-  - {h: "虽然下雨，但是我们还要去公园。", py: "Suīrán xiàyǔ, dànshì wǒmen hái yào qù gōngyuán.", fr: "Il pleut, mais nous irons quand même au parc.", en: "Although it's raining, we're still going to the park."}
+  - {h: "虽然下雨，但是我们还是要去公园。", py: "Suīrán xiàyǔ, dànshì wǒmen háishi yào qù gōngyuán.", fr: "Il pleut, mais nous irons quand même au parc.", en: "Although it's raining, we're still going to the park."}
   - {h: "今天我请客！", py: "Jīntiān wǒ qǐngkè!", fr: "Aujourd'hui, c'est moi qui invite !", en: "It's on me today!"}
   - {h: "我吃饱了，谢谢。", py: "Wǒ chī bǎo le, xièxie.", fr: "Je n'ai plus faim, merci.", en: "I'm full, thank you."}
   - {h: "我的手机快没电了。", py: "Wǒ de shǒujī kuài méi diàn le.", fr: "Mon téléphone n'a presque plus de batterie.", en: "My phone's nearly out of battery."}

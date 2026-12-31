@@ -6,8 +6,8 @@ title_fr: "Et s'il pleut ?"
 title_en: "What if it rains?"
 status: draft
 setting:
-  fr: "Devant la carte météo, à l'hôtel. Demain, l'armée de terre cuite. Marc aime prévoir."
-  en: "At the hotel, looking at the forecast. Tomorrow, the Terracotta Army. Marc likes to plan."
+  fr: "Devant la carte météo, à l'hôtel. Demain, l'armée de terre cuite. Marc aime prévoir. À partir de la ligne 10, on est le lendemain matin."
+  en: "At the hotel, looking at the forecast. Tomorrow, the Terracotta Army. Marc likes to plan. From line 10 it is the next morning."
 names:
 - {w: "兵马俑", py: "Bīngmǎyǒng", fr: "l'armée de terre cuite", en: "the Terracotta Army"}
 lines:

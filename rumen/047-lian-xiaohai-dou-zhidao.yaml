@@ -158,7 +158,7 @@ exercise:
   - {h: "这个问题连老师也不会回答。", py: "Zhège wèntí lián lǎoshī yě bú huì huídá.", fr: "Même le professeur ne sait pas répondre à cette question.", en: "Even the teacher can't answer this question."}
   - {h: "给我讲一个故事吧！", py: "Gěi wǒ jiǎng yí ge gùshi ba!", fr: "Raconte-moi une histoire !", en: "Tell me a story!"}
   - {h: "你们班有多少学生？", py: "Nǐmen bān yǒu duōshao xuésheng?", fr: "Combien d'élèves y a-t-il dans votre classe ?", en: "How many students are in your class?"}
-  - {h: "他知识很多，比如，古代历史他都懂。", py: "Tā zhīshi hěn duō, bǐrú, gǔdài lìshǐ tā dōu dǒng.", fr: "Il sait beaucoup de choses : l'histoire ancienne, par exemple, il la connaît toute.", en: "He knows a lot; for example, he understands all of ancient history."}
+  - {h: "他有很多知识，比如，古代历史他都懂。", py: "Tā yǒu hěn duō zhīshi, bǐrú, gǔdài lìshǐ tā dōu dǒng.", fr: "Il sait beaucoup de choses : l'histoire ancienne, par exemple, il la connaît toute.", en: "He knows a lot; for example, he understands all of ancient history."}
   - {h: "秦始皇统一了中国，对后来的影响很大。", py: "Qín Shǐhuáng tǒngyīle Zhōngguó, duì hòulái de yǐngxiǎng hěn dà.", fr: "Qin Shihuang a unifié la Chine et eu une grande influence sur la suite.", en: "Qin Shihuang unified China and had a great influence on what followed."}
   - {h: "课堂上，她总是第一个回答。", py: "Kètáng shàng, tā zǒngshì dìyī ge huídá.", fr: "En classe, c'est toujours elle qui répond la première.", en: "In class she's always first to answer."}
   choose:

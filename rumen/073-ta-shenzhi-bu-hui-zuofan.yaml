@@ -77,8 +77,8 @@ lines:
   en: "Happy birthday! This is our surprise…"
 - n: 12
   who: "小雨"
-  h: "陈明，你是厨师，甚至你也做失败了？"
-  py: "Chén Míng, nǐ shì chúshī, shènzhì nǐ yě zuò shībài le?"
+  h: "陈明，你是厨师，甚至连你也失败了？"
+  py: "Chén Míng, nǐ shì chúshī, shènzhì lián nǐ yě shībài le?"
   fr: "Chen Ming, tu es cuisinier, et même toi, tu as raté ?"
   en: "Chen Ming, you're a chef. Even you failed?"
 - n: 13

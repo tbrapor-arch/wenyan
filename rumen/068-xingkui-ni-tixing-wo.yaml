@@ -6,8 +6,8 @@ title_fr: "Heureusement que tu m'as prévenu"
 title_en: "Good thing you reminded me"
 status: draft
 setting:
-  fr: "À l'aéroport. Lin Yue accompagne Marc : ce matin, le premier groupe de Français arrive. Parmi eux, sa mère."
-  en: "At the airport. Lin Yue is with Marc: the first French group lands this morning. His mother is one of them."
+  fr: "À l'aéroport. Lin Yue accompagne Marc : ce matin, le premier groupe de Français arrive. Parmi eux, sa mère, qui parle français avec lui (sauf une phrase)."
+  en: "At the airport. Lin Yue is with Marc: the first French group lands this morning. His mother is one of them; she speaks French with him (all but one sentence)."
 lines:
 - n: 1
   who: "林月"
@@ -112,8 +112,8 @@ notes:
 - n: 4
   line: 11
   topic: culture
-  fr: "你长胖了 « tu as grossi » se dit sans malice en Chine : tu as l'air en bonne santé. La mère de Marc a bien étudié."
-  en: "你长胖了 \"you've put on weight\" is said without malice in China: you look well. Marc's mother has done her homework."
+  fr: "你长胖了 « tu as grossi » se dit sans malice en Chine : tu as l'air en bonne santé. Et la mère de Marc le pense aussi."
+  en: "你长胖了 \"you've put on weight\" is said without malice in China: you look well. Marc's mother thinks so too."
 words:
 - {w: "幸亏", py: "xìngkuī", fr: "heureusement que", en: "luckily"}
 - {w: "万一", py: "wànyī", fr: "au cas où", en: "just in case"}

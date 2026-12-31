@@ -71,10 +71,10 @@ lines:
   en: "It's time to board. We have to go."
 - n: 11
   who: "小雨"
-  h: "小雨不哭……是沙子进了眼睛！"
-  py: "Xiǎoyǔ bù kū… shì shāzi jìnle yǎnjing!"
-  fr: "Xiaoyu ne pleure pas… c'est du sable dans l'œil !"
-  en: "Xiaoyu isn't crying… it's sand in my eye!"
+  h: "我没哭……是沙子进了眼睛！"
+  py: "Wǒ méi kū… shì shāzi jìnle yǎnjing!"
+  fr: "Je ne pleure pas… c'est du sable dans l'œil !"
+  en: "I'm not crying… it's sand in my eye!"
 - n: 12
   who: "马克"
   h: "机场里没有沙子！"

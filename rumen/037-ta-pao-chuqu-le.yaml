@@ -172,4 +172,4 @@ exercise:
   - {h: "猫从窗户跳＿＿了。", opts: ["出去", "回", "起来"], a: "出去", py: "Māo cóng chuānghu tiào chūqù le.", fr: "Le chat a sauté par la fenêtre.", en: "The cat jumped out of the window."}
   - {h: "他太高兴了，跳了＿＿！", opts: ["进去", "下来", "起来"], a: "起来", py: "Tā tài gāoxìng le, tiàole qǐlai!", fr: "Il était si content qu'il a sauté de joie !", en: "He was so happy he jumped up!"}
   - {h: "我不＿＿一个人去。", opts: ["会了", "能了", "敢"], a: "敢", py: "Wǒ bù gǎn yí ge rén qù.", fr: "Je n'ose pas y aller seul.", en: "I don't dare go alone."}
-  - {h: "你走得太快了，等等，我走不过＿＿！", opts: ["起", "去", "来"], a: "去", py: "Nǐ zǒu de tài kuài le, děng děng, wǒ zǒu bú guò qù!", fr: "Tu marches trop vite, attends, je n'arrive pas à te rejoindre !", en: "You're walking too fast, wait, I can't get over there!"}
+  - {h: "你在楼上等我，我现在就上＿＿！", opts: ["过", "去", "来"], a: "去", py: "Nǐ zài lóushàng děng wǒ, wǒ xiànzài jiù shàngqù!", fr: "Attends-moi en haut, je monte tout de suite !", en: "Wait for me upstairs, I'm coming up right now!"}
